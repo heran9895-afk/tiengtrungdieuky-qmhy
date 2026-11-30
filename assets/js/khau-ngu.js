@@ -186,7 +186,7 @@
           }).catch(function () {}).then(ok);
           return;
         }
-        if (++lan < 8) setTimeout(cho, 400); else ok();
+        if (++lan < 40) setTimeout(cho, 500); else ok();
       })();
     });
   }
