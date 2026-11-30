@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400">
+  <rect x="20" y="30" width="320" height="350" rx="22" fill="#fff" stroke="#d9cfb8" stroke-width="3"/>
+  <path d="M20 52a22 22 0 0 1 22-22h276a22 22 0 0 1 22 22v62H20z" fill="#c62828"/>
+  <circle cx="100" cy="30" r="12" fill="#5a4a3a"/><circle cx="260" cy="30" r="12" fill="#5a4a3a"/>
+  <text x="180" y="96" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="46" font-weight="700" fill="#fff">9月</text>
+  <text x="180" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="170" font-weight="700" fill="#222">8</text>
+  <text x="180" y="350" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="40" font-weight="700" fill="#c62828">星期日</text>
+</svg>
