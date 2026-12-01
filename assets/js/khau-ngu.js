@@ -2,7 +2,7 @@
    - 10 gói nhỏ (5 dạng: nghe nhắc lại 6 · đặt câu 3+3 · nhìn hình 4 · thực tế 4 · nói đoạn 1) + gói tổng hợp rút ngẫu nhiên từ 10 gói.
    - Chia gói cho lớp: quay lần lượt từng bạn (tên chạy rồi dừng → gói), chia đều, nhớ gói đã làm để lần sau không trùng.
    - Gọi tên từng câu chỉ ở gói tổng hợp (dùng QM_GOI_TEN của goi-ten.js).
-   - Mỗi câu có đồng hồ; hết giờ hiện câu mẫu + đọc. Giọng: file Sulafat qua assets/am/ban-do.json, chưa có thì giọng máy.
+   - Mỗi câu có đồng hồ; hết giờ tự sang câu sau. Làm hết gói mới hiện lời đề + đáp án tham khảo (cô chốt 02/12). Giọng: file Sulafat qua assets/am/ban-do.json, chưa có thì giọng máy.
    Dữ liệu: data/bai/khau-ngu-1-5.json (tools/khau_ngu/xuat.py). */
 (function () {
   'use strict';
@@ -86,21 +86,16 @@
   function veBuoc() { $('#knBuoc').innerHTML = C.map(function (c, k) { return '<i class="' + (k < i ? 'xong' : k === i ? 'dang' : '') + '"></i>'; }).join(''); }
   function soTrongDang() { var d = C[i].d, ds = []; C.forEach(function (c, k) { if (c.d === d) ds.push(k); }); return [ds.indexOf(i) + 1, ds.length]; }
   function laTongHop() { return GD && GD.goi === 'th'; }
+  var nutNghe = function (t) { return '<button class="kn-b nho" type="button" data-doc="' + esc(t) + '">🔊 Nghe lại câu hỏi</button>'; };
+  /* Cô chốt 02/12/2026: làm hết một lượt; lời đề (câu nghe, câu hỏi) và đáp án tham khảo chỉ hiện ở trang cuối, như phần nghe sách bài tập. */
   function veCau() {
     phien++; clearInterval(hen); dungAm(); veBuoc();
-    if (i >= C.length) {
-      var ten = GD.ten ? esc(GD.ten) + ' đã hoàn thành ' : 'Hoàn thành ';
-      $('#knThe').innerHTML = '<div class="kn-ket"><h2>🎉 ' + ten + (laTongHop() ? 'Gói tổng hợp' : 'Gói ' + GD.goi) + '!</h2><p>Đủ 5 dạng bài.</p><div class="kn-nut"><button class="kn-b" type="button" id="knLai">↺ Làm lại gói này</button>' +
-        (GD.ten ? '<button class="kn-b c" type="button" id="knXongGoi">✓ Đánh dấu xong · về bảng chia gói</button>' : '<button class="kn-b c" type="button" id="knXongGoi">‹ Về Khẩu ngữ</button>') + '</div></div>';
-      $('#knLai').onclick = function () { if (laTongHop()) C = taoTongHop(); i = 0; veCau(); };
-      $('#knXongGoi').onclick = function () { if (GD.ten) danhXong(GD.ten, true); veChia(); };
-      return;
-    }
+    if (i >= C.length) { veDapAn(); return; }
     var c = C[i], nt = soTrongDang(), noi = '';
-    if (c.d === 'nghe') noi = '<div class="kn-noi"><div style="font-size:54px">🎧</div><div class="kn-vi">Chữ của câu sẽ hiện khi hết giờ.</div></div>';
+    if (c.d === 'nghe') noi = '<div class="kn-noi"><div style="font-size:54px">🎧</div><div class="kn-vi">Bấm Bắt đầu, nghe 2 lần rồi nhắc lại.</div></div>';
     if (c.d === 'tu') noi = '<div class="kn-noi"><span class="kn-tu-goi">' + esc(c.tu) + '</span><div class="kn-py">' + esc(c.tp) + '</div></div>';
     if (c.d === 'hinhTu') noi = '<div class="kn-noi">' + anhHtml(c.a) + '<div><span class="kn-tu-goi vua">' + esc(c.tu) + '</span></div><div class="kn-py">' + esc(c.tp) + '</div></div>';
-    if (c.d === 'hinh' || c.d === 'thuc') noi = '<div class="kn-noi">' + (c.a ? anhHtml(c.a) : '') + '<div class="kn-han nho">' + esc(c.q) + loa(c.q) + '</div><div class="kn-py">' + esc(c.qp) + '</div></div>';
+    if (c.d === 'hinh' || c.d === 'thuc') noi = '<div class="kn-noi">' + (c.a ? anhHtml(c.a) : '<div style="font-size:54px">🎧</div>') + '<div class="kn-vi">Bấm Bắt đầu để nghe câu hỏi.</div><div id="knNgheLai" class="an">' + nutNghe(c.q) + '</div></div>';
     if (c.d === 'doan') noi = '<div class="kn-noi"><div class="kn-han nho">' + esc(c.de) + '</div></div><div class="kn-goi"><b>Câu hỏi định hướng</b><ul class="kn-ds">' +
       c.hoi.map(function (h) { return '<li><span class="h">' + esc(h[0]) + '</span>' + loa(h[0]) + '<div class="kn-py nho">' + esc(h[1]) + '</div></li>'; }).join('') +
       '</ul><b class="kn-goi-t">Từ gợi ý</b><div class="tg">' + c.tuGoi.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div><b>Khung câu gợi ý</b><div class="ch">' + esc(c.khung) + '</div></div>';
@@ -109,11 +104,8 @@
       '<div class="kn-hd">' + DANG[c.d][1] + '</div>' +
       (laTongHop() ? '<div class="kn-hs"><button class="kn-b r" type="button" id="knGoiBan">🎲 Gọi bạn trả lời</button><span class="kn-ten an" id="knTenCau"></span></div>' : '') +
       noi + '<div id="knPha" class="kn-noi an"></div><div class="kn-dong an" id="knDong"></div>' +
-      '<div class="kn-nut"><button class="kn-b" type="button" id="knLui"' + (i ? '' : ' disabled') + '>‹ Câu trước</button><button class="kn-b c" type="button" id="knBd">▶ Bắt đầu</button><button class="kn-b v an" type="button" id="knXong">⏭ Xong sớm</button><button class="kn-b c an" type="button" id="knTiep">Câu tiếp ›</button></div>' +
-      '<div id="knMau"></div>';
+      '<div class="kn-nut"><button class="kn-b c" type="button" id="knBd">▶ Bắt đầu</button><button class="kn-b v an" type="button" id="knXong">⏭ Xong, sang câu sau</button></div>';
     if (laTongHop()) { $('#knGoiBan').onclick = goiTen; veTenCau(); }
-    $('#knLui').onclick = function () { i--; tenCau = ''; veCau(); };
-    $('#knTiep').onclick = function () { i++; tenCau = ''; veCau(); if (laTongHop() && $('#knTuGoi').checked && i < C.length) goiTen(); };
     $('#knBd').onclick = function () { batDauCau(c); };
   }
   function goiTen() {
@@ -121,34 +113,63 @@
     QM_GOI_TEN.mo({ khiChon: function (hs) { tenCau = hs.hoTen || ''; veTenCau(); }, khiHuy: function () {} });
   }
   function veTenCau() { var e = $('#knTenCau'); if (e) { e.textContent = tenCau ? '🙋 ' + tenCau : ''; e.classList.toggle('an', !tenCau); } }
-  function hienMau(c) {
-    phien++; clearInterval(hen);
-    $('#knXong').classList.add('an'); $('#knBd').classList.add('an'); $('#knTiep').classList.remove('an'); $('#knPha').classList.add('an'); $('#knDong').classList.add('an'); $('#knLui').disabled = !i;
-    var t = c.d === 'thuc' || c.d === 'doan' ? 'GỢI Ý TRẢ LỜI (mỗi em nói theo thông tin của mình)' : c.d === 'nghe' ? 'CÂU VỪA NGHE' : 'CÂU TRẢ LỜI MẪU';
-    $('#knMau').innerHTML = '<div class="kn-mau"><div class="t">' + t + '</div><div class="kn-han' + (c.h.length > 14 ? ' nho' : '') + (c.h.length > 40 ? ' doan' : '') + '">' + esc(c.h) + loa(c.h) + '</div><div class="kn-py">' + esc(c.p) + '</div><div class="kn-vi">' + esc(c.v) + '</div></div>';
-    dungAm(); phat1(c.h).catch(function () {});
+  function sangCau() {
+    phien++; clearInterval(hen); dungAm();
+    i++; tenCau = ''; veCau();
+    if (laTongHop() && $('#knTuGoi').checked && i < C.length) goiTen();
+    window.scrollTo(0, GOC_EL.getBoundingClientRect().top + window.scrollY - 90);
+  }
+  function hetCau() {   // hết giờ: báo xong rồi tự sang câu sau
+    phien++; clearInterval(hen); dungAm();
+    $('#knXong').classList.add('an'); $('#knDong').classList.add('an');
+    var pha = $('#knPha'); pha.classList.remove('an'); pha.innerHTML = '<span class="kn-pha">✅ Hết giờ</span>';
+    setTimeout(sangCau, 1200);
   }
   function batDauCau(c) {
     var my = phien, con = function () { if (my !== phien) throw 'huy'; };
-    ac(); $('#knBd').classList.add('an'); $('#knLui').disabled = true;
-    var xong = $('#knXong'); xong.classList.remove('an'); xong.onclick = function () { dungAm(); hienMau(c); };
+    ac(); $('#knBd').classList.add('an');
+    var xong = $('#knXong'); xong.classList.remove('an'); xong.onclick = sangCau;
     var pha = $('#knPha');
     if (c.d === 'nghe') {
       pha.classList.remove('an'); pha.innerHTML = '<span class="kn-pha">🔊 Nghe lần 1</span>';
       dungAm(); var t0 = performance.now(), dai = 0;
       phat1(c.h).then(function () { con(); dai = (performance.now() - t0) / 1000; pha.innerHTML = '<span class="kn-pha">🔊 Nghe lần 2</span>'; return nghi(700); })
         .then(function () { con(); return phat1(c.h); })
-        .then(function () { con(); pha.innerHTML = '<span class="kn-pha">🗣️ Đến lượt em nhắc lại!</span>'; batDau(); dongHo(Math.max(4, Math.round(dai * 2 + 3)), 'nhắc lại', function () { hienMau(c); }); })
+        .then(function () { con(); pha.innerHTML = '<span class="kn-pha">🗣️ Đến lượt em nhắc lại!</span>'; batDau(); dongHo(Math.max(4, Math.round(dai * 2 + 3)), 'nhắc lại', hetCau); })
         .catch(function () {});
       return;
     }
-    if (c.d === 'hinh' || c.d === 'thuc') { dungAm(); phat1(c.q).catch(function () {}); }
+    if (c.d === 'hinh' || c.d === 'thuc') { var nl = $('#knNgheLai'); if (nl) nl.classList.remove('an'); dungAm(); phat1(c.q).catch(function () {}); }
     if (c.d === 'doan') {
       pha.classList.remove('an'); pha.innerHTML = '<span class="kn-pha">📝 Chuẩn bị</span> <button class="kn-b nho" type="button" id="knNoiNgay">Nói ngay ›</button>';
-      var noi = function () { if (my !== phien) return; pha.innerHTML = '<span class="kn-pha">🗣️ Bắt đầu nói!</span>'; batDau(); dongHo(TG.doanNoi, 'đang nói', function () { hienMau(c); }); };
+      var noi = function () { if (my !== phien) return; pha.innerHTML = '<span class="kn-pha">🗣️ Bắt đầu nói!</span>'; batDau(); dongHo(TG.doanNoi, 'đang nói', hetCau); };
       $('#knNoiNgay').onclick = noi; dongHo(TG.doanCb, 'chuẩn bị', noi); return;
     }
-    batDau(); dongHo(TG[c.d], c.d === 'tu' || c.d === 'hinhTu' ? 'đặt câu' : 'trả lời', function () { hienMau(c); });
+    batDau(); dongHo(TG[c.d], c.d === 'tu' || c.d === 'hinhTu' ? 'đặt câu' : 'trả lời', hetCau);
+  }
+  function dongMau(c) {
+    return '<div class="kn-da-mau"><span class="hanzi">' + esc(c.h) + '</span>' + loa(c.h) + '<div class="kn-py nho">' + esc(c.p) + '</div><div class="kn-vi">' + esc(c.v) + '</div></div>';
+  }
+  function veDapAn() {
+    var ten = GD.ten ? esc(GD.ten) + ' đã làm xong ' : 'Đã làm xong ';
+    var nhom = {}, thu = []; C.forEach(function (c) { if (!nhom[c.d]) { nhom[c.d] = []; thu.push(c.d); } nhom[c.d].push(c); });
+    var noi = thu.map(function (d) {
+      return '<div class="kn-da-phan"><h3>' + DANG[d][0] + '</h3><ol>' + nhom[d].map(function (c) {
+        var de = '';
+        if (d === 'nghe') return '<li><div class="kn-da-nhan">Câu nghe</div>' + dongMau(c) + '</li>';
+        if (d === 'tu') de = '<div class="kn-da-de">Từ: <b class="hanzi">' + esc(c.tu) + '</b> <i>' + esc(c.tp) + '</i></div>';
+        if (d === 'hinhTu') de = '<div class="kn-da-de kn-da-hinh">' + anhHtml(c.a) + '<span>Từ: <b class="hanzi">' + esc(c.tu) + '</b> <i>' + esc(c.tp) + '</i></span></div>';
+        if (d === 'hinh' || d === 'thuc') de = '<div class="kn-da-de">' + (d === 'hinh' && c.a && (C.filter(function (x) { return x.a === c.a; })[0] === c) ? anhHtml(c.a) : '') +
+          'Câu hỏi: <b class="hanzi">' + esc(c.q) + '</b>' + loa(c.q) + '<div class="kn-py nho">' + esc(c.qp) + '</div></div>';
+        if (d === 'doan') de = '<div class="kn-da-de">Đề: <b>' + esc(c.de) + '</b></div>';
+        return '<li>' + de + '<div class="kn-da-nhan">' + (d === 'thuc' || d === 'doan' ? 'Gợi ý trả lời (mỗi em nói theo thông tin của mình)' : 'Đáp án tham khảo') + '</div>' + dongMau(c) + '</li>';
+      }).join('') + '</ol></div>';
+    }).join('');
+    $('#knThe').innerHTML = '<div class="kn-ket"><h2>🎉 ' + ten + (laTongHop() ? 'Gói tổng hợp' : 'Gói ' + GD.goi) + '!</h2><p>Dưới đây là lời đề và đáp án tham khảo của cả gói. Bấm 🔊 để nghe lại.</p></div>' + noi +
+      '<div class="kn-nut"><button class="kn-b" type="button" id="knLai">↺ Làm lại gói này</button>' +
+      (GD.ten ? '<button class="kn-b c" type="button" id="knXongGoi">✓ Đánh dấu xong · về bảng chia gói</button>' : '<button class="kn-b c" type="button" id="knXongGoi">‹ Về Khẩu ngữ</button>') + '</div>';
+    $('#knLai').onclick = function () { if (laTongHop()) C = taoTongHop(); i = 0; veCau(); };
+    $('#knXongGoi').onclick = function () { if (GD.ten) danhXong(GD.ten, true); veChia(); };
   }
   function taoTongHop() {
     var tat = function (d) { var o = []; DL.goi.forEach(function (g) { g.cau.forEach(function (c) { if (c.d === d) o.push(c); }); }); return o; };
