@@ -384,7 +384,8 @@
       }
      ],
      "dap": "C",
-     "vi": "Hôm nay bạn mặc gì? — Tôi mặc quần áo mới."
+     "vi": "Hôm nay bạn mặc gì? — Tôi mặc quần áo mới.",
+     "doc": "assets/am/cau/c0bca901f8.mp3"
     }
    ]
   },
@@ -449,7 +450,8 @@
       }
      ],
      "dap": "D",
-     "vi": "Nam: Bạn muốn mua hoa quả gì? — Nữ: Tôi muốn mua hai cân táo."
+     "vi": "Nam: Bạn muốn mua hoa quả gì? — Nữ: Tôi muốn mua hai cân táo.",
+     "doc": "assets/am/nam1/972f139b78.mp3|assets/am/cau/b1e7f51bb6.mp3"
     },
     {
      "ma": "n3-2",
@@ -466,7 +468,8 @@
       }
      ],
      "dap": "C",
-     "vi": "Nam: Chiếc áo này thế nào? — Nữ: Rất đẹp, cũng không đắt."
+     "vi": "Nam: Chiếc áo này thế nào? — Nữ: Rất đẹp, cũng không đắt.",
+     "doc": "assets/am/nam1/dc030de6a1.mp3|assets/am/cau/a2bad9a301.mp3"
     },
     {
      "ma": "n3-3",
@@ -483,7 +486,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Nam: Xin hỏi, có cốc không? — Nữ: Có, cốc ở bên này."
+     "vi": "Nam: Xin hỏi, có cốc không? — Nữ: Có, cốc ở bên này.",
+     "doc": "assets/am/nam1/70578f3a8f.mp3|assets/am/cau/462c14daba.mp3"
     }
    ]
   },
@@ -560,7 +564,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Táo ở đây rẻ thật, ba đồng rưỡi một cân. — Hỏi: Táo bao nhiêu tiền một cân? — ba đồng rưỡi"
+     "vi": "Táo ở đây rẻ thật, ba đồng rưỡi một cân. — Hỏi: Táo bao nhiêu tiền một cân? — ba đồng rưỡi",
+     "doc": "assets/am/nam1/b5bf81181d.mp3|assets/am/cau/d632c47385.mp3"
     },
     {
      "ma": "n4-2",
@@ -594,7 +599,8 @@
       }
      ],
      "dap": "A",
-     "vi": "Chiếc áo này một trăm đồng, con gái tôi mặc được. — Hỏi: Chiếc áo này bao nhiêu tiền? — một trăm đồng"
+     "vi": "Chiếc áo này một trăm đồng, con gái tôi mặc được. — Hỏi: Chiếc áo này bao nhiêu tiền? — một trăm đồng",
+     "doc": "assets/am/nam1/070259ca2f.mp3|assets/am/cau/ed3fdba78d.mp3"
     },
     {
      "ma": "n4-3",
@@ -628,7 +634,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Đây là quần áo con gái mặc, quần áo con trai ở chỗ kia. — Hỏi: Những quần áo này ai mặc? — con gái"
+     "vi": "Đây là quần áo con gái mặc, quần áo con trai ở chỗ kia. — Hỏi: Những quần áo này ai mặc? — con gái",
+     "doc": "assets/am/nam1/c4a621e1ab.mp3|assets/am/cau/96ba7eb50f.mp3"
     }
    ]
   },
