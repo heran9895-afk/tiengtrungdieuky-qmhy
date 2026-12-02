@@ -36,6 +36,7 @@ def da_that(T, c):
 
 def so_bai(cap):   # 'baithisbt' (thi thử trên máy, gom Bài 4–10 một lượt) tính là Bài 4 cho bước đẩy
     if str(cap) == 'baithisbt': return 4
+    if 'ontap' in str(cap): return 10                 # 'baiontap610': Ôn tập tổng hợp Bài 6–10 (bước đẩy không sửa tệp bài)
     return int(re.search(r'bai(\d+)', str(cap)).group(1))
 
 
@@ -64,7 +65,70 @@ def gom_thi(T):
     return out, []
 
 
+GIONG_NV = {'安妮': 'Leda', '白家月': 'Leda', '陈天中': 'Iapetus', '天中': 'Iapetus', '刘明': 'Charon', '杨同乐': 'Charon',
+            '王一雪': 'Gacrux', '李文': 'Achird', '王一飞': 'Puck', '售货员': 'Sulafat'}   # như Ôn tập 1–5 (commit 5fac6880)
+
+
+def gom_ontap(T, cap):
+    """CAP = 'baiontap610': mọi câu có loa của Ôn tập tổng hợp Bài 6–10 (data/bai/on-tap-6-10.json) chưa có file:
+    loa / câu đúng của các phần trắc nghiệm, cả bài đọc (một giọng), đáp án Bài dịch; bài nghe hội thoại thu từng lượt theo giọng nhân vật."""
+    R = T.CFG['repo']; d = json.load(open(R + 'data/bai/on-tap-6-10.json')); B = json.load(open(R + 'assets/am/ban-do.json'))
+    out, by = [], {}
+
+    def them(han, py, src, giong='Sulafat'):
+        k = T.chuan(han)
+        if not k or (giong == 'Sulafat' and k in B): return
+        thu = T.GIONG_DIR.get(giong) or 'cau'; ten = T.md10(k)
+        if os.path.exists(R + 'assets/am/%s/%s.mp3' % (thu, ten)): return
+        id_ = k + '|' + giong
+        if id_ in by: return
+        ngan = len(k) <= 5 and not re.search(r'[，。？！、：]', k)
+        it = dict(id=id_, k=k, text=T.gon(han), py=(py or '').replace('·', '').strip(), typ='tu' if ngan else 'cau', thu=thu,
+                  src='Ôn tập 6–10 · ' + src, ten=ten, o=None, trang='cho', giong=giong, tg=[], co=[], alt='')
+        by[id_] = it; out.append(it)
+    dam = lambda g: (re.findall(r'\*\*(.+?)\*\*', g or '') or [''])[0]
+    for ph, p in d['phan'].items():
+        for c in p.get('cau', []):
+            if c.get('hienSau'):                              # nghe hội thoại: từng lượt, giọng nhân vật
+                for l in c['hienSau']: them(l['han'], l.get('py'), ph, GIONG_NV.get(l['ai'], 'Sulafat'))
+            elif c.get('loa'):
+                py = c.get('pyDoc') or (c['dap'] if c.get('nhom') == 'A5' else '') or (dam(c.get('giai')) if c.get('nhom') in ('F1', 'F2') else '')
+                them(c['loa'], py, ph)
+            if c.get('cauDung'): them(c['cauDung'].replace(' — ', ''), (c.get('py') or '').replace(' — ', ' '), ph)
+        for b in p.get('bai', []):
+            them(''.join(v['han'] for v in b['van']), ' '.join(v.get('py', '') for v in b['van']), ph + ' · cả bài')
+            for c in b['cau']: them(c['cauDung'].replace(' — ', ''), (c.get('py') or '').replace(' — ', ' '), ph)
+    di = d['dich']
+    for c in di['cau']:
+        if c.get('ve'):
+            for v in c['ve']: them(v['zh'][0], v.get('py'), 'dịch câu')
+        them(c['zh'][0], c.get('py'), 'dịch câu')
+    for h in di['hoiThoai']:
+        for l in h['luot']: them(l['zh'][0], l.get('py'), 'dịch hội thoại')
+    for h in di['doanVan']:
+        for l in h['cau']: them(l['zh'][0], l.get('py'), 'dịch đoạn văn')
+    return out, []
+
+
+def ghep_hoi_thoai_ontap(T):
+    """Sau khi đẩy: bài nghe hội thoại của Ôn tập 6–10 → ban-do[câu loa] = 'file lượt 1|file lượt 2' (đủ file mới ghi)."""
+    R = T.CFG['repo']; d = json.load(open(R + 'data/bai/on-tap-6-10.json'))
+    f = R + 'assets/am/ban-do.json'; B = json.load(open(f)); n = 0
+    for c in d['phan']['nghe']['cau']:
+        if not c.get('hienSau'): continue
+        ds = []
+        for l in c['hienSau']:
+            g = GIONG_NV.get(l['ai'], 'Sulafat'); k = T.chuan(l['han'])
+            p = 'assets/am/%s/%s.mp3' % (T.GIONG_DIR.get(g) or 'cau', T.md10(k))
+            if g == 'Sulafat' and k in B: p = B[k]
+            ds.append(p if os.path.exists(R + p) else None)
+        if all(ds) and B.get(T.chuan(c['loa'])) != '|'.join(ds): B[T.chuan(c['loa'])] = '|'.join(ds); n += 1
+    json.dump({k: B[k] for k in sorted(B)}, open(f, 'w'), ensure_ascii=False, separators=(',', ':'))
+    return n
+
+
 def gom_bai(T, cap):
+    if 'ontap' in str(cap): return gom_ontap(T, cap)
     if str(cap) == 'baithisbt': return gom_thi(T)
     if str(cap).endswith('sbt'): return gom_sbt(T, cap)
     n = so_bai(cap); R = T.CFG['repo']
@@ -254,12 +318,13 @@ def day_len_bai(T, cap, tu, den, token, ten, email):
         open(f, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + ('\n' if s.endswith('\n') else ''))
         sys.path.insert(0, R + 'tools'); import importlib, ban_do_am; importlib.reload(ban_do_am)
         n0 = len(json.load(open(R + 'assets/am/ban-do.json'))); ban_do_am.tao(them)
+        if 'ontap' in str(cap): ghep_hoi_thoai_ontap(T)
         n1 = len(json.load(open(R + 'assets/am/ban-do.json')))
         nhom = [tep[i:i + 1900] for i in range(0, len(tep), 1900)]
         for k, g in enumerate(nhom, 1):
             T._git('add', *g)
             if k == len(nhom): T._git('add', 'assets/am/ban-do.json', tep_bai(cap))
-            T._git('commit', '-q', '-m', ('Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
+            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài 6–10: %d file' % len(di) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
         try:
             T._git('push', url, 'HEAD:' + nhanh, an=token); break
         except RuntimeError as e:
