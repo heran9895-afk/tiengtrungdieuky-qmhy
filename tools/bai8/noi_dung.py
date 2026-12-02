@@ -4,7 +4,7 @@
 # Bài 8 trên slide chốt không có mục bộ thủ và ghép chữ → BO_THU, GHEP để trống. 胡医生 là tên người nên không làm thẻ (胡 vào TEN_RIENG).
 
 TEN = '第八课：我爸爸也在医院工作'
-TEN_VIET = 'Bài 8: Bố tôi cũng làm việc ở bệnh viện'
+TEN_VIET = 'Bài 8: Bố em cũng làm việc ở bệnh viện'
 PINYIN_TEN = 'Dì bā kè: Wǒ bàba yě zài yīyuàn gōngzuò'
 TEN_RIENG = ['胡']      # 胡医生 (Bài 8)
 

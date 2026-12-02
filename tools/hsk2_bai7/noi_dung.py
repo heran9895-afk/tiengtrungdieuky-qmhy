@@ -4,7 +4,7 @@
 # 河内 đã là thẻ ở Bài 5 nên không lặp; 上个月 / 下个月 trên slide 5 và 7 dùng chữ 上 下 chưa có trong vốn chữ → chưa đưa vào thẻ.
 
 TEN = '第七课：今天几号'
-TEN_VIET = 'Bài 7: Hôm nay ngày mấy'
+TEN_VIET = 'Bài 7: Hôm nay là ngày mấy?'
 PINYIN_TEN = 'Dì qī kè: Jīntiān jǐ hào'
 TEN_RIENG = ['小月']      # nhân vật bài đọc thêm (slide 21)
 TEN_CHANG = {1: 'Ôn tập từ vựng 1 · Ngày tháng', 2: 'Ôn tập từ vựng 2 · Đi và hỏi', 3: 'Ôn tập từ vựng 3 · Trường học, sách'}

@@ -4,7 +4,7 @@
 # Bài 9 trên slide chốt không có mục bộ thủ và ghép chữ → BO_THU, GHEP để trống.
 
 TEN = '第九课：我明天上午在学校学习'
-TEN_VIET = 'Bài 9: Sáng mai tôi học ở trường'
+TEN_VIET = 'Bài 9: Sáng mai mình học ở trường'
 PINYIN_TEN = 'Dì jiǔ kè: Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí'
 TEN_RIENG = []
 

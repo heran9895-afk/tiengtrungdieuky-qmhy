@@ -3,7 +3,7 @@
 # Cô Nhiên cho làm thẳng lên web (29/10/2026), cô kiểm trên web rồi báo sửa.
 
 TEN = '第五课：今天我休息'
-TEN_VIET = 'Bài 5: Hôm nay tôi nghỉ'
+TEN_VIET = 'Bài 5: Hôm nay anh được nghỉ'
 PINYIN_TEN = 'Dì wǔ kè: Jīntiān wǒ xiūxi'
 TEN_RIENG = []          # Bài 5 không có nhân vật mới (王一雪, 刘明, 杨同乐 đã có từ Bài 3–4)
 

@@ -4,7 +4,7 @@
 # Bài 7 trên slide chốt không có mục bộ thủ và ghép chữ → BO_THU, GHEP để trống.
 
 TEN = '第七课：我晚上六点半下班'
-TEN_VIET = 'Bài 7: Tôi tan làm lúc 6 rưỡi tối'
+TEN_VIET = 'Bài 7: Em tan làm lúc 6 rưỡi tối'
 PINYIN_TEN = 'Dì qī kè: Wǒ wǎnshang liù diǎn bàn xiàbān'
 TEN_RIENG = []          # nhân vật Bài 7 (白家月, 安妮, 李文, 王一雪, 刘明, 王老师) đã có từ Bài 2–5
 

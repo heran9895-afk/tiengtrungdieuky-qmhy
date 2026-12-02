@@ -47,7 +47,7 @@ def tao(N):
             s = re.sub(r"BAI: '[^']*bai-\d+\.json\?v=[^']*'", f"BAI: '{tep(N-1)}'", s)
         else:
             s = s.replace('第五课：今天我休息', ten_han).replace('Bài 5: 今天我休息', f'Bài {N}: {han}')
-            s = s.replace('Bài 5: Hôm nay tôi nghỉ', viet).replace('Dì wǔ kè: Jīntiān wǒ xiūxi', pyin)
+            s = s.replace('Bài 5: Hôm nay anh được nghỉ', viet).replace('Dì wǔ kè: Jīntiān wǒ xiūxi', pyin)
             s = s.replace('第五课', f'第{SO[N]}课').replace('<span class="hanzi">今天我休息</span>', f'<span class="hanzi">{han}</span>')
             s = s.replace('Bài 5', f'Bài {N}').replace('bai5-', f'bai{N}-').replace('data-bai="5"', f'data-bai="{N}"')
             s = re.sub(r"(BAI: ')[^']*bai-5\.json\?v=[^']*(')", r"\g<1>" + tep(N) + r"\g<2>", s)

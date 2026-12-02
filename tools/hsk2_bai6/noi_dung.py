@@ -3,7 +3,7 @@
 # Mở rộng (吃 · 喝 · 好喝), chia chặng và các câu 'moi' là đề xuất của bên soạn; cô kiểm trên web rồi báo sửa.
 
 TEN = '第六课：我会说汉语'
-TEN_VIET = 'Bài 6: Tôi biết nói tiếng Trung'
+TEN_VIET = 'Bài 6: Tôi biết nói tiếng Trung Quốc.'
 PINYIN_TEN = 'Dì liù kè: Wǒ huì shuō Hànyǔ'
 TEN_RIENG = ['李月']      # nhân vật bài đọc thêm; đã có ở sổ tích lũy từ Bài 3
 TEN_CHANG = {1: 'Ôn tập từ vựng 1 · Nói, đọc, viết', 2: 'Ôn tập từ vựng 2 · Món ăn', 3: 'Ôn tập từ vựng 3'}

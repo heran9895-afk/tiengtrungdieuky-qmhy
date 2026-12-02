@@ -11,7 +11,7 @@ def phan(mau, loai, cau, **k):
 
 A = 'assets/img/sach-bai-tap/'
 BAI = [
- {'bai': 1, 'ten': 'AI小语，你好！', 'tenViet': 'AI Tiểu Ngữ, chào bạn!', 'phienBan': '2026-11-05a', 'phan': [
+ {'bai': 1, 'ten': 'AI小语，你好！', 'tenViet': 'Xin chào AI Tiểu Ngữ!', 'phienBan': '2026-11-05a', 'phan': [
   phan(P_TM, 'tm', [('bu4', ['p', 'm']), ('pa4', ['b', 'f']), ('mao1', ['n', 'b']), ('fan4', ['h', 'p']), ('da4', ['t', 'n']), ('ta1', ['d', 'l']),
                     ('ni3', ['l', 'm']), ('lao3', ['n', 'd']), ('gou3', ['k', 'h']), ('ke4', ['g', 'h']), ('hao3', ['f', 'k']), ('hen3', ['f', 'k'])]),
   phan(P_VM, 'vm', [('he1', ['a', 'ou']), ('di4', ['e', 'u']), ('bu4', ['o', 'ao']), ('lai2', ['ei', 'ao']), ('mei2', ['ai', 'ou']), ('mao1', ['ou', 'a']),
@@ -63,7 +63,7 @@ def C(ma, han, py, dap, vi, **k):
     d = {'ma': ma, 'han': han, 'py': py, 'dap': dap, 'vi': vi}; d.update(k); return d
 
 BAI += [
- {'bai': 4, 'ten': '我有两个孩子', 'tenViet': 'Tôi có hai đứa con', 'phienBan': '2026-11-05a', 'phan': [
+ {'bai': 4, 'ten': '我有两个孩子', 'tenViet': 'Chị có hai con', 'phienBan': '2026-11-05a', 'phan': [
   phan(P_AT, 'at', [('liang3', ['lian3', 'jiang3', 'liang4']), ('kou3', ['gou3', 'kou4', 'ke3']), ('sui4', ['shui4', 'cui4', 'sui2']), ('er2', ['e2', 'er4', 'ai2']),
                     ('qian1', ['qiang1', 'jian1', 'qian2']), ('wan4', ['wang4', 'wan3', 'huan4']), ('ling2', ['lin2', 'ning2', 'ling3']), ('bai3', ['pai3', 'bei3', 'bai2']),
                     ('nian2', ['niang2', 'lian2', 'nian4']), ('zhang4', ['chang4', 'zang4', 'zhang3'])]),
@@ -100,7 +100,7 @@ BAI += [
       hoi={'han': '杨同乐有：', 'py': 'Yáng Tónglè yǒu:'}, pa=[L('A', '哥哥', 'gēge'), L('B', '姐姐', 'jiějie'), L('C', '妹妹', 'mèimei')]),
     C('d4-4', '小明今年五岁，他姐姐十二岁。', 'Xiǎomíng jīnnián wǔ suì, tā jiějie shí\'èr suì.', 'C', 'Tiểu Minh năm nay năm tuổi, chị gái cậu ấy mười hai tuổi.',
       hoi={'han': '小明的姐姐今年：', 'py': 'Xiǎomíng de jiějie jīnnián:'}, pa=[L('A', '五岁', 'wǔ suì'), L('B', '十岁', 'shí suì'), L('C', '十二岁', 'shí\'èr suì')])])]},
- {'bai': 5, 'ten': '今天我休息', 'tenViet': 'Hôm nay tôi nghỉ', 'phienBan': '2026-11-05a', 'phan': [
+ {'bai': 5, 'ten': '今天我休息', 'tenViet': 'Hôm nay anh được nghỉ', 'phienBan': '2026-11-05a', 'phan': [
   phan(P_AT, 'at', [('tian1', ['dian1', 'tiao1', 'tian2']), ('hao4', ['hou4', 'gao4', 'hao3']), ('yue4', ['ye4', 'yu4', 'yue2']), ('xiu1', ['xiao1', 'shou1', 'xiu3']),
                     ('jiao3', ['qiao3', 'zhao3', 'jiu3']), ('cai4', ['chai4', 'zai4', 'cai3']), ('nao3', ['lao3', 'nao4', 'niao3']), ('zhen1', ['zheng1', 'zen1', 'zhen3']),
                     ('xi3', ['shi3', 'qi3', 'xu3']), ('bao1', ['pao1', 'bo1', 'bao3'])]),
@@ -236,7 +236,7 @@ BAI += [
       hoi={'han': '他给谁打电话？', 'py': 'Tā gěi shéi dǎ diànhuà?'}, pa=[L('A', '妈妈', 'māma'), L('B', '爸爸', 'bàba'), L('C', '哥哥', 'gēge')]),
     C('d4-4', '这家商店卖牛奶、茶和米饭，不卖包子。', 'Zhè jiā shāngdiàn mài niúnǎi, chá hé mǐfàn, bú mài bāozi.', 'C', '',
       hoi={'han': '这家商店不卖：', 'py': 'Zhè jiā shāngdiàn bú mài:'}, pa=[L('A', '牛奶', 'niúnǎi'), L('B', '茶', 'chá'), L('C', '包子', 'bāozi')])])]},
- {'bai': 7, 'ten': '我晚上六点半下班', 'tenViet': 'Tôi tan làm lúc 6 rưỡi tối', 'phienBan': '2026-11-11a', 'phan': [
+ {'bai': 7, 'ten': '我晚上六点半下班', 'tenViet': 'Em tan làm lúc 6 rưỡi tối', 'phienBan': '2026-11-11a', 'phan': [
   phan(P_AT, 'at', [('dian3', ['dian4', 'tian3', 'diao3']), ('ban4', ['pan4', 'bang4', 'ban3']), ('yuan4', ['yuan2', 'yun4', 'yan4']), ('hou4', ['hou3', 'gou4', 'huo4']),
                     ('bei1', ['pei1', 'bi1', 'bei3']), ('jian1', ['qian1', 'jin1', 'jian3']), ('ke4', ['ge4', 'ke3', 'he4']), ('cha4', ['chai4', 'zha4', 'cha2']),
                     ('qian2', ['jian2', 'qin2', 'qian3']), ('xiao4', ['xiao3', 'qiao4', 'xue4'])]),
@@ -320,7 +320,7 @@ NGHE[7] = [
 
 # ---------------- Bài 8–9: soạn 24/11/2026 (đoạn đọc thêm 小明 / 小南 dùng làm dạng Đọc câu, chọn đáp án) ----------------
 BAI += [
- {'bai': 8, 'ten': '我爸爸也在医院工作', 'tenViet': 'Bố tôi cũng làm việc ở bệnh viện', 'phienBan': '2026-11-24a', 'phan': [
+ {'bai': 8, 'ten': '我爸爸也在医院工作', 'tenViet': 'Bố em cũng làm việc ở bệnh viện', 'phienBan': '2026-11-24a', 'phan': [
   phan(P_AT, 'at', [('fang2', ['fang1', 'fan2', 'fang3']), ('zhuo1', ['zhuo2', 'zhou1', 'zhuo4']), ('piao4', ['piao2', 'pian4', 'biao4']), ('ban4', ['ban1', 'ban3', 'pan4']),
                     ('neng2', ['neng3', 'nen2', 'leng2']), ('zhang1', ['zhang3', 'zhan1', 'chang1']), ('suo3', ['suo1', 'shuo3', 'sou3']), ('dao4', ['dao3', 'tao4', 'dou4']),
                     ('mao1', ['mao2', 'miao1', 'mou1']), ('zhi1', ['zhi2', 'zi1', 'chi1'])]),
@@ -357,7 +357,7 @@ BAI += [
       hoi={'han': '妈妈在哪儿工作？', 'py': 'Māma zài nǎr gōngzuò?'}, pa=[L('A', '学校', 'xuéxiào'), L('B', '医院', 'yīyuàn'), L('C', '书店', 'shūdiàn')]),
     C('d4-4', '我们家晚上在家吃饭，我和爸爸妈妈一起吃。', 'Wǒmen jiā wǎnshang zài jiā chī fàn, wǒ hé bàba māma yìqǐ chī.', 'B', '',
       hoi={'han': '他晚上在哪儿吃饭？', 'py': 'Tā wǎnshang zài nǎr chī fàn?'}, pa=[L('A', '学校', 'xuéxiào'), L('B', '家', 'jiā'), L('C', '饭店', 'fàndiàn')])])]},
- {'bai': 9, 'ten': '我明天上午在学校学习', 'tenViet': 'Sáng mai tôi học ở trường', 'phienBan': '2026-11-24a', 'phan': [
+ {'bai': 9, 'ten': '我明天上午在学校学习', 'tenViet': 'Sáng mai mình học ở trường', 'phienBan': '2026-11-24a', 'phan': [
   phan(P_AT, 'at', [('yi3', ['yi4', 'yu3', 'ye3']), ('chang4', ['chang2', 'zhang4', 'cang4']), ('ge1', ['ge2', 'ke1', 'he1']), ('wan2', ['wan3', 'wang2', 'wen2']),
                     ('zuo3', ['zuo4', 'zu3', 'zuo2']), ('you4', ['you3', 'yu4', 'yao4']), ('shou3', ['shou4', 'sou3', 'zhou3']), ('ba3', ['ba4', 'pa3', 'bo3']),
                     ('ben3', ['ben4', 'pen3', 'beng3']), ('du2', ['du3', 'tu2', 'dou2'])]),
