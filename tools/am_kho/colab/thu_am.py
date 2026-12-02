@@ -144,7 +144,7 @@ REDO_NA24 = NA_SAI_K | {AI_SAI_K}
 
 def gom(cap, tu, den, ep=None):
     if 'bai' in str(cap):
-        import thu_am_bai; return thu_am_bai.gom_bai(sys.modules[__name__], cap)
+        import importlib, thu_am_bai; importlib.reload(thu_am_bai); return thu_am_bai.gom_bai(sys.modules[__name__], cap)   # nạp lại: ô 2 kéo bản mới
     """Gom mục cần thu của mã thứ tu..den (đếm từ 1, gồm cả hai đầu). Giống gom2.py + thêm pinyin, cờ cần nghe."""
     d = json.load(open(tep_cap(cap)))
     B = json.load(open(CFG['repo'] + 'assets/am/ban-do.json'))
@@ -1182,7 +1182,7 @@ def _git(*a, an=None):
 def day_len(cap, tu, den, token, ten='Nhiên (Colab)', email='heran9895@gmail.com'):
     """Đẩy mục đã đạt (máy tự kiểm đạt + cô tick Đạt) lên main. Mục còn chờ nghe / thu lại để lần sau."""
     if 'bai' in str(cap):
-        import thu_am_bai; return thu_am_bai.day_len_bai(sys.modules[__name__], cap, tu, den, token, ten, email)
+        import importlib, thu_am_bai; importlib.reload(thu_am_bai); return thu_am_bai.day_len_bai(sys.modules[__name__], cap, tu, den, token, ten, email)
     D = thu_muc(cap, tu, den); ds = _doc(D + 'ds.json')
     R = CFG['repo']
     di = [it for it in ds if it.get('file') and not it.get('da_day') and not can_nghe(it) and it.get('quyet') != 'thu_lai']
