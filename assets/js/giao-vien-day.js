@@ -25,7 +25,7 @@
   MUC.push({ k: 'on-tap-1-5', ten: 'Ôn tập tổng hợp Bài 1–5', phan: [
     ['📚 Từ vựng', 'on-tap-1-5/tu-vung.html', 2], ['🔤 Ngữ âm', 'on-tap-1-5/ngu-am.html', 2], ['✍️ Chữ Hán', 'on-tap-1-5/chu-han.html', 2], ['📐 Ngữ pháp', 'on-tap-1-5/ngu-phap.html', 2],
     ['🎧 Nghe', 'on-tap-1-5/nghe.html', 2], ['📖 Đọc hiểu', 'on-tap-1-5/doc-hieu.html', 2], ['🌏 Dịch Việt → Trung', 'on-tap-1-5/dich.html', 1], ['🔀 Trộn tổng hợp', 'on-tap-1-5/tong-hop.html', 1]] });
-  for (var j = 6; j <= 7; j++) bai(j);
+  for (var j = 6; j <= 10; j++) bai(j);
 
   var CSS = '.gvd-hang{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;margin-bottom:14px}' +
     '.gvd-hang label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;color:var(--muted,#667)}' +
