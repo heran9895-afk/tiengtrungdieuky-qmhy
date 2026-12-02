@@ -8,8 +8,8 @@ import json, os, re, sys
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAU = os.path.join(GOC, 'chuong-trinh-hsk', 'hsk1', 'bai-5')
-SO = {1: '一', 2: '二', 3: '三', 4: '四', 5: '五', 6: '六', 7: '七', 8: '八', 9: '九'}
-V = '20261124a'                                           # đổi khi sửa data để trình duyệt nạp lại
+SO = {1: '一', 2: '二', 3: '三', 4: '四', 5: '五', 6: '六', 7: '七', 8: '八', 9: '九', 10: '十'}
+V = '20261202a'                                           # đổi khi sửa data để trình duyệt nạp lại
 TRANG = ['index', 'tu-vung', 'ngu-phap', 'on-tap-1', 'on-tap-2', 'on-tap-3', 'bai-tap', 'test-dau-gio']
 # Mô tả ngắn từng điểm ngữ pháp trên thẻ ở trang bài (sửa cho khớp bài)
 NP_MOTA = {
@@ -21,6 +21,8 @@ NP_MOTA = {
      'từ chỉ phương vị, lượng từ 只 / 张 / 所, 没(有) / 还没, phân biệt 不 và 没, bổ ngữ kết quả, 能'),
  9: ('<span class="hanzi">……边</span> · câu tồn hiện · lượng từ <span class="hanzi">家 · 本 · 把 · 首</span> · <span class="hanzi">这 / 那 / 哪</span> + lượng từ · <span class="hanzi">第</span> + số · thời gian + <span class="hanzi">在</span> + nơi chốn · <span class="hanzi">和</span>',
      '……边, câu tồn hiện, lượng từ 家 / 本 / 把 / 首, 这 / 那 / 哪 + lượng từ, 第 + số, thời gian + 在 + nơi chốn, 和'),
+ 10: ('Đại từ chỉ thị <span class="hanzi">这 · 那 · 哪</span> (<span class="hanzi">这些 · 这儿 · 这边</span>…) · định ngữ <span class="hanzi">的</span> · cách nói số tiền <span class="hanzi">元 / 块 · 角 / 毛 · 分</span> · hỏi giá <span class="hanzi">多少钱一斤</span> · câu vị ngữ tính từ · <span class="hanzi">怎么样</span> · lượng từ <span class="hanzi">件 · 斤 · 双 · 条 · 套 · 顶</span>',
+     'đại từ chỉ thị 这 / 那 / 哪, định ngữ 的, cách nói số tiền, hỏi giá, câu vị ngữ tính từ, 怎么样, lượng từ 件 / 斤 / 双 / 条 / 套 / 顶'),
 }
 
 
@@ -53,9 +55,10 @@ def tao(N):
             s = re.sub(r"(BAI: ')[^']*bai-5\.json\?v=[^']*(')", r"\g<1>" + tep(N) + r"\g<2>", s)
             s = re.sub(r"TRUOC: \[[^\]]*\]", 'TRUOC: [' + ', '.join(f"'{tep(k)}'" for k in range(1, N)) + ']', s)
         if t == 'ngu-phap':
+            s = re.sub(r'\d+ cấu trúc cần nhớ', f'{len(d["nguPhap"])} cấu trúc cần nhớ', s, count=1)
             s = re.sub(r'(<meta name="description" content=")[^"]*(")', rf'\g<1>Ngữ pháp Bài {N} {ten_han} — {mota_meta}, có cụm từ, câu ví dụ và luyện tập.\2', s)
         if t == 'tu-vung':
-            s = re.sub(r'(<meta name="description" content=")[^"]*(")', rf'\g<1>Từ vựng Bài {N} {ten_han} — tra cứu, nghe phát âm, thẻ lật, thẻ bộ thủ, thuận bút.\2', s)
+            s = re.sub(r'(<meta name="description" content=")[^"]*(")', rf'\g<1>Từ vựng Bài {N} {ten_han} — tra cứu, nghe phát âm, thẻ lật, {'thẻ bộ thủ, ' if d.get('boThu') else ''}thuận bút.\2', s)
         if t == 'index':
             s = re.sub(r'<h3>Test đầu giờ · Bài \d+</h3>', f'<h3>Test đầu giờ · Bài {N-1}</h3>', s)
             s = re.sub(r'<p>\d+ từ trong 词语表 và \d+ từ mở rộng', f'<p>{nTu} từ trong 词语表 và {nMr} từ mở rộng', s)

@@ -107,7 +107,7 @@ def kiem(N, d, loi):
         if ng: loi.append(f'{nhan}: chữ ngoài vốn {ng} :: {s}')
         if py is None: return
         def doc_(yao, er):
-            return strip(''.join('ling' if c == '〇' else 'yao' if (yao and c == '一') else 'r' if (er and c == '儿') else lazy_pinyin(c)[0] for c in han(s2)))
+            return strip(''.join('ling' if c == '〇' else 'yao' if (yao and c == '一') else 'r' if (er and c == '儿') else c.lower() if c.isascii() else lazy_pinyin(c)[0] for c in s2.replace('便宜', '偏宜') if c in han(s2.replace('便宜', '偏宜')) or (c.isascii() and c.isalpha())))   # T恤: chữ Latin giữ nguyên; 便宜 đọc piányi
         if strip(py2) not in {doc_(a, b) for a in (False, True) for b in (False, True)}: loi.append(f'{nhan}: pinyin lệch :: {s} | {py}')
     for w in d['tu']:
         ck(w['Chữ Hán'], w['Pinyin'].replace('·', ''), 'từ')

@@ -16,7 +16,7 @@ GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(GOC, 'tools'))
 from ngu_phap_luyen import CHU, strip, han   # vốn chữ theo sổ tích lũy, so pinyin
 
-TEN_RIENG = '小语王一飞陈天中安妮白家月李文王一雪刘明杨同乐小明胡'
+TEN_RIENG = '小语王一飞陈天中安妮白家月李文王一雪刘明杨同乐小明胡小白'
 
 # ---------- Kho câu luyện: [chữ Hán, pinyin, nghĩa, np] ----------
 CAU = {
@@ -132,6 +132,24 @@ CAU = {
  ['我在家里做饭、看电视，和孩子们、小狗玩。', 'Wǒ zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.', 'Tôi nấu cơm, xem ti vi ở nhà, chơi cùng bọn trẻ và chú chó nhỏ.', 'he'],
  ['椅子上的书是陈天中的。', 'Yǐzi shang de shū shì Chén Tiānzhōng de.', 'Quyển sách trên ghế là của Trần Thiên Trung.', 'cunxian'],
  ['杨同乐白天在家里读书。', 'Yáng Tónglè báitiān zài jiā li dúshū.', 'Ban ngày Dương Đồng Lạc đọc sách ở nhà.', 'zhuangyu'],
+],
+10: [
+ ['请问，有杯子吗？', 'Qǐngwèn, yǒu bēizi ma?', 'Xin hỏi, có cốc không?', ''],
+ ['有，杯子在这边。', 'Yǒu, bēizi zài zhèbiān.', 'Có, cốc ở bên này.', 'zhina'],
+ ['多少钱一个？', 'Duōshao qián yí ge?', 'Bao nhiêu tiền một cái?', 'wenjia'],
+ ['这些五块钱一个，那些十块钱一个。', 'Zhèxiē wǔ kuài qián yí ge, nàxiē shí kuài qián yí ge.', 'Những cái này năm đồng một cái, những cái kia mười đồng một cái.', 'wenjia'],
+ ['我买这个吧。', 'Wǒ mǎi zhège ba.', 'Tôi lấy cái này nhé.', 'zhina'],
+ ['这儿的水果真不少！', 'Zhèr de shuǐguǒ zhēn bù shǎo!', 'Hoa quả ở đây nhiều thật!', 'xingrong'],
+ ['您想买什么？', 'Nín xiǎng mǎi shénme?', 'Chị muốn mua gì?', ''],
+ ['我想买两斤苹果。', 'Wǒ xiǎng mǎi liǎng jīn píngguǒ.', 'Tôi muốn mua hai cân táo.', 'liangci3'],
+ ['苹果三块五一斤。', 'Píngguǒ sān kuài wǔ yì jīn.', 'Táo ba đồng rưỡi một cân.', 'wenjia'],
+ ['好的，这儿的苹果真便宜！', 'Hǎo de, zhèr de píngguǒ zhēn piányi!', 'Được, táo ở đây rẻ thật!', 'xingrong'],
+ ['这件一百元，怎么样？', 'Zhè jiàn yìbǎi yuán, zěnmeyàng?', 'Chiếc này một trăm đồng, thế nào?', 'zenmeyang'],
+ ['好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.', 'xingrong'],
+ ['小雪能穿，买一件吧。', 'Xiǎoxuě néng chuān, mǎi yí jiàn ba.', 'Tiểu Tuyết mặc được, mua một chiếc nhé.', 'liangci3'],
+ ['男孩子的衣服在那儿。', 'Nán háizi de yīfu zài nàr.', 'Quần áo con trai ở chỗ kia.', 'zhina'],
+ ['王一雪在小店买杯子。', 'Wáng Yīxuě zài xiǎo diàn mǎi bēizi.', 'Vương Nhất Tuyết mua cốc ở cửa hàng nhỏ.', ''],
+ ['王一雪想买两斤苹果。', 'Wáng Yīxuě xiǎng mǎi liǎng jīn píngguǒ.', 'Vương Nhất Tuyết muốn mua hai cân táo.', 'liangci3'],
 ],
 }
 # Câu cũ đề xuất bỏ khỏi kho câu luyện (không tự nhiên / thiếu ngữ cảnh), thay bằng câu bài khóa ở trên
@@ -253,6 +271,22 @@ HD = {
       nhieu=[L('他喜欢唱歌。', 'Tā xǐhuan chàng gē.'), L('他星期六很忙。', 'Tā Xīngqīliù hěn máng.'), L('他在学校学习。', 'Tā zài xuéxiào xuéxí.')]),
  dict(hoi=L('王一雪星期六做什么？', 'Wáng Yīxuě Xīngqīliù zuò shénme?', 'Thứ bảy Vương Nhất Tuyết làm gì?'), dap=L('她在家里做饭、看电视，和孩子们、小狗玩。', 'Tā zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.', 'Cô ấy nấu cơm, xem ti vi ở nhà, chơi cùng bọn trẻ và chú chó nhỏ.'),
       nhieu=[L('她有两个孩子。', 'Tā yǒu liǎng ge háizi.'), L('她喜欢小狗。', 'Tā xǐhuan xiǎo gǒu.'), L('她在学校工作。', 'Tā zài xuéxiào gōngzuò.')]),
+],
+10: [
+ dict(hoi=L('王一雪在小店买什么？', 'Wáng Yīxuě zài xiǎo diàn mǎi shénme?', 'Vương Nhất Tuyết mua gì ở cửa hàng nhỏ?'), dap=L('她买杯子。', 'Tā mǎi bēizi.', 'Cô ấy mua cốc.'),
+      nhieu=[L('她在商店。', 'Tā zài shāngdiàn.'), L('杯子在这边。', 'Bēizi zài zhèbiān.'), L('她有很多杯子。', 'Tā yǒu hěn duō bēizi.')]),
+ dict(hoi=L('那些杯子多少钱一个？', 'Nàxiē bēizi duōshao qián yí ge?', 'Những cái cốc kia bao nhiêu tiền một cái?'), dap=L('十块钱一个。', 'Shí kuài qián yí ge.', 'Mười đồng một cái.'),
+      nhieu=[L('那些杯子很漂亮。', 'Nàxiē bēizi hěn piàoliang.'), L('杯子在那边。', 'Bēizi zài nàbiān.'), L('她买这个。', 'Tā mǎi zhège.')]),
+ dict(hoi=L('王一雪想买几斤苹果？', 'Wáng Yīxuě xiǎng mǎi jǐ jīn píngguǒ?', 'Vương Nhất Tuyết muốn mua mấy cân táo?'), dap=L('她想买两斤苹果。', 'Tā xiǎng mǎi liǎng jīn píngguǒ.', 'Cô ấy muốn mua hai cân táo.'),
+      nhieu=[L('苹果很便宜。', 'Píngguǒ hěn piányi.'), L('她喜欢吃苹果。', 'Tā xǐhuan chī píngguǒ.'), L('苹果三块五一斤。', 'Píngguǒ sān kuài wǔ yì jīn.')]),
+ dict(hoi=L('苹果多少钱一斤？', 'Píngguǒ duōshao qián yì jīn?', 'Táo bao nhiêu tiền một cân?'), dap=L('三块五一斤。', 'Sān kuài wǔ yì jīn.', 'Ba đồng rưỡi một cân.'),
+      nhieu=[L('她买两斤。', 'Tā mǎi liǎng jīn.'), L('这儿的苹果真不少。', 'Zhèr de píngguǒ zhēn bù shǎo.'), L('苹果在那儿。', 'Píngguǒ zài nàr.')]),
+ dict(hoi=L('王一雪想买几件衣服？', 'Wáng Yīxuě xiǎng mǎi jǐ jiàn yīfu?', 'Vương Nhất Tuyết muốn mua mấy chiếc áo?'), dap=L('她想买一件衣服。', 'Tā xiǎng mǎi yí jiàn yīfu.', 'Cô ấy muốn mua một chiếc áo.'),
+      nhieu=[L('这件衣服一百元。', 'Zhè jiàn yīfu yìbǎi yuán.'), L('衣服很好看。', 'Yīfu hěn hǎokàn.'), L('小雪能穿。', 'Xiǎoxuě néng chuān.')]),
+ dict(hoi=L('男孩子的衣服在哪儿？', 'Nán háizi de yīfu zài nǎr?', 'Quần áo con trai ở đâu?'), dap=L('在那儿。', 'Zài nàr.', 'Ở chỗ kia.'),
+      nhieu=[L('男孩子的衣服很多。', 'Nán háizi de yīfu hěn duō.'), L('小明不能穿。', 'Xiǎomíng bù néng chuān.'), L('衣服很贵。', 'Yīfu hěn guì.')]),
+ dict(hoi=L('这件衣服怎么样？', 'Zhè jiàn yīfu zěnmeyàng?', 'Chiếc áo này thế nào?'), dap=L('好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.'),
+      nhieu=[L('这件一百元。', 'Zhè jiàn yìbǎi yuán.'), L('小雪能穿。', 'Xiǎoxuě néng chuān.'), L('男孩子的衣服在那儿。', 'Nán háizi de yīfu zài nàr.')]),
 ],
 }
 
@@ -387,6 +421,23 @@ HT = {
              3: [L('我也想唱歌。', 'Wǒ yě xiǎng chàng gē.'), L('我是你的朋友。', 'Wǒ shì nǐ de péngyou.'), L('我不喜欢读书。', 'Wǒ bù xǐhuan dúshū.')],
              4: [L('我在学校工作。', 'Wǒ zài xuéxiào gōngzuò.'), L('我喜欢星期六。', 'Wǒ xǐhuan xīngqīliù.'), L('我们去外边玩。', 'Wǒmen qù wàibian wán.')]}),
 ],
+10: [
+ dict(ten='Bài khóa · Mua cốc', luot=[L('请问，有杯子吗？', 'Qǐngwèn, yǒu bēizi ma?', 'Xin hỏi, có cốc không?'), L('有，杯子在这边。', 'Yǒu, bēizi zài zhèbiān.', 'Có, cốc ở bên này.'),
+      L('多少钱一个？', 'Duōshao qián yí ge?', 'Bao nhiêu tiền một cái?'), L('这些五块钱一个，那些十块钱一个。', 'Zhèxiē wǔ kuài qián yí ge, nàxiē shí kuài qián yí ge.', 'Những cái này năm đồng một cái, những cái kia mười đồng một cái.'),
+      L('我买这个吧。', 'Wǒ mǎi zhège ba.', 'Tôi lấy cái này nhé.')],
+      nhieu={1: [L('我想买杯子。', 'Wǒ xiǎng mǎi bēizi.'), L('杯子很漂亮。', 'Bēizi hěn piàoliang.'), L('我有两个杯子。', 'Wǒ yǒu liǎng ge bēizi.')],
+             3: [L('我买两个。', 'Wǒ mǎi liǎng ge.'), L('这些杯子很漂亮。', 'Zhèxiē bēizi hěn piàoliang.'), L('杯子在那边。', 'Bēizi zài nàbiān.')]}),
+ dict(ten='Bài khóa · Mua táo', luot=[L('这儿的水果真不少！', 'Zhèr de shuǐguǒ zhēn bù shǎo!', 'Hoa quả ở đây nhiều thật!'), L('您想买什么？', 'Nín xiǎng mǎi shénme?', 'Chị muốn mua gì?'),
+      L('我想买两斤苹果。', 'Wǒ xiǎng mǎi liǎng jīn píngguǒ.', 'Tôi muốn mua hai cân táo.'), L('苹果三块五一斤。这些七块二，七块钱吧。', 'Píngguǒ sān kuài wǔ yì jīn. Zhèxiē qī kuài èr, qī kuài qián ba.', 'Táo ba đồng rưỡi một cân. Chỗ này bảy đồng hai, lấy bảy đồng thôi nhé.'),
+      L('好的，这儿的苹果真便宜！', 'Hǎo de, zhèr de píngguǒ zhēn piányi!', 'Được, táo ở đây rẻ thật!')],
+      nhieu={2: [L('我喜欢吃苹果。', 'Wǒ xǐhuan chī píngguǒ.'), L('苹果很便宜。', 'Píngguǒ hěn piányi.'), L('苹果在哪儿？', 'Píngguǒ zài nǎr?')],
+             3: [L('这儿的苹果很好吃。', 'Zhèr de píngguǒ hěn hǎochī.'), L('您买几斤？', 'Nín mǎi jǐ jīn?'), L('苹果在那边。', 'Píngguǒ zài nàbiān.')]}),
+ dict(ten='Bài khóa · Mua quần áo', luot=[L('这家商店衣服真多！', 'Zhè jiā shāngdiàn yīfu zhēn duō!', 'Cửa hàng này nhiều quần áo thật!'), L('这件一百元，怎么样？', 'Zhè jiàn yìbǎi yuán, zěnmeyàng?', 'Chiếc này một trăm đồng, thế nào?'),
+      L('好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.'), L('小雪能穿，买一件吧。', 'Xiǎoxuě néng chuān, mǎi yí jiàn ba.', 'Tiểu Tuyết mặc được, mua một chiếc nhé.'),
+      L('好的。小明能穿吗？', 'Hǎo de. Xiǎomíng néng chuān ma?', 'Được. Tiểu Minh mặc được không?'), L('不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。', 'Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.', 'Không được. Đây là quần áo con gái mặc, quần áo con trai ở chỗ kia.')],
+      nhieu={2: [L('我想买衣服。', 'Wǒ xiǎng mǎi yīfu.'), L('衣服在那儿。', 'Yīfu zài nàr.'), L('我有一百元。', 'Wǒ yǒu yìbǎi yuán.')],
+             5: [L('小明喜欢穿新衣服。', 'Xiǎomíng xǐhuan chuān xīn yīfu.'), L('这件衣服很贵。', 'Zhè jiàn yīfu hěn guì.'), L('我们买两件吧。', 'Wǒmen mǎi liǎng jiàn ba.')]}),
+],
 }
 
 
@@ -400,8 +451,8 @@ def kiem():
         ng = [c for c in han(s) if c not in von(n)]
         if ng: loi.append(f'B{n} {nhan}: chữ ngoài vốn {ng} :: {s}')
         if py is not None:
-            a = strip(''.join('ling' if c == '〇' else lazy_pinyin(c)[0] for c in han(s)))
-            r = strip(''.join('ling' if c == '〇' else 'r' if c == '儿' else lazy_pinyin(c)[0] for c in han(s)))
+            a = strip(''.join('ling' if c == '〇' else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜'))))
+            r = strip(''.join('ling' if c == '〇' else 'r' if c == '儿' else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜'))))
             if strip(py) not in (a, r): loi.append(f'B{n} {nhan}: pinyin lệch :: {s} | {py}')
     for n, ds in CAU.items():
         for c in ds: ck(n, c[0], c[1], 'câu')
@@ -428,7 +479,7 @@ def gop(chi=None):
     # chi = danh sách bài cần ghi (python3 tools/bai_khoa.py gop 6 7); bỏ trống = mọi bài. Bài đã có giọng đọc (doc) thì CHỈ ghi lại khi cần,
     # vì ghi lại xoá trường doc đã ánh xạ giọng.
     if kiem(): sys.exit('Còn lỗi, chưa ghi.')
-    for n in (chi or (1, 2, 3, 4, 5, 6, 7, 8, 9)):
+    for n in (chi or (1, 2, 3, 4, 5, 6, 7, 8, 9, 10)):
         tep = os.path.join(GOC, 'data', 'bai', f'bai-{n}.json')
         d = json.load(open(tep, encoding='utf-8'))
         tuBai = [w['Chữ Hán'] for w in d['tu']]

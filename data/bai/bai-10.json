@@ -1,0 +1,5688 @@
+{
+ "bai": 10,
+ "ten": "第十课：这儿的苹果真便宜！",
+ "tenViet": "Bài 10: Táo ở đây rẻ thật!",
+ "pinyinTen": "Dì shí kè: Zhèr de píngguǒ zhēn piányi!",
+ "tenRieng": [
+  "小白"
+ ],
+ "maBaiTap": "bai10-bai-tap",
+ "tu": [
+  {
+   "Mã": "1-0018",
+   "Chữ Hán": "杯子",
+   "Pinyin": "bēizi",
+   "Âm Hán Việt": "BÔI TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cái cốc, cái ly",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一个杯子 | yí ge bēizi\n新杯子 | xīn bēizi\n杯子里 | bēizi li",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这个杯子很漂亮。",
+   "Pinyin câu 1": "Zhège bēizi hěn piàoliang.",
+   "Nghĩa câu 1": "Cái cốc này rất đẹp.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：我的杯子在哪儿？\nB：在桌子上。",
+   "Pinyin câu 2": "A: Wǒ de bēizi zài nǎr?\nB: Zài zhuōzi shang.",
+   "Nghĩa câu 2": "A: Cốc của tôi ở đâu?\nB: Ở trên bàn.",
+   "Đọc câu 2": "我的杯子在哪儿？在桌子上。"
+  },
+  {
+   "Mã": "1-0314",
+   "Chữ Hán": "商店",
+   "Pinyin": "shāngdiàn",
+   "Âm Hán Việt": "THƯƠNG ĐIẾM",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cửa hàng",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "小商店 | xiǎo shāngdiàn\n一家商店 | yì jiā shāngdiàn\n商店里 | shāngdiàn li",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "学校前边有一家小商店。",
+   "Pinyin câu 1": "Xuéxiào qiánbian yǒu yì jiā xiǎo shāngdiàn.",
+   "Nghĩa câu 1": "Phía trước trường có một cửa hàng nhỏ.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你去哪儿？\nB：我去商店买一些东西。",
+   "Pinyin câu 2": "A: Nǐ qù nǎr?\nB: Wǒ qù shāngdiàn mǎi yìxiē dōngxi.",
+   "Nghĩa câu 2": "A: Bạn đi đâu?\nB: Tôi đến cửa hàng mua một ít đồ.",
+   "Đọc câu 2": "你去哪儿？我去商店买一些东西。"
+  },
+  {
+   "Mã": "1-0467",
+   "Chữ Hán": "这儿",
+   "Pinyin": "zhèr",
+   "Âm Hán Việt": "GIÁ NHI",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "ở đây, chỗ này",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "这儿的东西 | zhèr de dōngxi\n在这儿 | zài zhèr\n这儿的菜 | zhèr de cài",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你的手机在哪儿？\nB：在这儿。",
+   "Pinyin câu 1": "A: Nǐ de shǒujī zài nǎr?\nB: Zài zhèr.",
+   "Nghĩa câu 1": "A: Điện thoại của bạn ở đâu?\nB: Ở đây.",
+   "Đọc câu 1": "你的手机在哪儿？在这儿。",
+   "Câu 2": "这儿的菜真好吃！",
+   "Pinyin câu 2": "Zhèr de cài zhēn hǎochī!",
+   "Nghĩa câu 2": "Món ăn ở đây ngon thật!",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0257",
+   "Chữ Hán": "那儿",
+   "Pinyin": "nàr",
+   "Âm Hán Việt": "NA NHI",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "ở kia, chỗ đó",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "去那儿 | qù nàr\n在那儿 | zài nàr\n那儿的人 | nàr de rén",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我们去那儿吃饭吧。",
+   "Pinyin câu 1": "Wǒmen qù nàr chī fàn ba.",
+   "Nghĩa câu 1": "Chúng ta đến chỗ đó ăn cơm nhé.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：男孩子的衣服在哪儿？\nB：在那儿。",
+   "Pinyin câu 2": "A: Nán háizi de yīfu zài nǎr?\nB: Zài nàr.",
+   "Nghĩa câu 2": "A: Quần áo con trai ở đâu?\nB: Ở chỗ kia.",
+   "Đọc câu 2": "男孩子的衣服在哪儿？在那儿。"
+  },
+  {
+   "Mã": "1-0465",
+   "Chữ Hán": "这边",
+   "Pinyin": "zhèbiān",
+   "Âm Hán Việt": "GIÁ BIÊN",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "bên này, phía này",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "在这边 | zài zhèbiān\n超市这边 | chāoshì zhèbiān\n这边的超市 | zhèbiān de chāoshì",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：书店在哪儿？\nB：在这边。",
+   "Pinyin câu 1": "A: Shūdiàn zài nǎr?\nB: Zài zhèbiān.",
+   "Nghĩa câu 1": "A: Hiệu sách ở đâu?\nB: Ở bên này.",
+   "Đọc câu 1": "书店在哪儿？在这边。",
+   "Câu 2": "这边是饭店，那边是超市。",
+   "Pinyin câu 2": "Zhèbiān shì fàndiàn, nàbiān shì chāoshì.",
+   "Nghĩa câu 2": "Bên này là nhà hàng, bên kia là siêu thị.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0468",
+   "Chữ Hán": "这些",
+   "Pinyin": "zhèxiē",
+   "Âm Hán Việt": "GIÁ TA",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "những … này",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "这些书 | zhèxiē shū\n这些人 | zhèxiē rén\n这些东西 | zhèxiē dōngxi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这些书是我的，那些是他的。",
+   "Pinyin câu 1": "Zhèxiē shū shì wǒ de, nàxiē shì tā de.",
+   "Nghĩa câu 1": "Những quyển sách này là của tôi, những quyển kia là của anh ấy.",
+   "Đọc câu 1": "",
+   "Câu 2": "我不认识这些人，他们是谁？",
+   "Pinyin câu 2": "Wǒ bú rènshi zhèxiē rén, tāmen shì shéi?",
+   "Nghĩa câu 2": "Tôi không quen những người này, họ là ai?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0258",
+   "Chữ Hán": "那些",
+   "Pinyin": "nàxiē",
+   "Âm Hán Việt": "NA TA",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "những … kia, những … đó",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "那些东西 | nàxiē dōngxi\n那些杯子 | nàxiē bēizi\n那些人 | nàxiē rén",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "那些东西是妈妈买给我的。",
+   "Pinyin câu 1": "Nàxiē dōngxi shì māma mǎi gěi wǒ de.",
+   "Nghĩa câu 1": "Những thứ kia là mẹ mua cho tôi.",
+   "Đọc câu 1": "",
+   "Câu 2": "那些杯子十块钱一个。",
+   "Pinyin câu 2": "Nàxiē bēizi shí kuài qián yí ge.",
+   "Nghĩa câu 2": "Những cái cốc kia mười đồng một cái.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "4-0662",
+   "Chữ Hán": "售货员",
+   "Pinyin": "shòuhuòyuán",
+   "Âm Hán Việt": "THỤ HÓA VIÊN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "nhân viên bán hàng",
+   "Cấp HSK": "4",
+   "Thuận bút": "售货员",
+   "Cụm từ": "商店的售货员 | shāngdiàn de shòuhuòyuán\n这个售货员 | zhège shòuhuòyuán\n女售货员 | nǚ shòuhuòyuán",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "她是这家商店的售货员。",
+   "Pinyin câu 1": "Tā shì zhè jiā shāngdiàn de shòuhuòyuán.",
+   "Nghĩa câu 1": "Cô ấy là nhân viên bán hàng của cửa hàng này.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：售货员在哪儿？\nB：在那边。",
+   "Pinyin câu 2": "A: Shòuhuòyuán zài nǎr?\nB: Zài nàbiān.",
+   "Nghĩa câu 2": "A: Nhân viên bán hàng ở đâu?\nB: Ở bên kia.",
+   "Đọc câu 2": "售货员在哪儿？在那边。"
+  },
+  {
+   "Mã": "1-0294",
+   "Chữ Hán": "钱",
+   "Pinyin": "qián",
+   "Âm Hán Việt": "TIỀN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "tiền",
+   "Cấp HSK": "1",
+   "Thuận bút": "钱",
+   "Cụm từ": "有钱 | yǒu qián\n多少钱 | duōshao qián\n买东西的钱 | mǎi dōngxi de qián",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：这个杯子多少钱？\nB：五块钱。",
+   "Pinyin câu 1": "A: Zhège bēizi duōshao qián?\nB: Wǔ kuài qián.",
+   "Nghĩa câu 1": "A: Cái cốc này bao nhiêu tiền?\nB: Năm đồng.",
+   "Đọc câu 1": "这个杯子多少钱？五块钱。",
+   "Câu 2": "买东西的钱是妈妈给我的。",
+   "Pinyin câu 2": "Mǎi dōngxi de qián shì māma gěi wǒ de.",
+   "Nghĩa câu 2": "Tiền mua đồ là mẹ cho tôi.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0203",
+   "Chữ Hán": "块",
+   "Pinyin": "kuài",
+   "Âm Hán Việt": "KHỐI",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "đồng (đơn vị tiền, khẩu ngữ)",
+   "Cấp HSK": "1",
+   "Thuận bút": "块",
+   "Cụm từ": "一块钱 | yí kuài qián\n两块钱 | liǎng kuài qián\n十块 | shí kuài",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这些杯子五块钱一个。",
+   "Pinyin câu 1": "Zhèxiē bēizi wǔ kuài qián yí ge.",
+   "Nghĩa câu 1": "Những cái cốc này năm đồng một cái.",
+   "Đọc câu 1": "",
+   "Câu 2": "我有二十块钱。",
+   "Pinyin câu 2": "Wǒ yǒu èrshí kuài qián.",
+   "Nghĩa câu 2": "Tôi có hai mươi đồng.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0450",
+   "Chữ Hán": "元",
+   "Pinyin": "yuán",
+   "Âm Hán Việt": "NGUYÊN",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "đồng (đơn vị tiền, văn viết)",
+   "Cấp HSK": "1",
+   "Thuận bút": "元",
+   "Cụm từ": "五元 | wǔ yuán\n二十元 | èrshí yuán\n一百元 | yìbǎi yuán",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这本书二十五元。",
+   "Pinyin câu 1": "Zhè běn shū èrshíwǔ yuán.",
+   "Nghĩa câu 1": "Quyển sách này hai mươi lăm đồng.",
+   "Đọc câu 1": "",
+   "Câu 2": "这件衣服一百元，不贵。",
+   "Pinyin câu 2": "Zhè jiàn yīfu yìbǎi yuán, bú guì.",
+   "Nghĩa câu 2": "Bộ quần áo này một trăm đồng, không đắt.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0346",
+   "Chữ Hán": "水果",
+   "Pinyin": "shuǐguǒ",
+   "Âm Hán Việt": "THỦY QUẢ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "hoa quả, trái cây",
+   "Cấp HSK": "1",
+   "Thuận bút": "果",
+   "Cụm từ": "买水果 | mǎi shuǐguǒ\n吃水果 | chī shuǐguǒ\n什么水果 | shénme shuǐguǒ",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我很喜欢吃水果。",
+   "Pinyin câu 1": "Wǒ hěn xǐhuan chī shuǐguǒ.",
+   "Nghĩa câu 1": "Tôi rất thích ăn hoa quả.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你想买什么水果？\nB：我想买一些苹果。",
+   "Pinyin câu 2": "A: Nǐ xiǎng mǎi shénme shuǐguǒ?\nB: Wǒ xiǎng mǎi yìxiē píngguǒ.",
+   "Nghĩa câu 2": "A: Bạn muốn mua hoa quả gì?\nB: Tôi muốn mua một ít táo.",
+   "Đọc câu 2": "你想买什么水果？我想买一些苹果。"
+  },
+  {
+   "Mã": "3-0538",
+   "Chữ Hán": "苹果",
+   "Pinyin": "píngguǒ",
+   "Âm Hán Việt": "BÌNH QUẢ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "quả táo",
+   "Cấp HSK": "3",
+   "Thuận bút": "苹",
+   "Cụm từ": "一个苹果 | yí ge píngguǒ\n一斤苹果 | yì jīn píngguǒ\n苹果手机 | Píngguǒ shǒujī",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这儿的苹果真便宜！",
+   "Pinyin câu 1": "Zhèr de píngguǒ zhēn piányi!",
+   "Nghĩa câu 1": "Táo ở đây rẻ thật!",
+   "Đọc câu 1": "",
+   "Câu 2": "哥哥买的苹果手机很好看。",
+   "Pinyin câu 2": "Gēge mǎi de Píngguǒ shǒujī hěn hǎokàn.",
+   "Nghĩa câu 2": "Chiếc điện thoại Apple anh trai mua rất đẹp.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0293",
+   "Chữ Hán": "斤",
+   "Pinyin": "jīn",
+   "Âm Hán Việt": "CÂN",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "cân (= 0,5 kg)",
+   "Cấp HSK": "2",
+   "Thuận bút": "斤",
+   "Cụm từ": "一斤苹果 | yì jīn píngguǒ\n两斤水果 | liǎng jīn shuǐguǒ\n半斤 | bàn jīn",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我想买两斤苹果。",
+   "Pinyin câu 1": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+   "Nghĩa câu 1": "Tôi muốn mua hai cân táo.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：苹果多少钱一斤？\nB：三块五一斤。",
+   "Pinyin câu 2": "A: Píngguǒ duōshao qián yì jīn?\nB: Sān kuài wǔ yì jīn.",
+   "Nghĩa câu 2": "A: Táo bao nhiêu tiền một cân?\nB: Ba đồng rưỡi một cân.",
+   "Đọc câu 2": "苹果多少钱一斤？三块五一斤。"
+  },
+  {
+   "Mã": "1-0324",
+   "Chữ Hán": "少",
+   "Pinyin": "shǎo",
+   "Âm Hán Việt": "THIỂU",
+   "Từ loại": "tính từ",
+   "Nghĩa tiếng Việt": "ít",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "很少 | hěn shǎo\n不少 | bù shǎo\n真不少 | zhēn bù shǎo",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这家商店的东西真不少！",
+   "Pinyin câu 1": "Zhè jiā shāngdiàn de dōngxi zhēn bù shǎo!",
+   "Nghĩa câu 1": "Đồ ở cửa hàng này nhiều thật!",
+   "Đọc câu 1": "",
+   "Câu 2": "超市里的人很多，书店里的人很少。",
+   "Pinyin câu 2": "Chāoshì li de rén hěn duō, shūdiàn li de rén hěn shǎo.",
+   "Nghĩa câu 2": "Trong siêu thị rất đông người, trong hiệu sách rất ít người.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0414",
+   "Chữ Hán": "便宜",
+   "Pinyin": "piányi",
+   "Âm Hán Việt": "TIỆN NGHI",
+   "Từ loại": "tính từ",
+   "Nghĩa tiếng Việt": "rẻ",
+   "Cấp HSK": "2",
+   "Thuận bút": "便宜",
+   "Cụm từ": "很便宜 | hěn piányi\n不便宜 | bù piányi\n真便宜 | zhēn piányi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这儿的东西很便宜。",
+   "Pinyin câu 1": "Zhèr de dōngxi hěn piányi.",
+   "Nghĩa câu 1": "Đồ ở đây rất rẻ.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：这些苹果便宜吗？\nB：很便宜，三块五一斤。",
+   "Pinyin câu 2": "A: Zhèxiē píngguǒ piányi ma?\nB: Hěn piányi, sān kuài wǔ yì jīn.",
+   "Nghĩa câu 2": "A: Những quả táo này có rẻ không?\nB: Rất rẻ, ba đồng rưỡi một cân.",
+   "Đọc câu 2": "这些苹果便宜吗？很便宜，三块五一斤。"
+  },
+  {
+   "Mã": "1-0127",
+   "Chữ Hán": "贵",
+   "Pinyin": "guì",
+   "Âm Hán Việt": "QUÝ",
+   "Từ loại": "tính từ",
+   "Nghĩa tiếng Việt": "đắt",
+   "Cấp HSK": "1",
+   "Thuận bút": "贵",
+   "Cụm từ": "很贵 | hěn guì\n不贵 | bú guì\n不太贵 | bú tài guì",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：这个电视贵吗？\nB：不贵，八百块。",
+   "Pinyin câu 1": "A: Zhège diànshì guì ma?\nB: Bú guì, bābǎi kuài.",
+   "Nghĩa câu 1": "A: Cái ti vi này có đắt không?\nB: Không đắt, tám trăm đồng.",
+   "Đọc câu 1": "这个电视贵吗？不贵，八百块。",
+   "Câu 2": "那家饭店的菜很好吃，也不贵。",
+   "Pinyin câu 2": "Nà jiā fàndiàn de cài hěn hǎochī, yě bú guì.",
+   "Nghĩa câu 2": "Món ăn của nhà hàng kia rất ngon, cũng không đắt.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0428",
+   "Chữ Hán": "衣服",
+   "Pinyin": "yīfu",
+   "Âm Hán Việt": "Y PHỤC",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "quần áo",
+   "Cấp HSK": "1",
+   "Thuận bút": "衣服",
+   "Cụm từ": "新衣服 | xīn yīfu\n买衣服 | mǎi yīfu\n我的衣服 | wǒ de yīfu",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这件衣服是新的。",
+   "Pinyin câu 1": "Zhè jiàn yīfu shì xīn de.",
+   "Nghĩa câu 1": "Chiếc áo này là áo mới.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你买几件衣服？\nB：两件。",
+   "Pinyin câu 2": "A: Nǐ mǎi jǐ jiàn yīfu?\nB: Liǎng jiàn.",
+   "Nghĩa câu 2": "A: Bạn mua mấy chiếc áo?\nB: Hai chiếc.",
+   "Đọc câu 2": "你买几件衣服？两件。"
+  },
+  {
+   "Mã": "2-0265",
+   "Chữ Hán": "件",
+   "Pinyin": "jiàn",
+   "Âm Hán Việt": "KIỆN",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "chiếc, cái (áo); việc, chuyện",
+   "Cấp HSK": "2",
+   "Thuận bút": "",
+   "Cụm từ": "一件衣服 | yí jiàn yīfu\n这件衣服 | zhè jiàn yīfu\n一件事 | yí jiàn shì",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这件衣服一百元，怎么样？",
+   "Pinyin câu 1": "Zhè jiàn yīfu yìbǎi yuán, zěnmeyàng?",
+   "Nghĩa câu 1": "Chiếc áo này một trăm đồng, thế nào?",
+   "Đọc câu 1": "",
+   "Câu 2": "老师，我想问您一件事。",
+   "Pinyin câu 2": "Lǎoshī, wǒ xiǎng wèn nín yí jiàn shì.",
+   "Nghĩa câu 2": "Thưa cô, em muốn hỏi cô một việc.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0051",
+   "Chữ Hán": "穿",
+   "Pinyin": "chuān",
+   "Âm Hán Việt": "XUYÊN",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "mặc; đi (giày)",
+   "Cấp HSK": "1",
+   "Thuận bút": "穿",
+   "Cụm từ": "穿衣服 | chuān yīfu\n穿新衣服 | chuān xīn yīfu\n穿鞋 | chuān xié",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你今天穿什么？\nB：我穿新衣服。",
+   "Pinyin câu 1": "A: Nǐ jīntiān chuān shénme?\nB: Wǒ chuān xīn yīfu.",
+   "Nghĩa câu 1": "A: Hôm nay bạn mặc gì?\nB: Tôi mặc quần áo mới.",
+   "Đọc câu 1": "你今天穿什么？我穿新衣服。",
+   "Câu 2": "这件衣服很漂亮，小白能穿。",
+   "Pinyin câu 2": "Zhè jiàn yīfu hěn piàoliang, Xiǎobái néng chuān.",
+   "Nghĩa câu 2": "Chiếc áo này rất đẹp, Tiểu Bạch mặc được.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0276",
+   "Chữ Hán": "女",
+   "Pinyin": "nǚ",
+   "Âm Hán Việt": "NỮ",
+   "Từ loại": "tính từ",
+   "Nghĩa tiếng Việt": "nữ, con gái",
+   "Cấp HSK": "1",
+   "Thuận bút": "女",
+   "Cụm từ": "女孩子 | nǚ háizi\n女老师 | nǚ lǎoshī\n女朋友 | nǚ péngyou",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我们的老师是女老师。",
+   "Pinyin câu 1": "Wǒmen de lǎoshī shì nǚ lǎoshī.",
+   "Nghĩa câu 1": "Giáo viên của chúng tôi là cô giáo.",
+   "Đọc câu 1": "",
+   "Câu 2": "这些是女孩子穿的衣服。",
+   "Pinyin câu 2": "Zhèxiē shì nǚ háizi chuān de yīfu.",
+   "Nghĩa câu 2": "Đây là quần áo con gái mặc.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0261",
+   "Chữ Hán": "男",
+   "Pinyin": "nán",
+   "Âm Hán Việt": "NAM",
+   "Từ loại": "tính từ",
+   "Nghĩa tiếng Việt": "nam, con trai",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "男孩子 | nán háizi\n男老师 | nán lǎoshī\n男朋友 | nán péngyou",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这个男孩子是我女儿的男朋友。",
+   "Pinyin câu 1": "Zhège nán háizi shì wǒ nǚ'ér de nán péngyou.",
+   "Nghĩa câu 1": "Cậu con trai này là bạn trai của con gái tôi.",
+   "Đọc câu 1": "",
+   "Câu 2": "男孩子的衣服在那儿。",
+   "Pinyin câu 2": "Nán háizi de yīfu zài nàr.",
+   "Nghĩa câu 2": "Quần áo con trai ở chỗ kia.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0710",
+   "Chữ Hán": "怎么样",
+   "Pinyin": "zěnmeyàng",
+   "Âm Hán Việt": "CHẨM MA DẠNG",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "thế nào, như thế nào",
+   "Cấp HSK": "2",
+   "Thuận bút": "",
+   "Cụm từ": "这个怎么样 | zhège zěnmeyàng\n你怎么样 | nǐ zěnmeyàng\n衣服怎么样 | yīfu zěnmeyàng",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：这个杯子怎么样？\nB：我很喜欢，也不贵。",
+   "Pinyin câu 1": "A: Zhège bēizi zěnmeyàng?\nB: Wǒ hěn xǐhuan, yě bú guì.",
+   "Nghĩa câu 1": "A: Cái cốc này thế nào?\nB: Tôi rất thích, cũng không đắt.",
+   "Đọc câu 1": "这个杯子怎么样？我很喜欢，也不贵。",
+   "Câu 2": "A：你的新房间怎么样？\nB：很大，也很漂亮。",
+   "Pinyin câu 2": "A: Nǐ de xīn fángjiān zěnmeyàng?\nB: Hěn dà, yě hěn piàoliang.",
+   "Nghĩa câu 2": "A: Phòng mới của bạn thế nào?\nB: Rất rộng, cũng rất đẹp.",
+   "Đọc câu 2": "你的新房间怎么样？很大，也很漂亮。"
+  },
+  {
+   "Mã": "1-0094",
+   "Chữ Hán": "多",
+   "Pinyin": "duō",
+   "Âm Hán Việt": "ĐA",
+   "Từ loại": "tính từ",
+   "Nghĩa tiếng Việt": "nhiều",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "很多 | hěn duō\n不多 | bù duō\n真多 | zhēn duō",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这家商店衣服真多！",
+   "Pinyin câu 1": "Zhè jiā shāngdiàn yīfu zhēn duō!",
+   "Nghĩa câu 1": "Cửa hàng này nhiều quần áo thật!",
+   "Đọc câu 1": "",
+   "Câu 2": "我的中文书不多，只有三本。",
+   "Pinyin câu 2": "Wǒ de Zhōngwén shū bù duō, zhǐ yǒu sān běn.",
+   "Nghĩa câu 2": "Sách tiếng Trung của tôi không nhiều, chỉ có ba quyển.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0273",
+   "Chữ Hán": "角",
+   "Pinyin": "jiǎo",
+   "Âm Hán Việt": "GIÁC",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "hào (= 1/10 đồng, văn viết)",
+   "Cấp HSK": "2",
+   "Thuận bút": "角",
+   "Cụm từ": "一角 | yì jiǎo\n五角 | wǔ jiǎo\n两角 | liǎng jiǎo",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "一元是十角。",
+   "Pinyin câu 1": "Yì yuán shì shí jiǎo.",
+   "Nghĩa câu 1": "Một đồng là mười hào.",
+   "Đọc câu 1": "",
+   "Câu 2": "这个包子两元五角。",
+   "Pinyin câu 2": "Zhège bāozi liǎng yuán wǔ jiǎo.",
+   "Nghĩa câu 2": "Cái bánh bao này hai đồng năm hào.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0231",
+   "Chữ Hán": "毛",
+   "Pinyin": "máo",
+   "Âm Hán Việt": "MAO",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "hào (= 1/10 đồng, khẩu ngữ)",
+   "Cấp HSK": "1",
+   "Thuận bút": "毛",
+   "Cụm từ": "一毛 | yì máo\n五毛 | wǔ máo\n两毛 | liǎng máo",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "一块是十毛。",
+   "Pinyin câu 1": "Yí kuài shì shí máo.",
+   "Nghĩa câu 1": "Một đồng là mười hào.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：包子多少钱一个？\nB：两块五毛。",
+   "Pinyin câu 2": "A: Bāozi duōshao qián yí ge?\nB: Liǎng kuài wǔ máo.",
+   "Nghĩa câu 2": "A: Bánh bao bao nhiêu tiền một cái?\nB: Hai đồng năm hào.",
+   "Đọc câu 2": "包子多少钱一个？两块五毛。"
+  },
+  {
+   "Mã": "1-0109",
+   "Chữ Hán": "分",
+   "Pinyin": "fēn",
+   "Âm Hán Việt": "PHÂN",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "xu (= 1/100 đồng)",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一分 | yì fēn\n两分 | liǎng fēn\n五分 | wǔ fēn",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "一块钱是一百分。",
+   "Pinyin câu 1": "Yí kuài qián shì yìbǎi fēn.",
+   "Nghĩa câu 1": "Một đồng là một trăm xu.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：两分钱多吗？\nB：不多，很少。",
+   "Pinyin câu 2": "A: Liǎng fēn qián duō ma?\nB: Bù duō, hěn shǎo.",
+   "Nghĩa câu 2": "A: Hai xu có nhiều không?\nB: Không nhiều, rất ít.",
+   "Đọc câu 2": "两分钱多吗？不多，很少。"
+  },
+  {
+   "Mã": "2-0190",
+   "Chữ Hán": "公斤",
+   "Pinyin": "gōngjīn",
+   "Âm Hán Việt": "CÔNG CÂN",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "ki-lô-gam",
+   "Cấp HSK": "2",
+   "Thuận bút": "",
+   "Cụm từ": "一公斤 | yì gōngjīn\n两公斤 | liǎng gōngjīn\n几公斤 | jǐ gōngjīn",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "一公斤是两斤。",
+   "Pinyin câu 1": "Yì gōngjīn shì liǎng jīn.",
+   "Nghĩa câu 1": "Một ki-lô-gam là hai cân.",
+   "Đọc câu 1": "",
+   "Câu 2": "我想买一公斤苹果。",
+   "Pinyin câu 2": "Wǒ xiǎng mǎi yì gōngjīn píngguǒ.",
+   "Nghĩa câu 2": "Tôi muốn mua một ki-lô-gam táo.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "4-0773",
+   "Chữ Hán": "西瓜",
+   "Pinyin": "xīguā",
+   "Âm Hán Việt": "TÂY QUA",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "dưa hấu",
+   "Cấp HSK": "4",
+   "Thuận bút": "瓜",
+   "Cụm từ": "一个西瓜 | yí ge xīguā\n买西瓜 | mǎi xīguā\n吃西瓜 | chī xīguā",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "西瓜两块钱一斤。",
+   "Pinyin câu 1": "Xīguā liǎng kuài qián yì jīn.",
+   "Nghĩa câu 1": "Dưa hấu hai đồng một cân.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你想买什么水果？\nB：我想买一个西瓜。",
+   "Pinyin câu 2": "A: Nǐ xiǎng mǎi shénme shuǐguǒ?\nB: Wǒ xiǎng mǎi yí ge xīguā.",
+   "Nghĩa câu 2": "A: Bạn muốn mua hoa quả gì?\nB: Tôi muốn mua một quả dưa hấu.",
+   "Đọc câu 2": "你想买什么水果？我想买一个西瓜。"
+  },
+  {
+   "Mã": "3-0791",
+   "Chữ Hán": "香蕉",
+   "Pinyin": "xiāngjiāo",
+   "Âm Hán Việt": "HƯƠNG TIÊU",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "quả chuối",
+   "Cấp HSK": "3",
+   "Thuận bút": "香蕉",
+   "Cụm từ": "一斤香蕉 | yì jīn xiāngjiāo\n买香蕉 | mǎi xiāngjiāo\n吃香蕉 | chī xiāngjiāo",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "香蕉四块五一斤。",
+   "Pinyin câu 1": "Xiāngjiāo sì kuài wǔ yì jīn.",
+   "Nghĩa câu 1": "Chuối bốn đồng rưỡi một cân.",
+   "Đọc câu 1": "",
+   "Câu 2": "妈妈买了三斤香蕉。",
+   "Pinyin câu 2": "Māma mǎi le sān jīn xiāngjiāo.",
+   "Nghĩa câu 2": "Mẹ đã mua ba cân chuối.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "5-0567",
+   "Chữ Hán": "葡萄",
+   "Pinyin": "pútao",
+   "Âm Hán Việt": "BỒ ĐÀO",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "quả nho",
+   "Cấp HSK": "5",
+   "Thuận bút": "葡萄",
+   "Cụm từ": "一斤葡萄 | yì jīn pútao\n买葡萄 | mǎi pútao\n吃葡萄 | chī pútao",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这些葡萄真好吃！",
+   "Pinyin câu 1": "Zhèxiē pútao zhēn hǎochī!",
+   "Nghĩa câu 1": "Những quả nho này ngon thật!",
+   "Đọc câu 1": "",
+   "Câu 2": "A：葡萄多少钱一斤？\nB：十二块。",
+   "Pinyin câu 2": "A: Pútao duōshao qián yì jīn?\nB: Shí'èr kuài.",
+   "Nghĩa câu 2": "A: Nho bao nhiêu tiền một cân?\nB: Mười hai đồng.",
+   "Đọc câu 2": "葡萄多少钱一斤？十二块。"
+  },
+  {
+   "Mã": "3-0086",
+   "Chữ Hán": "衬衫",
+   "Pinyin": "chènshān",
+   "Âm Hán Việt": "SẤN SAM",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "áo sơ mi",
+   "Cấp HSK": "3",
+   "Thuận bút": "衬衫",
+   "Cụm từ": "一件衬衫 | yí jiàn chènshān\n新衬衫 | xīn chènshān\n穿衬衫 | chuān chènshān",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "他今天穿一件新衬衫。",
+   "Pinyin câu 1": "Tā jīntiān chuān yí jiàn xīn chènshān.",
+   "Nghĩa câu 1": "Hôm nay anh ấy mặc một chiếc áo sơ mi mới.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：这件衬衫多少钱？\nB：八十块。",
+   "Pinyin câu 2": "A: Zhè jiàn chènshān duōshao qián?\nB: Bāshí kuài.",
+   "Nghĩa câu 2": "A: Chiếc áo sơ mi này bao nhiêu tiền?\nB: Tám mươi đồng.",
+   "Đọc câu 2": "这件衬衫多少钱？八十块。"
+  },
+  {
+   "Mã": "bai10-T恤",
+   "Chữ Hán": "T恤",
+   "Pinyin": "T xù",
+   "Âm Hán Việt": "T TUẤT",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "áo phông",
+   "Cấp HSK": "NK",
+   "Thuận bút": "T恤",
+   "Cụm từ": "一件T恤 | yí jiàn T xù\n穿T恤 | chuān T xù\n新T恤 | xīn T xù",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我很喜欢穿T恤。",
+   "Pinyin câu 1": "Wǒ hěn xǐhuan chuān T xù.",
+   "Nghĩa câu 1": "Tôi rất thích mặc áo phông.",
+   "Đọc câu 1": "",
+   "Câu 2": "这件T恤五十块，不贵。",
+   "Pinyin câu 2": "Zhè jiàn T xù wǔshí kuài, bú guì.",
+   "Nghĩa câu 2": "Chiếc áo phông này năm mươi đồng, không đắt.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "6-0842",
+   "Chữ Hán": "外衣",
+   "Pinyin": "wàiyī",
+   "Âm Hán Việt": "NGOẠI Y",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "áo khoác ngoài",
+   "Cấp HSK": "6",
+   "Thuận bút": "",
+   "Cụm từ": "一件外衣 | yí jiàn wàiyī\n穿外衣 | chuān wàiyī\n新外衣 | xīn wàiyī",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这件外衣很好看。",
+   "Pinyin câu 1": "Zhè jiàn wàiyī hěn hǎokàn.",
+   "Nghĩa câu 1": "Chiếc áo khoác này rất đẹp.",
+   "Đọc câu 1": "",
+   "Câu 2": "你穿这件外衣很好看。",
+   "Pinyin câu 2": "Nǐ chuān zhè jiàn wàiyī hěn hǎokàn.",
+   "Nghĩa câu 2": "Bạn mặc chiếc áo khoác này rất đẹp.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "4-0502",
+   "Chữ Hán": "毛衣",
+   "Pinyin": "máoyī",
+   "Âm Hán Việt": "MAO Y",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "áo len",
+   "Cấp HSK": "4",
+   "Thuận bút": "",
+   "Cụm từ": "一件毛衣 | yí jiàn máoyī\n穿毛衣 | chuān máoyī\n新毛衣 | xīn máoyī",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "妈妈给我买了一件毛衣。",
+   "Pinyin câu 1": "Māma gěi wǒ mǎi le yí jiàn máoyī.",
+   "Nghĩa câu 1": "Mẹ đã mua cho tôi một chiếc áo len.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：这件毛衣贵吗？\nB：不太贵。",
+   "Pinyin câu 2": "A: Zhè jiàn máoyī guì ma?\nB: Bú tài guì.",
+   "Nghĩa câu 2": "A: Chiếc áo len này có đắt không?\nB: Không đắt lắm.",
+   "Đọc câu 2": "这件毛衣贵吗？不太贵。"
+  },
+  {
+   "Mã": "bai10-睡衣",
+   "Chữ Hán": "睡衣",
+   "Pinyin": "shuìyī",
+   "Âm Hán Việt": "THỤY Y",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "đồ ngủ",
+   "Cấp HSK": "NK",
+   "Thuận bút": "睡",
+   "Cụm từ": "一套睡衣 | yí tào shuìyī\n穿睡衣 | chuān shuìyī\n新睡衣 | xīn shuìyī",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "晚上我在家穿睡衣。",
+   "Pinyin câu 1": "Wǎnshang wǒ zài jiā chuān shuìyī.",
+   "Nghĩa câu 1": "Buổi tối tôi mặc đồ ngủ ở nhà.",
+   "Đọc câu 1": "",
+   "Câu 2": "这套睡衣很漂亮。",
+   "Pinyin câu 2": "Zhè tào shuìyī hěn piàoliang.",
+   "Nghĩa câu 2": "Bộ đồ ngủ này rất đẹp.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "6-1001",
+   "Chữ Hán": "雨衣",
+   "Pinyin": "yǔyī",
+   "Âm Hán Việt": "VŨ Y",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "áo mưa",
+   "Cấp HSK": "6",
+   "Thuận bút": "雨",
+   "Cụm từ": "一件雨衣 | yí jiàn yǔyī\n穿雨衣 | chuān yǔyī\n买雨衣 | mǎi yǔyī",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "A：你有雨衣吗？\nB：没有，我想买一件。",
+   "Pinyin câu 1": "A: Nǐ yǒu yǔyī ma?\nB: Méiyǒu, wǒ xiǎng mǎi yí jiàn.",
+   "Nghĩa câu 1": "A: Bạn có áo mưa không?\nB: Không có, tôi muốn mua một chiếc.",
+   "Đọc câu 1": "你有雨衣吗？没有，我想买一件。",
+   "Câu 2": "这件雨衣是新的。",
+   "Pinyin câu 2": "Zhè jiàn yǔyī shì xīn de.",
+   "Nghĩa câu 2": "Chiếc áo mưa này là áo mới.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "3-0423",
+   "Chữ Hán": "裤子",
+   "Pinyin": "kùzi",
+   "Âm Hán Việt": "KHỐ TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cái quần",
+   "Cấp HSK": "3",
+   "Thuận bút": "裤",
+   "Cụm từ": "一条裤子 | yì tiáo kùzi\n穿裤子 | chuān kùzi\n新裤子 | xīn kùzi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这条裤子很好看。",
+   "Pinyin câu 1": "Zhè tiáo kùzi hěn hǎokàn.",
+   "Nghĩa câu 1": "Chiếc quần này rất đẹp.",
+   "Đọc câu 1": "",
+   "Câu 2": "我想买两条裤子。",
+   "Pinyin câu 2": "Wǒ xiǎng mǎi liǎng tiáo kùzi.",
+   "Nghĩa câu 2": "Tôi muốn mua hai chiếc quần.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "3-0582",
+   "Chữ Hán": "裙子",
+   "Pinyin": "qúnzi",
+   "Âm Hán Việt": "QUẦN TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cái váy",
+   "Cấp HSK": "3",
+   "Thuận bút": "裙",
+   "Cụm từ": "一条裙子 | yì tiáo qúnzi\n穿裙子 | chuān qúnzi\n新裙子 | xīn qúnzi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这条裙子真漂亮！",
+   "Pinyin câu 1": "Zhè tiáo qúnzi zhēn piàoliang!",
+   "Nghĩa câu 1": "Chiếc váy này đẹp thật!",
+   "Đọc câu 1": "",
+   "Câu 2": "我女儿很喜欢穿裙子。",
+   "Pinyin câu 2": "Wǒ nǚ'ér hěn xǐhuan chuān qúnzi.",
+   "Nghĩa câu 2": "Con gái tôi rất thích mặc váy.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "4-0503",
+   "Chữ Hán": "帽子",
+   "Pinyin": "màozi",
+   "Âm Hán Việt": "MẠO TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cái mũ",
+   "Cấp HSK": "4",
+   "Thuận bút": "帽",
+   "Cụm từ": "一顶帽子 | yì dǐng màozi\n戴帽子 | dài màozi\n新帽子 | xīn màozi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这顶帽子是谁的？",
+   "Pinyin câu 1": "Zhè dǐng màozi shì shéi de?",
+   "Nghĩa câu 1": "Chiếc mũ này là của ai?",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你想买什么？\nB：我想买一顶帽子。",
+   "Pinyin câu 2": "A: Nǐ xiǎng mǎi shénme?\nB: Wǒ xiǎng mǎi yì dǐng màozi.",
+   "Nghĩa câu 2": "A: Bạn muốn mua gì?\nB: Tôi muốn mua một chiếc mũ.",
+   "Đọc câu 2": "你想买什么？我想买一顶帽子。"
+  },
+  {
+   "Mã": "2-0521",
+   "Chữ Hán": "套",
+   "Pinyin": "tào",
+   "Âm Hán Việt": "SÁO",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "bộ",
+   "Cấp HSK": "2",
+   "Thuận bút": "套",
+   "Cụm từ": "一套衣服 | yí tào yīfu\n一套睡衣 | yí tào shuìyī\n这套 | zhè tào",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这套衣服很贵。",
+   "Pinyin câu 1": "Zhè tào yīfu hěn guì.",
+   "Nghĩa câu 1": "Bộ quần áo này rất đắt.",
+   "Đọc câu 1": "",
+   "Câu 2": "我想买一套睡衣。",
+   "Pinyin câu 2": "Wǒ xiǎng mǎi yí tào shuìyī.",
+   "Nghĩa câu 2": "Tôi muốn mua một bộ đồ ngủ.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0534",
+   "Chữ Hán": "条",
+   "Pinyin": "tiáo",
+   "Âm Hán Việt": "ĐIỀU",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "chiếc (quần, váy…)",
+   "Cấp HSK": "2",
+   "Thuận bút": "",
+   "Cụm từ": "一条裤子 | yì tiáo kùzi\n一条裙子 | yì tiáo qúnzi\n这条 | zhè tiáo",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我有三条裙子。",
+   "Pinyin câu 1": "Wǒ yǒu sān tiáo qúnzi.",
+   "Nghĩa câu 1": "Tôi có ba chiếc váy.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：那条裤子多少钱？\nB：九十块。",
+   "Pinyin câu 2": "A: Nà tiáo kùzi duōshao qián?\nB: Jiǔshí kuài.",
+   "Nghĩa câu 2": "A: Chiếc quần kia bao nhiêu tiền?\nB: Chín mươi đồng.",
+   "Đọc câu 2": "那条裤子多少钱？九十块。"
+  },
+  {
+   "Mã": "4-0192",
+   "Chữ Hán": "顶",
+   "Pinyin": "dǐng",
+   "Âm Hán Việt": "ĐỈNH",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "chiếc (mũ)",
+   "Cấp HSK": "4",
+   "Thuận bút": "顶",
+   "Cụm từ": "一顶帽子 | yì dǐng màozi\n这顶帽子 | zhè dǐng màozi\n两顶帽子 | liǎng dǐng màozi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "这顶帽子三十块。",
+   "Pinyin câu 1": "Zhè dǐng màozi sānshí kuài.",
+   "Nghĩa câu 1": "Chiếc mũ này ba mươi đồng.",
+   "Đọc câu 1": "",
+   "Câu 2": "我家有两顶新帽子。",
+   "Pinyin câu 2": "Wǒ jiā yǒu liǎng dǐng xīn màozi.",
+   "Nghĩa câu 2": "Nhà tôi có hai chiếc mũ mới.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "4-0157",
+   "Chữ Hán": "戴",
+   "Pinyin": "dài",
+   "Âm Hán Việt": "ĐÁI",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "đội, đeo",
+   "Cấp HSK": "4",
+   "Thuận bút": "戴",
+   "Cụm từ": "戴帽子 | dài màozi\n不戴 | bú dài\n戴一顶帽子 | dài yì dǐng màozi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "他今天戴一顶新帽子。",
+   "Pinyin câu 1": "Tā jīntiān dài yì dǐng xīn màozi.",
+   "Nghĩa câu 1": "Hôm nay anh ấy đội một chiếc mũ mới.",
+   "Đọc câu 1": "",
+   "Câu 2": "你戴这顶帽子很好看。",
+   "Pinyin câu 2": "Nǐ dài zhè dǐng màozi hěn hǎokàn.",
+   "Nghĩa câu 2": "Bạn đội chiếc mũ này rất đẹp.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0240",
+   "Chữ Hán": "换",
+   "Pinyin": "huàn",
+   "Âm Hán Việt": "HOÁN",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "thay, đổi",
+   "Cấp HSK": "2",
+   "Thuận bút": "换",
+   "Cụm từ": "换衣服 | huàn yīfu\n换鞋 | huàn xié\n换一件 | huàn yí jiàn",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "等一下，我想换衣服。",
+   "Pinyin câu 1": "Děng yíxià, wǒ xiǎng huàn yīfu.",
+   "Nghĩa câu 1": "Chờ một chút, tôi muốn thay quần áo.",
+   "Đọc câu 1": "",
+   "Câu 2": "这件不好看，我想换一件。",
+   "Pinyin câu 2": "Zhè jiàn bù hǎokàn, wǒ xiǎng huàn yí jiàn.",
+   "Nghĩa câu 2": "Chiếc này không đẹp, tôi muốn đổi chiếc khác.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "bai10-鞋子",
+   "Chữ Hán": "鞋子",
+   "Pinyin": "xiézi",
+   "Âm Hán Việt": "HÀI TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "giày",
+   "Cấp HSK": "NK",
+   "Thuận bút": "鞋",
+   "Cụm từ": "一双鞋子 | yì shuāng xiézi\n新鞋子 | xīn xiézi\n穿鞋 | chuān xié",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "你喜欢穿什么鞋？",
+   "Pinyin câu 1": "Nǐ xǐhuan chuān shénme xié?",
+   "Nghĩa câu 1": "Bạn thích đi giày gì?",
+   "Đọc câu 1": "",
+   "Câu 2": "这双鞋子是新的。",
+   "Pinyin câu 2": "Zhè shuāng xiézi shì xīn de.",
+   "Nghĩa câu 2": "Đôi giày này là giày mới.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "3-0684",
+   "Chữ Hán": "双",
+   "Pinyin": "shuāng",
+   "Âm Hán Việt": "SONG",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "đôi",
+   "Cấp HSK": "3",
+   "Thuận bút": "双",
+   "Cụm từ": "一双鞋 | yì shuāng xié\n两双鞋子 | liǎng shuāng xiézi\n这双 | zhè shuāng",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "那双高跟鞋太贵了，她不买。",
+   "Pinyin câu 1": "Nà shuāng gāogēnxié tài guì le, tā bù mǎi.",
+   "Nghĩa câu 1": "Đôi giày cao gót kia đắt quá, cô ấy không mua.",
+   "Đọc câu 1": "",
+   "Câu 2": "我想买一双新鞋子。",
+   "Pinyin câu 2": "Wǒ xiǎng mǎi yì shuāng xīn xiézi.",
+   "Nghĩa câu 2": "Tôi muốn mua một đôi giày mới.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "6-0831",
+   "Chữ Hán": "拖鞋",
+   "Pinyin": "tuōxié",
+   "Âm Hán Việt": "ĐÀ HÀI",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "dép lê",
+   "Cấp HSK": "6",
+   "Thuận bút": "拖",
+   "Cụm từ": "一双拖鞋 | yì shuāng tuōxié\n穿拖鞋 | chuān tuōxié\n新拖鞋 | xīn tuōxié",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "在家里我穿拖鞋。",
+   "Pinyin câu 1": "Zài jiā li wǒ chuān tuōxié.",
+   "Nghĩa câu 1": "Ở nhà tôi đi dép lê.",
+   "Đọc câu 1": "",
+   "Câu 2": "这双拖鞋十块钱。",
+   "Pinyin câu 2": "Zhè shuāng tuōxié shí kuài qián.",
+   "Nghĩa câu 2": "Đôi dép lê này mười đồng.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "5-0266",
+   "Chữ Hán": "高跟鞋",
+   "Pinyin": "gāogēnxié",
+   "Âm Hán Việt": "CAO CÂN HÀI",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "giày cao gót",
+   "Cấp HSK": "5",
+   "Thuận bút": "跟",
+   "Cụm từ": "一双高跟鞋 | yì shuāng gāogēnxié\n穿高跟鞋 | chuān gāogēnxié\n新高跟鞋 | xīn gāogēnxié",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "她很喜欢穿高跟鞋。",
+   "Pinyin câu 1": "Tā hěn xǐhuan chuān gāogēnxié.",
+   "Nghĩa câu 1": "Cô ấy rất thích đi giày cao gót.",
+   "Đọc câu 1": "",
+   "Câu 2": "这双高跟鞋很漂亮，也不贵。",
+   "Pinyin câu 2": "Zhè shuāng gāogēnxié hěn piàoliang, yě bú guì.",
+   "Nghĩa câu 2": "Đôi giày cao gót này rất đẹp, cũng không đắt.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "bai10-平底鞋",
+   "Chữ Hán": "平底鞋",
+   "Pinyin": "píngdǐxié",
+   "Âm Hán Việt": "BÌNH ĐỂ HÀI",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "giày bệt",
+   "Cấp HSK": "NK",
+   "Thuận bút": "平底",
+   "Cụm từ": "一双平底鞋 | yì shuāng píngdǐxié\n穿平底鞋 | chuān píngdǐxié\n新平底鞋 | xīn píngdǐxié",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我上班穿平底鞋。",
+   "Pinyin câu 1": "Wǒ shàngbān chuān píngdǐxié.",
+   "Nghĩa câu 1": "Tôi đi giày bệt đi làm.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：这双平底鞋多少钱？\nB：一百二十块。",
+   "Pinyin câu 2": "A: Zhè shuāng píngdǐxié duōshao qián?\nB: Yìbǎi èrshí kuài.",
+   "Nghĩa câu 2": "A: Đôi giày bệt này bao nhiêu tiền?\nB: Một trăm hai mươi đồng.",
+   "Đọc câu 2": "这双平底鞋多少钱？一百二十块。"
+  },
+  {
+   "Mã": "5-0550",
+   "Chữ Hán": "皮鞋",
+   "Pinyin": "píxié",
+   "Âm Hán Việt": "BÌ HÀI",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "giày da",
+   "Cấp HSK": "5",
+   "Thuận bút": "皮",
+   "Cụm từ": "一双皮鞋 | yì shuāng píxié\n穿皮鞋 | chuān píxié\n新皮鞋 | xīn píxié",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "爸爸穿皮鞋去上班。",
+   "Pinyin câu 1": "Bàba chuān píxié qù shàngbān.",
+   "Nghĩa câu 1": "Bố đi giày da đi làm.",
+   "Đọc câu 1": "",
+   "Câu 2": "这双皮鞋很贵。",
+   "Pinyin câu 2": "Zhè shuāng píxié hěn guì.",
+   "Nghĩa câu 2": "Đôi giày da này rất đắt.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "MR-0271",
+   "Chữ Hán": "运动鞋",
+   "Pinyin": "yùndòngxié",
+   "Âm Hán Việt": "VẬN ĐỘNG HÀI",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "giày thể thao",
+   "Cấp HSK": "MR",
+   "Thuận bút": "运",
+   "Cụm từ": "一双运动鞋 | yì shuāng yùndòngxié\n穿运动鞋 | chuān yùndòngxié\n新运动鞋 | xīn yùndòngxié",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我想买一双运动鞋。",
+   "Pinyin câu 1": "Wǒ xiǎng mǎi yì shuāng yùndòngxié.",
+   "Nghĩa câu 1": "Tôi muốn mua một đôi giày thể thao.",
+   "Đọc câu 1": "",
+   "Câu 2": "男孩子很喜欢穿运动鞋。",
+   "Pinyin câu 2": "Nán háizi hěn xǐhuan chuān yùndòngxié.",
+   "Nghĩa câu 2": "Con trai rất thích đi giày thể thao.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "4-0737",
+   "Chữ Hán": "脱",
+   "Pinyin": "tuō",
+   "Âm Hán Việt": "THOÁT",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "cởi",
+   "Cấp HSK": "4",
+   "Thuận bút": "脱",
+   "Cụm từ": "脱鞋 | tuō xié\n脱衣服 | tuō yīfu\n脱外衣 | tuō wàiyī",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "请在这儿脱鞋。",
+   "Pinyin câu 1": "Qǐng zài zhèr tuō xié.",
+   "Nghĩa câu 1": "Mời cởi giày ở đây.",
+   "Đọc câu 1": "",
+   "Câu 2": "到家了，我们脱鞋吧。",
+   "Pinyin câu 2": "Dào jiā le, wǒmen tuō xié ba.",
+   "Nghĩa câu 2": "Về đến nhà rồi, chúng ta cởi giày ra nhé.",
+   "Đọc câu 2": ""
+  }
+ ],
+ "boThu": [],
+ "thanhPhan": {},
+ "ghepChu": [],
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Ôn tập từ vựng 1",
+   "tu": [
+    "杯子",
+    "商店",
+    "这儿",
+    "那儿",
+    "这边",
+    "这些",
+    "那些",
+    "售货员"
+   ],
+   "ghepChu": []
+  },
+  {
+   "so": 2,
+   "ten": "Ôn tập từ vựng 2",
+   "tu": [
+    "钱",
+    "块",
+    "元",
+    "水果",
+    "苹果",
+    "斤",
+    "少",
+    "便宜",
+    "贵",
+    "多",
+    "角",
+    "毛",
+    "分",
+    "公斤",
+    "西瓜",
+    "香蕉",
+    "葡萄"
+   ],
+   "ghepChu": []
+  },
+  {
+   "so": 3,
+   "ten": "Ôn tập từ vựng 3",
+   "tu": [
+    "衣服",
+    "件",
+    "穿",
+    "女",
+    "男",
+    "怎么样",
+    "衬衫",
+    "T恤",
+    "外衣",
+    "毛衣",
+    "睡衣",
+    "雨衣",
+    "裤子",
+    "裙子",
+    "帽子",
+    "套",
+    "条",
+    "顶",
+    "戴",
+    "换",
+    "鞋子",
+    "双",
+    "拖鞋",
+    "高跟鞋",
+    "平底鞋",
+    "皮鞋",
+    "运动鞋",
+    "脱"
+   ],
+   "ghepChu": []
+  }
+ ],
+ "nguPhap": [
+  {
+   "id": "zhina",
+   "ten": "Đại từ chỉ thị 这 · 那 và nghi vấn 哪: 这个 · 这些 · 这儿 · 这边…",
+   "congThuc": [
+    [
+     [
+      "这 / 那 / 哪",
+      "codinh"
+     ],
+     [
+      "LT",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "这些 / 那些 / 哪些 / 一些",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ]
+   ],
+   "giaiThich": "**这** chỉ người, vật **gần**, **那** chỉ người, vật **xa**, **哪** dùng để **hỏi**. Mỗi từ ghép thành bốn nhóm: **số ít** 这个 · 那个 · 哪个 (+ lượng từ + DT), **số nhiều** 这些 · 那些 · 哪些 (+ DT), **nơi chốn** 这儿 / 这里 · 那儿 / 那里 · 哪儿 / 哪里, **phía, bên** 这边 · 那边 · 哪边.",
+   "y": [
+    {
+     "noiDung": "Số ít: 这 / 那 / 哪 + LT + DT",
+     "cum": [
+      [
+       "这个杯子",
+       "zhège bēizi",
+       "",
+       [
+        [
+         "这个",
+         "codinh"
+        ],
+        [
+         "杯子",
+         null
+        ]
+       ]
+      ],
+      [
+       "那件衣服",
+       "nà jiàn yīfu",
+       "",
+       [
+        [
+         "那件",
+         "codinh"
+        ],
+        [
+         "衣服",
+         null
+        ]
+       ]
+      ],
+      [
+       "哪个人",
+       "nǎge rén",
+       "",
+       [
+        [
+         "哪个",
+         "codinh"
+        ],
+        [
+         "人",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这个杯子很漂亮。",
+       "Zhège bēizi hěn piàoliang.",
+       "Cái cốc này rất đẹp.",
+       [
+        [
+         "这个",
+         "codinh"
+        ],
+        [
+         "杯子很漂亮。",
+         null
+        ]
+       ]
+      ],
+      [
+       "你喜欢哪件衣服？",
+       "Nǐ xǐhuan nǎ jiàn yīfu?",
+       "Bạn thích chiếc áo nào?",
+       [
+        [
+         "你喜欢",
+         null
+        ],
+        [
+         "哪件",
+         "codinh"
+        ],
+        [
+         "衣服？",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Số nhiều: 这些 / 那些 / 哪些 / 一些 + DT",
+     "cum": [
+      [
+       "这些书",
+       "zhèxiē shū",
+       "",
+       [
+        [
+         "这些",
+         "codinh"
+        ],
+        [
+         "书",
+         null
+        ]
+       ]
+      ],
+      [
+       "那些东西",
+       "nàxiē dōngxi",
+       "",
+       [
+        [
+         "那些",
+         "codinh"
+        ],
+        [
+         "东西",
+         null
+        ]
+       ]
+      ],
+      [
+       "哪些东西",
+       "nǎxiē dōngxi",
+       "",
+       [
+        [
+         "哪些",
+         "codinh"
+        ],
+        [
+         "东西",
+         null
+        ]
+       ]
+      ],
+      [
+       "一些苹果",
+       "yìxiē píngguǒ",
+       "",
+       [
+        [
+         "一些",
+         "codinh"
+        ],
+        [
+         "苹果",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这些书是我的，那些是他的。",
+       "Zhèxiē shū shì wǒ de, nàxiē shì tā de.",
+       "Những quyển sách này là của tôi, những quyển kia là của anh ấy.",
+       [
+        [
+         "这些",
+         "codinh"
+        ],
+        [
+         "书是我的，",
+         null
+        ],
+        [
+         "那些",
+         "codinh"
+        ],
+        [
+         "是他的。",
+         null
+        ]
+       ]
+      ],
+      [
+       "你去商店买哪些东西？",
+       "Nǐ qù shāngdiàn mǎi nǎxiē dōngxi?",
+       "Bạn đến cửa hàng mua những thứ gì?",
+       [
+        [
+         "你去商店买",
+         null
+        ],
+        [
+         "哪些",
+         "codinh"
+        ],
+        [
+         "东西？",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Nơi chốn: 这儿 / 那儿 / 哪儿 (= 这里 / 那里 / 哪里)",
+     "cum": [
+      [
+       "在这儿",
+       "zài zhèr",
+       "",
+       [
+        [
+         "在",
+         null
+        ],
+        [
+         "这儿",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "去那儿",
+       "qù nàr",
+       "",
+       [
+        [
+         "去",
+         null
+        ],
+        [
+         "那儿",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "在哪儿",
+       "zài nǎr",
+       "",
+       [
+        [
+         "在",
+         null
+        ],
+        [
+         "哪儿",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这儿的菜真好吃！",
+       "Zhèr de cài zhēn hǎochī!",
+       "Món ăn ở đây ngon thật!",
+       [
+        [
+         "这儿",
+         "codinh"
+        ],
+        [
+         "的菜真好吃！",
+         null
+        ]
+       ]
+      ],
+      [
+       "我们去那儿吃饭吧。",
+       "Wǒmen qù nàr chī fàn ba.",
+       "Chúng ta đến chỗ đó ăn cơm nhé.",
+       [
+        [
+         "我们去",
+         null
+        ],
+        [
+         "那儿",
+         "codinh"
+        ],
+        [
+         "吃饭吧。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Phía, bên: 这边 / 那边 / 哪边",
+     "cum": [
+      [
+       "在这边",
+       "zài zhèbiān",
+       "",
+       [
+        [
+         "在",
+         null
+        ],
+        [
+         "这边",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "超市这边",
+       "chāoshì zhèbiān",
+       "",
+       [
+        [
+         "超市",
+         null
+        ],
+        [
+         "这边",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "这边的超市",
+       "zhèbiān de chāoshì",
+       "",
+       [
+        [
+         "这边",
+         "codinh"
+        ],
+        [
+         "的超市",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这边是饭店，那边是超市。",
+       "Zhèbiān shì fàndiàn, nàbiān shì chāoshì.",
+       "Bên này là nhà hàng, bên kia là siêu thị.",
+       [
+        [
+         "这边",
+         "codinh"
+        ],
+        [
+         "是饭店，",
+         null
+        ],
+        [
+         "那边",
+         "codinh"
+        ],
+        [
+         "是超市。",
+         null
+        ]
+       ]
+      ],
+      [
+       "我们学校的南边是中国饭店。",
+       "Wǒmen xuéxiào de nánbian shì Zhōngguó fàndiàn.",
+       "Phía nam trường chúng tôi là nhà hàng Trung Quốc.",
+       [
+        [
+         "我们学校的",
+         null
+        ],
+        [
+         "南边",
+         "codinh"
+        ],
+        [
+         "是中国饭店。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "**这些 / 那些 / 哪些** đứng thẳng trước danh từ, **không** thêm lượng từ: 这些书 (không nói 这些本书).",
+    "Phía của cái gì: **N (+ 的) + 这边 / 那边** — 超市这边 = 超市的这边 (phía bên này của siêu thị). Cái gì ở phía nào: **这边 / 那边 + 的 + N** — 这边的超市 (siêu thị ở bên này). Hai cách nói **khác nghĩa**.",
+    "**这儿 = 这里, 那儿 = 那里, 哪儿 = 哪里**; 儿 đọc cuốn lưỡi: zhèr, nàr, nǎr."
+   ]
+  },
+  {
+   "id": "de2",
+   "ten": "Định ngữ có 的: (S) + ĐT (+ O) + 的 + DT",
+   "congThuc": [
+    [
+     [
+      "(S)",
+      "dt"
+     ],
+     [
+      "ĐT (+ O)",
+      "dgt"
+     ],
+     [
+      "的",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ]
+   ],
+   "giaiThich": "Một cụm động từ (có thể kèm chủ ngữ) đặt **trước danh từ** để nói rõ danh từ đó, nối bằng **的**: **学汉语的人** (người học tiếng Trung), **妈妈做的菜** (món ăn mẹ nấu), **女孩子穿的衣服** (quần áo con gái mặc). Tiếng Việt đặt phần bổ nghĩa **sau** danh từ, tiếng Trung đặt **trước**.",
+   "y": [
+    {
+     "noiDung": "ĐT (+ O) + 的 + DT",
+     "cum": [
+      [
+       "学汉语的人",
+       "xué Hànyǔ de rén",
+       "",
+       [
+        [
+         "学汉语",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "人",
+         null
+        ]
+       ]
+      ],
+      [
+       "买东西的钱",
+       "mǎi dōngxi de qián",
+       "",
+       [
+        [
+         "买东西",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "钱",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "买东西的钱是妈妈给我的。",
+       "Mǎi dōngxi de qián shì māma gěi wǒ de.",
+       "Tiền mua đồ là mẹ cho tôi.",
+       [
+        [
+         "买东西",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "钱是妈妈给我的。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "S + ĐT + 的 + DT",
+     "cum": [
+      [
+       "妈妈做的菜",
+       "māma zuò de cài",
+       "",
+       [
+        [
+         "妈妈做",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "菜",
+         null
+        ]
+       ]
+      ],
+      [
+       "女孩子穿的衣服",
+       "nǚ háizi chuān de yīfu",
+       "",
+       [
+        [
+         "女孩子穿",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "衣服",
+         null
+        ]
+       ]
+      ],
+      [
+       "爸爸给她买的手机",
+       "bàba gěi tā mǎi de shǒujī",
+       "",
+       [
+        [
+         "爸爸给她买",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "手机",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "妈妈做的菜非常好吃。",
+       "Māma zuò de cài fēicháng hǎochī.",
+       "Món ăn mẹ nấu vô cùng ngon.",
+       [
+        [
+         "妈妈做",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "菜非常好吃。",
+         null
+        ]
+       ]
+      ],
+      [
+       "这些是女孩子穿的衣服。",
+       "Zhèxiē shì nǚ háizi chuān de yīfu.",
+       "Đây là quần áo con gái mặc.",
+       [
+        [
+         "这些是",
+         null
+        ],
+        [
+         "女孩子穿",
+         "dgt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "衣服。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Phần bổ nghĩa đứng **trước** danh từ: 妈妈做的菜 = \"món ăn **mẹ nấu**\" (tiếng Việt đặt sau).",
+    "**的** không được bỏ khi định ngữ là cụm động từ: 学汉语的人, không nói 学汉语人.",
+    "Khi đã rõ danh từ, có thể dùng **……的** thay cho cả cụm: 那些东西是妈妈买给我的."
+   ]
+  },
+  {
+   "id": "qian",
+   "ten": "Cách diễn đạt số tiền: 元 · 角 · 分 (viết) — 块 · 毛 · 分 (nói)",
+   "congThuc": [
+    [
+     [
+      "Số",
+      "st"
+     ],
+     [
+      "元 / 块",
+      "codinh"
+     ],
+     [
+      "Số",
+      "st"
+     ],
+     [
+      "角 / 毛",
+      "codinh"
+     ],
+     [
+      "Số",
+      "st"
+     ],
+     [
+      "分",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "Tiền Trung Quốc là **Nhân dân tệ**. Đơn vị từ lớn đến nhỏ: viết **元 → 角 → 分**, nói **块 → 毛 → 分**. **1 元 (块) = 10 角 (毛) = 100 分**. Đơn vị cuối có thể lược bỏ: **三块二** = 三块二毛; cuối có thể thêm **钱**: 五块钱.",
+   "y": [
+    {
+     "noiDung": "Viết: 元 → 角 → 分 · Nói: 块 → 毛 → 分",
+     "cum": [
+      [
+       "三块",
+       "sān kuài",
+       "",
+       [
+        [
+         "三",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "两毛",
+       "liǎng máo",
+       "",
+       [
+        [
+         "两",
+         null
+        ],
+        [
+         "毛",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "两分",
+       "liǎng fēn",
+       "",
+       [
+        [
+         "两",
+         null
+        ],
+        [
+         "分",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "二十五元",
+       "èrshíwǔ yuán",
+       "",
+       [
+        [
+         "二十五",
+         null
+        ],
+        [
+         "元",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这本书二十五元。",
+       "Zhè běn shū èrshíwǔ yuán.",
+       "Quyển sách này hai mươi lăm đồng.",
+       [
+        [
+         "这本书二十五",
+         null
+        ],
+        [
+         "元",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ],
+      [
+       "一块是十毛。",
+       "Yí kuài shì shí máo.",
+       "Một đồng là mười hào.",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "是十",
+         null
+        ],
+        [
+         "毛",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Số tiền có số lẻ: 块 + 毛 + 分 · số 0 ở giữa đọc 零",
+     "cum": [
+      [
+       "三块二",
+       "sān kuài èr",
+       "",
+       [
+        [
+         "三",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "二",
+         null
+        ]
+       ]
+      ],
+      [
+       "六元零两分",
+       "liù yuán líng liǎng fēn",
+       "",
+       [
+        [
+         "六",
+         null
+        ],
+        [
+         "元",
+         "codinh"
+        ],
+        [
+         "零",
+         "codinh"
+        ],
+        [
+         "两",
+         null
+        ],
+        [
+         "分",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "二百零二块两毛",
+       "èrbǎi líng èr kuài liǎng máo",
+       "",
+       [
+        [
+         "二百零二",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "两",
+         null
+        ],
+        [
+         "毛",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "A：包子多少钱一个？\nB：两块五毛。",
+       "A: Bāozi duōshao qián yí ge?\nB: Liǎng kuài wǔ máo.",
+       "A: Bánh bao bao nhiêu tiền một cái?\nB: Hai đồng năm hào.",
+       [
+        [
+         "A：包子多少钱一个？\nB：两",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "五",
+         null
+        ],
+        [
+         "毛",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Lược đơn vị cuối · thêm 钱 ở cuối",
+     "cum": [
+      [
+       "三块五",
+       "sān kuài wǔ",
+       "",
+       [
+        [
+         "三",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "五",
+         null
+        ]
+       ]
+      ],
+      [
+       "五块钱",
+       "wǔ kuài qián",
+       "",
+       [
+        [
+         "五",
+         null
+        ],
+        [
+         "块钱",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "苹果三块五一斤。",
+       "Píngguǒ sān kuài wǔ yì jīn.",
+       "Táo ba đồng rưỡi một cân.",
+       [
+        [
+         "苹果三",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "五一斤。",
+         null
+        ]
+       ]
+      ],
+      [
+       "这些七块二，七块钱吧。",
+       "Zhèxiē qī kuài èr, qī kuài qián ba.",
+       "Chỗ này bảy đồng hai, lấy bảy đồng thôi nhé.",
+       [
+        [
+         "这些七",
+         null
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "二，七",
+         null
+        ],
+        [
+         "块钱",
+         "codinh"
+        ],
+        [
+         "吧。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "**1 元 (块) = 10 角 (毛) = 100 分**. Viết dùng 元, 角; nói dùng 块, 毛.",
+    "Số 2 đứng trước đơn vị tiền đọc **两**: 两块, 两毛, 两分; số lẻ ở cuối (đã lược đơn vị) đọc **二**: 三块二.",
+    "Số 0 ở giữa đọc **零**: 六元零两分 (6,02 đồng)."
+   ]
+  },
+  {
+   "id": "wenjia",
+   "ten": "Hỏi giá: ……多少钱？ · N + 多少钱 + 一 + LT？",
+   "congThuc": [
+    [
+     [
+      "N",
+      "dt"
+     ],
+     [
+      "多少钱",
+      "codinh"
+     ],
+     [
+      "一 + LT",
+      "st"
+     ]
+    ],
+    [
+     [
+      "N",
+      "dt"
+     ],
+     [
+      "Số tiền",
+      "st"
+     ],
+     [
+      "一 + LT",
+      "st"
+     ]
+    ]
+   ],
+   "giaiThich": "Hỏi giá dùng **多少钱**: **这个杯子多少钱？** Hỏi giá theo đơn vị (một cái, một cân…) đặt **一 + lượng từ** ở **cuối**: **苹果多少钱一斤？** Trả lời giữ trật tự **giá + 一 + lượng từ**: **三块五一斤**.",
+   "y": [
+    {
+     "noiDung": "N + 多少钱？",
+     "cum": [
+      [
+       "多少钱",
+       "duōshao qián",
+       "",
+       [
+        [
+         "多少钱",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "这个多少钱",
+       "zhège duōshao qián",
+       "",
+       [
+        [
+         "这个",
+         null
+        ],
+        [
+         "多少钱",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "A：这个杯子多少钱？\nB：五块钱。",
+       "A: Zhège bēizi duōshao qián?\nB: Wǔ kuài qián.",
+       "A: Cái cốc này bao nhiêu tiền?\nB: Năm đồng.",
+       [
+        [
+         "A：这个杯子",
+         null
+        ],
+        [
+         "多少钱",
+         "codinh"
+        ],
+        [
+         "？\nB：五块钱。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "N + 多少钱 + 一 + LT？",
+     "cum": [
+      [
+       "多少钱一斤",
+       "duōshao qián yì jīn",
+       "",
+       [
+        [
+         "多少钱",
+         "codinh"
+        ],
+        [
+         "一斤",
+         "st"
+        ]
+       ]
+      ],
+      [
+       "多少钱一个",
+       "duōshao qián yí ge",
+       "",
+       [
+        [
+         "多少钱",
+         "codinh"
+        ],
+        [
+         "一个",
+         "st"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "苹果多少钱一斤？",
+       "Píngguǒ duōshao qián yì jīn?",
+       "Táo bao nhiêu tiền một cân?",
+       [
+        [
+         "苹果",
+         null
+        ],
+        [
+         "多少钱",
+         "codinh"
+        ],
+        [
+         "一斤",
+         "st"
+        ],
+        [
+         "？",
+         null
+        ]
+       ]
+      ],
+      [
+       "包子多少钱一个？",
+       "Bāozi duōshao qián yí ge?",
+       "Bánh bao bao nhiêu tiền một cái?",
+       [
+        [
+         "包子",
+         null
+        ],
+        [
+         "多少钱",
+         "codinh"
+        ],
+        [
+         "一个",
+         "st"
+        ],
+        [
+         "？",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Trả lời: Số tiền + 一 + LT",
+     "cum": [
+      [
+       "三块五一斤",
+       "sān kuài wǔ yì jīn",
+       "",
+       [
+        [
+         "三块五",
+         null
+        ],
+        [
+         "一斤",
+         "st"
+        ]
+       ]
+      ],
+      [
+       "五块钱一个",
+       "wǔ kuài qián yí ge",
+       "",
+       [
+        [
+         "五块钱",
+         null
+        ],
+        [
+         "一个",
+         "st"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这些五块钱一个，那些十块钱一个。",
+       "Zhèxiē wǔ kuài qián yí ge, nàxiē shí kuài qián yí ge.",
+       "Những cái này năm đồng một cái, những cái kia mười đồng một cái.",
+       [
+        [
+         "这些五块钱",
+         null
+        ],
+        [
+         "一个",
+         "st"
+        ],
+        [
+         "，那些十块钱",
+         null
+        ],
+        [
+         "一个",
+         "st"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Đơn giá đặt **cuối câu**: 苹果多少钱一斤？ (không nói 一斤苹果多少钱 khi hỏi giá mỗi cân).",
+    "Câu trả lời có thể bỏ chủ ngữ: A：苹果多少钱一斤？ B：三块五一斤。",
+    "Lượng từ theo đồ vật: 一个 (cốc, bánh bao), 一斤 (táo, chuối), 一件 (áo), 一本 (sách)."
+   ]
+  },
+  {
+   "id": "xingrong",
+   "ten": "Câu vị ngữ tính từ: S + (很 / 真 / 非常 / 不 / 不太) + tính từ",
+   "congThuc": [
+    [
+     [
+      "S",
+      "dt"
+     ],
+     [
+      "很 / 真 / 非常",
+      "pho"
+     ],
+     [
+      "tính từ",
+      "tt"
+     ]
+    ],
+    [
+     [
+      "S",
+      "dt"
+     ],
+     [
+      "不 / 不太",
+      "pho"
+     ],
+     [
+      "tính từ",
+      "tt"
+     ]
+    ]
+   ],
+   "giaiThich": "**Tính từ** có thể **trực tiếp làm vị ngữ**, không cần **是**. Trước tính từ thường có phó từ chỉ mức độ (**很, 真, 非常**…) hoặc phó từ phủ định (**不, 不太**). Câu hỏi: thêm **吗** ở cuối, hoặc dùng **tính từ + 不 + tính từ**.",
+   "y": [
+    {
+     "noiDung": "S + 很 / 真 / 非常 + tính từ",
+     "cum": [
+      [
+       "很便宜",
+       "hěn piányi",
+       "",
+       [
+        [
+         "很",
+         "pho"
+        ],
+        [
+         "便宜",
+         "tt"
+        ]
+       ]
+      ],
+      [
+       "真不少",
+       "zhēn bù shǎo",
+       "",
+       [
+        [
+         "真",
+         "pho"
+        ],
+        [
+         "不",
+         null
+        ],
+        [
+         "少",
+         "tt"
+        ]
+       ]
+      ],
+      [
+       "非常好吃",
+       "fēicháng hǎochī",
+       "",
+       [
+        [
+         "非常",
+         "pho"
+        ],
+        [
+         "好吃",
+         "tt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这儿的水果真便宜！",
+       "Zhèr de shuǐguǒ zhēn piányi!",
+       "Hoa quả ở đây rẻ thật!",
+       [
+        [
+         "这儿的水果",
+         null
+        ],
+        [
+         "真",
+         "pho"
+        ],
+        [
+         "便宜",
+         "tt"
+        ],
+        [
+         "！",
+         null
+        ]
+       ]
+      ],
+      [
+       "这件衣服很好看。",
+       "Zhè jiàn yīfu hěn hǎokàn.",
+       "Chiếc áo này rất đẹp.",
+       [
+        [
+         "这件衣服",
+         null
+        ],
+        [
+         "很",
+         "pho"
+        ],
+        [
+         "好看",
+         "tt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Phủ định: S + 不 / 不太 + tính từ",
+     "cum": [
+      [
+       "不大",
+       "bú dà",
+       "",
+       [
+        [
+         "不",
+         "pho"
+        ],
+        [
+         "大",
+         "tt"
+        ]
+       ]
+      ],
+      [
+       "不贵",
+       "bú guì",
+       "",
+       [
+        [
+         "不",
+         "pho"
+        ],
+        [
+         "贵",
+         "tt"
+        ]
+       ]
+      ],
+      [
+       "不太贵",
+       "bú tài guì",
+       "",
+       [
+        [
+         "不太",
+         "pho"
+        ],
+        [
+         "贵",
+         "tt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我的房间不大。",
+       "Wǒ de fángjiān bú dà.",
+       "Phòng của tôi không rộng.",
+       [
+        [
+         "我的房间",
+         null
+        ],
+        [
+         "不",
+         "pho"
+        ],
+        [
+         "大",
+         "tt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ],
+      [
+       "这个电视不太贵。",
+       "Zhège diànshì bú tài guì.",
+       "Cái ti vi này không đắt lắm.",
+       [
+        [
+         "这个电视",
+         null
+        ],
+        [
+         "不太",
+         "pho"
+        ],
+        [
+         "贵",
+         "tt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Câu hỏi: tính từ + 吗？ · tính từ + 不 + tính từ？",
+     "cum": [
+      [
+       "贵吗",
+       "guì ma",
+       "",
+       [
+        [
+         "贵",
+         "tt"
+        ],
+        [
+         "吗",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "大不大",
+       "dà bu dà",
+       "",
+       [
+        [
+         "大不大",
+         "tt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "A：这个杯子贵吗？\nB：不贵。",
+       "A: Zhège bēizi guì ma?\nB: Bú guì.",
+       "A: Cái cốc này có đắt không?\nB: Không đắt.",
+       [
+        [
+         "A：这个杯子",
+         null
+        ],
+        [
+         "贵",
+         "tt"
+        ],
+        [
+         "吗",
+         "codinh"
+        ],
+        [
+         "？\nB：不贵。",
+         null
+        ]
+       ]
+      ],
+      [
+       "苹果大不大？",
+       "Píngguǒ dà bu dà?",
+       "Táo có to không?",
+       [
+        [
+         "苹果",
+         null
+        ],
+        [
+         "大不大",
+         "tt"
+        ],
+        [
+         "？",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "**Không dùng 是** trước tính từ: ✗ 苹果是便宜 → ✓ 苹果很便宜.",
+    "Câu khẳng định thường thêm **很** trước tính từ: 苹果很便宜 (táo rất rẻ).",
+    "**不太 + tính từ** = \"không … lắm\": 不太贵 (không đắt lắm)."
+   ]
+  },
+  {
+   "id": "zenmeyang",
+   "ten": "怎么样: hỏi ý kiến, tình trạng · ……，怎么样？ (đề nghị)",
+   "congThuc": [
+    [
+     [
+      "N",
+      "dt"
+     ],
+     [
+      "怎么样",
+      "codinh"
+     ],
+     [
+      "？",
+      "cau"
+     ]
+    ],
+    [
+     [
+      "Đề nghị",
+      "cau"
+     ],
+     [
+      "，怎么样",
+      "codinh"
+     ],
+     [
+      "？",
+      "cau"
+     ]
+    ]
+   ],
+   "giaiThich": "**怎么样** đứng **cuối câu** để hỏi **ý kiến, tình trạng** của người, vật: **这个杯子怎么样？** (cái cốc này thế nào?), **你今天怎么样？** Đặt sau một lời đề nghị để hỏi ý người nghe: **我们去超市，怎么样？** Khác với **怎么 + động từ** dùng để hỏi **cách làm**: 怎么去？",
+   "y": [
+    {
+     "noiDung": "N + 怎么样？: hỏi ý kiến, tình trạng",
+     "cum": [
+      [
+       "这个杯子怎么样",
+       "zhège bēizi zěnmeyàng",
+       "",
+       [
+        [
+         "这个杯子",
+         null
+        ],
+        [
+         "怎么样",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "你今天怎么样",
+       "nǐ jīntiān zěnmeyàng",
+       "",
+       [
+        [
+         "你今天",
+         null
+        ],
+        [
+         "怎么样",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "A：这个杯子怎么样？\nB：我很喜欢，也不贵。",
+       "A: Zhège bēizi zěnmeyàng?\nB: Wǒ hěn xǐhuan, yě bú guì.",
+       "A: Cái cốc này thế nào?\nB: Tôi rất thích, cũng không đắt.",
+       [
+        [
+         "A：这个杯子",
+         null
+        ],
+        [
+         "怎么样",
+         "codinh"
+        ],
+        [
+         "？\nB：我很喜欢，也不贵。",
+         null
+        ]
+       ]
+      ],
+      [
+       "他的衣服怎么样？",
+       "Tā de yīfu zěnmeyàng?",
+       "Quần áo của anh ấy thế nào?",
+       [
+        [
+         "他的衣服",
+         null
+        ],
+        [
+         "怎么样",
+         "codinh"
+        ],
+        [
+         "？",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "……，怎么样？: đưa ra đề nghị, hỏi ý người nghe",
+     "cum": [
+      [
+       "买一件，怎么样",
+       "mǎi yí jiàn, zěnmeyàng",
+       "",
+       [
+        [
+         "买一件，",
+         null
+        ],
+        [
+         "怎么样",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这件一百元，怎么样？",
+       "Zhè jiàn yìbǎi yuán, zěnmeyàng?",
+       "Chiếc này một trăm đồng, thế nào?",
+       [
+        [
+         "这件一百元，",
+         null
+        ],
+        [
+         "怎么样",
+         "codinh"
+        ],
+        [
+         "？",
+         null
+        ]
+       ]
+      ],
+      [
+       "星期日下午我们去超市，怎么样？",
+       "Xīngqīrì xiàwǔ wǒmen qù chāoshì, zěnmeyàng?",
+       "Chiều chủ nhật chúng ta đi siêu thị, thế nào?",
+       [
+        [
+         "星期日下午我们去超市，",
+         null
+        ],
+        [
+         "怎么样",
+         "codinh"
+        ],
+        [
+         "？",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Phân biệt: 怎么 + ĐT (hỏi cách làm)",
+     "cum": [
+      [
+       "怎么去",
+       "zěnme qù",
+       "",
+       [
+        [
+         "怎么",
+         "codinh"
+        ],
+        [
+         "去",
+         "dgt"
+        ]
+       ]
+      ],
+      [
+       "怎么读",
+       "zěnme dú",
+       "",
+       [
+        [
+         "怎么",
+         "codinh"
+        ],
+        [
+         "读",
+         "dgt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你怎么去学校？",
+       "Nǐ zěnme qù xuéxiào?",
+       "Bạn đến trường bằng cách nào?",
+       [
+        [
+         "你",
+         null
+        ],
+        [
+         "怎么",
+         "codinh"
+        ],
+        [
+         "去",
+         "dgt"
+        ],
+        [
+         "学校？",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "**怎么样** đứng **cuối câu**, hỏi ý kiến, tình trạng; **怎么** đứng **trước động từ**, hỏi cách thức: 怎么去？",
+    "Trả lời 怎么样 bằng **tính từ**: 很好看, 不贵, 很大, 也很漂亮.",
+    "Hỏi thăm sức khỏe, tình hình: 你今天怎么样？ — 很好，谢谢！"
+   ]
+  },
+  {
+   "id": "liangci3",
+   "ten": "Lượng từ: 件 · 斤 · 双 · 条 · 套 · 顶",
+   "congThuc": [
+    [
+     [
+      "Số / 这 / 那 / 几",
+      "st"
+     ],
+     [
+      "件 / 斤 / 双 / 条 / 套 / 顶",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ]
+   ],
+   "giaiThich": "**件** cho áo, quần áo nói chung và **sự việc** (一件衣服, 一件事); **斤** là đơn vị cân (= 500 g): 一斤苹果; **双** cho vật đi thành **đôi** (一双鞋); **条** cho quần, váy (一条裤子); **套** cho **bộ** (一套衣服); **顶** cho mũ (一顶帽子).",
+   "y": [
+    {
+     "noiDung": "件: áo, quần áo; việc",
+     "cum": [
+      [
+       "一件衣服",
+       "yí jiàn yīfu",
+       "",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "件",
+         "codinh"
+        ],
+        [
+         "衣服",
+         null
+        ]
+       ]
+      ],
+      [
+       "这件衬衫",
+       "zhè jiàn chènshān",
+       "",
+       [
+        [
+         "这",
+         null
+        ],
+        [
+         "件",
+         "codinh"
+        ],
+        [
+         "衬衫",
+         null
+        ]
+       ]
+      ],
+      [
+       "一件事",
+       "yí jiàn shì",
+       "",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "件",
+         "codinh"
+        ],
+        [
+         "事",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你买几件衣服？",
+       "Nǐ mǎi jǐ jiàn yīfu?",
+       "Bạn mua mấy chiếc áo?",
+       [
+        [
+         "你买几",
+         null
+        ],
+        [
+         "件",
+         "codinh"
+        ],
+        [
+         "衣服？",
+         null
+        ]
+       ]
+      ],
+      [
+       "老师，我想问您一件事。",
+       "Lǎoshī, wǒ xiǎng wèn nín yí jiàn shì.",
+       "Thưa cô, em muốn hỏi cô một việc.",
+       [
+        [
+         "老师，我想问您一",
+         null
+        ],
+        [
+         "件",
+         "codinh"
+        ],
+        [
+         "事。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "斤: cân (= 500 g) · 公斤 = 2 斤",
+     "cum": [
+      [
+       "一斤苹果",
+       "yì jīn píngguǒ",
+       "",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "斤",
+         "codinh"
+        ],
+        [
+         "苹果",
+         null
+        ]
+       ]
+      ],
+      [
+       "两斤水果",
+       "liǎng jīn shuǐguǒ",
+       "",
+       [
+        [
+         "两",
+         null
+        ],
+        [
+         "斤",
+         "codinh"
+        ],
+        [
+         "水果",
+         null
+        ]
+       ]
+      ],
+      [
+       "半斤",
+       "bàn jīn",
+       "",
+       [
+        [
+         "半",
+         null
+        ],
+        [
+         "斤",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我想买两斤苹果。",
+       "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+       "Tôi muốn mua hai cân táo.",
+       [
+        [
+         "我想买两",
+         null
+        ],
+        [
+         "斤",
+         "codinh"
+        ],
+        [
+         "苹果。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "双: đôi (giày, dép) · 条: quần, váy",
+     "cum": [
+      [
+       "一双鞋",
+       "yì shuāng xié",
+       "",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "双",
+         "codinh"
+        ],
+        [
+         "鞋",
+         null
+        ]
+       ]
+      ],
+      [
+       "一条裤子",
+       "yì tiáo kùzi",
+       "",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "条",
+         "codinh"
+        ],
+        [
+         "裤子",
+         null
+        ]
+       ]
+      ],
+      [
+       "这条裙子",
+       "zhè tiáo qúnzi",
+       "",
+       [
+        [
+         "这",
+         null
+        ],
+        [
+         "条",
+         "codinh"
+        ],
+        [
+         "裙子",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我想买一双运动鞋。",
+       "Wǒ xiǎng mǎi yì shuāng yùndòngxié.",
+       "Tôi muốn mua một đôi giày thể thao.",
+       [
+        [
+         "我想买一",
+         null
+        ],
+        [
+         "双",
+         "codinh"
+        ],
+        [
+         "运动鞋。",
+         null
+        ]
+       ]
+      ],
+      [
+       "这条裙子真漂亮！",
+       "Zhè tiáo qúnzi zhēn piàoliang!",
+       "Chiếc váy này đẹp thật!",
+       [
+        [
+         "这",
+         null
+        ],
+        [
+         "条",
+         "codinh"
+        ],
+        [
+         "裙子真漂亮！",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "套: bộ · 顶: mũ",
+     "cum": [
+      [
+       "一套衣服",
+       "yí tào yīfu",
+       "",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "套",
+         "codinh"
+        ],
+        [
+         "衣服",
+         null
+        ]
+       ]
+      ],
+      [
+       "一顶帽子",
+       "yì dǐng màozi",
+       "",
+       [
+        [
+         "一",
+         null
+        ],
+        [
+         "顶",
+         "codinh"
+        ],
+        [
+         "帽子",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这套睡衣很漂亮。",
+       "Zhè tào shuìyī hěn piàoliang.",
+       "Bộ đồ ngủ này rất đẹp.",
+       [
+        [
+         "这",
+         null
+        ],
+        [
+         "套",
+         "codinh"
+        ],
+        [
+         "睡衣很漂亮。",
+         null
+        ]
+       ]
+      ],
+      [
+       "他今天戴一顶新帽子。",
+       "Tā jīntiān dài yì dǐng xīn màozi.",
+       "Hôm nay anh ấy đội một chiếc mũ mới.",
+       [
+        [
+         "他今天戴一",
+         null
+        ],
+        [
+         "顶",
+         "codinh"
+        ],
+        [
+         "新帽子。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Áo dùng **件**, quần và váy dùng **条**, giày dép dùng **双**, mũ dùng **顶**, bộ quần áo dùng **套**.",
+    "**两** đứng trước lượng từ: 两件, 两斤, 两双 (không nói 二件).",
+    "**斤** = 500 g; **一公斤 = 两斤** = 1 kg."
+   ]
+  }
+ ],
+ "hoiDap": [
+  {
+   "hoi": [
+    "这个杯子多少钱？",
+    "Zhège bēizi duōshao qián?",
+    "Cái cốc này bao nhiêu tiền?"
+   ],
+   "dap": [
+    "十二块。",
+    "Shí'èr kuài.",
+    "Mười hai đồng."
+   ],
+   "nhieu": [
+    [
+     "我想买杯子。",
+     "Wǒ xiǎng mǎi bēizi.",
+     ""
+    ],
+    [
+     "杯子在这边。",
+     "Bēizi zài zhèbiān.",
+     ""
+    ],
+    [
+     "这个杯子很漂亮。",
+     "Zhège bēizi hěn piàoliang.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "苹果多少钱一斤？",
+    "Píngguǒ duōshao qián yì jīn?",
+    "Táo bao nhiêu tiền một cân?"
+   ],
+   "dap": [
+    "三块五一斤。",
+    "Sān kuài wǔ yì jīn.",
+    "Ba đồng rưỡi một cân."
+   ],
+   "nhieu": [
+    [
+     "我想买两斤。",
+     "Wǒ xiǎng mǎi liǎng jīn.",
+     ""
+    ],
+    [
+     "苹果很好吃。",
+     "Píngguǒ hěn hǎochī.",
+     ""
+    ],
+    [
+     "我喜欢吃苹果。",
+     "Wǒ xǐhuan chī píngguǒ.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你想买什么？",
+    "Nǐ xiǎng mǎi shénme?",
+    "Bạn muốn mua gì?"
+   ],
+   "dap": [
+    "我想买一些水果。",
+    "Wǒ xiǎng mǎi yìxiē shuǐguǒ.",
+    "Mình muốn mua một ít hoa quả."
+   ],
+   "nhieu": [
+    [
+     "我在商店。",
+     "Wǒ zài shāngdiàn.",
+     ""
+    ],
+    [
+     "水果很便宜。",
+     "Shuǐguǒ hěn piányi.",
+     ""
+    ],
+    [
+     "我有钱。",
+     "Wǒ yǒu qián.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "这件衣服怎么样？",
+    "Zhè jiàn yīfu zěnmeyàng?",
+    "Chiếc áo này thế nào?"
+   ],
+   "dap": [
+    "很好看，也不贵。",
+    "Hěn hǎokàn, yě bú guì.",
+    "Rất đẹp, cũng không đắt."
+   ],
+   "nhieu": [
+    [
+     "我买两件。",
+     "Wǒ mǎi liǎng jiàn.",
+     ""
+    ],
+    [
+     "衣服在那边。",
+     "Yīfu zài nàbiān.",
+     ""
+    ],
+    [
+     "这是我的衣服。",
+     "Zhè shì wǒ de yīfu.",
+     ""
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "售货员在哪儿？",
+    "Shòuhuòyuán zài nǎr?",
+    "Nhân viên bán hàng ở đâu?"
+   ],
+   "dap": [
+    "在那边。",
+    "Zài nàbiān.",
+    "Ở bên kia."
+   ],
+   "nhieu": [
+    [
+     "她是售货员。",
+     "Tā shì shòuhuòyuán.",
+     ""
+    ],
+    [
+     "售货员很忙。",
+     "Shòuhuòyuán hěn máng.",
+     ""
+    ],
+    [
+     "我不认识她。",
+     "Wǒ bú rènshi tā.",
+     ""
+    ]
+   ],
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "你今天穿什么？",
+    "Nǐ jīntiān chuān shénme?",
+    "Hôm nay bạn mặc gì?"
+   ],
+   "dap": [
+    "我穿新衣服。",
+    "Wǒ chuān xīn yīfu.",
+    "Mình mặc quần áo mới."
+   ],
+   "nhieu": [
+    [
+     "我今天很忙。",
+     "Wǒ jīntiān hěn máng.",
+     ""
+    ],
+    [
+     "我想买衣服。",
+     "Wǒ xiǎng mǎi yīfu.",
+     ""
+    ],
+    [
+     "衣服很便宜。",
+     "Yīfu hěn piányi.",
+     ""
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "这个电视贵吗？",
+    "Zhège diànshì guì ma?",
+    "Cái ti vi này có đắt không?"
+   ],
+   "dap": [
+    "不贵，八百块。",
+    "Bú guì, bābǎi kuài.",
+    "Không đắt, tám trăm đồng."
+   ],
+   "nhieu": [
+    [
+     "我想看电视。",
+     "Wǒ xiǎng kàn diànshì.",
+     ""
+    ],
+    [
+     "电视在房间里。",
+     "Diànshì zài fángjiān li.",
+     ""
+    ],
+    [
+     "这是新电视。",
+     "Zhè shì xīn diànshì.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你有多少中文书？",
+    "Nǐ yǒu duōshao Zhōngwén shū?",
+    "Bạn có bao nhiêu sách tiếng Trung?"
+   ],
+   "dap": [
+    "不少，有十几本。",
+    "Bù shǎo, yǒu shí jǐ běn.",
+    "Không ít, có mười mấy quyển."
+   ],
+   "nhieu": [
+    [
+     "我喜欢中文书。",
+     "Wǒ xǐhuan Zhōngwén shū.",
+     ""
+    ],
+    [
+     "书在桌子上。",
+     "Shū zài zhuōzi shang.",
+     ""
+    ],
+    [
+     "这本书二十五元。",
+     "Zhè běn shū èrshíwǔ yuán.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你买几件衣服？",
+    "Nǐ mǎi jǐ jiàn yīfu?",
+    "Bạn mua mấy chiếc áo?"
+   ],
+   "dap": [
+    "两件。",
+    "Liǎng jiàn.",
+    "Hai chiếc."
+   ],
+   "nhieu": [
+    [
+     "衣服很好看。",
+     "Yīfu hěn hǎokàn.",
+     ""
+    ],
+    [
+     "我在商店买衣服。",
+     "Wǒ zài shāngdiàn mǎi yīfu.",
+     ""
+    ],
+    [
+     "一百元。",
+     "Yìbǎi yuán.",
+     ""
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "你的新房间怎么样？",
+    "Nǐ de xīn fángjiān zěnmeyàng?",
+    "Phòng mới của bạn thế nào?"
+   ],
+   "dap": [
+    "很大，也很漂亮。",
+    "Hěn dà, yě hěn piàoliang.",
+    "Rất rộng, cũng rất đẹp."
+   ],
+   "nhieu": [
+    [
+     "我在房间里。",
+     "Wǒ zài fángjiān li.",
+     ""
+    ],
+    [
+     "我家有三个房间。",
+     "Wǒ jiā yǒu sān ge fángjiān.",
+     ""
+    ],
+    [
+     "房间里有桌子。",
+     "Fángjiān li yǒu zhuōzi.",
+     ""
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "王一雪在小店买什么？",
+    "Wáng Yīxuě zài xiǎo diàn mǎi shénme?",
+    "Vương Nhất Tuyết mua gì ở cửa hàng nhỏ?"
+   ],
+   "dap": [
+    "她买杯子。",
+    "Tā mǎi bēizi.",
+    "Cô ấy mua cốc."
+   ],
+   "nhieu": [
+    [
+     "她在商店。",
+     "Tā zài shāngdiàn.",
+     ""
+    ],
+    [
+     "杯子在这边。",
+     "Bēizi zài zhèbiān.",
+     ""
+    ],
+    [
+     "她有很多杯子。",
+     "Tā yǒu hěn duō bēizi.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "那些杯子多少钱一个？",
+    "Nàxiē bēizi duōshao qián yí ge?",
+    "Những cái cốc kia bao nhiêu tiền một cái?"
+   ],
+   "dap": [
+    "十块钱一个。",
+    "Shí kuài qián yí ge.",
+    "Mười đồng một cái."
+   ],
+   "nhieu": [
+    [
+     "那些杯子很漂亮。",
+     "Nàxiē bēizi hěn piàoliang.",
+     ""
+    ],
+    [
+     "杯子在那边。",
+     "Bēizi zài nàbiān.",
+     ""
+    ],
+    [
+     "她买这个。",
+     "Tā mǎi zhège.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "王一雪想买几斤苹果？",
+    "Wáng Yīxuě xiǎng mǎi jǐ jīn píngguǒ?",
+    "Vương Nhất Tuyết muốn mua mấy cân táo?"
+   ],
+   "dap": [
+    "她想买两斤苹果。",
+    "Tā xiǎng mǎi liǎng jīn píngguǒ.",
+    "Cô ấy muốn mua hai cân táo."
+   ],
+   "nhieu": [
+    [
+     "苹果很便宜。",
+     "Píngguǒ hěn piányi.",
+     ""
+    ],
+    [
+     "她喜欢吃苹果。",
+     "Tā xǐhuan chī píngguǒ.",
+     ""
+    ],
+    [
+     "苹果三块五一斤。",
+     "Píngguǒ sān kuài wǔ yì jīn.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "王一雪想买几件衣服？",
+    "Wáng Yīxuě xiǎng mǎi jǐ jiàn yīfu?",
+    "Vương Nhất Tuyết muốn mua mấy chiếc áo?"
+   ],
+   "dap": [
+    "她想买一件衣服。",
+    "Tā xiǎng mǎi yí jiàn yīfu.",
+    "Cô ấy muốn mua một chiếc áo."
+   ],
+   "nhieu": [
+    [
+     "这件衣服一百元。",
+     "Zhè jiàn yīfu yìbǎi yuán.",
+     ""
+    ],
+    [
+     "衣服很好看。",
+     "Yīfu hěn hǎokàn.",
+     ""
+    ],
+    [
+     "小雪能穿。",
+     "Xiǎoxuě néng chuān.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "男孩子的衣服在哪儿？",
+    "Nán háizi de yīfu zài nǎr?",
+    "Quần áo con trai ở đâu?"
+   ],
+   "dap": [
+    "在那儿。",
+    "Zài nàr.",
+    "Ở chỗ kia."
+   ],
+   "nhieu": [
+    [
+     "男孩子的衣服很多。",
+     "Nán háizi de yīfu hěn duō.",
+     ""
+    ],
+    [
+     "小明不能穿。",
+     "Xiǎomíng bù néng chuān.",
+     ""
+    ],
+    [
+     "衣服很贵。",
+     "Yīfu hěn guì.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "3"
+  }
+ ],
+ "cauLuyen": [
+  {
+   "han": "这个杯子是我的。",
+   "py": "Zhège bēizi shì wǒ de.",
+   "viet": "Cái cốc này là của tôi.",
+   "tu": [
+    "杯子"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "那件衣服很漂亮。",
+   "py": "Nà jiàn yīfu hěn piàoliang.",
+   "viet": "Chiếc áo kia rất đẹp.",
+   "tu": [
+    "衣服",
+    "件"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "你喜欢哪个杯子？",
+   "py": "Nǐ xǐhuan nǎge bēizi?",
+   "viet": "Bạn thích cái cốc nào?",
+   "tu": [
+    "杯子"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "这些苹果是妈妈买的。",
+   "py": "Zhèxiē píngguǒ shì māma mǎi de.",
+   "viet": "Những quả táo này là mẹ mua.",
+   "tu": [
+    "这些",
+    "苹果"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "那些人是我的同学。",
+   "py": "Nàxiē rén shì wǒ de tóngxué.",
+   "viet": "Những người kia là bạn học của tôi.",
+   "tu": [
+    "那些"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "你想买哪些水果？",
+   "py": "Nǐ xiǎng mǎi nǎxiē shuǐguǒ?",
+   "viet": "Bạn muốn mua những loại hoa quả nào?",
+   "tu": [
+    "水果"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "这儿的东西很便宜。",
+   "py": "Zhèr de dōngxi hěn piányi.",
+   "viet": "Đồ ở đây rất rẻ.",
+   "tu": [
+    "这儿",
+    "便宜"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "我的手机在那儿。",
+   "py": "Wǒ de shǒujī zài nàr.",
+   "viet": "Điện thoại của tôi ở chỗ kia.",
+   "tu": [
+    "那儿"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "杯子在这边，衣服在那边。",
+   "py": "Bēizi zài zhèbiān, yīfu zài nàbiān.",
+   "viet": "Cốc ở bên này, quần áo ở bên kia.",
+   "tu": [
+    "杯子",
+    "这边",
+    "衣服"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "超市这边有一家小商店。",
+   "py": "Chāoshì zhèbiān yǒu yì jiā xiǎo shāngdiàn.",
+   "viet": "Phía bên này siêu thị có một cửa hàng nhỏ.",
+   "tu": [
+    "商店",
+    "这边"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "妈妈做的菜非常好吃。",
+   "py": "Māma zuò de cài fēicháng hǎochī.",
+   "viet": "Món ăn mẹ nấu vô cùng ngon.",
+   "tu": [],
+   "np": "de2"
+  },
+  {
+   "han": "我喜欢哥哥买的杯子。",
+   "py": "Wǒ xǐhuan gēge mǎi de bēizi.",
+   "viet": "Tôi thích cái cốc anh trai mua.",
+   "tu": [
+    "杯子"
+   ],
+   "np": "de2"
+  },
+  {
+   "han": "学汉语的人很多。",
+   "py": "Xué Hànyǔ de rén hěn duō.",
+   "viet": "Người học tiếng Trung rất nhiều.",
+   "tu": [
+    "多"
+   ],
+   "np": "de2"
+  },
+  {
+   "han": "这是爸爸给我买的衣服。",
+   "py": "Zhè shì bàba gěi wǒ mǎi de yīfu.",
+   "viet": "Đây là quần áo bố mua cho tôi.",
+   "tu": [
+    "衣服"
+   ],
+   "np": "de2"
+  },
+  {
+   "han": "男孩子穿的衣服在那边。",
+   "py": "Nán háizi chuān de yīfu zài nàbiān.",
+   "viet": "Quần áo con trai mặc ở bên kia.",
+   "tu": [
+    "衣服",
+    "穿",
+    "男"
+   ],
+   "np": "de2"
+  },
+  {
+   "han": "一块是十毛。",
+   "py": "Yí kuài shì shí máo.",
+   "viet": "Một đồng là mười hào.",
+   "tu": [
+    "块",
+    "毛"
+   ],
+   "np": "qian"
+  },
+  {
+   "han": "这本书三十五块。",
+   "py": "Zhè běn shū sānshíwǔ kuài.",
+   "viet": "Quyển sách này ba mươi lăm đồng.",
+   "tu": [
+    "块"
+   ],
+   "np": "qian"
+  },
+  {
+   "han": "我有一百元。",
+   "py": "Wǒ yǒu yìbǎi yuán.",
+   "viet": "Tôi có một trăm đồng.",
+   "tu": [
+    "元"
+   ],
+   "np": "qian"
+  },
+  {
+   "han": "牛奶六块八。",
+   "py": "Niúnǎi liù kuài bā.",
+   "viet": "Sữa sáu đồng tám.",
+   "tu": [
+    "块"
+   ],
+   "np": "qian"
+  },
+  {
+   "han": "这个电视九百零八块。",
+   "py": "Zhège diànshì jiǔbǎi líng bā kuài.",
+   "viet": "Cái ti vi này chín trăm linh tám đồng.",
+   "tu": [
+    "块"
+   ],
+   "np": "qian"
+  },
+  {
+   "han": "这个杯子多少钱？",
+   "py": "Zhège bēizi duōshao qián?",
+   "viet": "Cái cốc này bao nhiêu tiền?",
+   "tu": [
+    "杯子",
+    "钱",
+    "少",
+    "多"
+   ],
+   "np": "wenjia"
+  },
+  {
+   "han": "香蕉多少钱一斤？",
+   "py": "Xiāngjiāo duōshao qián yì jīn?",
+   "viet": "Chuối bao nhiêu tiền một cân?",
+   "tu": [
+    "钱",
+    "斤",
+    "少",
+    "多",
+    "香蕉"
+   ],
+   "np": "wenjia"
+  },
+  {
+   "han": "包子两块五一个。",
+   "py": "Bāozi liǎng kuài wǔ yí ge.",
+   "viet": "Bánh bao hai đồng rưỡi một cái.",
+   "tu": [
+    "块"
+   ],
+   "np": "wenjia"
+  },
+  {
+   "han": "西瓜两块钱一斤。",
+   "py": "Xīguā liǎng kuài qián yì jīn.",
+   "viet": "Dưa hấu hai đồng một cân.",
+   "tu": [
+    "钱",
+    "块",
+    "斤",
+    "西瓜"
+   ],
+   "np": "wenjia"
+  },
+  {
+   "han": "这些椅子一百二十块一把。",
+   "py": "Zhèxiē yǐzi yìbǎi èrshí kuài yì bǎ.",
+   "viet": "Những chiếc ghế này một trăm hai mươi đồng một chiếc.",
+   "tu": [
+    "这些",
+    "块"
+   ],
+   "np": "wenjia"
+  },
+  {
+   "han": "这家商店的东西真便宜！",
+   "py": "Zhè jiā shāngdiàn de dōngxi zhēn piányi!",
+   "viet": "Đồ của cửa hàng này rẻ thật!",
+   "tu": [
+    "商店",
+    "便宜"
+   ],
+   "np": "xingrong"
+  },
+  {
+   "han": "我的房间不大。",
+   "py": "Wǒ de fángjiān bú dà.",
+   "viet": "Phòng của tôi không rộng.",
+   "tu": [],
+   "np": "xingrong"
+  },
+  {
+   "han": "这件衣服不太贵。",
+   "py": "Zhè jiàn yīfu bú tài guì.",
+   "viet": "Chiếc áo này không đắt lắm.",
+   "tu": [
+    "贵",
+    "衣服",
+    "件"
+   ],
+   "np": "xingrong"
+  },
+  {
+   "han": "苹果大不大？",
+   "py": "Píngguǒ dà bu dà?",
+   "viet": "Táo có to không?",
+   "tu": [
+    "苹果"
+   ],
+   "np": "xingrong"
+  },
+  {
+   "han": "这儿的水果贵吗？",
+   "py": "Zhèr de shuǐguǒ guì ma?",
+   "viet": "Hoa quả ở đây có đắt không?",
+   "tu": [
+    "这儿",
+    "水果",
+    "贵"
+   ],
+   "np": "xingrong"
+  },
+  {
+   "han": "书店里的人很少。",
+   "py": "Shūdiàn li de rén hěn shǎo.",
+   "viet": "Trong hiệu sách rất ít người.",
+   "tu": [
+    "少"
+   ],
+   "np": "xingrong"
+  },
+  {
+   "han": "你的新手机怎么样？",
+   "py": "Nǐ de xīn shǒujī zěnmeyàng?",
+   "viet": "Điện thoại mới của bạn thế nào?",
+   "tu": [
+    "怎么样"
+   ],
+   "np": "zenmeyang"
+  },
+  {
+   "han": "这家饭店的菜怎么样？",
+   "py": "Zhè jiā fàndiàn de cài zěnmeyàng?",
+   "viet": "Món ăn của nhà hàng này thế nào?",
+   "tu": [
+    "怎么样"
+   ],
+   "np": "zenmeyang"
+  },
+  {
+   "han": "我们去那家商店，怎么样？",
+   "py": "Wǒmen qù nà jiā shāngdiàn, zěnmeyàng?",
+   "viet": "Chúng ta đến cửa hàng kia, thế nào?",
+   "tu": [
+    "商店",
+    "怎么样"
+   ],
+   "np": "zenmeyang"
+  },
+  {
+   "han": "你怎么去商店？",
+   "py": "Nǐ zěnme qù shāngdiàn?",
+   "viet": "Bạn đến cửa hàng bằng cách nào?",
+   "tu": [
+    "商店"
+   ],
+   "np": "zenmeyang"
+  },
+  {
+   "han": "我想买两件衣服。",
+   "py": "Wǒ xiǎng mǎi liǎng jiàn yīfu.",
+   "viet": "Tôi muốn mua hai chiếc áo.",
+   "tu": [
+    "衣服",
+    "件"
+   ],
+   "np": "liangci3"
+  },
+  {
+   "han": "妈妈买了三斤苹果。",
+   "py": "Māma mǎi le sān jīn píngguǒ.",
+   "viet": "Mẹ đã mua ba cân táo.",
+   "tu": [
+    "苹果",
+    "斤"
+   ],
+   "np": "liangci3"
+  },
+  {
+   "han": "这双鞋子多少钱？",
+   "py": "Zhè shuāng xiézi duōshao qián?",
+   "viet": "Đôi giày này bao nhiêu tiền?",
+   "tu": [
+    "钱",
+    "少",
+    "多",
+    "鞋子",
+    "双"
+   ],
+   "np": "liangci3"
+  },
+  {
+   "han": "我有两条裤子。",
+   "py": "Wǒ yǒu liǎng tiáo kùzi.",
+   "viet": "Tôi có hai chiếc quần.",
+   "tu": [
+    "裤子",
+    "条"
+   ],
+   "np": "liangci3"
+  },
+  {
+   "han": "她想买一顶帽子。",
+   "py": "Tā xiǎng mǎi yì dǐng màozi.",
+   "viet": "Cô ấy muốn mua một chiếc mũ.",
+   "tu": [
+    "帽子",
+    "顶"
+   ],
+   "np": "liangci3"
+  },
+  {
+   "han": "你喜欢吃什么水果？",
+   "py": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+   "viet": "Bạn thích ăn hoa quả gì?",
+   "tu": [
+    "水果"
+   ]
+  },
+  {
+   "han": "你喜欢去哪儿买衣服？",
+   "py": "Nǐ xǐhuan qù nǎr mǎi yīfu?",
+   "viet": "Bạn thích đi đâu mua quần áo?",
+   "tu": [
+    "衣服"
+   ],
+   "np": "zhina"
+  },
+  {
+   "han": "你们那儿的苹果多少钱一斤？",
+   "py": "Nǐmen nàr de píngguǒ duōshao qián yì jīn?",
+   "viet": "Ở chỗ các bạn táo bao nhiêu tiền một cân?",
+   "tu": [
+    "那儿",
+    "钱",
+    "苹果",
+    "斤",
+    "少",
+    "多"
+   ],
+   "np": "wenjia"
+  },
+  {
+   "han": "你的中文书怎么样？",
+   "py": "Nǐ de Zhōngwén shū zěnmeyàng?",
+   "viet": "Sách tiếng Trung của bạn thế nào?",
+   "tu": [
+    "怎么样"
+   ],
+   "np": "zenmeyang"
+  },
+  {
+   "han": "请问，有杯子吗？",
+   "py": "Qǐngwèn, yǒu bēizi ma?",
+   "viet": "Xin hỏi, có cốc không?",
+   "tu": [
+    "杯子"
+   ],
+   "nguon": "baiKhoa"
+  },
+  {
+   "han": "有，杯子在这边。",
+   "py": "Yǒu, bēizi zài zhèbiān.",
+   "viet": "Có, cốc ở bên này.",
+   "tu": [
+    "杯子",
+    "这边"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhina"
+  },
+  {
+   "han": "多少钱一个？",
+   "py": "Duōshao qián yí ge?",
+   "viet": "Bao nhiêu tiền một cái?",
+   "tu": [
+    "钱",
+    "少",
+    "多"
+   ],
+   "nguon": "baiKhoa",
+   "np": "wenjia"
+  },
+  {
+   "han": "我买这个吧。",
+   "py": "Wǒ mǎi zhège ba.",
+   "viet": "Tôi lấy cái này nhé.",
+   "tu": [],
+   "nguon": "baiKhoa",
+   "np": "zhina"
+  },
+  {
+   "han": "这儿的水果真不少！",
+   "py": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+   "viet": "Hoa quả ở đây nhiều thật!",
+   "tu": [
+    "这儿",
+    "水果",
+    "少"
+   ],
+   "nguon": "baiKhoa",
+   "np": "xingrong"
+  },
+  {
+   "han": "您想买什么？",
+   "py": "Nín xiǎng mǎi shénme?",
+   "viet": "Chị muốn mua gì?",
+   "tu": [],
+   "nguon": "baiKhoa"
+  },
+  {
+   "han": "好的，这儿的苹果真便宜！",
+   "py": "Hǎo de, zhèr de píngguǒ zhēn piányi!",
+   "viet": "Được, táo ở đây rẻ thật!",
+   "tu": [
+    "这儿",
+    "苹果",
+    "便宜"
+   ],
+   "nguon": "baiKhoa",
+   "np": "xingrong"
+  },
+  {
+   "han": "好看，也不贵。",
+   "py": "Hǎokàn, yě bú guì.",
+   "viet": "Đẹp, cũng không đắt.",
+   "tu": [
+    "贵"
+   ],
+   "nguon": "baiKhoa",
+   "np": "xingrong"
+  },
+  {
+   "han": "小雪能穿，买一件吧。",
+   "py": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+   "viet": "Tiểu Tuyết mặc được, mua một chiếc nhé.",
+   "tu": [
+    "件",
+    "穿"
+   ],
+   "nguon": "baiKhoa",
+   "np": "liangci3"
+  },
+  {
+   "han": "王一雪在小店买杯子。",
+   "py": "Wáng Yīxuě zài xiǎo diàn mǎi bēizi.",
+   "viet": "Vương Nhất Tuyết mua cốc ở cửa hàng nhỏ.",
+   "tu": [
+    "杯子"
+   ],
+   "nguon": "baiKhoa"
+  },
+  {
+   "han": "王一雪想买两斤苹果。",
+   "py": "Wáng Yīxuě xiǎng mǎi liǎng jīn píngguǒ.",
+   "viet": "Vương Nhất Tuyết muốn mua hai cân táo.",
+   "tu": [
+    "苹果",
+    "斤"
+   ],
+   "nguon": "baiKhoa",
+   "np": "liangci3"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "ten": "Mua chuối ở cửa hàng",
+   "luot": [
+    {
+     "han": "您好！您想买什么？",
+     "py": "Nín hǎo! Nín xiǎng mǎi shénme?",
+     "viet": "Chào anh! Anh muốn mua gì?"
+    },
+    {
+     "han": "我想买香蕉。多少钱一斤？",
+     "py": "Wǒ xiǎng mǎi xiāngjiāo. Duōshao qián yì jīn?",
+     "viet": "Tôi muốn mua chuối. Bao nhiêu tiền một cân?"
+    },
+    {
+     "han": "四块五一斤。",
+     "py": "Sì kuài wǔ yì jīn.",
+     "viet": "Bốn đồng rưỡi một cân."
+    },
+    {
+     "han": "真便宜！我买三斤吧。",
+     "py": "Zhēn piányi! Wǒ mǎi sān jīn ba.",
+     "viet": "Rẻ thật! Tôi mua ba cân nhé."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我在商店。",
+      "py": "Wǒ zài shāngdiàn."
+     },
+     {
+      "han": "香蕉很好吃。",
+      "py": "Xiāngjiāo hěn hǎochī."
+     },
+     {
+      "han": "我有十块钱。",
+      "py": "Wǒ yǒu shí kuài qián."
+     }
+    ],
+    "2": [
+     {
+      "han": "香蕉在这边。",
+      "py": "Xiāngjiāo zài zhèbiān."
+     },
+     {
+      "han": "我喜欢吃香蕉。",
+      "py": "Wǒ xǐhuan chī xiāngjiāo."
+     },
+     {
+      "han": "你买几斤？",
+      "py": "Nǐ mǎi jǐ jīn?"
+     }
+    ],
+    "3": [
+     {
+      "han": "我不喜欢香蕉。",
+      "py": "Wǒ bù xǐhuan xiāngjiāo."
+     },
+     {
+      "han": "香蕉在哪儿？",
+      "py": "Xiāngjiāo zài nǎr?"
+     },
+     {
+      "han": "这是什么水果？",
+      "py": "Zhè shì shénme shuǐguǒ?"
+     }
+    ]
+   },
+   "chang": "2"
+  },
+  {
+   "ten": "Hỏi giá chiếc cốc",
+   "luot": [
+    {
+     "han": "请问，有杯子吗？",
+     "py": "Qǐngwèn, yǒu bēizi ma?",
+     "viet": "Xin hỏi, có cốc không?"
+    },
+    {
+     "han": "有，杯子在这边。",
+     "py": "Yǒu, bēizi zài zhèbiān.",
+     "viet": "Có, cốc ở bên này."
+    },
+    {
+     "han": "这个多少钱？",
+     "py": "Zhège duōshao qián?",
+     "viet": "Cái này bao nhiêu tiền?"
+    },
+    {
+     "han": "十二块。",
+     "py": "Shí'èr kuài.",
+     "viet": "Mười hai đồng."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我想买杯子。",
+      "py": "Wǒ xiǎng mǎi bēizi."
+     },
+     {
+      "han": "杯子很漂亮。",
+      "py": "Bēizi hěn piàoliang."
+     },
+     {
+      "han": "我有两个杯子。",
+      "py": "Wǒ yǒu liǎng ge bēizi."
+     }
+    ],
+    "3": [
+     {
+      "han": "这个很漂亮。",
+      "py": "Zhège hěn piàoliang."
+     },
+     {
+      "han": "杯子在这边。",
+      "py": "Bēizi zài zhèbiān."
+     },
+     {
+      "han": "我买这个吧。",
+      "py": "Wǒ mǎi zhège ba."
+     }
+    ]
+   },
+   "chang": "2"
+  },
+  {
+   "ten": "Mua giày",
+   "luot": [
+    {
+     "han": "这双鞋子怎么样？",
+     "py": "Zhè shuāng xiézi zěnmeyàng?",
+     "viet": "Đôi giày này thế nào?"
+    },
+    {
+     "han": "很好看。多少钱？",
+     "py": "Hěn hǎokàn. Duōshao qián?",
+     "viet": "Rất đẹp. Bao nhiêu tiền?"
+    },
+    {
+     "han": "一百二十块。",
+     "py": "Yìbǎi èrshí kuài.",
+     "viet": "Một trăm hai mươi đồng."
+    },
+    {
+     "han": "不贵，买一双吧。",
+     "py": "Bú guì, mǎi yì shuāng ba.",
+     "viet": "Không đắt, mua một đôi nhé."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我穿鞋子。",
+      "py": "Wǒ chuān xiézi."
+     },
+     {
+      "han": "鞋子在那边。",
+      "py": "Xiézi zài nàbiān."
+     },
+     {
+      "han": "我有两双鞋子。",
+      "py": "Wǒ yǒu liǎng shuāng xiézi."
+     }
+    ],
+    "2": [
+     {
+      "han": "我很喜欢。",
+      "py": "Wǒ hěn xǐhuan."
+     },
+     {
+      "han": "鞋子在这儿。",
+      "py": "Xiézi zài zhèr."
+     },
+     {
+      "han": "这双是新的。",
+      "py": "Zhè shuāng shì xīn de."
+     }
+    ],
+    "3": [
+     {
+      "han": "我不喜欢鞋子。",
+      "py": "Wǒ bù xǐhuan xiézi."
+     },
+     {
+      "han": "鞋子在哪儿？",
+      "py": "Xiézi zài nǎr?"
+     },
+     {
+      "han": "一百二十块。",
+      "py": "Yìbǎi èrshí kuài."
+     }
+    ]
+   },
+   "chang": "3"
+  },
+  {
+   "ten": "Bài khóa · Mua cốc",
+   "luot": [
+    {
+     "han": "请问，有杯子吗？",
+     "py": "Qǐngwèn, yǒu bēizi ma?",
+     "viet": "Xin hỏi, có cốc không?"
+    },
+    {
+     "han": "有，杯子在这边。",
+     "py": "Yǒu, bēizi zài zhèbiān.",
+     "viet": "Có, cốc ở bên này."
+    },
+    {
+     "han": "多少钱一个？",
+     "py": "Duōshao qián yí ge?",
+     "viet": "Bao nhiêu tiền một cái?"
+    },
+    {
+     "han": "这些五块钱一个，那些十块钱一个。",
+     "py": "Zhèxiē wǔ kuài qián yí ge, nàxiē shí kuài qián yí ge.",
+     "viet": "Những cái này năm đồng một cái, những cái kia mười đồng một cái."
+    },
+    {
+     "han": "我买这个吧。",
+     "py": "Wǒ mǎi zhège ba.",
+     "viet": "Tôi lấy cái này nhé."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我想买杯子。",
+      "py": "Wǒ xiǎng mǎi bēizi."
+     },
+     {
+      "han": "杯子很漂亮。",
+      "py": "Bēizi hěn piàoliang."
+     },
+     {
+      "han": "我有两个杯子。",
+      "py": "Wǒ yǒu liǎng ge bēizi."
+     }
+    ],
+    "3": [
+     {
+      "han": "我买两个。",
+      "py": "Wǒ mǎi liǎng ge."
+     },
+     {
+      "han": "这些杯子很漂亮。",
+      "py": "Zhèxiē bēizi hěn piàoliang."
+     },
+     {
+      "han": "杯子在那边。",
+      "py": "Bēizi zài nàbiān."
+     }
+    ]
+   },
+   "nguon": "baiKhoa",
+   "chang": "2"
+  },
+  {
+   "ten": "Bài khóa · Mua táo",
+   "luot": [
+    {
+     "han": "这儿的水果真不少！",
+     "py": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+     "viet": "Hoa quả ở đây nhiều thật!"
+    },
+    {
+     "han": "您想买什么？",
+     "py": "Nín xiǎng mǎi shénme?",
+     "viet": "Chị muốn mua gì?"
+    },
+    {
+     "han": "我想买两斤苹果。",
+     "py": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+     "viet": "Tôi muốn mua hai cân táo."
+    },
+    {
+     "han": "苹果三块五一斤。这些七块二，七块钱吧。",
+     "py": "Píngguǒ sān kuài wǔ yì jīn. Zhèxiē qī kuài èr, qī kuài qián ba.",
+     "viet": "Táo ba đồng rưỡi một cân. Chỗ này bảy đồng hai, lấy bảy đồng thôi nhé."
+    },
+    {
+     "han": "好的，这儿的苹果真便宜！",
+     "py": "Hǎo de, zhèr de píngguǒ zhēn piányi!",
+     "viet": "Được, táo ở đây rẻ thật!"
+    }
+   ],
+   "nhieu": {
+    "2": [
+     {
+      "han": "我喜欢吃苹果。",
+      "py": "Wǒ xǐhuan chī píngguǒ."
+     },
+     {
+      "han": "苹果很便宜。",
+      "py": "Píngguǒ hěn piányi."
+     },
+     {
+      "han": "苹果在哪儿？",
+      "py": "Píngguǒ zài nǎr?"
+     }
+    ],
+    "3": [
+     {
+      "han": "这儿的苹果很好吃。",
+      "py": "Zhèr de píngguǒ hěn hǎochī."
+     },
+     {
+      "han": "您买几斤？",
+      "py": "Nín mǎi jǐ jīn?"
+     },
+     {
+      "han": "苹果在那边。",
+      "py": "Píngguǒ zài nàbiān."
+     }
+    ]
+   },
+   "nguon": "baiKhoa",
+   "chang": "2"
+  },
+  {
+   "ten": "Bài khóa · Mua quần áo",
+   "luot": [
+    {
+     "han": "这家商店衣服真多！",
+     "py": "Zhè jiā shāngdiàn yīfu zhēn duō!",
+     "viet": "Cửa hàng này nhiều quần áo thật!"
+    },
+    {
+     "han": "这件一百元，怎么样？",
+     "py": "Zhè jiàn yìbǎi yuán, zěnmeyàng?",
+     "viet": "Chiếc này một trăm đồng, thế nào?"
+    },
+    {
+     "han": "好看，也不贵。",
+     "py": "Hǎokàn, yě bú guì.",
+     "viet": "Đẹp, cũng không đắt."
+    },
+    {
+     "han": "小雪能穿，买一件吧。",
+     "py": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+     "viet": "Tiểu Tuyết mặc được, mua một chiếc nhé."
+    },
+    {
+     "han": "好的。小明能穿吗？",
+     "py": "Hǎo de. Xiǎomíng néng chuān ma?",
+     "viet": "Được. Tiểu Minh mặc được không?"
+    },
+    {
+     "han": "不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。",
+     "py": "Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.",
+     "viet": "Không được. Đây là quần áo con gái mặc, quần áo con trai ở chỗ kia."
+    }
+   ],
+   "nhieu": {
+    "2": [
+     {
+      "han": "我想买衣服。",
+      "py": "Wǒ xiǎng mǎi yīfu."
+     },
+     {
+      "han": "衣服在那儿。",
+      "py": "Yīfu zài nàr."
+     },
+     {
+      "han": "我有一百元。",
+      "py": "Wǒ yǒu yìbǎi yuán."
+     }
+    ],
+    "5": [
+     {
+      "han": "小明喜欢穿新衣服。",
+      "py": "Xiǎomíng xǐhuan chuān xīn yīfu."
+     },
+     {
+      "han": "这件衣服很贵。",
+      "py": "Zhè jiàn yīfu hěn guì."
+     },
+     {
+      "han": "我们买两件吧。",
+      "py": "Wǒmen mǎi liǎng jiàn ba."
+     }
+    ]
+   },
+   "nguon": "baiKhoa",
+   "chang": "3"
+  }
+ ],
+ "nguPhapLuyen": {
+  "phienBan": "2026-10-29a",
+  "dacDiem": [
+   {
+    "ma": "zn-it",
+    "np": "zhina",
+    "ten": "这 / 那 / 哪 + LT + DT (số ít)",
+    "nguon": "y1"
+   },
+   {
+    "ma": "zn-nhieu",
+    "np": "zhina",
+    "ten": "这些 / 那些 / 哪些 + DT, không thêm lượng từ",
+    "nguon": "y2-L1"
+   },
+   {
+    "ma": "zn-noi",
+    "np": "zhina",
+    "ten": "Nơi chốn: 这儿 / 那儿 / 哪儿",
+    "nguon": "y3-L3"
+   },
+   {
+    "ma": "zn-bien",
+    "np": "zhina",
+    "ten": "Phía: 这边 / 那边 · N (的) 这边 ≠ 这边的 N",
+    "nguon": "y4-L2"
+   },
+   {
+    "ma": "de-vo",
+    "np": "de2",
+    "ten": "ĐT (+ O) + 的 + DT",
+    "nguon": "y1"
+   },
+   {
+    "ma": "de-svo",
+    "np": "de2",
+    "ten": "S + ĐT + 的 + DT",
+    "nguon": "y2-L1"
+   },
+   {
+    "ma": "de-bat",
+    "np": "de2",
+    "ten": "Không bỏ 的 khi định ngữ là cụm động từ",
+    "nguon": "L2"
+   },
+   {
+    "ma": "qi-don",
+    "np": "qian",
+    "ten": "Viết 元 · 角 · 分, nói 块 · 毛 · 分",
+    "nguon": "y1-L1"
+   },
+   {
+    "ma": "qi-le",
+    "np": "qian",
+    "ten": "Số tiền có số lẻ · 两 / 二 · 零",
+    "nguon": "y2-L2-L3"
+   },
+   {
+    "ma": "qi-luoc",
+    "np": "qian",
+    "ten": "Lược đơn vị cuối · thêm 钱",
+    "nguon": "y3"
+   },
+   {
+    "ma": "wj-hoi",
+    "np": "wenjia",
+    "ten": "N + 多少钱？",
+    "nguon": "y1"
+   },
+   {
+    "ma": "wj-don",
+    "np": "wenjia",
+    "ten": "N + 多少钱 + 一 + LT？",
+    "nguon": "y2-L1"
+   },
+   {
+    "ma": "wj-dap",
+    "np": "wenjia",
+    "ten": "Trả lời: số tiền + 一 + LT",
+    "nguon": "y3-L2"
+   },
+   {
+    "ma": "xr-kd",
+    "np": "xingrong",
+    "ten": "S + 很 / 真 / 非常 + tính từ",
+    "nguon": "y1-L2"
+   },
+   {
+    "ma": "xr-pd",
+    "np": "xingrong",
+    "ten": "S + 不 / 不太 + tính từ",
+    "nguon": "y2-L3"
+   },
+   {
+    "ma": "xr-hoi",
+    "np": "xingrong",
+    "ten": "Câu hỏi: tính từ + 吗 · tính từ 不 tính từ",
+    "nguon": "y3"
+   },
+   {
+    "ma": "xr-shi",
+    "np": "xingrong",
+    "ten": "Không dùng 是 trước tính từ",
+    "nguon": "L1"
+   },
+   {
+    "ma": "zm-hoi",
+    "np": "zenmeyang",
+    "ten": "N + 怎么样？: hỏi ý kiến, tình trạng",
+    "nguon": "y1-L2"
+   },
+   {
+    "ma": "zm-de",
+    "np": "zenmeyang",
+    "ten": "……，怎么样？: đề nghị",
+    "nguon": "y2"
+   },
+   {
+    "ma": "zm-pb",
+    "np": "zenmeyang",
+    "ten": "怎么 + ĐT (cách làm) ≠ 怎么样",
+    "nguon": "y3-L1"
+   },
+   {
+    "ma": "lc3-jian",
+    "np": "liangci3",
+    "ten": "件: áo, quần áo; việc",
+    "nguon": "y1"
+   },
+   {
+    "ma": "lc3-jin",
+    "np": "liangci3",
+    "ten": "斤: cân · 公斤 = 两斤",
+    "nguon": "y2-L3"
+   },
+   {
+    "ma": "lc3-shuang",
+    "np": "liangci3",
+    "ten": "双: giày dép · 条: quần, váy",
+    "nguon": "y3-L1"
+   },
+   {
+    "ma": "lc3-tao",
+    "np": "liangci3",
+    "ten": "套: bộ · 顶: mũ",
+    "nguon": "y4"
+   },
+   {
+    "ma": "lc3-liang",
+    "np": "liangci3",
+    "ten": "两 + lượng từ",
+    "nguon": "L2"
+   }
+  ],
+  "cau": [
+   {
+    "ma": "b10-zn-it-1",
+    "np": "zhina",
+    "dang": "chon",
+    "dd": "zn-it",
+    "cau": "＿个杯子很漂亮。",
+    "py": "Zhège bēizi hěn piàoliang.",
+    "nghia": "Cái cốc này rất đẹp.",
+    "dap": "这",
+    "nhieu": [
+     "些",
+     "儿"
+    ],
+    "gt": "**这 + 个 + DT**: một vật ở gần."
+   },
+   {
+    "ma": "b10-zn-it-2",
+    "np": "zhina",
+    "dang": "chon",
+    "dd": "zn-it",
+    "cau": "你喜欢＿件衣服？",
+    "py": "Nǐ xǐhuan nǎ jiàn yīfu?",
+    "nghia": "Bạn thích chiếc áo nào?",
+    "dap": "哪",
+    "nhieu": [
+     "些",
+     "儿"
+    ],
+    "gt": "Hỏi \"… nào\": **哪 + LT + DT**."
+   },
+   {
+    "ma": "b10-zn-nhieu-1",
+    "np": "zhina",
+    "dang": "chon",
+    "dd": "zn-nhieu",
+    "cau": "这＿书是我的。",
+    "py": "Zhèxiē shū shì wǒ de.",
+    "nghia": "Những quyển sách này là của tôi.",
+    "dap": "些",
+    "nhieu": [
+     "儿",
+     "边"
+    ],
+    "gt": "Số nhiều: **这些 + DT**."
+   },
+   {
+    "ma": "b10-zn-nhieu-2",
+    "np": "zhina",
+    "dang": "dungSai",
+    "dd": "zn-nhieu",
+    "cau": "这些本书是我的。",
+    "py": "Zhèxiē běn shū shì wǒ de.",
+    "dung": false,
+    "gt": "**这些** đứng thẳng trước danh từ, không thêm lượng từ.",
+    "sua": "这些书是我的。",
+    "pySua": "Zhèxiē shū shì wǒ de.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-zn-nhieu-3",
+    "np": "zhina",
+    "dang": "hoi",
+    "dd": "zn-nhieu",
+    "dap": "我想买一些苹果和香蕉。",
+    "pyDap": "Wǒ xiǎng mǎi yìxiē píngguǒ hé xiāngjiāo.",
+    "hoi": "你想买哪些水果？",
+    "pyHoi": "Nǐ xiǎng mǎi nǎxiē shuǐguǒ?",
+    "nhieu": [
+     "你想买几斤苹果？",
+     "你喜欢这个商店吗？"
+    ],
+    "gt": "Hỏi nhiều thứ: **哪些 + DT**."
+   },
+   {
+    "ma": "b10-zn-noi-1",
+    "np": "zhina",
+    "dang": "chon",
+    "dd": "zn-noi",
+    "cau": "我们去那＿吃饭吧。",
+    "py": "Wǒmen qù nàr chī fàn ba.",
+    "nghia": "Chúng ta đến chỗ đó ăn cơm nhé.",
+    "dap": "儿",
+    "nhieu": [
+     "些",
+     "个"
+    ],
+    "gt": "Nơi chốn: **那儿**."
+   },
+   {
+    "ma": "b10-zn-noi-2",
+    "np": "zhina",
+    "dang": "hoi",
+    "dd": "zn-noi",
+    "dap": "在这儿。",
+    "pyDap": "Zài zhèr.",
+    "hoi": "你的手机在哪儿？",
+    "pyHoi": "Nǐ de shǒujī zài nǎr?",
+    "nhieu": [
+     "你的手机怎么样？",
+     "这是谁的手机？"
+    ],
+    "gt": "Hỏi nơi chốn: **哪儿**; đáp: **这儿 / 那儿**."
+   },
+   {
+    "ma": "b10-zn-bien-1",
+    "np": "zhina",
+    "dang": "chon",
+    "dd": "zn-bien",
+    "cau": "杯子在这＿，衣服在那边。",
+    "py": "Bēizi zài zhèbiān, yīfu zài nàbiān.",
+    "nghia": "Cốc ở bên này, quần áo ở bên kia.",
+    "dap": "边",
+    "nhieu": [
+     "些",
+     "个"
+    ],
+    "gt": "Phía, bên: **这边 / 那边**."
+   },
+   {
+    "ma": "b10-zn-bien-2",
+    "np": "zhina",
+    "dang": "dungSai",
+    "dd": "zn-bien",
+    "cau": "这边的超市很大。",
+    "py": "Zhèbiān de chāoshì hěn dà.",
+    "dung": true,
+    "gt": "**这边的超市** = siêu thị ở bên này."
+   },
+   {
+    "ma": "b10-de-vo-1",
+    "np": "de2",
+    "dang": "chon",
+    "dd": "de-vo",
+    "cau": "买东西＿钱是妈妈给我的。",
+    "py": "Mǎi dōngxi de qián shì māma gěi wǒ de.",
+    "nghia": "Tiền mua đồ là mẹ cho tôi.",
+    "dap": "的",
+    "nhieu": [
+     "是",
+     "很"
+    ],
+    "gt": "**ĐT + O + 的 + DT**."
+   },
+   {
+    "ma": "b10-de-vo-2",
+    "np": "de2",
+    "dang": "xep",
+    "dd": "de-vo",
+    "cau": "学汉语的人很多。",
+    "py": "Xué Hànyǔ de rén hěn duō.",
+    "nghia": "Người học tiếng Trung rất nhiều.",
+    "khoi": [
+     "学汉语",
+     "的人",
+     "很多"
+    ],
+    "npPhu": [
+     "de2"
+    ]
+   },
+   {
+    "ma": "b10-de-svo-1",
+    "np": "de2",
+    "dang": "chon",
+    "dd": "de-svo",
+    "cau": "妈妈做＿菜非常好吃。",
+    "py": "Māma zuò de cài fēicháng hǎochī.",
+    "nghia": "Món ăn mẹ nấu vô cùng ngon.",
+    "dap": "的",
+    "nhieu": [
+     "了",
+     "很"
+    ],
+    "gt": "**S + ĐT + 的 + DT**."
+   },
+   {
+    "ma": "b10-de-svo-2",
+    "np": "de2",
+    "dang": "xep",
+    "dd": "de-svo",
+    "cau": "这些是女孩子穿的衣服。",
+    "py": "Zhèxiē shì nǚ háizi chuān de yīfu.",
+    "nghia": "Đây là quần áo con gái mặc.",
+    "khoi": [
+     "这些是",
+     "女孩子",
+     "穿的",
+     "衣服"
+    ],
+    "npPhu": [
+     "de2"
+    ]
+   },
+   {
+    "ma": "b10-de-bat-1",
+    "np": "de2",
+    "dang": "dungSai",
+    "dd": "de-bat",
+    "cau": "我喜欢哥哥买杯子。",
+    "py": "Wǒ xǐhuan gēge mǎi bēizi.",
+    "dung": false,
+    "gt": "Cụm \"anh trai mua\" bổ nghĩa cho 杯子 phải có **的**.",
+    "sua": "我喜欢哥哥买的杯子。",
+    "pySua": "Wǒ xǐhuan gēge mǎi de bēizi.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-de-bat-2",
+    "np": "de2",
+    "dang": "dungSai",
+    "dd": "de-bat",
+    "cau": "这是爸爸给我买的衣服。",
+    "py": "Zhè shì bàba gěi wǒ mǎi de yīfu.",
+    "dung": true,
+    "gt": "**S + ĐT + 的 + DT**: quần áo bố mua cho tôi."
+   },
+   {
+    "ma": "b10-qi-don-1",
+    "np": "qian",
+    "dang": "chon",
+    "dd": "qi-don",
+    "cau": "一块是十＿。",
+    "py": "Yí kuài shì shí máo.",
+    "nghia": "Một đồng là mười hào.",
+    "dap": "毛",
+    "nhieu": [
+     "斤",
+     "件"
+    ],
+    "gt": "Nói: **块 → 毛 → 分**; 1 块 = 10 毛."
+   },
+   {
+    "ma": "b10-qi-don-2",
+    "np": "qian",
+    "dang": "chon",
+    "dd": "qi-don",
+    "cau": "这本书二十五＿。",
+    "py": "Zhè běn shū èrshíwǔ yuán.",
+    "nghia": "Quyển sách này hai mươi lăm đồng.",
+    "dap": "元",
+    "nhieu": [
+     "斤",
+     "件"
+    ],
+    "gt": "Viết dùng **元**."
+   },
+   {
+    "ma": "b10-qi-le-1",
+    "np": "qian",
+    "dang": "chon",
+    "dd": "qi-le",
+    "cau": "包子＿块五一个。",
+    "py": "Bāozi liǎng kuài wǔ yí ge.",
+    "nghia": "Bánh bao hai đồng rưỡi một cái.",
+    "dap": "两",
+    "nhieu": [
+     "二",
+     "几"
+    ],
+    "gt": "Số 2 trước đơn vị tiền đọc **两**."
+   },
+   {
+    "ma": "b10-qi-le-2",
+    "np": "qian",
+    "dang": "dungSai",
+    "dd": "qi-le",
+    "cau": "这个电视九百八块。",
+    "py": "Zhège diànshì jiǔbǎi bā kuài.",
+    "dung": false,
+    "gt": "Số 0 ở giữa phải đọc **零**: 九百零八.",
+    "sua": "这个电视九百零八块。",
+    "pySua": "Zhège diànshì jiǔbǎi líng bā kuài.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-qi-le-3",
+    "np": "qian",
+    "dang": "dungSai",
+    "dd": "qi-le",
+    "cau": "牛奶六块八。",
+    "py": "Niúnǎi liù kuài bā.",
+    "dung": true,
+    "gt": "**六块八** = 6,8 đồng (lược 毛)."
+   },
+   {
+    "ma": "b10-qi-luoc-1",
+    "np": "qian",
+    "dang": "chon",
+    "dd": "qi-luoc",
+    "cau": "苹果三块＿一斤。",
+    "py": "Píngguǒ sān kuài wǔ yì jīn.",
+    "nghia": "Táo ba đồng rưỡi một cân.",
+    "dap": "五",
+    "nhieu": [
+     "斤",
+     "个"
+    ],
+    "gt": "Lược đơn vị cuối: **三块五** = 三块五毛."
+   },
+   {
+    "ma": "b10-qi-luoc-2",
+    "np": "qian",
+    "dang": "dungSai",
+    "dd": "qi-luoc",
+    "cau": "这些七块二，七块钱吧。",
+    "py": "Zhèxiē qī kuài èr, qī kuài qián ba.",
+    "dung": true,
+    "gt": "Cuối có thể thêm **钱**: 七块钱."
+   },
+   {
+    "ma": "b10-wj-hoi-1",
+    "np": "wenjia",
+    "dang": "chon",
+    "dd": "wj-hoi",
+    "cau": "这个杯子多少＿？",
+    "py": "Zhège bēizi duōshao qián?",
+    "nghia": "Cái cốc này bao nhiêu tiền?",
+    "dap": "钱",
+    "nhieu": [
+     "斤",
+     "块"
+    ],
+    "gt": "Hỏi giá: **多少钱**."
+   },
+   {
+    "ma": "b10-wj-hoi-2",
+    "np": "wenjia",
+    "dang": "hoi",
+    "dd": "wj-hoi",
+    "dap": "五块钱。",
+    "pyDap": "Wǔ kuài qián.",
+    "hoi": "这个杯子多少钱？",
+    "pyHoi": "Zhège bēizi duōshao qián?",
+    "nhieu": [
+     "这个杯子怎么样？",
+     "你有几个杯子？"
+    ],
+    "gt": "Hỏi giá: **N + 多少钱？**"
+   },
+   {
+    "ma": "b10-wj-don-1",
+    "np": "wenjia",
+    "dang": "chon",
+    "dd": "wj-don",
+    "cau": "香蕉多少钱一＿？",
+    "py": "Xiāngjiāo duōshao qián yì jīn?",
+    "nghia": "Chuối bao nhiêu tiền một cân?",
+    "dap": "斤",
+    "nhieu": [
+     "件",
+     "双"
+    ],
+    "gt": "Hỏi đơn giá: **多少钱 + 一 + LT**; hoa quả dùng **斤**."
+   },
+   {
+    "ma": "b10-wj-don-2",
+    "np": "wenjia",
+    "dang": "xep",
+    "dd": "wj-don",
+    "cau": "苹果多少钱一斤？",
+    "py": "Píngguǒ duōshao qián yì jīn?",
+    "nghia": "Táo bao nhiêu tiền một cân?",
+    "khoi": [
+     "苹果",
+     "多少钱",
+     "一斤"
+    ],
+    "npPhu": [
+     "wenjia"
+    ]
+   },
+   {
+    "ma": "b10-wj-dap-1",
+    "np": "wenjia",
+    "dang": "chon",
+    "dd": "wj-dap",
+    "cau": "那些杯子十块钱一＿。",
+    "py": "Nàxiē bēizi shí kuài qián yí ge.",
+    "nghia": "Những cái cốc kia mười đồng một cái.",
+    "dap": "个",
+    "nhieu": [
+     "斤",
+     "双"
+    ],
+    "gt": "Trả lời: **giá + 一 + LT**."
+   },
+   {
+    "ma": "b10-wj-dap-2",
+    "np": "wenjia",
+    "dang": "hoi",
+    "dd": "wj-dap",
+    "dap": "三块五一斤。",
+    "pyDap": "Sān kuài wǔ yì jīn.",
+    "hoi": "苹果多少钱一斤？",
+    "pyHoi": "Píngguǒ duōshao qián yì jīn?",
+    "nhieu": [
+     "你想买几斤苹果？",
+     "苹果在哪儿？"
+    ],
+    "gt": "Đáp giữ trật tự **giá + 一 + LT**."
+   },
+   {
+    "ma": "b10-xr-kd-1",
+    "np": "xingrong",
+    "dang": "chon",
+    "dd": "xr-kd",
+    "cau": "这儿的水果＿便宜！",
+    "py": "Zhèr de shuǐguǒ zhēn piányi!",
+    "nghia": "Hoa quả ở đây rẻ thật!",
+    "dap": "真",
+    "nhieu": [
+     "是",
+     "的"
+    ],
+    "gt": "Trước tính từ dùng phó từ mức độ: **真 / 很 / 非常**."
+   },
+   {
+    "ma": "b10-xr-kd-2",
+    "np": "xingrong",
+    "dang": "xep",
+    "dd": "xr-kd",
+    "cau": "这件衣服很好看。",
+    "py": "Zhè jiàn yīfu hěn hǎokàn.",
+    "nghia": "Chiếc áo này rất đẹp.",
+    "khoi": [
+     "这件衣服",
+     "很",
+     "好看"
+    ],
+    "npPhu": [
+     "xingrong"
+    ]
+   },
+   {
+    "ma": "b10-xr-pd-1",
+    "np": "xingrong",
+    "dang": "chon",
+    "dd": "xr-pd",
+    "cau": "这件衣服＿太贵。",
+    "py": "Zhè jiàn yīfu bú tài guì.",
+    "nghia": "Chiếc áo này không đắt lắm.",
+    "dap": "不",
+    "nhieu": [
+     "没",
+     "很"
+    ],
+    "gt": "Phủ định tính từ: **不 / 不太**."
+   },
+   {
+    "ma": "b10-xr-pd-2",
+    "np": "xingrong",
+    "dang": "dungSai",
+    "dd": "xr-pd",
+    "cau": "我的房间没大。",
+    "py": "Wǒ de fángjiān méi dà.",
+    "dung": false,
+    "gt": "Phủ định tính từ dùng **不**.",
+    "sua": "我的房间不大。",
+    "pySua": "Wǒ de fángjiān bú dà.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-xr-hoi-1",
+    "np": "xingrong",
+    "dang": "chon",
+    "dd": "xr-hoi",
+    "cau": "这儿的水果贵＿？",
+    "py": "Zhèr de shuǐguǒ guì ma?",
+    "nghia": "Hoa quả ở đây có đắt không?",
+    "dap": "吗",
+    "nhieu": [
+     "吧",
+     "的"
+    ],
+    "gt": "Câu hỏi: **tính từ + 吗**."
+   },
+   {
+    "ma": "b10-xr-hoi-2",
+    "np": "xingrong",
+    "dang": "hoi",
+    "dd": "xr-hoi",
+    "dap": "很大，也很漂亮。",
+    "pyDap": "Hěn dà, yě hěn piàoliang.",
+    "hoi": "你的新房间大不大？",
+    "pyHoi": "Nǐ de xīn fángjiān dà bu dà?",
+    "nhieu": [
+     "你的新房间在哪儿？",
+     "你有几个房间？"
+    ],
+    "gt": "Hỏi **A 不 A**: 大不大？"
+   },
+   {
+    "ma": "b10-xr-shi-1",
+    "np": "xingrong",
+    "dang": "dungSai",
+    "dd": "xr-shi",
+    "cau": "苹果是便宜。",
+    "py": "Píngguǒ shì piányi.",
+    "dung": false,
+    "gt": "**Không dùng 是** trước tính từ.",
+    "sua": "苹果很便宜。",
+    "pySua": "Píngguǒ hěn piányi.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-xr-shi-2",
+    "np": "xingrong",
+    "dang": "dungSai",
+    "dd": "xr-shi",
+    "cau": "这个杯子是很漂亮。",
+    "py": "Zhège bēizi shì hěn piàoliang.",
+    "dung": false,
+    "gt": "Tính từ làm vị ngữ, **không cần 是**.",
+    "sua": "这个杯子很漂亮。",
+    "pySua": "Zhège bēizi hěn piàoliang.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-zm-hoi-1",
+    "np": "zenmeyang",
+    "dang": "chon",
+    "dd": "zm-hoi",
+    "cau": "这个杯子怎么＿？",
+    "py": "Zhège bēizi zěnmeyàng?",
+    "nghia": "Cái cốc này thế nào?",
+    "dap": "样",
+    "nhieu": [
+     "些",
+     "儿"
+    ],
+    "gt": "Hỏi ý kiến: **怎么样**."
+   },
+   {
+    "ma": "b10-zm-hoi-2",
+    "np": "zenmeyang",
+    "dang": "hoi",
+    "dd": "zm-hoi",
+    "dap": "很好看，也不贵。",
+    "pyDap": "Hěn hǎokàn, yě bú guì.",
+    "hoi": "这件衣服怎么样？",
+    "pyHoi": "Zhè jiàn yīfu zěnmeyàng?",
+    "nhieu": [
+     "这件衣服多少钱？",
+     "你买几件衣服？"
+    ],
+    "gt": "Trả lời **怎么样** bằng tính từ."
+   },
+   {
+    "ma": "b10-zm-de-1",
+    "np": "zenmeyang",
+    "dang": "chon",
+    "dd": "zm-de",
+    "cau": "我们去那家商店，＿？",
+    "py": "Wǒmen qù nà jiā shāngdiàn, zěnmeyàng?",
+    "nghia": "Chúng ta đến cửa hàng kia, thế nào?",
+    "dap": "怎么样",
+    "nhieu": [
+     "怎么",
+     "多少"
+    ],
+    "gt": "Đề nghị: **……，怎么样？**"
+   },
+   {
+    "ma": "b10-zm-de-2",
+    "np": "zenmeyang",
+    "dang": "dungSai",
+    "dd": "zm-de",
+    "cau": "这件一百元，怎么样？",
+    "py": "Zhè jiàn yìbǎi yuán, zěnmeyàng?",
+    "dung": true,
+    "gt": "**……，怎么样？** hỏi ý người nghe."
+   },
+   {
+    "ma": "b10-zm-pb-1",
+    "np": "zenmeyang",
+    "dang": "chon",
+    "dd": "zm-pb",
+    "cau": "你＿去商店？",
+    "py": "Nǐ zěnme qù shāngdiàn?",
+    "nghia": "Bạn đến cửa hàng bằng cách nào?",
+    "dap": "怎么",
+    "nhieu": [
+     "怎么样",
+     "多少"
+    ],
+    "gt": "Hỏi cách làm: **怎么 + ĐT**."
+   },
+   {
+    "ma": "b10-zm-pb-2",
+    "np": "zenmeyang",
+    "dang": "dungSai",
+    "dd": "zm-pb",
+    "cau": "你怎么样去学校？",
+    "py": "Nǐ zěnmeyàng qù xuéxiào?",
+    "dung": false,
+    "gt": "Hỏi cách làm dùng **怎么 + ĐT**.",
+    "sua": "你怎么去学校？",
+    "pySua": "Nǐ zěnme qù xuéxiào?",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-lc3-jian-1",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-jian",
+    "cau": "我想买两＿衣服。",
+    "py": "Wǒ xiǎng mǎi liǎng jiàn yīfu.",
+    "nghia": "Tôi muốn mua hai chiếc áo.",
+    "dap": "件",
+    "nhieu": [
+     "斤",
+     "双"
+    ],
+    "gt": "Áo dùng **件**."
+   },
+   {
+    "ma": "b10-lc3-jian-2",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-jian",
+    "cau": "老师，我想问您一＿事。",
+    "py": "Lǎoshī, wǒ xiǎng wèn nín yí jiàn shì.",
+    "nghia": "Thưa cô, em muốn hỏi cô một việc.",
+    "dap": "件",
+    "nhieu": [
+     "个",
+     "本"
+    ],
+    "gt": "Việc, chuyện dùng **件**."
+   },
+   {
+    "ma": "b10-lc3-jin-1",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-jin",
+    "cau": "我想买两＿苹果。",
+    "py": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+    "nghia": "Tôi muốn mua hai cân táo.",
+    "dap": "斤",
+    "nhieu": [
+     "件",
+     "双"
+    ],
+    "gt": "Cân hoa quả dùng **斤**."
+   },
+   {
+    "ma": "b10-lc3-jin-2",
+    "np": "liangci3",
+    "dang": "dungSai",
+    "dd": "lc3-jin",
+    "cau": "一公斤是两斤。",
+    "py": "Yì gōngjīn shì liǎng jīn.",
+    "dung": true,
+    "gt": "**一公斤 = 两斤** = 1 kg."
+   },
+   {
+    "ma": "b10-lc3-shuang-1",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-shuang",
+    "cau": "我想买一＿运动鞋。",
+    "py": "Wǒ xiǎng mǎi yì shuāng yùndòngxié.",
+    "nghia": "Tôi muốn mua một đôi giày thể thao.",
+    "dap": "双",
+    "nhieu": [
+     "件",
+     "条"
+    ],
+    "gt": "Giày dép dùng **双**."
+   },
+   {
+    "ma": "b10-lc3-shuang-2",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-shuang",
+    "cau": "这＿裙子真漂亮！",
+    "py": "Zhè tiáo qúnzi zhēn piàoliang!",
+    "nghia": "Chiếc váy này đẹp thật!",
+    "dap": "条",
+    "nhieu": [
+     "双",
+     "顶"
+    ],
+    "gt": "Quần, váy dùng **条**."
+   },
+   {
+    "ma": "b10-lc3-shuang-3",
+    "np": "liangci3",
+    "dang": "dungSai",
+    "dd": "lc3-shuang",
+    "cau": "我有两件裤子。",
+    "py": "Wǒ yǒu liǎng jiàn kùzi.",
+    "dung": false,
+    "gt": "Quần dùng **条**.",
+    "sua": "我有两条裤子。",
+    "pySua": "Wǒ yǒu liǎng tiáo kùzi.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-lc3-tao-1",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-tao",
+    "cau": "他今天戴一＿新帽子。",
+    "py": "Tā jīntiān dài yì dǐng xīn màozi.",
+    "nghia": "Hôm nay anh ấy đội một chiếc mũ mới.",
+    "dap": "顶",
+    "nhieu": [
+     "双",
+     "条"
+    ],
+    "gt": "Mũ dùng **顶**."
+   },
+   {
+    "ma": "b10-lc3-tao-2",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-tao",
+    "cau": "这＿睡衣很漂亮。",
+    "py": "Zhè tào shuìyī hěn piàoliang.",
+    "nghia": "Bộ đồ ngủ này rất đẹp.",
+    "dap": "套",
+    "nhieu": [
+     "双",
+     "顶"
+    ],
+    "gt": "Bộ quần áo dùng **套**."
+   },
+   {
+    "ma": "b10-lc3-liang-1",
+    "np": "liangci3",
+    "dang": "dungSai",
+    "dd": "lc3-liang",
+    "cau": "我买二件衣服。",
+    "py": "Wǒ mǎi èr jiàn yīfu.",
+    "dung": false,
+    "gt": "Trước lượng từ dùng **两**.",
+    "sua": "我买两件衣服。",
+    "pySua": "Wǒ mǎi liǎng jiàn yīfu.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b10-lc3-liang-2",
+    "np": "liangci3",
+    "dang": "chon",
+    "dd": "lc3-liang",
+    "cau": "妈妈买了＿斤香蕉。",
+    "py": "Māma mǎi le liǎng jīn xiāngjiāo.",
+    "nghia": "Mẹ đã mua hai cân chuối.",
+    "dap": "两",
+    "nhieu": [
+     "二",
+     "第"
+    ],
+    "gt": "**两 + lượng từ**."
+   }
+  ]
+ },
+ "ctTruoc": {
+  "杯": {
+   "ma": "1-0017",
+   "han": "杯",
+   "bai": "Bài 7",
+   "url": "chuong-trinh-hsk/hsk1/bai-7/tu-vung.html"
+  },
+  "这": {
+   "ma": "1-0464",
+   "han": "这",
+   "bai": "Bài 3",
+   "url": "chuong-trinh-hsk/hsk1/bai-3/tu-vung.html"
+  },
+  "边": {
+   "ma": "1-0255",
+   "han": "那边",
+   "bai": "Bài 6",
+   "url": "chuong-trinh-hsk/hsk1/bai-6/tu-vung.html"
+  },
+  "件": {
+   "ma": "2-0265",
+   "han": "件",
+   "bai": "Bài 7",
+   "url": "chuong-trinh-hsk/hsk1/bai-7/tu-vung.html"
+  },
+  "男": {
+   "ma": "1-0263",
+   "han": "男朋友",
+   "bai": "Bài 3",
+   "url": "chuong-trinh-hsk/hsk1/bai-3/tu-vung.html"
+  }
+ }
+}

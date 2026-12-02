@@ -1,0 +1,147 @@
+# Ngữ pháp Bài 10 (HSK 3.0) — 7 thẻ, theo slide của cô Nhiên (slide 9-11, 15-18, 22, 25, 29-31, 33) · soạn 02/12/2026
+# Cú pháp ghi nhanh: C(chữ có đánh dấu, pinyin, nghĩa) — đoạn màu viết [chữ:loại]; phần không đánh dấu là chữ thường.
+# loại: codinh dt dgt tt st pho cau.
+import re
+
+def C(mk, py, nghia=''):
+    doan, han, pos = [], '', 0
+    for m in re.finditer(r'\[([^\]:]+):(\w+)\]', mk):
+        if m.start() > pos: doan.append([mk[pos:m.start()], None]); han += mk[pos:m.start()]
+        doan.append([m.group(1), m.group(2)]); han += m.group(1); pos = m.end()
+    if pos < len(mk): doan.append([mk[pos:], None]); han += mk[pos:]
+    return [han, py, nghia, doan]
+
+NGU_PHAP = [
+ dict(id='zhina', ten='Đại từ chỉ thị 这 · 那 và nghi vấn 哪: 这个 · 这些 · 这儿 · 这边…',
+  congThuc=[[['这 / 那 / 哪', 'codinh'], ['LT', 'codinh'], ['DT', 'dt']], [['这些 / 那些 / 哪些 / 一些', 'codinh'], ['DT', 'dt']]],
+  giaiThich='**这** chỉ người, vật **gần**, **那** chỉ người, vật **xa**, **哪** dùng để **hỏi**. Mỗi từ ghép thành bốn nhóm: **số ít** 这个 · 那个 · 哪个 (+ lượng từ + DT), **số nhiều** 这些 · 那些 · 哪些 (+ DT), **nơi chốn** 这儿 / 这里 · 那儿 / 那里 · 哪儿 / 哪里, **phía, bên** 这边 · 那边 · 哪边.',
+  y=[
+   dict(noiDung='Số ít: 这 / 那 / 哪 + LT + DT',
+    cum=[C('[这个:codinh]杯子', 'zhège bēizi'), C('[那件:codinh]衣服', 'nà jiàn yīfu'), C('[哪个:codinh]人', 'nǎge rén')],
+    viDu=[C('[这个:codinh]杯子很漂亮。', 'Zhège bēizi hěn piàoliang.', 'Cái cốc này rất đẹp.'), C('你喜欢[哪件:codinh]衣服？', 'Nǐ xǐhuan nǎ jiàn yīfu?', 'Bạn thích chiếc áo nào?')]),
+   dict(noiDung='Số nhiều: 这些 / 那些 / 哪些 / 一些 + DT',
+    cum=[C('[这些:codinh]书', 'zhèxiē shū'), C('[那些:codinh]东西', 'nàxiē dōngxi'), C('[哪些:codinh]东西', 'nǎxiē dōngxi'), C('[一些:codinh]苹果', 'yìxiē píngguǒ')],
+    viDu=[C('[这些:codinh]书是我的，[那些:codinh]是他的。', 'Zhèxiē shū shì wǒ de, nàxiē shì tā de.', 'Những quyển sách này là của tôi, những quyển kia là của anh ấy.'),
+          C('你去商店买[哪些:codinh]东西？', 'Nǐ qù shāngdiàn mǎi nǎxiē dōngxi?', 'Bạn đến cửa hàng mua những thứ gì?')]),
+   dict(noiDung='Nơi chốn: 这儿 / 那儿 / 哪儿 (= 这里 / 那里 / 哪里)',
+    cum=[C('在[这儿:codinh]', 'zài zhèr'), C('去[那儿:codinh]', 'qù nàr'), C('在[哪儿:codinh]', 'zài nǎr')],
+    viDu=[C('[这儿:codinh]的菜真好吃！', 'Zhèr de cài zhēn hǎochī!', 'Món ăn ở đây ngon thật!'), C('我们去[那儿:codinh]吃饭吧。', 'Wǒmen qù nàr chī fàn ba.', 'Chúng ta đến chỗ đó ăn cơm nhé.')]),
+   dict(noiDung='Phía, bên: 这边 / 那边 / 哪边',
+    cum=[C('在[这边:codinh]', 'zài zhèbiān'), C('超市[这边:codinh]', 'chāoshì zhèbiān'), C('[这边:codinh]的超市', 'zhèbiān de chāoshì')],
+    viDu=[C('[这边:codinh]是饭店，[那边:codinh]是超市。', 'Zhèbiān shì fàndiàn, nàbiān shì chāoshì.', 'Bên này là nhà hàng, bên kia là siêu thị.'),
+          C('我们学校的[南边:codinh]是中国饭店。', 'Wǒmen xuéxiào de nánbian shì Zhōngguó fàndiàn.', 'Phía nam trường chúng tôi là nhà hàng Trung Quốc.')]),
+  ],
+  luuY=['**这些 / 那些 / 哪些** đứng thẳng trước danh từ, **không** thêm lượng từ: 这些书 (không nói 这些本书).',
+        'Phía của cái gì: **N (+ 的) + 这边 / 那边** — 超市这边 = 超市的这边 (phía bên này của siêu thị). Cái gì ở phía nào: **这边 / 那边 + 的 + N** — 这边的超市 (siêu thị ở bên này). Hai cách nói **khác nghĩa**.',
+        '**这儿 = 这里, 那儿 = 那里, 哪儿 = 哪里**; 儿 đọc cuốn lưỡi: zhèr, nàr, nǎr.']),
+
+ dict(id='de2', ten='Định ngữ có 的: (S) + ĐT (+ O) + 的 + DT',
+  congThuc=[[['(S)', 'dt'], ['ĐT (+ O)', 'dgt'], ['的', 'codinh'], ['DT', 'dt']]],
+  giaiThich='Một cụm động từ (có thể kèm chủ ngữ) đặt **trước danh từ** để nói rõ danh từ đó, nối bằng **的**: **学汉语的人** (người học tiếng Trung), **妈妈做的菜** (món ăn mẹ nấu), **女孩子穿的衣服** (quần áo con gái mặc). Tiếng Việt đặt phần bổ nghĩa **sau** danh từ, tiếng Trung đặt **trước**.',
+  y=[
+   dict(noiDung='ĐT (+ O) + 的 + DT',
+    cum=[C('[学汉语:dgt][的:codinh]人', 'xué Hànyǔ de rén'), C('[买东西:dgt][的:codinh]钱', 'mǎi dōngxi de qián')],
+    viDu=[C('[买东西:dgt][的:codinh]钱是妈妈给我的。', 'Mǎi dōngxi de qián shì māma gěi wǒ de.', 'Tiền mua đồ là mẹ cho tôi.')]),
+   dict(noiDung='S + ĐT + 的 + DT',
+    cum=[C('[妈妈做:dgt][的:codinh]菜', 'māma zuò de cài'), C('[女孩子穿:dgt][的:codinh]衣服', 'nǚ háizi chuān de yīfu'), C('[爸爸给她买:dgt][的:codinh]手机', 'bàba gěi tā mǎi de shǒujī')],
+    viDu=[C('[妈妈做:dgt][的:codinh]菜非常好吃。', 'Māma zuò de cài fēicháng hǎochī.', 'Món ăn mẹ nấu vô cùng ngon.'), C('这些是[女孩子穿:dgt][的:codinh]衣服。', 'Zhèxiē shì nǚ háizi chuān de yīfu.', 'Đây là quần áo con gái mặc.')]),
+  ],
+  luuY=['Phần bổ nghĩa đứng **trước** danh từ: 妈妈做的菜 = "món ăn **mẹ nấu**" (tiếng Việt đặt sau).',
+        '**的** không được bỏ khi định ngữ là cụm động từ: 学汉语的人, không nói 学汉语人.',
+        'Khi đã rõ danh từ, có thể dùng **……的** thay cho cả cụm: 那些东西是妈妈买给我的.']),
+
+ dict(id='qian', ten='Cách diễn đạt số tiền: 元 · 角 · 分 (viết) — 块 · 毛 · 分 (nói)',
+  congThuc=[[['Số', 'st'], ['元 / 块', 'codinh'], ['Số', 'st'], ['角 / 毛', 'codinh'], ['Số', 'st'], ['分', 'codinh']]],
+  giaiThich='Tiền Trung Quốc là **Nhân dân tệ**. Đơn vị từ lớn đến nhỏ: viết **元 → 角 → 分**, nói **块 → 毛 → 分**. **1 元 (块) = 10 角 (毛) = 100 分**. Đơn vị cuối có thể lược bỏ: **三块二** = 三块二毛; cuối có thể thêm **钱**: 五块钱.',
+  y=[
+   dict(noiDung='Viết: 元 → 角 → 分 · Nói: 块 → 毛 → 分',
+    cum=[C('三[块:codinh]', 'sān kuài'), C('两[毛:codinh]', 'liǎng máo'), C('两[分:codinh]', 'liǎng fēn'), C('二十五[元:codinh]', 'èrshíwǔ yuán')],
+    viDu=[C('这本书二十五[元:codinh]。', 'Zhè běn shū èrshíwǔ yuán.', 'Quyển sách này hai mươi lăm đồng.'), C('一[块:codinh]是十[毛:codinh]。', 'Yí kuài shì shí máo.', 'Một đồng là mười hào.')]),
+   dict(noiDung='Số tiền có số lẻ: 块 + 毛 + 分 · số 0 ở giữa đọc 零',
+    cum=[C('三[块:codinh]二', 'sān kuài èr'), C('六[元:codinh][零:codinh]两[分:codinh]', 'liù yuán líng liǎng fēn'), C('二百零二[块:codinh]两[毛:codinh]', 'èrbǎi líng èr kuài liǎng máo')],
+    viDu=[C('A：包子多少钱一个？\nB：两[块:codinh]五[毛:codinh]。', 'A: Bāozi duōshao qián yí ge?\nB: Liǎng kuài wǔ máo.', 'A: Bánh bao bao nhiêu tiền một cái?\nB: Hai đồng năm hào.')]),
+   dict(noiDung='Lược đơn vị cuối · thêm 钱 ở cuối',
+    cum=[C('三[块:codinh]五', 'sān kuài wǔ'), C('五[块钱:codinh]', 'wǔ kuài qián')],
+    viDu=[C('苹果三[块:codinh]五一斤。', 'Píngguǒ sān kuài wǔ yì jīn.', 'Táo ba đồng rưỡi một cân.'), C('这些七[块:codinh]二，七[块钱:codinh]吧。', 'Zhèxiē qī kuài èr, qī kuài qián ba.', 'Chỗ này bảy đồng hai, lấy bảy đồng thôi nhé.')]),
+  ],
+  luuY=['**1 元 (块) = 10 角 (毛) = 100 分**. Viết dùng 元, 角; nói dùng 块, 毛.',
+        'Số 2 đứng trước đơn vị tiền đọc **两**: 两块, 两毛, 两分; số lẻ ở cuối (đã lược đơn vị) đọc **二**: 三块二.',
+        'Số 0 ở giữa đọc **零**: 六元零两分 (6,02 đồng).']),
+
+ dict(id='wenjia', ten='Hỏi giá: ……多少钱？ · N + 多少钱 + 一 + LT？',
+  congThuc=[[['N', 'dt'], ['多少钱', 'codinh'], ['一 + LT', 'st']], [['N', 'dt'], ['Số tiền', 'st'], ['一 + LT', 'st']]],
+  giaiThich='Hỏi giá dùng **多少钱**: **这个杯子多少钱？** Hỏi giá theo đơn vị (một cái, một cân…) đặt **一 + lượng từ** ở **cuối**: **苹果多少钱一斤？** Trả lời giữ trật tự **giá + 一 + lượng từ**: **三块五一斤**.',
+  y=[
+   dict(noiDung='N + 多少钱？',
+    cum=[C('[多少钱:codinh]', 'duōshao qián'), C('这个[多少钱:codinh]', 'zhège duōshao qián')],
+    viDu=[C('A：这个杯子[多少钱:codinh]？\nB：五块钱。', 'A: Zhège bēizi duōshao qián?\nB: Wǔ kuài qián.', 'A: Cái cốc này bao nhiêu tiền?\nB: Năm đồng.')]),
+   dict(noiDung='N + 多少钱 + 一 + LT？',
+    cum=[C('[多少钱:codinh][一斤:st]', 'duōshao qián yì jīn'), C('[多少钱:codinh][一个:st]', 'duōshao qián yí ge')],
+    viDu=[C('苹果[多少钱:codinh][一斤:st]？', 'Píngguǒ duōshao qián yì jīn?', 'Táo bao nhiêu tiền một cân?'), C('包子[多少钱:codinh][一个:st]？', 'Bāozi duōshao qián yí ge?', 'Bánh bao bao nhiêu tiền một cái?')]),
+   dict(noiDung='Trả lời: Số tiền + 一 + LT',
+    cum=[C('三块五[一斤:st]', 'sān kuài wǔ yì jīn'), C('五块钱[一个:st]', 'wǔ kuài qián yí ge')],
+    viDu=[C('这些五块钱[一个:st]，那些十块钱[一个:st]。', 'Zhèxiē wǔ kuài qián yí ge, nàxiē shí kuài qián yí ge.', 'Những cái này năm đồng một cái, những cái kia mười đồng một cái.')]),
+  ],
+  luuY=['Đơn giá đặt **cuối câu**: 苹果多少钱一斤？ (không nói 一斤苹果多少钱 khi hỏi giá mỗi cân).',
+        'Câu trả lời có thể bỏ chủ ngữ: A：苹果多少钱一斤？ B：三块五一斤。',
+        'Lượng từ theo đồ vật: 一个 (cốc, bánh bao), 一斤 (táo, chuối), 一件 (áo), 一本 (sách).']),
+
+ dict(id='xingrong', ten='Câu vị ngữ tính từ: S + (很 / 真 / 非常 / 不 / 不太) + tính từ',
+  congThuc=[[['S', 'dt'], ['很 / 真 / 非常', 'pho'], ['tính từ', 'tt']], [['S', 'dt'], ['不 / 不太', 'pho'], ['tính từ', 'tt']]],
+  giaiThich='**Tính từ** có thể **trực tiếp làm vị ngữ**, không cần **是**. Trước tính từ thường có phó từ chỉ mức độ (**很, 真, 非常**…) hoặc phó từ phủ định (**不, 不太**). Câu hỏi: thêm **吗** ở cuối, hoặc dùng **tính từ + 不 + tính từ**.',
+  y=[
+   dict(noiDung='S + 很 / 真 / 非常 + tính từ',
+    cum=[C('[很:pho][便宜:tt]', 'hěn piányi'), C('[真:pho]不[少:tt]', 'zhēn bù shǎo'), C('[非常:pho][好吃:tt]', 'fēicháng hǎochī')],
+    viDu=[C('这儿的水果[真:pho][便宜:tt]！', 'Zhèr de shuǐguǒ zhēn piányi!', 'Hoa quả ở đây rẻ thật!'), C('这件衣服[很:pho][好看:tt]。', 'Zhè jiàn yīfu hěn hǎokàn.', 'Chiếc áo này rất đẹp.')]),
+   dict(noiDung='Phủ định: S + 不 / 不太 + tính từ',
+    cum=[C('[不:pho][大:tt]', 'bú dà'), C('[不:pho][贵:tt]', 'bú guì'), C('[不太:pho][贵:tt]', 'bú tài guì')],
+    viDu=[C('我的房间[不:pho][大:tt]。', 'Wǒ de fángjiān bú dà.', 'Phòng của tôi không rộng.'), C('这个电视[不太:pho][贵:tt]。', 'Zhège diànshì bú tài guì.', 'Cái ti vi này không đắt lắm.')]),
+   dict(noiDung='Câu hỏi: tính từ + 吗？ · tính từ + 不 + tính từ？',
+    cum=[C('[贵:tt][吗:codinh]', 'guì ma'), C('[大不大:tt]', 'dà bu dà')],
+    viDu=[C('A：这个杯子[贵:tt][吗:codinh]？\nB：不贵。', 'A: Zhège bēizi guì ma?\nB: Bú guì.', 'A: Cái cốc này có đắt không?\nB: Không đắt.'),
+          C('苹果[大不大:tt]？', 'Píngguǒ dà bu dà?', 'Táo có to không?')]),
+  ],
+  luuY=['**Không dùng 是** trước tính từ: ✗ 苹果是便宜 → ✓ 苹果很便宜.',
+        'Câu khẳng định thường thêm **很** trước tính từ: 苹果很便宜 (táo rất rẻ).',
+        '**不太 + tính từ** = "không … lắm": 不太贵 (không đắt lắm).']),
+
+ dict(id='zenmeyang', ten='怎么样: hỏi ý kiến, tình trạng · ……，怎么样？ (đề nghị)',
+  congThuc=[[['N', 'dt'], ['怎么样', 'codinh'], ['？', 'cau']], [['Đề nghị', 'cau'], ['，怎么样', 'codinh'], ['？', 'cau']]],
+  giaiThich='**怎么样** đứng **cuối câu** để hỏi **ý kiến, tình trạng** của người, vật: **这个杯子怎么样？** (cái cốc này thế nào?), **你今天怎么样？** Đặt sau một lời đề nghị để hỏi ý người nghe: **我们去超市，怎么样？** Khác với **怎么 + động từ** dùng để hỏi **cách làm**: 怎么去？',
+  y=[
+   dict(noiDung='N + 怎么样？: hỏi ý kiến, tình trạng',
+    cum=[C('这个杯子[怎么样:codinh]', 'zhège bēizi zěnmeyàng'), C('你今天[怎么样:codinh]', 'nǐ jīntiān zěnmeyàng')],
+    viDu=[C('A：这个杯子[怎么样:codinh]？\nB：我很喜欢，也不贵。', 'A: Zhège bēizi zěnmeyàng?\nB: Wǒ hěn xǐhuan, yě bú guì.', 'A: Cái cốc này thế nào?\nB: Tôi rất thích, cũng không đắt.'),
+          C('他的衣服[怎么样:codinh]？', 'Tā de yīfu zěnmeyàng?', 'Quần áo của anh ấy thế nào?')]),
+   dict(noiDung='……，怎么样？: đưa ra đề nghị, hỏi ý người nghe',
+    cum=[C('买一件，[怎么样:codinh]', 'mǎi yí jiàn, zěnmeyàng')],
+    viDu=[C('这件一百元，[怎么样:codinh]？', 'Zhè jiàn yìbǎi yuán, zěnmeyàng?', 'Chiếc này một trăm đồng, thế nào?'), C('星期日下午我们去超市，[怎么样:codinh]？', 'Xīngqīrì xiàwǔ wǒmen qù chāoshì, zěnmeyàng?', 'Chiều chủ nhật chúng ta đi siêu thị, thế nào?')]),
+   dict(noiDung='Phân biệt: 怎么 + ĐT (hỏi cách làm)',
+    cum=[C('[怎么:codinh][去:dgt]', 'zěnme qù'), C('[怎么:codinh][读:dgt]', 'zěnme dú')],
+    viDu=[C('你[怎么:codinh][去:dgt]学校？', 'Nǐ zěnme qù xuéxiào?', 'Bạn đến trường bằng cách nào?')]),
+  ],
+  luuY=['**怎么样** đứng **cuối câu**, hỏi ý kiến, tình trạng; **怎么** đứng **trước động từ**, hỏi cách thức: 怎么去？',
+        'Trả lời 怎么样 bằng **tính từ**: 很好看, 不贵, 很大, 也很漂亮.',
+        'Hỏi thăm sức khỏe, tình hình: 你今天怎么样？ — 很好，谢谢！']),
+
+ dict(id='liangci3', ten='Lượng từ: 件 · 斤 · 双 · 条 · 套 · 顶',
+  congThuc=[[['Số / 这 / 那 / 几', 'st'], ['件 / 斤 / 双 / 条 / 套 / 顶', 'codinh'], ['DT', 'dt']]],
+  giaiThich='**件** cho áo, quần áo nói chung và **sự việc** (一件衣服, 一件事); **斤** là đơn vị cân (= 500 g): 一斤苹果; **双** cho vật đi thành **đôi** (一双鞋); **条** cho quần, váy (一条裤子); **套** cho **bộ** (一套衣服); **顶** cho mũ (一顶帽子).',
+  y=[
+   dict(noiDung='件: áo, quần áo; việc',
+    cum=[C('一[件:codinh]衣服', 'yí jiàn yīfu'), C('这[件:codinh]衬衫', 'zhè jiàn chènshān'), C('一[件:codinh]事', 'yí jiàn shì')],
+    viDu=[C('你买几[件:codinh]衣服？', 'Nǐ mǎi jǐ jiàn yīfu?', 'Bạn mua mấy chiếc áo?'), C('老师，我想问您一[件:codinh]事。', 'Lǎoshī, wǒ xiǎng wèn nín yí jiàn shì.', 'Thưa cô, em muốn hỏi cô một việc.')]),
+   dict(noiDung='斤: cân (= 500 g) · 公斤 = 2 斤',
+    cum=[C('一[斤:codinh]苹果', 'yì jīn píngguǒ'), C('两[斤:codinh]水果', 'liǎng jīn shuǐguǒ'), C('半[斤:codinh]', 'bàn jīn')],
+    viDu=[C('我想买两[斤:codinh]苹果。', 'Wǒ xiǎng mǎi liǎng jīn píngguǒ.', 'Tôi muốn mua hai cân táo.')]),
+   dict(noiDung='双: đôi (giày, dép) · 条: quần, váy',
+    cum=[C('一[双:codinh]鞋', 'yì shuāng xié'), C('一[条:codinh]裤子', 'yì tiáo kùzi'), C('这[条:codinh]裙子', 'zhè tiáo qúnzi')],
+    viDu=[C('我想买一[双:codinh]运动鞋。', 'Wǒ xiǎng mǎi yì shuāng yùndòngxié.', 'Tôi muốn mua một đôi giày thể thao.'), C('这[条:codinh]裙子真漂亮！', 'Zhè tiáo qúnzi zhēn piàoliang!', 'Chiếc váy này đẹp thật!')]),
+   dict(noiDung='套: bộ · 顶: mũ',
+    cum=[C('一[套:codinh]衣服', 'yí tào yīfu'), C('一[顶:codinh]帽子', 'yì dǐng màozi')],
+    viDu=[C('这[套:codinh]睡衣很漂亮。', 'Zhè tào shuìyī hěn piàoliang.', 'Bộ đồ ngủ này rất đẹp.'), C('他今天戴一[顶:codinh]新帽子。', 'Tā jīntiān dài yì dǐng xīn màozi.', 'Hôm nay anh ấy đội một chiếc mũ mới.')]),
+  ],
+  luuY=['Áo dùng **件**, quần và váy dùng **条**, giày dép dùng **双**, mũ dùng **顶**, bộ quần áo dùng **套**.',
+        '**两** đứng trước lượng từ: 两件, 两斤, 两双 (không nói 二件).',
+        '**斤** = 500 g; **一公斤 = 两斤** = 1 kg.']),
+]
