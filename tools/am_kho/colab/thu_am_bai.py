@@ -96,7 +96,7 @@ def gom_ontap(T, cap):
                 them(c['loa'], py, ph)
             if c.get('cauDung'): them(c['cauDung'].replace(' — ', ''), (c.get('py') or '').replace(' — ', ' '), ph)
         for b in p.get('bai', []):
-            them(''.join(v['han'] for v in b['van']), ' '.join(v.get('py', '') for v in b['van']), ph + ' · cả bài')
+            for v in b['van']: them(v['han'], v.get('py'), ph + ' · từng câu bài đọc')   # cả bài = ghép file từng câu (bài dài cắt hay hụt)
             for c in b['cau']: them(c['cauDung'].replace(' — ', ''), (c.get('py') or '').replace(' — ', ' '), ph)
     di = d['dich']
     for c in di['cau']:
@@ -130,6 +130,10 @@ def ghep_hoi_thoai_ontap(T):
             if g == 'Sulafat' and k in B: p = B[k]
             ds.append(p if os.path.exists(R + p) else None)
         if all(ds) and B.get(T.chuan(c['loa'])) != '|'.join(ds): B[T.chuan(c['loa'])] = '|'.join(ds); n += 1
+    for bd in d['phan']['doc-hieu']['bai']:                  # nút loa "cả bài" của Đọc hiểu: phát lần lượt từng câu
+        ds = [B.get(T.chuan(v['han'])) for v in bd['van']]
+        k = T.chuan(''.join(v['han'] for v in bd['van']))
+        if all(ds) and all(os.path.exists(R + p) for p in ds) and B.get(k) != '|'.join(ds): B[k] = '|'.join(ds); n += 1
     json.dump({k: B[k] for k in sorted(B)}, open(f, 'w'), ensure_ascii=False, separators=(',', ':'))
     return n
 
