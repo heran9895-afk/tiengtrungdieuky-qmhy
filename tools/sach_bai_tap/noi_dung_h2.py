@@ -152,7 +152,7 @@ BAI.append({'bai': 3, 'ten': '你叫什么名字？', 'tenViet': 'Cô tên gì?'
 ]})
 
 # ================================================================== BÀI 4
-BAI.append({'bai': 4, 'ten': '她是我的汉语老师', 'tenViet': 'Cô ấy là cô giáo dạy tôi tiếng Trung Quốc.', 'phan': [
+BAI.append({'bai': 4, 'ten': '她是我的汉语老师。', 'tenViet': 'Cô ấy là cô giáo dạy tôi tiếng Trung Quốc.', 'phan': [
  phan(P_AT, 'at', [('ta1', ['da1', 'ka1', 'ta2']), ('shei2', ['shui2', 'zhei2', 'shei3']), ('na3', ['la3', 'nu3', 'na4']), ('han4', ['han2', 'hang4', 'huan4']),
                    ('yu3', ['yu4', 'yi3', 'qu3']), ('peng2', ['beng2', 'pen2', 'feng2']), ('you3', ['yu3', 'you4', 'xiu3']), ('xue2', ['xie2', 'xue4', 'que2']),
                    ('tong2', ['dong2', 'tang2', 'tong3']), ('wen2', ['wen4', 'weng2', 'men2'])]),
@@ -183,7 +183,7 @@ BAI.append({'bai': 4, 'ten': '她是我的汉语老师', 'tenViet': 'Cô ấy l�
 # ================================================================== BÀI 5
 BO = ('b4-ba-nguoi', 'Bố, mẹ và con gái ngồi ăn cùng nhau'); OB = ('b4-ong-ba', 'Hai ông bà'); SN = ('b5-sinh-nhat', 'Bánh sinh nhật có nến số 20')
 BG = ('b4-be-gai', 'Một bé gái đang cười'); BTR = ('b4-be-trai', 'Một bé trai đang cười'); VC = ('b4-vo-chong', 'Một đôi nam nữ ôm nhau'); EB = ('b4-em-be', 'Một em bé')
-BAI.append({'bai': 5, 'ten': '她女儿今年二十岁', 'tenViet': 'Con gái của cô ấy năm nay 20 tuổi.', 'phan': [
+BAI.append({'bai': 5, 'ten': '她女儿今年二十岁。', 'tenViet': 'Con gái của cô ấy năm nay 20 tuổi.', 'phan': [
  phan(P_AT, 'at', [('jia1', ['jie1', 'xia1', 'jia2']), ('you3', ['yu3', 'you4', 'xiu3']), ('kou3', ['gou3', 'kou4', 'ke3']), ('ji3', ['qi3', 'ji4', 'xi3']),
                    ('sui4', ['shui4', 'cui4', 'sui2']), ('jin1', ['qin1', 'jin3', 'jing1']), ('nian2', ['lian2', 'nian4', 'niang2']), ('duo1', ['tuo1', 'duo3', 'dou1']),
                    ('ge1', ['ke1', 'ge4', 'he1']), ('mei4', ['mai4', 'mei3', 'nei4'])]),
@@ -212,7 +212,7 @@ BAI.append({'bai': 5, 'ten': '她女儿今年二十岁', 'tenViet': 'Con gái c�
 ]})
 
 # ================================================================== BÀI 6
-BAI.append({'bai': 6, 'ten': '我会说汉语', 'tenViet': 'Tôi biết nói tiếng Trung Quốc.', 'phan': [
+BAI.append({'bai': 6, 'ten': '我会说汉语。', 'tenViet': 'Tôi biết nói tiếng Trung Quốc.', 'phan': [
  phan(P_AT, 'at', [('hui4', ['hei4', 'fui4', 'hui3']), ('shuo1', ['suo1', 'zhuo1', 'shuo2']), ('cai4', ['cai3', 'chai4', 'sai4']), ('chi1', ['qi1', 'zhi1', 'chi2']),
                    ('zuo4', ['zou4', 'cuo4', 'zuo3']), ('xie3', ['xue3', 'xie4', 'jie3']), ('zen3', ['zeng3', 'zhen3', 'cen3']), ('du2', ['tu2', 'du3', 'dou2']),
                    ('he1', ['hei1', 'ke1', 'he2']), ('zi4', ['zhi4', 'ci4', 'zi3'])]),
@@ -242,7 +242,7 @@ BAI.append({'bai': 6, 'ten': '我会说汉语', 'tenViet': 'Tôi biết nói ti�
 
 # ================================================================== BÀI 7
 TR = ('b7-truong', 'Trường học'); SA = ('b7-sach', 'Những cuốn sách mở'); DS = ('vd-doc-sach', 'Một cô gái đang đọc sách')
-BAI.append({'bai': 7, 'ten': '今天几号', 'tenViet': 'Hôm nay là ngày mấy?', 'phan': [
+BAI.append({'bai': 7, 'ten': '今天几号？', 'tenViet': 'Hôm nay là ngày mấy?', 'phan': [
  phan(P_AT, 'at', [('qing3', ['qin3', 'qiang3', 'jing3']), ('wen4', ['wen2', 'wan4', 'weng4']), ('hao4', ['hao3', 'gao4', 'hou4']), ('yue4', ['yue1', 'ye4', 'yuan4']),
                    ('xing1', ['xin1', 'xiang1', 'qing1']), ('qi1', ['qi2', 'ji1', 'xi1']), ('qu4', ['qu3', 'xu4', 'ju4']), ('kan4', ['kan3', 'gan4', 'han4']),
                    ('shu1', ['su1', 'zhu1', 'shu2']), ('xiao4', ['xiao3', 'jiao4', 'qiao4'])]),

@@ -1,11 +1,11 @@
-# Nội dung Bài 7 (HSK 2.0) — 第七课：今天几号 · soạn 24/11/2026 từ PPT của cô Nhiên (Bài_7.pptx, 22 slide, giáo trình HSK 标准教程)
+# Nội dung Bài 7 (HSK 2.0) — 第七课：今天几号？ · soạn 24/11/2026 từ PPT của cô Nhiên (Bài_7.pptx, 22 slide, giáo trình HSK 标准教程)
 # Nguồn câu: 'slide' = lấy từ PPT · 'moi' = bên soạn soạn mới (đưa vào file duyệt để cô kiểm)
 # Mở rộng (天 · 大学 · 中学 · 小学, slide 4–6 và 13), chia chặng và các câu 'moi' là đề xuất của bên soạn; cô kiểm trên web rồi báo sửa.
 # 河内 đã là thẻ ở Bài 5 nên không lặp; 上个月 / 下个月 trên slide 5 và 7 dùng chữ 上 下 chưa có trong vốn chữ → chưa đưa vào thẻ.
 
-TEN = '第七课：今天几号'
+TEN = '第七课：今天几号？'
 TEN_VIET = 'Bài 7: Hôm nay là ngày mấy?'
-PINYIN_TEN = 'Dì qī kè: Jīntiān jǐ hào'
+PINYIN_TEN = 'Dì qī kè: Jīntiān jǐ hào?'
 TEN_RIENG = ['小月']      # nhân vật bài đọc thêm (slide 21)
 TEN_CHANG = {1: 'Ôn tập từ vựng 1 · Ngày tháng', 2: 'Ôn tập từ vựng 2 · Đi và hỏi', 3: 'Ôn tập từ vựng 3 · Trường học, sách'}
 

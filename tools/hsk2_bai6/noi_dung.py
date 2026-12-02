@@ -1,10 +1,10 @@
-# Nội dung Bài 6 (HSK 2.0) — 第六课：我会说汉语 · soạn 14/11/2026 từ PPT của cô Nhiên (Bài_6.pptx, 19 slide, giáo trình HSK 标准教程)
+# Nội dung Bài 6 (HSK 2.0) — 第六课：我会说汉语。 · soạn 14/11/2026 từ PPT của cô Nhiên (Bài_6.pptx, 19 slide, giáo trình HSK 标准教程)
 # Nguồn câu: 'slide' = lấy từ PPT · 'moi' = bên soạn soạn mới (đưa vào file duyệt để cô kiểm)
 # Mở rộng (吃 · 喝 · 好喝), chia chặng và các câu 'moi' là đề xuất của bên soạn; cô kiểm trên web rồi báo sửa.
 
-TEN = '第六课：我会说汉语'
+TEN = '第六课：我会说汉语。'
 TEN_VIET = 'Bài 6: Tôi biết nói tiếng Trung Quốc.'
-PINYIN_TEN = 'Dì liù kè: Wǒ huì shuō Hànyǔ'
+PINYIN_TEN = 'Dì liù kè: Wǒ huì shuō Hànyǔ.'
 TEN_RIENG = ['李月']      # nhân vật bài đọc thêm; đã có ở sổ tích lũy từ Bài 3
 TEN_CHANG = {1: 'Ôn tập từ vựng 1 · Nói, đọc, viết', 2: 'Ôn tập từ vựng 2 · Món ăn', 3: 'Ôn tập từ vựng 3'}
 

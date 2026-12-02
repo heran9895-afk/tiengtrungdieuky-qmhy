@@ -14,8 +14,8 @@ for t in T:
         s = re.sub(r"TRUOC: \[[^\]]*\]", "TRUOC: ['../../../data/hsk2/bai-1-2.json?v=20261114a', '../../../data/hsk2/bai-3.json?v=20261114a', '../../../data/hsk2/bai-4.json?v=20261114a', '../../../data/hsk2/bai-5.json?v=20261114a']", s)
         s = s.replace('data/hsk2/bai-6.json?v=20261114a', 'data/hsk2/bai-6.json?v=20261114a')
     else:
-        s = s.replace('第六课：我会说汉语', '第七课：今天几号').replace('第六课', '第七课').replace('Bài 6: Tôi biết nói tiếng Trung Quốc.', 'Bài 7: Hôm nay là ngày mấy?')
-        s = s.replace('Dì liù kè: Wǒ huì shuō Hànyǔ', 'Dì qī kè: Jīntiān jǐ hào').replace('Bài 6', 'Bài 7').replace('bai6', 'bai7')
+        s = s.replace('第六课：我会说汉语。', '第七课：今天几号？').replace('第六课', '第七课').replace('Bài 6: Tôi biết nói tiếng Trung Quốc.', 'Bài 7: Hôm nay là ngày mấy?')
+        s = s.replace('Dì liù kè: Wǒ huì shuō Hànyǔ.', 'Dì qī kè: Jīntiān jǐ hào?').replace('Bài 6', 'Bài 7').replace('bai6', 'bai7')
         s = s.replace('Test đầu giờ · Bài 7', 'Test đầu giờ · Bài 6')
         s = re.sub(r"(BAI: '\.\./\.\./\.\./data/hsk2/bai-)6(\.json\?v=)[^']*", r"\g<1>7\g<2>" + V, s)
         s = re.sub(r"TRUOC: \[([^\]]*)\]", lambda m: "TRUOC: [" + m.group(1) + ", '../../../data/hsk2/bai-6.json?v=20261114a']", s)
@@ -37,7 +37,7 @@ ip = os.path.join(H2, 'index.html'); h = open(ip, encoding='utf-8').read()
 if 'href="bai-7/"' not in h:
     the = '''      <a class="card" href="bai-7/">
         <div class="meta"><span class="tag red">Bài 7</span></div>
-        <h3><span class="hanzi">第七课：今天几号</span></h3>
+        <h3><span class="hanzi">第七课：今天几号？</span></h3>
         <p>Bài 7: Hôm nay là ngày mấy? · 16 từ vựng, test đầu giờ, ngữ pháp, ôn tập, bài tập, luyện theo dạng sách bài tập.</p>
         <span class="go">Vào học →</span>
       </a>
