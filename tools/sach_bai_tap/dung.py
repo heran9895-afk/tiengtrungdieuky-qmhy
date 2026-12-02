@@ -183,7 +183,7 @@ if __name__ == '__main__':
     for b in BAI:
         d = dung(b); l = kiem(b, d); tong += l
         print('Bài %d: %s' % (b['bai'], ', '.join('%s %d câu' % (p['ten'], len(p['cau'])) for p in d['phan'])))
-        if 4 <= b['bai'] <= 9:
+        if 4 <= b['bai'] <= 10:
             e = dung_thi(b, d); le = kiem_thi(e); tong += le; l = l + le
             if lenh == 'ghi':
                 with open(os.path.join(GOC, 'data/bai/sach-bai-tap/thi-%d.json' % b['bai']), 'w', encoding='utf-8') as f:

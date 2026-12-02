@@ -18,6 +18,10 @@ VAI = {
     (7, 'Bài khóa · Hẹn gặp lúc 2 giờ chiều'): ['Leda', 'Gacrux', 'Leda', 'Gacrux'],
     (7, 'Bài khóa · Xem phim hay còn việc'): ['Achird', 'Leda', 'Achird', 'Leda'],
     (7, 'Bài khóa · Đang ở đâu thế'): ['Gacrux', 'Charon', 'Gacrux', 'Gacrux', 'Charon'],
+    (10, 'Bài khóa · Mua cốc'): ['Gacrux', 'Leda', 'Gacrux', 'Leda', 'Gacrux'],          # 王一雪 · 售货员 (nữ)
+    (10, 'Bài khóa · Mua táo'): ['Gacrux', 'Leda', 'Gacrux', 'Leda', 'Gacrux'],
+    (10, 'Bài khóa · Mua quần áo'): ['Charon', 'Gacrux', 'Charon', 'Gacrux', 'Charon', 'Gacrux'],   # 刘明 · 王一雪
+    (10, 'Mua chuối ở cửa hàng'): ['Sulafat', 'Achird', 'Sulafat', 'Achird'],   # người bán nữ · khách nam
 }
 
 
@@ -30,7 +34,7 @@ def da_that(T, c):
     return c in DA_AM_THAT
 
 
-def so_bai(cap):   # 'baithisbt' (thi thử trên máy, gom Bài 4–9 một lượt) tính là Bài 4 cho bước đẩy
+def so_bai(cap):   # 'baithisbt' (thi thử trên máy, gom Bài 4–10 một lượt) tính là Bài 4 cho bước đẩy
     if str(cap) == 'baithisbt': return 4
     return int(re.search(r'bai(\d+)', str(cap)).group(1))
 
@@ -41,10 +45,11 @@ def tep_bai(cap):
 
 
 def gom_thi(T):
-    """CAP = 'baithisbt': mọi lời nghe của đề "Thi thử trên máy" HSK 3.0 Bài 4–9 chưa có file giọng.
+    """CAP = 'baithisbt': mọi lời nghe của đề "Thi thử trên máy" HSK 3.0 Bài 4–10 chưa có file giọng.
     Đường dẫn file lấy đúng như đề đang trỏ tới (data/bai/sach-bai-tap/thi-N.json, ô 'am')."""
     R = T.CFG['repo']; out, by = [], {}
-    for n in range(4, 10):
+    for n in range(4, 11):
+        if not os.path.isfile(R + 'data/bai/sach-bai-tap/thi-%d.json' % n): continue
         d = json.load(open(R + 'data/bai/sach-bai-tap/thi-%d.json' % n))
         for p in d['phan'][:4]:
             for c in ([p['vd']] if p.get('vd') else []) + p['cau']:
@@ -254,7 +259,7 @@ def day_len_bai(T, cap, tu, den, token, ten, email):
         for k, g in enumerate(nhom, 1):
             T._git('add', *g)
             if k == len(nhom): T._git('add', 'assets/am/ban-do.json', tep_bai(cap))
-            T._git('commit', '-q', '-m', ('Giọng Gemini Thi thử trên máy Bài 4–9: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
+            T._git('commit', '-q', '-m', ('Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
         try:
             T._git('push', url, 'HEAD:' + nhanh, an=token); break
         except RuntimeError as e:

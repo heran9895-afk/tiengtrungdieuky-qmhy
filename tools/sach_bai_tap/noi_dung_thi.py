@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""9 câu bổ sung cho tab "Thi thử trên máy" (HSK 3.0, Bài 4–9): 31 câu của sách bài tập (không tính ngữ âm) + 9 = 40 câu.
+"""9 câu bổ sung cho tab "Thi thử trên máy" (HSK 3.0, Bài 4–10): 31 câu của sách bài tập (không tính ngữ âm) + 9 = 40 câu.
 Câu soạn mới, chỉ dùng chữ đã học tới bài đó. Cô Nhiên duyệt trực tiếp trên web (25/11/2026).
 Mỗi bài: n1..n4 = thêm vào 听力 phần 1–4, d4 = thêm vào 阅读 phần 4, anh3 = hai tranh E, F của 听力 phần 3.
 """
@@ -11,7 +11,8 @@ ALT = {'vd-doc-sach': 'Một cô gái đang đọc sách', 'b4-ong-ba': 'Hai ôn
  'b6-tau-dien': 'Tàu điện ngầm', 'b6-sieu-thi': 'Xe đẩy hàng trong siêu thị', 'b6-dien-thoai': 'Một người đang gọi điện thoại',
  'b7-xem-phim': 'Rạp chiếu phim', 'b7-sach': 'Nhiều quyển sách', 'b7-truong': 'Một ngôi trường', 'b7-ly-tra': 'Một tách trà',
  'b8-ban': 'Cái bàn', 'b8-meo': 'Con mèo', 'b8-hieu-sach': 'Hiệu sách', 'b6-com': 'Một bát cơm', 'b9-ghe': 'Cái ghế', 'b9-tv': 'Cái ti vi',
- 'b9-hat': 'Micro để hát'}
+ 'b9-hat': 'Micro để hát', 'b10-coc': 'Một cái cốc', 'b10-ao': 'Quần áo treo trên giá', 'b10-giay': 'Một đôi giày',
+ 'b10-cua-hang': 'Một cửa hàng nhỏ', 'b10-chuoi': 'Một nải chuối', 'b10-mu': 'Một chiếc mũ', 'vd-tao': 'Những quả táo'}
 
 def an(ten, k): return {'k': k, 'src': A + ten + '.webp', 'alt': ALT[ten]}
 def L(k, han, py): return {'k': k, 'han': han, 'py': py}
@@ -96,4 +97,15 @@ THEM = {
  'n4': [N4('n4-4', ('我家左边是一家书店，右边是一家饭店。', 'Wǒ jiā zuǒbian shì yì jiā shūdiàn, yòubian shì yì jiā fàndiàn.'), ('他家右边是什么？', 'Tā jiā yòubian shì shénme?'), [('书店', 'shūdiàn'), ('饭店', 'fàndiàn'), ('超市', 'chāoshì')], 'B', 'Bên trái nhà tôi là một hiệu sách, bên phải là một nhà hàng. — Hỏi: Bên phải nhà anh ấy là gì?'),
         N4('n4-5', ('我朋友家有一只小狗，我很喜欢和它玩。', 'Wǒ péngyou jiā yǒu yì zhī xiǎo gǒu, wǒ hěn xǐhuan hé tā wán.'), ('谁家有小狗？', 'Shéi jiā yǒu xiǎo gǒu?'), [('他家', 'tā jiā'), ('老师家', 'lǎoshī jiā'), ('他朋友家', 'tā péngyou jiā')], 'C', 'Nhà bạn tôi có một chú chó con, tôi rất thích chơi với nó. — Hỏi: Nhà ai có chó con?')],
  'd4': [D4('d4-5', ('我有三本中文书，两本在桌子上，一本在椅子上。', 'Wǒ yǒu sān běn Zhōngwén shū, liǎng běn zài zhuōzi shang, yì běn zài yǐzi shang.'), ('椅子上有几本书？', 'Yǐzi shang yǒu jǐ běn shū?'), [('一本', 'yì běn'), ('两本', 'liǎng běn'), ('三本', 'sān běn')], 'A', 'Tôi có ba quyển sách tiếng Trung, hai quyển trên bàn, một quyển trên ghế.')]},
+10: {
+ 'n1': [N1('n1-4', '一些香蕉', 'yìxiē xiāngjiāo', ['b10-mu', 'b10-chuoi', 'b10-coc'], 'B', 'một ít chuối'),
+        N1('n1-5', '戴帽子', 'dài màozi', ['b10-giay', 'b10-ao', 'b10-mu'], 'C', 'đội mũ')],
+ 'n2': [N2('n2-4', '这儿的东西贵吗？', 'Zhèr de dōngxi guì ma?', [('不贵，很便宜。', 'Bú guì, hěn piányi.'), ('在那边。', 'Zài nàbiān.'), ('我想买两斤。', 'Wǒ xiǎng mǎi liǎng jīn.')], 'A', 'Đồ ở đây có đắt không?'),
+        N2('n2-5', '你想买什么水果？', 'Nǐ xiǎng mǎi shénme shuǐguǒ?', [('我穿新衣服。', 'Wǒ chuān xīn yīfu.'), ('售货员在那儿。', 'Shòuhuòyuán zài nàr.'), ('我想买一些香蕉。', 'Wǒ xiǎng mǎi yìxiē xiāngjiāo.')], 'C', 'Bạn muốn mua hoa quả gì?')],
+ 'anh3': ['b10-cua-hang', 'b10-mu'],
+ 'n3': [N3('n3-4', ('学校前边有商店吗？', 'Xuéxiào qiánbian yǒu shāngdiàn ma?'), ('有，有一家小商店。', 'Yǒu, yǒu yì jiā xiǎo shāngdiàn.'), 'E', 'Nam: Phía trước trường có cửa hàng không? — Nữ: Có, có một cửa hàng nhỏ.'),
+        N3('n3-5', ('这顶帽子是谁的？', 'Zhè dǐng màozi shì shéi de?'), ('是我的，我很喜欢戴帽子。', 'Shì wǒ de, wǒ hěn xǐhuan dài màozi.'), 'F', 'Nam: Chiếc mũ này của ai? — Nữ: Của mình, mình rất thích đội mũ.')],
+ 'n4': [N4('n4-4', ('这些杯子五块钱一个，那些十块钱一个。', 'Zhèxiē bēizi wǔ kuài qián yí ge, nàxiē shí kuài qián yí ge.'), ('那些杯子多少钱一个？', 'Nàxiē bēizi duōshao qián yí ge?'), [('五块', 'wǔ kuài'), ('十块', 'shí kuài'), ('十五块', 'shíwǔ kuài')], 'B', 'Những cái cốc này năm đồng một cái, những cái kia mười đồng một cái. — Hỏi: Những cái cốc kia bao nhiêu tiền một cái? — mười đồng'),
+        N4('n4-5', ('我想买一双运动鞋，不想买皮鞋。', 'Wǒ xiǎng mǎi yì shuāng yùndòngxié, bù xiǎng mǎi píxié.'), ('他想买什么？', 'Tā xiǎng mǎi shénme?'), [('皮鞋', 'píxié'), ('运动鞋', 'yùndòngxié'), ('帽子', 'màozi')], 'B', 'Tôi muốn mua một đôi giày thể thao, không muốn mua giày da. — Hỏi: Anh ấy muốn mua gì? — giày thể thao')],
+ 'd4': [D4('d4-5', ('我有三条裙子，两条是新的，一条是妈妈给我买的。', 'Wǒ yǒu sān tiáo qúnzi, liǎng tiáo shì xīn de, yì tiáo shì māma gěi wǒ mǎi de.'), ('她有几条新裙子？', 'Tā yǒu jǐ tiáo xīn qúnzi?'), [('一条', 'yì tiáo'), ('两条', 'liǎng tiáo'), ('三条', 'sān tiáo')], 'B', 'Tôi có ba chiếc váy, hai chiếc mới, một chiếc mẹ mua cho. — Hỏi: Cô ấy có mấy chiếc váy mới? — hai chiếc')]},
 }
