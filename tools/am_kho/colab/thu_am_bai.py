@@ -69,6 +69,14 @@ GIONG_NV = {'安妮': 'Leda', '白家月': 'Leda', '陈天中': 'Iapetus', '天�
             '王一雪': 'Gacrux', '李文': 'Achird', '王一飞': 'Puck', '售货员': 'Sulafat'}   # như Ôn tập 1–5 (commit 5fac6880)
 
 
+def tach_doan(han, py=''):
+    """Tách đoạn văn thành [(câu, pinyin)] theo 。？！ ; pinyin tách theo . ? ! (lệch số câu thì bỏ pinyin)."""
+    cs = [x for x in re.findall(r'[^。？！]+[。？！]?', han or '') if x.strip()]
+    ps = [x.strip() for x in re.findall(r'[^.?!]+[.?!]?', py or '') if x.strip()]
+    if len(ps) != len(cs): ps = [''] * len(cs)
+    return list(zip(cs, ps))
+
+
 def gom_ontap(T, cap):
     """CAP = 'baiontap610': mọi câu có loa của Ôn tập tổng hợp Bài 6–10 (data/bai/on-tap-6-10.json) chưa có file:
     loa / câu đúng của các phần trắc nghiệm, cả bài đọc (một giọng), đáp án Bài dịch; bài nghe hội thoại thu từng lượt theo giọng nhân vật."""
@@ -112,7 +120,11 @@ def gom_ontap(T, cap):
         for g in json.load(open(kn))['goi']:
             for c in g['cau']:
                 if c.get('q'): them(c['q'], c.get('qp'), 'khẩu ngữ gói %d' % g['so'])
-                if c.get('h') and '……' not in c['h']: them(c['h'], c.get('p'), 'khẩu ngữ gói %d' % g['so'])
+                if c.get('h') and '……' not in c['h']:
+                    cs = tach_doan(c['h'], c.get('p'))
+                    if len(cs) > 2:                           # đoạn mẫu dài: thu từng câu, nút loa ghép lại (cắt cả đoạn hay hụt)
+                        for h_, p_ in cs: them(h_, p_, 'khẩu ngữ gói %d · từng câu đoạn mẫu' % g['so'])
+                    else: them(c['h'], c.get('p'), 'khẩu ngữ gói %d' % g['so'])
                 for q in c.get('hoi', []) or []: them(q[0], q[1], 'khẩu ngữ gói %d' % g['so'])
     return out, []
 
@@ -134,6 +146,17 @@ def ghep_hoi_thoai_ontap(T):
         ds = [B.get(T.chuan(v['han'])) for v in bd['van']]
         k = T.chuan(''.join(v['han'] for v in bd['van']))
         if all(ds) and all(os.path.exists(R + p) for p in ds) and B.get(k) != '|'.join(ds): B[k] = '|'.join(ds); n += 1
+    kn = R + 'data/bai/khau-ngu-6-10.json'                  # đoạn mẫu khẩu ngữ: phát lần lượt từng câu
+    if os.path.isfile(kn):
+        for g in json.load(open(kn))['goi']:
+            for c in g['cau']:
+                h = c.get('h') or ''
+                if '……' in h: continue
+                cs = tach_doan(h)
+                if len(cs) <= 2: continue
+                ds = [B.get(T.chuan(x)) for x, _ in cs]
+                k = T.chuan(h)
+                if all(ds) and all(os.path.exists(R + p) for p in ds) and B.get(k) != '|'.join(ds): B[k] = '|'.join(ds); n += 1
     json.dump({k: B[k] for k in sorted(B)}, open(f, 'w'), ensure_ascii=False, separators=(',', ':'))
     return n
 
