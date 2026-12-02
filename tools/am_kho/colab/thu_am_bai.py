@@ -107,6 +107,13 @@ def gom_ontap(T, cap):
         for l in h['luot']: them(l['zh'][0], l.get('py'), 'dịch hội thoại')
     for h in di['doanVan']:
         for l in h['cau']: them(l['zh'][0], l.get('py'), 'dịch đoạn văn')
+    kn = R + 'data/bai/khau-ngu-6-10.json'                  # Khẩu ngữ 6–10: câu nghe, câu hỏi, câu mẫu, đoạn mẫu
+    if os.path.isfile(kn):
+        for g in json.load(open(kn))['goi']:
+            for c in g['cau']:
+                if c.get('q'): them(c['q'], c.get('qp'), 'khẩu ngữ gói %d' % g['so'])
+                if c.get('h') and '……' not in c['h']: them(c['h'], c.get('p'), 'khẩu ngữ gói %d' % g['so'])
+                for q in c.get('hoi', []) or []: them(q[0], q[1], 'khẩu ngữ gói %d' % g['so'])
     return out, []
 
 

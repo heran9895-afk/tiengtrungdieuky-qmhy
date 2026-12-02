@@ -192,7 +192,7 @@
 
   /* ---------- chia gói cho lớp ---------- */
   var LOP = [], maLop = ls.get('kn15_lop', 'tay'), DS = [], S = null, dangQuay = false;
-  function khoa() { return 'kn15_chia_' + maLop; }
+  function khoa() { return (/khau-ngu-(\d+-\d+)/.exec(window.QM_KN_TEP || '') || [0, '1-5'])[1].replace(/^1-5$/, 'kn15').replace(/^(\d+)-(\d+)$/, 'kn$1$2') + '_chia_' + maLop; }   // kn15_chia_… (Bài 1–5), kn610_chia_… (Bài 6–10)
   function nap() { S = ls.get(khoa(), null) || {}; S.phan = S.phan || []; S.vang = S.vang || []; S.lichSu = S.lichSu || {}; }
   function luu() { ls.set(khoa(), S); }
   function taiLop() {
