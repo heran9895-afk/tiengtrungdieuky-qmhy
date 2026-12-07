@@ -185,20 +185,22 @@ def sinh(s):
                     out += ch
         else:
             sy = w[1]
-            txt = ''
-            for k, p in enumerate(sy):
-                if k > 0 and p and p[0] in 'aāáǎàeēéěèoōóǒò':
-                    txt += "'"
-                txt += p
-            if len(w) == 3 and re.fullmatch(r'[㐀-鿿]{4}', w[2]) and w[2] not in _tu_khong_gach():
+            def noi_am(ds):
+                t = ''
+                for k, p in enumerate(ds):
+                    if k > 0 and p and p[0] in 'aāáǎàeēéěèoōóǒò':
+                        t += "'"
+                    t += p
+                return t
+            txt = noi_am(sy)
+            if len(w) == 3 and re.fullmatch(r'[㐀-鿿]{4}', w[2]) and w[2] not in _tu_khong_gach() and w[2] not in ('高尔夫球',):
                 noi = '-' if w[2] in _tu else ' '
-                txt = ''.join(sy[:2]) + noi + ''.join(sy[2:])
-                if noi == '-' and sy[2][0] in 'aāáǎàeēéěèoōóǒò':
-                    txt = ''.join(sy[:2]) + '-' + sy[2] + sy[3]
+                txt = noi_am(sy[:2]) + noi + noi_am(sy[2:])
             if out and not out.endswith((' ', '(', '«')) and not (out.endswith('"') and t_open[0]):
                 out += ' '
             out += txt
     out = re.sub(r'\s+([,.!?;:])', r'\1', out).strip()
+    out = re.sub(r'\bge(rén|tǐ)\b', r'ge \1', out)
     # viết hoa đầu câu và sau . ! ?
     out = re.sub(r'(^|[.!?]"?\s+|[:,]\s*"|^")([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])', lambda m: m.group(1) + m.group(2).upper(), out)
     return out
