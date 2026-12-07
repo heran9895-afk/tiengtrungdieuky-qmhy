@@ -65,5 +65,10 @@ for f in sorted(glob.glob('data/tu-vung/cap-*.json')):
 for f in sorted(glob.glob('data/bai/*.json')+glob.glob('data/hsk2/*.json')):
     raw=open(f).read(); d=json.loads(raw)
     for w in d.get('tu',[]): lam(w,f)
-    if sua: open(f,'w').write(json.dumps(d,ensure_ascii=False,indent=1)+('\n' if raw.endswith('\n') else ''))
+    if sua:
+        kw=dict(ensure_ascii=False,indent=1)
+        for k in (dict(ensure_ascii=False,separators=(',',':')),dict(ensure_ascii=False),dict(ensure_ascii=False,indent=1),dict(ensure_ascii=False,indent=2)):
+            if json.dumps(json.loads(raw),**k)==raw.rstrip('\n'): kw=k; break
+        moi=json.dumps(d,**kw)
+        if moi!=raw.rstrip('\n'): open(f,'w').write(moi+('\n' if raw.endswith('\n') else ''))   # giữ kiểu ghi gốc, không đụng file không đổi
 for l in log: print(*l,sep='\t')
