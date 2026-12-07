@@ -35,6 +35,7 @@ R={
 '丑':{'chou3':['XÚ','SỬU']},'什':{'shen2':['THẬP'],'shi2':['THẬP']},'哪':{'na3':['NA'],'na':['NA'],'nei3':['NA']},
 '够':{'gou4':['CÚ']},'做':{'zuo4':['TỐ']},'上':{'shang4':['THƯỢNG'],'shang3':['THƯỢNG'],'shang':['THƯỢNG']},
 '倒':{'dao3':['ĐẢO'],'dao4':['ĐẢO','ĐÁO']},'吃':{'chi1':['KHIẾT','CẬT']},
+'率':{'lv4':['LUẬT'],'lü4':['LUẬT'],'lu:4':['LUẬT'],'shuai4':['SUẤT']},   # lǜ tỉ lệ = LUẬT, shuài dẫn dắt = SUẤT (cô chốt 08/12/2026)
 }
 # Từ Hán Việt đã thành từ tiếng Việt cùng nghĩa: giữ âm quen dùng
 KEEP={'将军','当天','当晚','散步','调查','调动','调度','调研','测量','刁难'}
