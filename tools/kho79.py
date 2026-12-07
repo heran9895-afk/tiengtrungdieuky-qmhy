@@ -380,6 +380,10 @@ def gop(ten):
         d[idx[e['m']]] = y
     ghi_kho(d)
     print(f'Đã gộp {len(dot)} từ vào cap-7-9.json')
+    # mục chưa có giọng Sulafat -> '-' (không phát giọng máy, cô chốt 08/12/2026)
+    sys.path.insert(0, THU)
+    from tat_giong_may import chay
+    print('Đánh dấu "Phát âm đang cập nhật":', chay(), 'ô')
 
 def duyet(ten, out):
     import subprocess

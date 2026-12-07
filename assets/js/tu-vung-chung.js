@@ -135,6 +135,8 @@
       phat();
       return;
     }
+    // Nút chỉ phát file (kho HSK 7–9): chưa có giọng Sulafat thì báo, không dùng giọng máy (cô chốt 08/12/2026)
+    if (nut && nut.classList.contains('chi-file')) return baoLoi('Phát âm đang cập nhật');
     if (!window.speechSynthesis) return baoLoi('Trình duyệt này chưa hỗ trợ đọc. Bạn thử mở bằng Chrome nhé.');
     var u = new SpeechSynthesisUtterance(txt);
     u.lang = 'zh-CN'; if (giong) u.voice = giong; u.rate = txt.length > 4 ? 0.85 : 0.75;
