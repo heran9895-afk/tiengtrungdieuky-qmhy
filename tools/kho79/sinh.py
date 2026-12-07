@@ -36,6 +36,9 @@ SUA = {
     '弟弟': 'dìdi', '妹妹': 'mèimei', '姥姥': 'lǎolao', '叔叔': 'shūshu', '阿姨': 'āyí', '宝宝': 'bǎobao',
     '风筝': 'fēngzheng', '点心': 'diǎnxin', '都会': 'dōu huì', '的话': 'de huà', '地': 'de', '得': 'de',
     '月亮': 'yuèliang', '太阳': 'tàiyáng', '眼睛': 'yǎnjing', '耳朵': 'ěrduo', '头发': 'tóufa',
+    '简朴': 'jiǎnpǔ', '朴素': 'pǔsù', '纯朴': 'chúnpǔ', '朴实': 'pǔshí', '质朴': 'zhìpǔ',
+    '一步一个脚印': 'yí bù yí ge jiǎoyìn', '你好': 'nǐ hǎo', '中国': 'Zhōngguó', '中华民族': 'Zhōnghuá Mínzú',
+    '北京': 'Běijīng', '西安': "Xī'ān", '死海': 'Sǐhǎi', '上海': 'Shànghǎi', '长城': 'Chángchéng',
     '时间': 'shíjiān', '名字': 'míngzi', '桌子': 'zhuōzi', '椅子': 'yǐzi', '房子': 'fángzi',
 }
 SO_DEM = set('一二两三四五六七八九十几这那哪每各某整半')
@@ -111,6 +114,11 @@ def sinh(s):
         if HAN.search(t):
             if t in SUA:
                 words.append(['w', [SUA[t]]])
+                continue
+            # …地 (默默地, 认真地) -> tách, 地 = de
+            if len(t) >= 2 and t[-1] == '地' and t not in _tu:
+                words.append(['w', [x[0] for x in pinyin(t[:-1], style=Style.TONE)], t[:-1]])
+                words.append(['w', ['de']])
                 continue
             # V得 (摔得, 写得…) -> tách, 得 = de
             if len(t) == 2 and t[1] == '得' and t not in _tu:

@@ -234,3 +234,239 @@ c: 墙上出现了一条很长的裂缝，工人说要尽快修补，以免倒�
 cum: 否决提案; 一票否决
 c: 董事会经过表决，否决了这个风险太大的投资计划。 || Hội đồng quản trị qua biểu quyết đã bác bỏ kế hoạch đầu tư quá rủi ro này.
 c: 他的建议刚提出来就被大家否决了，他心里很不服气。 || Đề nghị của anh vừa đưa ra đã bị mọi người bác bỏ, trong lòng anh rất không phục.
+// ---- phần 2: 79-1181 → 79-1240
+@79-1181 | nghia=ấp nở, nở (trứng); (nghĩa bóng) ươm tạo
+cum: 孵化小鸡; 企业孵化
+c: 母鸡在窝里趴了二十多天，小鸡终于孵化出来了。 || Gà mái nằm ấp trong ổ hơn hai mươi ngày, gà con cuối cùng cũng nở ra.
+c: 这所大学建了一个创业孵化中心，帮助学生把好点子变成产品。 || Trường đại học này xây một trung tâm ươm tạo khởi nghiệp, giúp sinh viên biến ý tưởng hay thành sản phẩm.
+@79-1182
+cum: 敷药; 敷面膜
+c: 她的脚扭伤了，医生让她每天用冰袋敷一下，减轻肿痛。 || Cô ấy bị trẹo chân, bác sĩ bảo mỗi ngày chườm túi đá một lúc để giảm sưng đau.
+c: 奶奶把草药捣碎敷在伤口上，没过几天伤就好了，真是不可思议。 || Bà giã nát thảo dược đắp lên vết thương, chưa mấy ngày vết thương đã lành, thật khó tin.
+@79-1183 | hv=PHÙ TRÌ | nghia=nâng đỡ, hỗ trợ, giúp đỡ
+cum: 扶持中小企业; 大力扶持
+c: 政府出台了一系列政策，大力扶持农村的中小企业发展。 || Chính phủ ban hành hàng loạt chính sách, ra sức hỗ trợ doanh nghiệp vừa và nhỏ ở nông thôn phát triển.
+c: 在老师的扶持下，这个害羞的孩子渐渐变得自信了，成绩也很出众。 || Được thầy cô nâng đỡ, đứa trẻ nhút nhát này dần trở nên tự tin, thành tích cũng rất nổi bật.
+@79-1184
+cum: 民族服饰; 服饰搭配
+c: 节日那天，村民们穿上传统的民族服饰，村子里充满了节日的氛围。 || Ngày lễ, dân làng mặc trang phục truyền thống của dân tộc, cả làng tràn ngập không khí lễ hội.
+c: 从一个人的服饰搭配，往往可以看出他的性格和品位。 || Từ cách phối trang phục của một người thường có thể nhìn ra tính cách và gu thẩm mỹ của họ.
+@79-1185
+cum: 服务器故障; 网站服务器
+c: 由于访问的人太多，网站的服务器一度崩溃，无法打开。 || Do lượng truy cập quá lớn, máy chủ của trang web có lúc bị sập, không mở được.
+c: 公司的服务器在夜里进行维护，用户暂时不能登录。 || Máy chủ của công ty bảo trì vào ban đêm, người dùng tạm thời không đăng nhập được.
+@79-1186 | nghia=uống (thuốc)
+cum: 按时服用; 服用药物
+c: 这种药一天服用三次，饭后服用，千万不要随意加大分量。 || Thuốc này uống ngày ba lần sau bữa ăn, tuyệt đối không được tự ý tăng liều lượng.
+c: 孕妇在服用任何药物之前，都应该先咨询医生。 || Phụ nữ mang thai trước khi uống bất kỳ loại thuốc nào cũng nên hỏi ý kiến bác sĩ trước.
+@79-1187 | nghia=① bắt sống (tù binh) ② chinh phục, chiếm được (lòng người)
+cum: 俘获敌人; 俘获人心
+c: 这场战斗中，我军俘获了一百多名敌军士兵。 || Trong trận chiến này, quân ta bắt sống hơn một trăm binh lính địch.
+c: 他用真诚和幽默俘获了女孩的芳心，两人很快就订婚了。 || Anh ấy dùng sự chân thành và hài hước chinh phục trái tim cô gái, hai người nhanh chóng đính hôn.
+@79-1188
+cum: 抓俘虏; 释放俘虏
+c: 战争结束后，双方按照协议交换了俘虏。 || Sau khi chiến tranh kết thúc, hai bên trao đổi tù binh theo thỏa thuận.
+c: 那个士兵被俘虏以后，在敌营里度过了艰难的三年，受尽了耻辱。 || Người lính đó sau khi bị bắt làm tù binh đã trải qua ba năm gian khổ trong trại địch, chịu đủ nhục nhã.
+@79-1189
+cum: 水的浮力; 浮力很大
+c: 死海的海水含盐量很高，浮力很大，人躺在上面不会沉下去。 || Nước Biển Chết có độ mặn rất cao, sức nổi rất lớn, người nằm trên đó không bị chìm.
+c: 救生衣能提供足够的浮力，在风浪中能保住性命，坐船时一定要穿上。 || Áo phao cung cấp đủ sức nổi, giữ được tính mạng giữa sóng gió, khi đi thuyền nhất định phải mặc.
+@79-1190 | nghia=hiện ra, hiện lên (trong đầu, trước mắt)
+cum: 浮现在眼前; 浮现出笑容
+c: 一闻到这种花的芬芳，童年的往事就浮现在我的眼前。 || Vừa ngửi thấy hương thơm của loài hoa này, chuyện thời thơ ấu lại hiện ra trước mắt tôi.
+c: 听到好消息，妈妈脸上浮现出欣慰的笑容。 || Nghe tin vui, trên mặt mẹ hiện lên nụ cười mãn nguyện.
+@79-1191 | nghia=hấp tấp, nôn nóng, thiếu kiên định
+cum: 心态浮躁; 浮躁的社会
+c: 做学问不能太浮躁，要静下心来持之以恒，一步一个脚印。 || Làm học vấn không thể nóng vội, phải tĩnh tâm bền bỉ, đi từng bước chắc chắn.
+c: 在这个浮躁的时代，能够耐心读完一本书的人越来越少了。 || Trong thời đại xô bồ này, người có thể kiên nhẫn đọc hết một cuốn sách ngày càng ít.
+@79-1192 | nghia=① (đgt) bức xạ, phóng xạ ② (đgt) tỏa ra, lan tỏa
+cum: 电磁辐射; 辐射范围
+c: 有人担心手机辐射会影响健康，其实正常使用一般没有问题。 || Có người lo bức xạ điện thoại ảnh hưởng sức khỏe, thực ra dùng bình thường thì không sao.
+c: 这家大型超市开业后，辐射范围覆盖了周边好几个小区，这一带变得越来越繁华。 || Siêu thị lớn này sau khi khai trương, phạm vi ảnh hưởng lan ra mấy khu dân cư xung quanh, khu này ngày càng sầm uất.
+@79-1193 | nghia=phúc, phúc khí, có phúc
+cum: 有福气; 好福气
+c: 老人有三个孝顺的儿女，晚年生活安宁，邻居们都说她真有福气。 || Bà cụ có ba người con hiếu thảo, tuổi già sống yên ổn, hàng xóm đều nói bà thật có phúc.
+c: 能找到一个真心对你好的人，是一种难得的福气。 || Tìm được một người thật lòng tốt với mình là một cái phúc hiếm có.
+@79-1194
+cum: 抚摸头发; 轻轻抚摸
+c: 妈妈轻轻抚摸着孩子的头，安抚他不要害怕。 || Mẹ nhẹ nhàng xoa đầu con, dỗ con đừng sợ.
+c: 小猫很喜欢被人抚摸，一摸它就舒服地闭上眼睛。 || Mèo con rất thích được vuốt ve, vừa vuốt là nó lim dim mắt khoan khoái.
+@79-1195 | nghia=trợ cấp, an ủi giúp đỡ (gia đình người tử nạn, thương binh)
+cum: 抚恤金; 抚恤家属
+c: 那位消防员牺牲后，政府给他的家属发放了抚恤金，并对他进行了表彰。 || Sau khi người lính cứu hỏa ấy hy sinh, chính quyền cấp tiền trợ cấp cho gia đình anh và khen thưởng anh.
+c: 公司按照规定对事故中受伤的员工进行了抚恤和赔偿。 || Công ty theo quy định đã trợ cấp và bồi thường cho nhân viên bị thương trong tai nạn.
+@79-1196
+cum: 抚养孩子; 抚养成人
+c: 父亲去世早，母亲一个人操劳了一辈子，把三个孩子抚养成人。 || Cha mất sớm, mẹ một mình tần tảo cả đời, nuôi ba đứa con khôn lớn.
+c: 离婚后，孩子由谁抚养，两个人一直没有达成一致。 || Sau ly hôn, ai sẽ nuôi con, hai người mãi chưa thống nhất được.
+@79-1197
+cum: 支付抚养费; 抚养费标准
+c: 法院判决父亲每个月支付两千元抚养费，直到孩子成年。 || Tòa án phán quyết người cha mỗi tháng trả hai nghìn tệ tiền cấp dưỡng đến khi con thành niên.
+c: 他离婚后从不按时给抚养费，前妻只好向法院起诉。 || Sau ly hôn anh ta không bao giờ trả tiền cấp dưỡng đúng hạn, vợ cũ đành kiện ra tòa.
+@79-1198
+cum: 一把斧子; 用斧子砍
+c: 爷爷拿起斧子，从容不迫地几下就把那根粗木头劈成了两半。 || Ông cầm rìu lên, ung dung mấy nhát đã bổ khúc gỗ to ấy làm đôi.
+c: 森林里禁止私自用斧子砍树，违者要受到处罚。 || Trong rừng cấm tự ý dùng rìu chặt cây, ai vi phạm sẽ bị xử phạt.
+@79-1199 | nghia=① cúi đầu ② (nghĩa bóng) khuất phục, phục tùng
+cum: 俯首认罪; 俯首听命
+c: 在确凿的证据面前，嫌疑人只好俯首认罪。 || Trước chứng cứ xác thực, nghi phạm đành cúi đầu nhận tội.
+c: 他性格倔强，无论遇到多大的挫折，从来不愿意俯首认输。 || Anh ấy tính bướng bỉnh, dù gặp trắc trở lớn đến đâu cũng chưa bao giờ chịu cúi đầu nhận thua.
+@79-1200 | nghia=phụ đạo, kèm cặp, hướng dẫn (học tập)
+cum: 辅导功课; 心理辅导
+c: 每天晚上，爸爸都会抽出一个小时辅导儿子做功课。 || Tối nào bố cũng dành ra một tiếng kèm con trai làm bài tập.
+c: 学校请了专业老师，为考试压力大的学生提供心理辅导。 || Trường mời giáo viên chuyên nghiệp tư vấn tâm lý cho những học sinh chịu áp lực thi cử lớn.
+@79-1201 | nghia=① (tt) thối rữa ② (tt) hủ bại, tham nhũng
+cum: 腐败现象; 反腐败
+c: 政府加大了反腐败的力度，查处了一批违法的官员。 || Chính phủ đẩy mạnh chống tham nhũng, xử lý một loạt quan chức vi phạm pháp luật.
+c: 天气太热，食物放在外面很容易腐败变质。 || Trời quá nóng, thức ăn để bên ngoài rất dễ thối rữa biến chất.
+@79-1202 | nghia=① thối rữa ② sa đọa, biến chất (tư tưởng)
+cum: 思想腐化; 生活腐化
+c: 有些官员掌握了权力以后生活渐渐腐化，最后走上了犯罪的道路。 || Một số quan chức nắm quyền rồi thì lối sống dần sa đọa, cuối cùng sa vào con đường phạm tội.
+c: 落叶在土里慢慢腐化，变成了植物需要的肥料。 || Lá rụng dần mục rữa trong đất, biến thành phân bón cây cần.
+@79-1203
+cum: 水果腐烂; 腐烂变质
+c: 仓库太潮湿，一大批水果还没运出去就腐烂了。 || Kho quá ẩm, một lượng lớn trái cây chưa kịp chở đi đã thối rữa.
+c: 这些木头长期泡在水里，已经开始腐烂，不能再用了。 || Đống gỗ này ngâm nước lâu ngày, đã bắt đầu mục nát, không dùng được nữa.
+@79-1204 | nghia=① ăn mòn ② (nghĩa bóng) làm hư hỏng, làm sa ngã (tư tưởng)
+cum: 腐蚀金属; 腐蚀思想
+c: 海边空气中含有盐分，铁门很容易被腐蚀生锈。 || Không khí ven biển có muối, cửa sắt rất dễ bị ăn mòn gỉ sét.
+c: 金钱和权力很容易腐蚀一个人的意志，一定要守住底线。 || Tiền bạc và quyền lực rất dễ làm hư hỏng ý chí con người, nhất định phải giữ vững giới hạn.
+@79-1205 | nghia=① mục nát ② (nghĩa bóng) hủ bại, lỗi thời
+cum: 腐朽的木头; 腐朽思想
+c: 这座老房子的木梁已经腐朽，随时有倒塌的危险。 || Xà gỗ của căn nhà cũ này đã mục nát, có nguy cơ sập bất cứ lúc nào.
+c: 年轻人要敢于打破腐朽的旧观念，勇敢追求自己的梦想。 || Người trẻ phải dám phá bỏ quan niệm cũ hủ bại, dũng cảm theo đuổi ước mơ của mình.
+@79-1206 | nghia=trả phí, trả tiền
+cum: 付费会员; 免费和付费
+c: 这个软件的基本功能是免费的，高级功能需要付费才能使用。 || Chức năng cơ bản của phần mềm này miễn phí, chức năng nâng cao phải trả phí mới dùng được.
+c: 越来越多的人愿意为优质的网络课程付费，这已经成为一种风气。 || Ngày càng nhiều người sẵn lòng trả tiền cho khóa học trực tuyến chất lượng cao, việc này đã thành một trào lưu.
+@79-1207
+cum: 付款方式; 分期付款
+c: 这家商店支持多种付款方式，用手机扫码就可以付款。 || Cửa hàng này hỗ trợ nhiều hình thức thanh toán, quét mã bằng điện thoại là trả được.
+c: 房子太贵，他们只好分期付款，每月的还款成了沉甸甸的负担。 || Nhà quá đắt, họ đành trả góp, khoản trả hằng tháng thành gánh nặng trĩu vai.
+@79-1208 | nghia=tiêu cực, mặt trái
+cum: 负面新闻; 负面影响
+c: 一条负面新闻引起了风波，这家公司的股票一天之内跌了不少。 || Một tin tức tiêu cực gây ra sóng gió, cổ phiếu công ty này trong một ngày giảm không ít.
+c: 长时间玩手机对孩子的视力和学习都有负面影响。 || Chơi điện thoại trong thời gian dài ảnh hưởng tiêu cực đến thị lực và việc học của trẻ.
+@79-1209
+c: 父母对子女的教育负有重要责任，不能全部推给学校。 || Cha mẹ có trách nhiệm quan trọng đối với việc giáo dục con cái, không thể đẩy hết cho nhà trường.
+c: 调查表明，这家工厂对这次污染事件负有直接责任，必须严肃处置。 || Điều tra cho thấy nhà máy này chịu trách nhiệm trực tiếp về vụ ô nhiễm lần này, phải xử lý nghiêm.
+@79-1210
+cum: 附上照片; 附在信里
+c: 申请表后面要附上两张近期的照片和身份证复印件，以便辨认。 || Phía sau đơn đăng ký phải đính kèm hai tấm ảnh gần đây và bản sao chứng minh thư để tiện nhận diện.
+c: 他在信里附了一张全家福，让远方的朋友看看他的孩子。 || Anh ấy kèm trong thư một tấm ảnh gia đình để bạn ở phương xa xem các con mình.
+@79-1211 | nghia=① (đgt) kèm theo ② (tt) phụ, thứ yếu
+cum: 附带条件; 附带说明
+c: 对方同意合作，但附带了一个条件：必须在三个月内完成。 || Phía bên kia đồng ý hợp tác nhưng kèm một điều kiện: phải hoàn thành trong ba tháng.
+c: 我买的这台电脑还额外附带了一套正版的办公软件。 || Chiếc máy tính tôi mua còn kèm thêm một bộ phần mềm văn phòng bản quyền.
+@79-1212 | nghia=hùa theo, phụ họa
+cum: 随声附和; 附和别人
+c: 他从来没有自己的看法，领导说什么他都随声附和。 || Anh ta chẳng bao giờ có chính kiến, lãnh đạo nói gì anh cũng hùa theo.
+c: 她一提出这个主意，大家纷纷附和，不约而同地举手赞成。 || Cô vừa đưa ra ý này, mọi người liền hưởng ứng, cùng lúc giơ tay tán thành.
+@79-1213 | nghia=thêm vào, phụ thêm
+cum: 附加条件; 附加费用
+c: 合同里有几条附加条件，签字之前一定要看清楚，免得吃亏。 || Trong hợp đồng có mấy điều kiện kèm theo, trước khi ký nhất định phải xem kỹ kẻo thiệt.
+c: 机票价格虽然便宜，但还要另外附加燃油费和行李费。 || Giá vé máy bay tuy rẻ nhưng còn phải cộng thêm phí nhiên liệu và phí hành lý.
+@79-1214 | nghia=① (đgt) phụ thuộc, trực thuộc ② (tt) trực thuộc
+cum: 附属医院; 附属中学
+c: 她在一所大学的附属医院当护士，工作非常繁忙。 || Cô ấy làm y tá ở bệnh viện trực thuộc một trường đại học, công việc rất bận rộn.
+c: 这所附属中学的教学质量很高，很多家长都想把孩子送来。 || Trường trung học trực thuộc này chất lượng dạy học rất cao, nhiều phụ huynh muốn gửi con vào.
+@79-1215 | nghia=đi đến, đi dự (nơi nào đó)
+cum: 赴京; 赴宴
+c: 下个月他将赴京参加全国比赛，大家都祝他取得好成绩。 || Tháng sau anh ấy sẽ lên Bắc Kinh dự cuộc thi toàn quốc, mọi người đều chúc anh đạt thành tích tốt.
+c: 地震发生后，各地的医疗队纷纷赶赴灾区，奋战在救援第一线。 || Sau động đất, các đội y tế khắp nơi lần lượt đến vùng thiên tai, chiến đấu ở tuyến đầu cứu trợ.
+@79-1216
+cum: 定期复查; 复查结果
+c: 手术后病人要定期到医院复查，看看恢复得怎么样。 || Sau phẫu thuật bệnh nhân phải định kỳ đến bệnh viện tái khám, xem hồi phục thế nào.
+c: 老师对这次考试的试卷进行了复查，发现了两处差错。 || Giáo viên kiểm tra lại bài thi lần này và phát hiện hai chỗ sai sót.
+@79-1217
+cum: 旧病复发; 容易复发
+c: 他的胃病不注意饮食就容易复发，所以平时吃饭很小心。 || Bệnh dạ dày của anh ấy không chú ý ăn uống là dễ tái phát, nên bình thường ăn rất cẩn thận.
+c: 医生叮嘱他，病好以后也要坚持锻炼，以免复发。 || Bác sĩ dặn dò anh khỏi bệnh rồi cũng phải kiên trì tập luyện để tránh tái phát.
+@79-1218 | nghia=① kết hợp, phức hợp ② (người yêu, vợ chồng) quay lại với nhau
+cum: 复合材料; 分手后复合
+c: 这种自行车用的是新型复合材料，又轻又结实。 || Loại xe đạp này dùng vật liệu composite kiểu mới, vừa nhẹ vừa chắc.
+c: 两人分手一年后又复合了，朋友们都觉得出人意料。 || Hai người chia tay một năm lại quay về với nhau, bạn bè đều thấy bất ngờ.
+@79-1219 | nghia=① sống lại, phục sinh ② làm sống lại, khôi phục
+cum: 复活节; 传统复活
+c: 春天来了，冬天里枯黄的草地又复活了，到处一片翠绿。 || Mùa xuân đến, bãi cỏ khô vàng trong mùa đông lại sống dậy, khắp nơi xanh mướt.
+c: 年轻人的参与让这项快要失传的手艺复活了。 || Sự tham gia của người trẻ đã làm sống lại nghề thủ công sắp thất truyền này.
+@79-1220
+cum: 民族复兴; 文化复兴
+c: 实现中华民族的伟大复兴，需要一代又一代人的努力。 || Thực hiện sự phục hưng vĩ đại của dân tộc Trung Hoa cần nỗ lực của bao thế hệ.
+c: 这个古老的小镇靠发展旅游业实现了经济复兴，重现了昔日的繁华。 || Thị trấn cổ này nhờ phát triển du lịch mà kinh tế phục hưng, tái hiện cảnh phồn hoa ngày trước.
+@79-1221
+c: 他的腿伤已经基本复原了，下个月就可以重返球场。 || Vết thương chân của anh ấy cơ bản đã bình phục, tháng sau có thể trở lại sân bóng.
+c: 专家们花了三年时间，才把这幅破损的古画复原。 || Các chuyên gia mất ba năm mới phục chế được bức họa cổ bị hư hại này.
+@79-1222 | hv=PHÓ TÁC DỤNG
+cum: 有副作用; 副作用很小
+c: 这种药效果不错，但是副作用比较大，不能长期服用。 || Thuốc này hiệu quả tốt nhưng tác dụng phụ khá lớn, không thể uống lâu dài.
+c: 过度保护孩子也有副作用，会让孩子失去独立的能力。 || Bảo vệ con quá mức cũng có tác dụng phụ, khiến trẻ mất khả năng tự lập.
+@79-1223
+cum: 赋予权力; 赋予意义
+c: 法律赋予了每个公民平等的权利，任何人都不能剥夺。 || Pháp luật trao cho mỗi công dân quyền bình đẳng, không ai có thể tước đoạt.
+c: 设计师赋予了这座古老建筑新的生命，让它重新充满活力。 || Nhà thiết kế đã thổi sức sống mới vào tòa kiến trúc cổ này, khiến nó lại tràn đầy sức sống.
+@79-1224
+cum: 富含维生素; 富含蛋白质
+c: 鸡蛋和牛奶富含蛋白质，正在长身体的孩子要多吃。 || Trứng và sữa giàu protein, trẻ đang lớn nên ăn nhiều.
+c: 这一带的土壤富含矿物质，种出来的茶叶味道特别好。 || Đất ở vùng này giàu khoáng chất, chè trồng ra có hương vị rất ngon. || Zhè yídài de tǔrǎng fùhán kuàngwùzhì, zhòng chulai de cháyè wèidào tèbié hǎo.
+@79-1225
+cum: 亿万富豪; 当地富豪
+c: 这位富豪出身贫寒，靠自己的努力白手起家。 || Vị phú hào này xuất thân nghèo khó, tay trắng làm nên nhờ nỗ lực của bản thân.
+c: 他虽然是当地有名的富豪，但生活非常简朴，还经常做慈善。 || Tuy là đại gia có tiếng ở địa phương nhưng ông sống rất giản dị, còn thường xuyên làm từ thiện.
+@79-1226
+cum: 国家富强; 富强民主
+c: 只有国家富强了，人民才能过上安定幸福的生活。 || Chỉ khi đất nước giàu mạnh, nhân dân mới có thể sống cuộc sống ổn định hạnh phúc.
+c: 为了祖国的富强，一代代科学家默默地奉献了一生。 || Vì sự giàu mạnh của tổ quốc, bao thế hệ nhà khoa học đã lặng lẽ cống hiến cả đời.
+@79-1227
+cum: 百万富翁; 一夜成为富翁
+c: 他买彩票中了大奖，一夜之间成了百万富翁。 || Anh ta trúng xổ số giải lớn, chỉ sau một đêm thành triệu phú.
+c: 很多富翁并不快乐，金钱并非万能，买不到真正的友谊和亲情。 || Nhiều người giàu không hề hạnh phúc, tiền không phải vạn năng, không mua được tình bạn và tình thân thực sự.
+@79-1228
+cum: 生活富裕; 富裕起来
+c: 这几年村里发展特色农业，农民的生活越来越富裕了。 || Mấy năm nay làng phát triển nông nghiệp đặc sản, đời sống nông dân ngày càng sung túc.
+c: 家里虽然不太富裕，父母却对我们百般宠爱，从来没让我们吃过苦。 || Nhà tuy không giàu có lắm nhưng bố mẹ hết mực cưng chiều, chưa bao giờ để chúng tôi chịu khổ.
+@79-1229
+cum: 生活富足; 富足的国家
+c: 退休后，两位老人过着平静而富足的生活。 || Sau khi nghỉ hưu, hai cụ sống cuộc sống bình yên mà sung túc.
+c: 真正的富足不仅是物质上的，更是精神上的充实。 || Sự sung túc thật sự không chỉ là về vật chất mà còn là sự phong phú về tinh thần.
+@79-1230
+cum: 腹部疼痛; 腹部肌肉
+c: 他突然感到腹部疼痛，朋友当即把他送到了医院。 || Anh ấy đột nhiên đau bụng, bạn lập tức đưa anh vào bệnh viện.
+c: 教练说每天做几组仰卧起坐，可以锻炼腹部的肌肉。 || Huấn luyện viên nói mỗi ngày tập vài hiệp gập bụng có thể rèn luyện cơ bụng.
+@79-1231
+cum: 引起腹泻; 腹泻不止
+c: 他吃了不干净的东西，腹泻了整整两天，真是倒霉。 || Anh ấy ăn phải đồ không sạch, bị tiêu chảy suốt hai ngày, thật xui xẻo.
+c: 夏天天气热，食物容易变质，吃了很可能会引起腹泻。 || Mùa hè trời nóng, thức ăn dễ biến chất, ăn vào rất có thể gây tiêu chảy.
+@79-1232
+cum: 覆盖面积; 白雪覆盖
+c: 一夜大雪过后，整个城市都被白雪覆盖，大街小巷一片洁白。 || Sau một đêm tuyết rơi dày, cả thành phố bị tuyết trắng bao phủ, phố lớn ngõ nhỏ trắng xóa.
+c: 现在网络信号基本覆盖了全国的农村和山区。 || Hiện nay tín hiệu mạng cơ bản đã phủ khắp nông thôn và vùng xa xôi trong cả nước.
+@79-1233 | nghia=(đt) … này, … đó (chỉ người, vật vừa nói tới; văn viết)
+c: 警方表示，该案件仍在进一步调查之中。 || Cảnh sát cho biết vụ án này vẫn đang được điều tra thêm.
+c: 该地区常年干旱少雨，当地政府正在想办法解决用水问题。 || Khu vực này quanh năm khô hạn ít mưa, chính quyền địa phương đang tìm cách giải quyết vấn đề nước dùng.
+@79-1234 | nghia=đổi phiên bản, sửa đổi (sách, báo, phần mềm…)
+c: 这本杂志改版以后，内容更加丰富多彩，销量也增加了。 || Tạp chí này sau khi đổi phiên bản, nội dung phong phú hơn, lượng tiêu thụ cũng tăng.
+c: 这款软件刚刚改版，很多老用户一时还不太习惯。 || Phần mềm này vừa đổi phiên bản, nhiều người dùng cũ nhất thời chưa quen lắm.
+@79-1235
+cum: 改编电影; 改编自小说
+c: 这部电影是根据一本畅销小说改编的，上映后好评如潮。 || Bộ phim này chuyển thể từ một tiểu thuyết bán chạy, sau khi công chiếu được khen ngợi rất nhiều.
+c: 老师把这个故事改编成了话剧，让学生们在晚会上演出。 || Cô giáo chuyển thể câu chuyện này thành kịch nói để học sinh biểu diễn trong buổi văn nghệ.
+@79-1236
+cum: 稍作改动; 改动计划
+c: 由于天气原因，旅行计划稍微做了一些改动。 || Do thời tiết, kế hoạch du lịch được điều chỉnh đôi chút.
+c: 这篇文章写得很好，我只改动了几个错别字。 || Bài văn này viết rất tốt, tôi chỉ sửa mấy lỗi chính tả.
+@79-1237
+c: 改革开放以来，中国的经济发生了翻天覆地的变化。 || Từ khi cải cách mở cửa, kinh tế Trung Quốc đã thay đổi long trời lở đất.
+c: 爷爷常说，是改革开放让他们一家人过上了富裕的日子。 || Ông thường nói chính cải cách mở cửa đã giúp cả nhà ông có cuộc sống sung túc.
+@79-1238 | nghia=cải tiến, cải thiện
+cum: 改良品种; 技术改良
+c: 农业专家改良了水稻品种，产量比以前提高了不少。 || Chuyên gia nông nghiệp cải tiến giống lúa, sản lượng tăng lên đáng kể so với trước.
+c: 经过多次改良，这款汽车的油耗大幅度降低了。 || Qua nhiều lần cải tiến, mức tiêu hao nhiên liệu của mẫu ô tô này giảm mạnh.
+@79-1239
+cum: 改名换姓; 申请改名
+c: 他觉得自己的名字太普通，成年后就去派出所改名了。 || Anh ấy thấy tên mình quá bình thường, đến tuổi trưởng thành liền đến đồn công an đổi tên.
+c: 这家老字号饭店改名以后，生意反而不如从前了。 || Quán ăn lâu đời này sau khi đổi tên, việc buôn bán lại không bằng trước.
+@79-1240
+cum: 改日再谈; 改日拜访
+c: 今天实在太忙了，咱们改日再聚吧，到时候我请客。 || Hôm nay thật sự bận quá, hôm khác chúng ta gặp nhau nhé, lúc đó tôi mời.
+c: 您的好意我心领了，改日一定登门拜访，当面感谢。 || Ý tốt của ông tôi xin ghi nhận, hôm khác nhất định đến nhà thăm hỏi, cảm ơn tận mặt.
