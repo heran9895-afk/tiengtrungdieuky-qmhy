@@ -163,7 +163,7 @@ c: 适当运动可以减压，帮助人们缓解焦虑的情绪。 || Vận đ�
 cum: 焦躁不安; 心情焦躁
 c: 堵车堵了一个多小时，司机们都焦躁起来，不停地按喇叭。 || Kẹt xe hơn một tiếng, các tài xế đều trở nên nóng nảy, bấm còi liên tục.
 c: 面试通知迟迟没有来，他的心情越来越焦躁，连饭都吃不下。 || Thông báo phỏng vấn mãi chưa tới, tâm trạng anh ngày càng bồn chồn, đến cơm cũng nuốt không trôi.
-@79-2063
+@79-2063 | hv=TIỀU THẠCH
 cum: 海边的礁石; 撞上礁石
 c: 海浪不停地拍打着海岸边的礁石，溅起白色的浪花。 || Sóng biển không ngừng vỗ vào đá ngầm ven bờ, tung lên những bọt sóng trắng.
 c: 浓雾中，一艘渔船不小心撞上了礁石，船上的人都被及时救起。 || Trong sương mù dày đặc, một chiếc thuyền đánh cá vô ý đâm vào đá ngầm, người trên thuyền đều được cứu.
@@ -217,10 +217,10 @@ c: 这项减税政策一出台，老百姓和企业都连声叫好。 || Chính 
 cum: 小轿车; 一辆轿车
 c: 他用多年的积蓄买了一辆小轿车，周末常带家人出游。 || Anh dùng tiền tích góp nhiều năm mua một chiếc xe con, cuối tuần thường đưa gia đình đi chơi.
 c: 一辆黑色轿车停在公司门口，几位客人从车里走了出来。 || Một chiếc xe con màu đen đỗ trước cổng công ty, mấy vị khách từ trong xe bước ra.
-@79-2077 | nghia=① đọ sức, ganh đua ② đối đầu, gây khó dễ (với ai, với chính mình) ③ dồn sức, gắng sức
+@79-2077 | nghia=① đọ sức, ganh đua ② đối đầu, gây khó dễ (với ai, với chính mình) ③ dồn sức, gắng sức | hv=GIÁC KÌNH
 c: 两个人暗地里较劲，谁都不想输给对方。 || Hai người ngấm ngầm ganh đua, không ai muốn thua đối phương.
 c: 你别跟自己较劲了，事情已经过去，再后悔也没有用。 || Đừng tự dằn vặt mình nữa, chuyện đã qua rồi, hối hận cũng vô ích.
-@79-2078 | nghia=đọ sức, so tài, đấu
+@79-2078 | nghia=đọ sức, so tài, đấu | hv=GIÁC LƯỢNG
 cum: 实力较量; 一番较量
 c: 经过一番激烈的较量，主队最终以三比零获胜。 || Sau một hồi đọ sức quyết liệt, đội chủ nhà cuối cùng thắng 3–0.
 c: 两家公司在市场上较量了多年，始终不分高下。 || Hai công ty đọ sức trên thị trường nhiều năm, trước sau bất phân thắng bại.
@@ -588,7 +588,7 @@ c: 自从参加了合唱团，奶奶学唱歌的劲头比年轻人还大。 || T
 cum: 晋升职称; 获得晋升
 c: 他工作认真负责，今年被晋升为部门经理。 || Anh làm việc nghiêm túc có trách nhiệm, năm nay được thăng chức trưởng phòng. || Tā gōngzuò rènzhēn fùzé, jīnnián bèi jìnshēng wéi bùmén jīnglǐ.
 c: 在这家公司，员工能否晋升到更高的级别，主要看工作业绩。 || Ở công ty này, nhân viên có được thăng lên cấp bậc cao hơn hay không chủ yếu dựa vào thành tích công việc.
-@79-2174 | nghia=ngâm, nhúng (trong chất lỏng)
+@79-2174 | nghia=ngâm, nhúng (trong chất lỏng) | hv=TẨM BÀO
 cum: 浸泡在水里; 浸泡一夜
 c: 煮绿豆汤之前，最好先把绿豆浸泡几个小时。 || Trước khi nấu chè đậu xanh, tốt nhất nên ngâm đậu xanh vài tiếng.
 c: 暴雨过后，村里不少房屋被浸泡在洪水中，损失惨重。 || Sau trận mưa lớn, nhiều ngôi nhà trong làng bị ngâm trong nước lũ, thiệt hại nặng nề.
@@ -667,7 +667,7 @@ c: 他向我们讲述了那次在海上遇险的惊心动魄的经历。 || Anh 
 cum: 从梦中惊醒; 被雷声惊醒
 c: 半夜他被一阵雷声惊醒，再也睡不着了。 || Nửa đêm anh bị tiếng sấm làm giật mình tỉnh giấc, rồi không ngủ lại được nữa.
 c: 医生的一番话把他惊醒了，他终于下决心戒烟。 || Lời bác sĩ đã làm anh thức tỉnh, cuối cùng anh quyết tâm cai thuốc lá.
-@79-2195
+@79-2195 | hv=KINH NHẠ
 cum: 感到惊讶; 惊讶地问
 c: 看到多年不见的老同学，他惊讶得瞪大了眼睛。 || Gặp lại bạn học cũ nhiều năm không gặp, anh ngạc nhiên trợn tròn mắt.
 c: 这位老人虽已高龄，却仍坚持每天游泳，令人惊讶。 || Ông cụ này tuy đã cao tuổi nhưng vẫn kiên trì bơi mỗi ngày, khiến người ta kinh ngạc.
