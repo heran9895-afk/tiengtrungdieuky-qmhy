@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Sinh dot-<x>.jsonl từ bản soạn gọn dot-<x>.src (chỉ chữ Hán + nghĩa; pinyin tự sinh).
 
+Pinyin: py_cau.py (học lối tách từ từ các câu đã duyệt; đo: python3 tools/kho79/py_cau.py --thu).
+
 Định dạng .src (mỗi từ một khối):
   @79-1121 | nghia=... | hv=... | gc=...     (nghia / hv / gc tuỳ chọn)
   cum: 分泌物; 分泌胃液                         (bỏ dòng này nếu từ không làm cụm)
@@ -18,6 +20,7 @@ from pypinyin import pinyin, Style, load_phrases_dict
 import jieba
 jieba.setLogLevel(60)
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 THU = os.path.dirname(os.path.abspath(__file__))
 GOC = os.path.dirname(os.path.dirname(THU))
 HAN = re.compile(r'[㐀-鿿]')
@@ -106,104 +109,21 @@ def py_tu(w):
     return r
 
 
-def sinh(s):
-    toks = cat(s)
-    words = []  # list of (han, [syllables]) or (punct,)
-    for t in toks:
-        if not t.strip(): continue
-        if HAN.search(t):
-            if t in SUA:
-                words.append(['w', [SUA[t]]])
-                continue
-            # …地 (默默地, 认真地) -> tách, 地 = de
-            if len(t) >= 2 and t[-1] == '地' and t not in _tu:
-                words.append(['w', [x[0] for x in pinyin(t[:-1], style=Style.TONE)], t[:-1]])
-                words.append(['w', ['de']])
-                continue
-            # V得 (摔得, 写得…) -> tách, 得 = de
-            if len(t) == 2 and t[1] == '得' and t not in _tu:
-                words.append(['w', [x[0] for x in pinyin(t[0], style=Style.TONE)], t[0]])
-                words.append(['w', ['de']])
-                continue
-            if len(t) == 2 and t[0] in '这那哪每几两一各某' and t not in _tu:
-                for c in t:
-                    words.append(['w', [x[0] for x in pinyin(c, style=Style.TONE)], c])
-                continue
-            sy = [x[0] for x in pinyin(t, style=Style.TONE)]
-            # 个 lượng từ nhẹ
-            sy = ['ge' if (c == '个' and p == 'gè' and len(t) == 1) else p for c, p in zip(t, sy)]
-            words.append(['w', sy, t])
-        else:
-            words.append(['p', ''.join(c if c in '“”' else DAU.get(c, c) for c in t)])
-    # 个 sau số đếm / chỉ thị -> ge
-    prevc = ''
-    for w in words:
-        if w[0] == 'w' and len(w) == 3:
-            for k, c in enumerate(w[2]):
-                pc = w[2][k - 1] if k > 0 else prevc
-                if c == '个' and pc in SO_DEM and w[1][k] == 'gè':
-                    w[1][k] = 'ge'
-            prevc = w[2][-1]
-        elif w[0] == 'w':
-            prevc = ''
-        else:
-            prevc = ''
-    # biến điệu 一 / 不 (theo âm tiết kế tiếp)
-    flat = []
-    for wi, w in enumerate(words):
-        if w[0] == 'w' and len(w) == 3:
-            for k, c in enumerate(w[2]): flat.append((wi, k, c))
-    def syl(wi, k): return words[wi][1][k]
-    for n, (wi, k, c) in enumerate(flat):
-        if c not in '一不' or n + 1 >= len(flat): continue
-        nwi, nk, _ = flat[n + 1]
-        nt = tone_of(syl(nwi, nk))
-        cur = syl(wi, k)
-        if c == '不' and cur in ('bù',):
-            words[wi][1][k] = 'bú' if nt == 4 else 'bù'
-        if c == '一' and cur in ('yī',):
-            # số đếm thứ tự (第一, 一月, 十一) giữ yī
-            prev = flat[n - 1][2] if n > 0 else ''
-            if (prev and prev in '第十') or words[wi][2] in ('一一', '统一', '唯一', '万一', '一月', '一号'):
-                continue
-            words[wi][1][k] = 'yí' if nt == 4 or (nt == 0 and syl(nwi, nk) == 'ge') else 'yì'
-    out = ''
-    t_open = [0]
-    for w in words:
-        if w[0] == 'p':
-            p = w[1]
-            for ch in p:
-                if ch in ',.!?;:…':
-                    out = out.rstrip() + ch + ' '
-                elif ch == '“' or (ch == '"' and t_open[0] == 0):
-                    out = (out if out.endswith(' ') or not out else out + ' ') + '"'
-                    t_open[0] = 1
-                elif ch == '”' or ch == '"':
-                    out = out.rstrip() + '"' + ' '
-                    t_open[0] = 0
-                else:
-                    out += ch
-        else:
-            sy = w[1]
-            def noi_am(ds):
-                t = ''
-                for k, p in enumerate(ds):
-                    if k > 0 and p and p[0] in 'aāáǎàeēéěèoōóǒò':
-                        t += "'"
-                    t += p
-                return t
-            txt = noi_am(sy)
-            if len(w) == 3 and re.fullmatch(r'[㐀-鿿]{4}', w[2]) and w[2] not in _tu_khong_gach() and w[2] not in ('高尔夫球',):
-                noi = '-' if w[2] in _tu else ' '
-                txt = noi_am(sy[:2]) + noi + noi_am(sy[2:])
-            if out and not out.endswith((' ', '(', '«')) and not (out.endswith('"') and t_open[0]):
-                out += ' '
-            out += txt
-    out = re.sub(r'\s+([,.!?;:])', r'\1', out).strip()
-    out = re.sub(r'\bge(rén|tǐ)\b', r'ge \1', out)
-    # viết hoa đầu câu và sau . ! ?
-    out = re.sub(r'(^|[.!?]"?\s+|[:,]\s*"|^")([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])', lambda m: m.group(1) + m.group(2).upper(), out)
-    return out
+_muc = None
+
+
+def muc(m):
+    global _muc
+    if _muc is None:
+        _muc = {x['Mã']: x for x in json.load(open(os.path.join(GOC, 'data/tu-vung/cap-7-9.json'), encoding='utf-8'))}
+    return _muc.get(m, {})
+
+
+def sinh(s, hoa_dau=True, m=None):
+    """pinyin câu theo lối tách từ của kho (xem py_cau.py); m = mã từ mục đang soạn"""
+    from py_cau import sinh_py
+    x = muc(m) if m else {}
+    return sinh_py(s, hoa_dau, x.get('Chữ Hán'), x.get('Pinyin'))
 
 
 def _tu_khong_gach():
@@ -228,13 +148,20 @@ def doc_src(ten):
             for h in [x.strip() for x in s[4:].split(';') if x.strip()]:
                 if '=' in h:
                     h, p_ = h.split('=', 1)
-                    cur['cum'].append([h.strip(), p_.strip()])
+                    from py_cau import tron
+                    h = h.strip(); may = sinh(h, hoa_dau=False, m=cur['m'])
+                    p_ = tron(h, may, p_.strip())
+                    if may[:1].islower() and p_[:1].isupper(): p_ = p_[:1].lower() + p_[1:]
+                    cur['cum'].append([h, p_])
                 else:
-                    cur['cum'].append([h, sinh(h)])
+                    cur['cum'].append([h, sinh(h, hoa_dau=False, m=cur['m'])])
         elif s.startswith('c:'):
             parts = [x.strip() for x in s[2:].split('||')]
             han = parts[0]; nghia = parts[1] if len(parts) > 1 else ''
-            py = parts[2] if len(parts) > 2 and parts[2] else sinh(han)
+            py = sinh(han, m=cur['m'])
+            if len(parts) > 2 and parts[2]:
+                from py_cau import tron
+                py = tron(han, py, parts[2])   # giữ âm người soạn chọn, tách từ theo máy
             cur['c'].append([han, py, nghia, ''])
     for e in out:
         if not e['cum']: e.pop('cum')
