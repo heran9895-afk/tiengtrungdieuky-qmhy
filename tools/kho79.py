@@ -124,7 +124,7 @@ def py_moi_cach(c):
 def so_han(s):
     return HAN.findall(s)
 
-OK_AM = {('教', 'jiao', 1), ('片', 'pian', 4), ('卷', 'juan', 3), ('觉', 'jiao', 4), ('长', 'chang', 2), ('都', 'dou', 1), ('地', 'de', 0), ('谁', 'shei', 2), ('了', 'le', 0), ('得', 'de', 0), ('着', 'zhe', 0), ('为', 'wei', 4), ('为', 'wei', 2), ('更', 'geng', 4), ('处', 'chu', 4), ('肚', 'du', 4), ('当', 'dang', 1), ('的', 'de', 0), ('和', 'he', 2), ('发', 'fa', 1), ('汗', 'han', 4), ('场', 'chang', 3), ('尽', 'jin', 4), ('划', 'hua', 2), ('假', 'jia', 4), ('铺', 'pu', 1), ('干', 'gan', 1), ('曲', 'qu', 3), ('种', 'zhong', 3), ('种', 'zhong', 4), ('处', 'chu', 3), ('分', 'fen', 4), ('相', 'xiang', 1), ('将', 'jiang', 1), ('难', 'nan', 2), ('朴', 'pu', 3), ('差', 'cha', 1), ('只', 'zhi', 1), ('中', 'zhong', 4), ('应', 'ying', 1), ('哄', 'hong', 1), ('缝', 'feng', 4), ('缝', 'feng', 2), ('切', 'qie', 1), ('磨', 'mo', 4), ('待', 'dai', 1), ('结', 'jie', 1), ('脊', 'ji', 3), ('晃', 'huang', 4), ('框', 'kuang', 4), ('相', 'xiang', 4), ('空', 'kong', 1), ('卷', 'juan', 4), ('倔', 'jue', 4), ('遛', 'liu', 4)}
+OK_AM = {('教', 'jiao', 1), ('片', 'pian', 4), ('卷', 'juan', 3), ('觉', 'jiao', 4), ('长', 'chang', 2), ('都', 'dou', 1), ('地', 'de', 0), ('谁', 'shei', 2), ('了', 'le', 0), ('得', 'de', 0), ('着', 'zhe', 0), ('为', 'wei', 4), ('为', 'wei', 2), ('更', 'geng', 4), ('处', 'chu', 4), ('肚', 'du', 4), ('当', 'dang', 1), ('的', 'de', 0), ('和', 'he', 2), ('发', 'fa', 1), ('汗', 'han', 4), ('场', 'chang', 3), ('尽', 'jin', 4), ('划', 'hua', 2), ('假', 'jia', 4), ('铺', 'pu', 1), ('干', 'gan', 1), ('曲', 'qu', 3), ('种', 'zhong', 3), ('种', 'zhong', 4), ('处', 'chu', 3), ('分', 'fen', 4), ('相', 'xiang', 1), ('将', 'jiang', 1), ('难', 'nan', 2), ('朴', 'pu', 3), ('差', 'cha', 1), ('只', 'zhi', 1), ('中', 'zhong', 4), ('应', 'ying', 1), ('哄', 'hong', 1), ('缝', 'feng', 4), ('缝', 'feng', 2), ('切', 'qie', 1), ('磨', 'mo', 4), ('待', 'dai', 1), ('结', 'jie', 1), ('脊', 'ji', 3), ('晃', 'huang', 4), ('框', 'kuang', 4), ('相', 'xiang', 4), ('空', 'kong', 1), ('卷', 'juan', 4), ('倔', 'jue', 4), ('遛', 'liu', 4), ('撇', 'pie', 3), ('颇', 'po', 1), ('干', 'gan', 4), ('转', 'zhuan', 3), ('将', 'jiang', 4), ('拧', 'ning', 3), ('虎', 'hu', 1), ('踏', 'ta', 1), ('闷', 'men', 1), ('当', 'dang', 4), ('落', 'luo', 4), ('哦', 'o', 4), ('劈', 'pi', 1), ('闷', 'men', 4), ('倒', 'dao', 3), ('糊', 'hu', 1), ('假', 'jia', 4), ('热', 're', 4)}
 
 def kiem_py(han, py, nhan, canh):
     chu = so_han(han)
@@ -235,7 +235,11 @@ def kiem(ten):
         if m not in idx:
             canh.append(f'{m}: không có trong kho'); continue
         i = idx[m]
-        x = d[i]
+        x = dict(d[i])
+        if e.get('tl'):                       # từ loại sửa trong .src
+            x['Từ loại'] = None if e['tl'] == '-' else e['tl']
+        if e.get('py'):
+            x['Pinyin'] = e['py']
         w = x['Chữ Hán']
         if m in thay:
             canh.append(f'{m} {w}: lặp trong đợt')
@@ -246,6 +250,7 @@ def kiem(ten):
         if not can_cum(x) and cum:
             canh.append(f'{m} {w}: không làm cụm (li hợp / không từ loại / liên từ, giới từ...)')
         goc = w.replace('儿', '') if w.endswith('儿') else w
+        goc = re.sub(r'（.*?）|\(.*?\)', '', goc)
         for h, p in cum:
             tam = []
             kiem_py(h, p, f'{m} {w} cụm {h}', tam)

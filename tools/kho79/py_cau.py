@@ -32,14 +32,15 @@ CO_DINH = {'简朴': 'jiǎnpǔ', '朴素': 'pǔsù', '纯朴': 'chúnpǔ', '朴�
            '说教': 'shuōjiào', '都会': 'dōu huì', '之一': 'zhī yī', '局长': 'júzhǎng', '校长': 'xiàozhǎng',
            '部长': 'bùzhǎng', '市长': 'shìzhǎng', '省长': 'shěngzhǎng', '县长': 'xiànzhǎng', '班长': 'bānzhǎng',
            '队长': 'duìzhǎng', '家长': 'jiāzhǎng', '院长': 'yuànzhǎng', '厂长': 'chǎngzhǎng', '村长': 'cūnzhǎng',
-           '死海': 'Sǐhǎi', '外长': 'wàizhǎng', '变得': 'biàn de', '随地': 'suídì', '发展中国家': 'fāzhǎnzhōng guójiā', '北京': 'Běijīng', '上海': 'Shànghǎi', '西安': "Xī'ān", '长城': 'Chángchéng',
+           '死海': 'Sǐhǎi', '外长': 'wàizhǎng', '他人': 'tārén', '入行': 'rùháng', '往上': 'wǎng shàng', '小明': 'Xiǎo Míng', '江南': 'Jiāngnán', '情人节': 'Qíngrén Jié', '成都': 'Chéngdū', '中秋节': 'Zhōngqiū Jié', '牛顿': 'Niúdùn', '黄河': 'Huáng Hé', '长江': 'Cháng Jiāng', '观音': 'Guānyīn', '卡住': 'qiǎzhù', '心地': 'xīndì', '地处': 'dìchǔ', '中肯': 'zhòngkěn', '颇': 'pō', '颇为': 'pōwéi', '还钱': 'huán qián', '变得': 'biàn de', '随地': 'suídì', '发展中国家': 'fāzhǎnzhōng guójiā', '北京': 'Běijīng', '上海': 'Shànghǎi', '西安': "Xī'ān", '长城': 'Chángchéng',
            '组长': 'zǔzhǎng', '科长': 'kēzhǎng', '处长': 'chùzhǎng', '所长': 'suǒzhǎng', '站长': 'zhànzhǎng'}
 # từ 2 chữ kho chưa có (围观, 拱手, 乌龟): lấy từ điển jieba, trừ kiểu định ngữ + danh từ mà kho viết tách
 TD_W, TD_F, TD_TAG, TD_LE = 0.3, 50, ('n', 'v', 'a'), 40
 TD_TRU = set('小大老新旧好多少各每这那太很最不没回用扫买家一两几上下里外前后中内高低长短')
+TN_CHU = set('得胜为相落冲乐')   # chữ đa âm đọc theo thành ngữ (适得其反 dé, 美不胜收 shèng)
 TRO = {'吗', '呢', '吧', '啊', '呀', '啦', '嘛'}
 KHONG_V = set('我你他她它也都还就才又再很太最更并要会能可想说是这那谁已真也个的地得在把被给对和跟从向')
-HAU_TO2 = {'团': 'tuán', '员': 'yuán', '化': 'huà', '性': 'xìng', '者': 'zhě', '率': 'lǜ', '式': 'shì'}
+HAU_TO2 = {'炎': 'yán', '力': 'lì', '期': 'qī', '师': 'shī', '仪': 'yí', '团': 'tuán', '员': 'yuán', '化': 'huà', '性': 'xìng', '者': 'zhě', '率': 'lǜ', '式': 'shì'}
 KET_QUA = set('到完见住掉懂错满透')
 HET = '79-1121'          # các mã 7–9 từ đây trở đi do máy sinh pinyin -> không dùng để học
 
@@ -282,8 +283,10 @@ class Bo:
         doan = re.findall(r'[㐀-鿿]+|[^㐀-鿿]', cau)
         tag = []
         self.jb = set()   # (vị trí, từ) theo cách tách của jieba
+        self.jb_tn = {}   # vị trí -> thành ngữ 4 chữ theo jieba
         for w, f in pseg.cut(cau):
             self.jb.add((len(tag), w))
+            if len(w) == 4 and f == 'i' and HAN.fullmatch(w[0]) and not all(sum(self.lex[x].values()) > 3 if x in self.lex else x in self.kho for x in (w[:2], w[2:])): self.jb_tn[len(tag)] = w
             tag += [f] * len(w)
         toks = []  # [loai, chu, pinyin, vị trí đầu]
         pos = 0
@@ -295,8 +298,10 @@ class Bo:
                 if d.strip(): toks.append(['p', d, DAU.get(d, d), pos])
                 pos += len(d)
         self.ngu_canh(toks)
+        self.thanh_ngu(toks)
         self.tag = lambda t: tag[t[3]] if 0 <= t[3] < len(tag) else ''
         self.tag_cuoi = lambda t: tag[t[3] + len(t[1]) - 1] if t[3] + len(t[1]) - 1 < len(tag) else ''
+        self.lay(toks)
         self.luat(toks)
         return self.noi(toks, hoa_dau)
 
@@ -316,6 +321,10 @@ class Bo:
             if len(w) == 2 and w[0] == '多' and W(k - 1) and toks[k - 1][1][-1] in '十百千万亿两几' :
                 t[1] = '多'; t[2] = 'duō'
                 toks.insert(k + 1, ['w', w[1], self.dang(w[1]), t[3] + 1])
+                continue
+            # 个人 (cá nhân) khi trước nó không phải số / chỉ thị
+            if w == '个' and W(k + 1) and toks[k + 1][1] == '人' and not (W(k - 1) and toks[k - 1][1][-1] in '一二三四五六七八九十两几每这那哪各整半百千万多'):
+                t[1] = '个人'; t[2] = 'gèrén'; del toks[k + 1]
                 continue
             # A不A / A一A
             if w in '不一' and W(k - 1) and W(k + 1) and toks[k - 1][1] == toks[k + 1][1] and len(toks[k - 1][1]) == 1:
@@ -342,9 +351,15 @@ class Bo:
                     t[2] = 'dì'
                 else:
                     t[2] = 'de'
-            elif w == '为' and W(k - 1) and toks[k - 1][1][-1] in '成作称认视选改分变化转结纳定列命誉评名以划译':
+            elif w == '为' and ((W(k - 1) and toks[k - 1][1][-1] in '成作称认视选改分变化转结纳定列命誉评名以划译聘升颇封') or
+                               (any(x[1] == '以' for x in toks[max(0, k - 6):k]) and not (W(k + 1) and toks[k + 1][1] in ('了', '什么'))) or
+                               (W(k + 1) and toks[k + 1][1] in ('官', '人', '首', '主', '止'))):
                 t[2] = 'wéi'
-            elif w == '长' and ((W(k + 1) and toks[k + 1][1][0] in '得大成出身高胖满' and not (W(k - 1) and toks[k - 1][1][-1] in '太很最更真多好么')) or (W(k - 1) and toks[k - 1][1][-1] in '局校部市省县科院组班队家处厂所站社团州镇村')):
+            elif w == '数' and W(k + 1) and toks[k + 1][1][:1] in '月年日天十百千万':
+                t[2] = 'shù'
+            elif w == '还' and ((W(k + 1) and toks[k + 1][1][:1] in '钱书款债给清') or (W(k - 1) and toks[k - 1][1] in ('不', '没', '要', '归', '偿') and not W(k + 1))):
+                t[2] = 'huán'
+            elif w == '长' and ((W(k + 1) and toks[k + 1][1][0] in '得大成出身高胖满着' and not (W(k - 1) and toks[k - 1][1][-1] in '太很最更真多好么')) or (W(k - 1) and toks[k - 1][1][-1] in '局校部市省县科院组班队家处厂所站社团州镇村')):
                 t[2] = 'zhǎng'
             elif w == '假' and not ((W(k - 1) and toks[k - 1][1][-1] in '请放休度寒暑病事婚产') or (W(k + 1) and toks[k + 1][1][0] in '期日条')):
                 t[2] = 'jiǎ'
@@ -438,6 +453,29 @@ class Bo:
             out.append(t)
         toks[:] = out
 
+    def thanh_ngu(self, toks):
+        """thành ngữ 4 chữ (jieba nhận ra) mà kho chưa có: kho viết TÁCH theo từ, nhưng đọc âm theo cả thành ngữ
+        (适得其反 dé, 美不胜收 shèng); token nằm gọn trong thành ngữ được đọc lại theo pypinyin của cả cụm"""
+        for t0 in list(toks):
+            w = self.jb_tn.get(t0[3]) if t0[0] == 'w' else None
+            if not w: continue
+            sy = [x[0] for x in pinyin(w, style=Style.TONE)]
+            for t in toks:
+                if t[0] == 'w' and t0[3] <= t[3] and t[3] + len(t[1]) <= t0[3] + 4 and len(t[1]) == 1 and t[1] in TN_CHU:
+                    t[2] = sy[t[3] - t0[3]]
+
+    def lay(self, toks):
+        """AA láy không phải động từ (个个, 茫茫, 连连): viết liền, giữ thanh"""
+        out = []
+        for t in toks:
+            if out and t[0] == 'w' and out[-1][0] == 'w' and len(t[1]) == 1 and out[-1][1] == t[1] and t[1] not in '一不了的' \
+                    and not self.tag_cuoi(t).startswith('v') and self.tag_cuoi(t)[:1] not in ('n',):
+                p_ = pinyin(t[1], style=Style.TONE)[0][0]
+                out[-1] = ['w', t[1] * 2, p_ + p_, out[-1][3]]
+                continue
+            out.append(t)
+        toks[:] = out
+
     def ngu_canh(self, toks):
         """từ kho chưa có nhưng pypinyin biết là từ có chữ đa âm (盐分 fèn, 稀薄 bó, 本末倒置 dào):
         gộp các token liền nhau khớp trọn từ đó và đọc theo từ"""
@@ -452,6 +490,7 @@ class Bo:
                     s_ += toks[j][1]; j += 1
                 if len(s_) != L or j - i < 2 or s_ not in PHRASES_DICT: continue
                 if s_[0] in '一不' or set(s_) & set('的了着得地个') or self.tach_dem.get(s_, 0): continue
+                if L == 4 and pseg.dt.word_tag_tab.get(s_, '') != 'i' and all((sum(self.lex[x].values()) > 3 if x in self.lex else x in self.kho) for x in (s_[:2], s_[2:])): continue
                 if (toks[i][3], s_) not in self.jb: continue
                 sy = [x[0] for x in PHRASES_DICT[s_]]
                 hien = [am for t in toks[i:j] for am in (am_tung_chu(t[2], list(t[1])) or [''] * len(t[1]))]
