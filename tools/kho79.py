@@ -5,6 +5,8 @@ Dữ liệu soạn: tools/kho79/dot-<tên>.jsonl, mỗi dòng một từ:
   {"m": "79-0131", "cum": [["立碑", "lì bēi"], ...],
    "c": [["câu", "pinyin", "nghĩa (bỏ trống nếu câu không có từ mới)", "đọc (bỏ trống nếu không cần)"], [...]]}
 
+Trong .src: @79-xxxx | nghia=... | hv=... | py=pinyin từ mục | tl=từ loại (chỉ ghi khi sửa).
+
 Cách dùng:
   python3 tools/kho79.py kiem dot-b      # kiểm tra, in cảnh báo
   python3 tools/kho79.py gop dot-b       # gộp vào data/tu-vung/cap-7-9.json
@@ -358,6 +360,11 @@ def gop(ten):
             x['Đọc từ'] = e['doctu']
         if e.get('hv'):
             x['Âm Hán Việt'] = e['hv']
+        if e.get('py'):                      # sửa pinyin từ mục (đã đối chiếu)
+            x['Pinyin'] = e['py']
+        if e.get('tl'):                      # sửa từ loại; tl=- để bỏ trống
+            if e['tl'] == '-': x.pop('Từ loại', None)
+            else: x['Từ loại'] = e['tl']
         if e.get('cum'):
             x['Cụm từ'] = '\n'.join(f'{h} | {p}' for h, p in e['cum'])
         for n, (s, p, v, dd) in enumerate(e['c'], 1):

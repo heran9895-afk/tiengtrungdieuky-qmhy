@@ -4,7 +4,7 @@
 Pinyin: py_cau.py (học lối tách từ từ các câu đã duyệt; đo: python3 tools/kho79/py_cau.py --thu).
 
 Định dạng .src (mỗi từ một khối):
-  @79-1121 | nghia=... | hv=... | gc=...     (nghia / hv / gc tuỳ chọn)
+  @79-1121 | nghia=... | hv=... | py=... | tl=...   (tuỳ chọn; py/tl chỉ ghi khi sửa pinyin/từ loại từ mục)
   cum: 分泌物; 分泌胃液                         (bỏ dòng này nếu từ không làm cụm)
   c: câu thứ nhất。 || nghĩa tiếng Việt
   c: câu thứ hai。 || nghĩa tiếng Việt
@@ -119,11 +119,14 @@ def muc(m):
     return _muc.get(m, {})
 
 
+PY_SUA = {}   # mã -> pinyin từ mục đã sửa trong .src (py=...)
+
+
 def sinh(s, hoa_dau=True, m=None):
     """pinyin câu theo lối tách từ của kho (xem py_cau.py); m = mã từ mục đang soạn"""
     from py_cau import sinh_py
     x = muc(m) if m else {}
-    return sinh_py(s, hoa_dau, x.get('Chữ Hán'), x.get('Pinyin'))
+    return sinh_py(s, hoa_dau, x.get('Chữ Hán'), PY_SUA.get(m) or x.get('Pinyin'))
 
 
 def _tu_khong_gach():
@@ -143,6 +146,7 @@ def doc_src(ten):
             for kv in parts[1:]:
                 k, v = kv.split('=', 1); cur[k.strip()] = v.strip()
             cur['cum'] = []; cur['c'] = []
+            if cur.get('py'): PY_SUA[cur['m']] = cur['py']
             out.append(cur)
         elif s.startswith('cum:'):
             for h in [x.strip() for x in s[4:].split(';') if x.strip()]:
