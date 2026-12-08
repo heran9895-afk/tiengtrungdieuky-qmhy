@@ -8,7 +8,8 @@ Pinyin: py_cau.py (học lối tách từ từ các câu đã duyệt; đo: pyth
   cum: 分泌物; 分泌胃液                         (bỏ dòng này nếu từ không làm cụm)
   c: câu thứ nhất。 || nghĩa tiếng Việt
   c: câu thứ hai。 || nghĩa tiếng Việt
-Pinyin viết tay (khi máy đoán sai chữ đa âm): thêm sau nghĩa '|| pinyin'.
+Pinyin viết tay (khi máy đoán sai chữ đa âm): thêm sau nghĩa '|| pinyin' (máy giữ âm, tự tách từ);
+'|| !pinyin' = giữ nguyên toàn bộ (cả tách từ, viết hoa). Cụm: 'cum: 中秋=!Zhōngqiū'.
 Cột Đọc để trống (giọng Sulafat thu sau, cô chốt 08/12/2026).
 
   python3 tools/kho79/sinh.py dot-h          # ghi tools/kho79/dot-h.jsonl
@@ -153,7 +154,10 @@ def doc_src(ten):
                 if '=' in h:
                     h, p_ = h.split('=', 1)
                     from py_cau import tron
-                    h = h.strip(); may = sinh(h, hoa_dau=False, m=cur['m'])
+                    h = h.strip()
+                    if p_.strip().startswith('!'):
+                        cur['cum'].append([h, p_.strip()[1:].strip()]); continue
+                    may = sinh(h, hoa_dau=False, m=cur['m'])
                     p_ = tron(h, may, p_.strip())
                     if may[:1].islower() and p_[:1].isupper(): p_ = p_[:1].lower() + p_[1:]
                     cur['cum'].append([h, p_])
@@ -163,7 +167,9 @@ def doc_src(ten):
             parts = [x.strip() for x in s[2:].split('||')]
             han = parts[0]; nghia = parts[1] if len(parts) > 1 else ''
             py = sinh(han, m=cur['m'])
-            if len(parts) > 2 and parts[2]:
+            if len(parts) > 2 and parts[2].startswith('!'):
+                py = parts[2][1:].strip()        # '!' = giữ nguyên pinyin viết tay (cả cách tách từ)
+            elif len(parts) > 2 and parts[2]:
                 from py_cau import tron
                 py = tron(han, py, parts[2])   # giữ âm người soạn chọn, tách từ theo máy
             cur['c'].append([han, py, nghia, ''])

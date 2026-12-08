@@ -32,7 +32,7 @@ CO_DINH = {'简朴': 'jiǎnpǔ', '朴素': 'pǔsù', '纯朴': 'chúnpǔ', '朴�
            '说教': 'shuōjiào', '都会': 'dōu huì', '之一': 'zhī yī', '局长': 'júzhǎng', '校长': 'xiàozhǎng',
            '部长': 'bùzhǎng', '市长': 'shìzhǎng', '省长': 'shěngzhǎng', '县长': 'xiànzhǎng', '班长': 'bānzhǎng',
            '队长': 'duìzhǎng', '家长': 'jiāzhǎng', '院长': 'yuànzhǎng', '厂长': 'chǎngzhǎng', '村长': 'cūnzhǎng',
-           '死海': 'Sǐhǎi', '中国': 'Zhōngguó', '北京': 'Běijīng', '上海': 'Shànghǎi', '西安': "Xī'ān", '长城': 'Chángchéng',
+           '死海': 'Sǐhǎi', '外长': 'wàizhǎng', '发展中国家': 'fāzhǎnzhōng guójiā', '北京': 'Běijīng', '上海': 'Shànghǎi', '西安': "Xī'ān", '长城': 'Chángchéng',
            '组长': 'zǔzhǎng', '科长': 'kēzhǎng', '处长': 'chùzhǎng', '所长': 'suǒzhǎng', '站长': 'zhànzhǎng'}
 # từ 2 chữ kho chưa có (围观, 拱手, 乌龟): lấy từ điển jieba, trừ kiểu định ngữ + danh từ mà kho viết tách
 TD_W, TD_F, TD_TAG, TD_LE = 0.3, 50, ('n', 'v', 'a'), 40
@@ -344,7 +344,7 @@ class Bo:
                     t[2] = 'de'
             elif w == '为' and W(k - 1) and toks[k - 1][1][-1] in '成作称认视选改分变化转结纳定列命誉评名以划译':
                 t[2] = 'wéi'
-            elif w == '长' and ((W(k + 1) and toks[k + 1][1][0] in '得大成出了身高胖满') or (W(k - 1) and toks[k - 1][1][-1] in '局校部市省县科院组班队家处厂所站社团州镇村')):
+            elif w == '长' and ((W(k + 1) and toks[k + 1][1][0] in '得大成出身高胖满' and not (W(k - 1) and toks[k - 1][1][-1] in '太很最更真多好么')) or (W(k - 1) and toks[k - 1][1][-1] in '局校部市省县科院组班队家处厂所站社团州镇村')):
                 t[2] = 'zhǎng'
             elif w == '假' and not ((W(k - 1) and toks[k - 1][1][-1] in '请放休度寒暑病事婚产') or (W(k + 1) and toks[k + 1][1][0] in '期日条')):
                 t[2] = 'jiǎ'
@@ -379,7 +379,7 @@ class Bo:
             if 'khoa' in t: continue
             if w == '不':
                 a, b = truoc(i), ke(i)
-                if a and b and len(a[1]) == 1 and self.tag_cuoi(a)[:1] in ('v', 'a') and (b[1][0] in BO_NGU or b[1] in ('干净', '明白', '清楚')) and len(b[1]) <= 2 and a[1] not in KHONG_V:
+                if a and b and ((a[3], a[1] + '不' + b[1][:1]) in self.jb or (a[3], a[1] + '不' + b[1]) in self.jb or (len(a[1]) == 1 and self.tag_cuoi(a)[:1] in ('v', 'a') and (b[1][0] in BO_NGU or b[1] in ('干净', '明白', '清楚')) and len(b[1]) <= 2 and a[1] not in KHONG_V)):
                     t[2] = 'bu'
                 elif b:
                     t[2] = 'bú' if thanh(self.am_dau(b[2])) == 4 else 'bù'
