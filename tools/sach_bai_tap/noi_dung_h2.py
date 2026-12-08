@@ -269,6 +269,37 @@ BAI.append({'bai': 7, 'ten': '今天几号？', 'tenViet': 'Hôm nay là ngày m
  D3x(' (2)', hang('d3b', [('（　）问，这 是 你 的 书 吗？', 'A'), ('请（　），你 叫 什么 名字？', 'B'), ('我 明天（　）学校。', 'C'), ('我 明天（　）书。', 'D')], d3), ['请', '问', '去', '看', '书']),
 ]})
 
+# ================================================================== BÀI 8
+COM = ('b6-com', 'Một bát cơm'); TRA = ('b7-ly-tra', 'Một tách trà'); COC = ('b10-coc', 'Một cái cốc'); CHG = ('b10-cua-hang', 'Một cửa hàng')
+MUA = ('b6-sieu-thi', 'Người đang mua đồ ở cửa hàng')
+BAI.append({'bai': 8, 'ten': '我想喝茶。', 'tenViet': 'Tôi muốn uống trà.', 'phan': [
+ phan(P_AT, 'at', [('xiang3', ['xiang1', 'jiang3', 'xian3']), ('he1', ['he2', 'ke1', 'hei1']), ('cha2', ['cha1', 'ca2', 'sha2']), ('fan4', ['fan3', 'fang4', 'huan4']),
+                   ('xia4', ['xia1', 'jia4', 'qia4']), ('wu3', ['wu4', 'hu3', 'wo3']), ('dian4', ['dian3', 'tian4', 'diang4']), ('mai3', ['mai4', 'mei3', 'nai3']),
+                   ('qian2', ['qian1', 'jian2', 'qiang2']), ('kuai4', ['kuai3', 'guai4', 'huai4'])]),
+ phan(P_N1, 'nghe', [
+   n1('n1-1', '喝 茶', [TRA, COM, CHG], 'A', 'uống trà'),
+   n1('n1-2', '米饭', [COC, COM, TRA], 'B', 'cơm'),
+   n1('n1-3', '商店', [TR, COC, CHG], 'C', 'cửa hàng'),
+   n1('n1-4', '杯子', [COC, SA, COM], 'A', 'cái cốc')]),
+ phan(P_N3, 'tranh', [
+   n3('n3-1', '你 想 喝 什么？', '我 想 喝 茶。', 'A', 'A: Bạn muốn uống gì? — B: Mình muốn uống trà.'),
+   n3('n3-2', '你 想 吃 什么？', '我 想 吃 米饭。', 'B', 'A: Bạn muốn ăn gì? — B: Mình muốn ăn cơm.'),
+   n3('n3-3', '这个 杯子 多少 钱？', '二十八 块。', 'C', 'A: Cái cốc này bao nhiêu tiền? — B: 28 đồng.'),
+   n3('n3-4', '下午 你 去 哪儿？', '我 去 商店 买 东西。', 'D', 'A: Buổi chiều bạn đi đâu? — B: Mình đến cửa hàng mua đồ.')],
+   anh=anh([TRA, COM, COC, MUA])),
+ phan(P_N4, 'nghe', [
+   n4('n4-1', '我 不 想 喝 茶，我 想 喝 水。', '他 想 喝 什么？', ['茶', '水', '米饭'], 'B', 'Tôi không muốn uống trà, tôi muốn uống nước. — Hỏi: Anh ấy muốn uống gì? — Nước'),
+   n4('n4-2', '今天 下午 我 想 去 商店 买 一 个 杯子。', '他 想 买 什么？', ['杯子', '书', '茶'], 'A', 'Chiều nay tôi muốn đến cửa hàng mua một cái cốc. — Hỏi: Anh ấy muốn mua gì? — Cái cốc'),
+   n4('n4-3', '这个 杯子 二十八 块，那个 杯子 十八 块。', '那个 杯子 多少 钱？', ['八 块', '十八 块', '二十八 块'], 'B', 'Cái cốc này 28 đồng, cái cốc kia 18 đồng. — Hỏi: Cái cốc kia bao nhiêu tiền? — 18 đồng'),
+   n4('n4-4', '我 的 汉语 书 三十 块 钱。', '他 的 汉语 书 多少 钱？', ['十三 块', '三 块', '三十 块'], 'C', 'Sách tiếng Trung của tôi 30 đồng. — Hỏi: Sách tiếng Trung của anh ấy bao nhiêu tiền? — 30 đồng')]),
+ phan(P_D1, 'doc-tranh', hang('d1', [('我 想 喝 茶。', 'A'), ('我 想 吃 米饭。', 'B'), ('这 是 我 的 杯子。', 'C'), ('我 去 商店 买 东西。', 'D'), ('我 想 看 书。', 'E')], d1),
+   anh=anh([TRA, COM, COC, MUA, SA, TR])),
+ phan(P_D2, 'doc-ghep', hang('d2', [('你 想 喝 什么？', 'A'), ('这个 杯子 多少 钱？', 'B'), ('下午 你 想 做 什么？', 'C'), ('你 会 写 多少 汉字？', 'D'), ('那个 人 是 谁？', 'E')], d2),
+   luaChon=lc(cap=True, items=['我 想 喝 水。', '十八 块 钱。', '我 想 去 商店。', '我 会 写 五十 个。', '那 是 我 的 汉语 老师。', '不 客气。'])),
+ D3x(' (1)', hang('d3a', [('我（　）喝 中国 茶。', 'A'), ('我们 学校 有 八十（　）老师。', 'B'), ('你 的 汉语 书（　）钱？', 'C'), ('这个 杯子 二十八（　）。', 'D')], d3), ['想', '个', '多少', '块', '这']),
+ D3x(' (2)', hang('d3b', [('（　）是 我 的 杯子。', 'A'), ('今天（　）我 想 去 学校。', 'B'), ('我 想 去（　）买 一 个 杯子。', 'C'), ('你 想（　）什么？', 'D')], d3), ['这', '下午', '商店', '买', '钱']),
+]})
+
 # ------------------------------------------------------------------ gắn câu ví dụ (例如) như khuôn HSK 3.0 (cùng ví dụ của sách; file giọng, ảnh đã có)
 for _b in BAI:
     _b['phienBan'] = '2026-11-24a'

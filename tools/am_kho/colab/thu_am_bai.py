@@ -15,6 +15,7 @@ VAI = {
     (6, 'Bài khóa · Ngày mai đi siêu thị'): ['Achird', 'Leda', 'Achird', 'Leda'],
     (6, 'Bài đọc thêm · Bạn tôi Lý Nguyệt'): ['Sulafat'] * 4,   # HSK 2.0 Bài 6: bài đọc một người kể
     (7, 'Bài đọc thêm · Tiểu Nguyệt'): ['Sulafat'] * 4,   # HSK 2.0 Bài 7: bài đọc một người kể
+    (8, 'Bài đọc thêm · Đi mua cốc'): ['Sulafat'] * 4,   # HSK 2.0 Bài 8: bài đọc một người kể
     (7, 'Bài khóa · Hẹn gặp lúc 2 giờ chiều'): ['Leda', 'Gacrux', 'Leda', 'Gacrux'],
     (7, 'Bài khóa · Xem phim hay còn việc'): ['Achird', 'Leda', 'Achird', 'Leda'],
     (7, 'Bài khóa · Đang ở đâu thế'): ['Gacrux', 'Charon', 'Gacrux', 'Gacrux', 'Charon'],

@@ -1,0 +1,2591 @@
+{
+ "bai": "8",
+ "chuongTrinh": "HSK 2.0",
+ "ten": "第八课：我想喝茶。",
+ "tenViet": "Bài 8: Tôi muốn uống trà.",
+ "pinyinTen": "Dì bā kè: Wǒ xiǎng hē chá.",
+ "tenRieng": [],
+ "maBaiTap": "h2-bai8-bai-tap",
+ "tu": [
+  {
+   "Mã": "1-0400",
+   "Chữ Hán": "想",
+   "Pinyin": "xiǎng",
+   "Âm Hán Việt": "TƯỞNG",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "muốn; nhớ",
+   "Cấp HSK": "1",
+   "Thuận bút": "想",
+   "Cụm từ": "想去 | xiǎng qù\n想喝茶 | xiǎng hē chá\n不想写 | bù xiǎng xiě\n想朋友 | xiǎng péngyou",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "你们想不想去中国？",
+   "Pinyin câu 1": "Nǐmen xiǎng bu xiǎng qù Zhōngguó?",
+   "Nghĩa câu 1": "Các bạn có muốn đi Trung Quốc không?",
+   "Đọc câu 1": "",
+   "Câu 2": "我很想我的爸爸妈妈。",
+   "Pinyin câu 2": "Wǒ hěn xiǎng wǒ de bàba māma.",
+   "Nghĩa câu 2": "Tôi rất nhớ bố mẹ tôi.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0144",
+   "Chữ Hán": "喝",
+   "Pinyin": "hē",
+   "Âm Hán Việt": "HÁT",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "uống",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "喝茶 | hē chá\n喝水 | hē shuǐ\n想喝什么 | xiǎng hē shénme",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你喝茶吗？\nB：我不喝茶，我喝水。",
+   "Pinyin câu 1": "A: Nǐ hē chá ma?\nB: Wǒ bù hē chá, wǒ hē shuǐ.",
+   "Nghĩa câu 1": "A: Bạn uống trà không?\nB: Mình không uống trà, mình uống nước.",
+   "Đọc câu 1": "",
+   "Câu 2": "你们喝不喝茶？",
+   "Pinyin câu 2": "Nǐmen hē bu hē chá?",
+   "Nghĩa câu 2": "Các bạn có uống trà không?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0037",
+   "Chữ Hán": "茶",
+   "Pinyin": "chá",
+   "Âm Hán Việt": "TRÀ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "trà, chè",
+   "Cấp HSK": "1",
+   "Thuận bút": "茶",
+   "Cụm từ": "中国茶 | Zhōngguó chá\n越南茶 | Yuènán chá\n一杯茶 | yì bēi chá",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "中国茶很好喝。",
+   "Pinyin câu 1": "Zhōngguó chá hěn hǎohē.",
+   "Nghĩa câu 1": "Trà Trung Quốc rất ngon.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你想喝什么？\nB：我想喝茶。",
+   "Pinyin câu 2": "A: Nǐ xiǎng hē shénme?\nB: Wǒ xiǎng hē chá.",
+   "Nghĩa câu 2": "A: Bạn muốn uống gì?\nB: Mình muốn uống trà.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0046",
+   "Chữ Hán": "吃",
+   "Pinyin": "chī",
+   "Âm Hán Việt": "KHIẾT",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "ăn",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "吃米饭 | chī mǐfàn\n吃饭 | chī fàn\n吃中国菜 | chī Zhōngguó cài",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你想吃什么？\nB：我想吃米饭。",
+   "Pinyin câu 1": "A: Nǐ xiǎng chī shénme?\nB: Wǒ xiǎng chī mǐfàn.",
+   "Nghĩa câu 1": "A: Bạn muốn ăn gì?\nB: Mình muốn ăn cơm.",
+   "Đọc câu 1": "",
+   "Câu 2": "今天我想吃越南菜。",
+   "Pinyin câu 2": "Jīntiān wǒ xiǎng chī Yuènán cài.",
+   "Nghĩa câu 2": "Hôm nay tôi muốn ăn món Việt Nam.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0242",
+   "Chữ Hán": "米饭",
+   "Pinyin": "mǐfàn",
+   "Âm Hán Việt": "MỄ PHẠN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cơm",
+   "Cấp HSK": "1",
+   "Thuận bút": "米饭",
+   "Cụm từ": "吃米饭 | chī mǐfàn\n越南米饭 | Yuènán mǐfàn\n中国米饭 | Zhōngguó mǐfàn",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "越南米饭很好吃。",
+   "Pinyin câu 1": "Yuènán mǐfàn hěn hǎochī.",
+   "Nghĩa câu 1": "Cơm Việt Nam rất ngon.",
+   "Đọc câu 1": "",
+   "Câu 2": "我不吃米饭，我吃菜。",
+   "Pinyin câu 2": "Wǒ bù chī mǐfàn, wǒ chī cài.",
+   "Nghĩa câu 2": "Tôi không ăn cơm, tôi ăn thức ăn.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0395",
+   "Chữ Hán": "下午",
+   "Pinyin": "xiàwǔ",
+   "Âm Hán Việt": "HẠ NGỌ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "buổi chiều",
+   "Cấp HSK": "1",
+   "Thuận bút": "下午",
+   "Cụm từ": "今天下午 | jīntiān xiàwǔ\n明天下午 | míngtiān xiàwǔ\n星期六下午 | xīngqīliù xiàwǔ",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：今天下午你去学校吗？\nB：不去，我明天下午去。",
+   "Pinyin câu 1": "A: Jīntiān xiàwǔ nǐ qù xuéxiào ma?\nB: Bú qù, wǒ míngtiān xiàwǔ qù.",
+   "Nghĩa câu 1": "A: Chiều nay bạn có đến trường không?\nB: Không, chiều mai mình mới đi.",
+   "Đọc câu 1": "",
+   "Câu 2": "星期六下午我想去你家看书。",
+   "Pinyin câu 2": "Xīngqīliù xiàwǔ wǒ xiǎng qù nǐ jiā kàn shū.",
+   "Nghĩa câu 2": "Chiều thứ Bảy tôi muốn đến nhà bạn đọc sách.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0314",
+   "Chữ Hán": "商店",
+   "Pinyin": "shāngdiàn",
+   "Âm Hán Việt": "THƯƠNG ĐIẾM",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cửa hàng",
+   "Cấp HSK": "1",
+   "Thuận bút": "商店",
+   "Cụm từ": "去商店 | qù shāngdiàn\n中国商店 | Zhōngguó shāngdiàn\n商店的杯子 | shāngdiàn de bēizi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "今天我不想去商店。",
+   "Pinyin câu 1": "Jīntiān wǒ bù xiǎng qù shāngdiàn.",
+   "Nghĩa câu 1": "Hôm nay tôi không muốn đi cửa hàng.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你去商店买什么？\nB：我去商店买书。",
+   "Pinyin câu 2": "A: Nǐ qù shāngdiàn mǎi shénme?\nB: Wǒ qù shāngdiàn mǎi shū.",
+   "Nghĩa câu 2": "A: Bạn đến cửa hàng mua gì?\nB: Mình đến cửa hàng mua sách.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0228",
+   "Chữ Hán": "买",
+   "Pinyin": "mǎi",
+   "Âm Hán Việt": "MÃI",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "mua",
+   "Cấp HSK": "1",
+   "Thuận bút": "买",
+   "Cụm từ": "买书 | mǎi shū\n买什么 | mǎi shénme\n买杯子 | mǎi bēizi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你想买什么？\nB：我想买一个杯子。",
+   "Pinyin câu 1": "A: Nǐ xiǎng mǎi shénme?\nB: Wǒ xiǎng mǎi yí ge bēizi.",
+   "Nghĩa câu 1": "A: Bạn muốn mua gì?\nB: Mình muốn mua một cái cốc.",
+   "Đọc câu 1": "",
+   "Câu 2": "她去商店买菜。",
+   "Pinyin câu 2": "Tā qù shāngdiàn mǎi cài.",
+   "Nghĩa câu 2": "Cô ấy đến cửa hàng mua thức ăn.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0120",
+   "Chữ Hán": "个",
+   "Pinyin": "gè",
+   "Âm Hán Việt": "CÁ",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "cái, chiếc (lượng từ dùng chung)",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一个人 | yí ge rén\n三个学生 | sān ge xuésheng\n几个朋友 | jǐ ge péngyou",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你有几个中国朋友？\nB：我有三个中国朋友。",
+   "Pinyin câu 1": "A: Nǐ yǒu jǐ ge Zhōngguó péngyou?\nB: Wǒ yǒu sān ge Zhōngguó péngyou.",
+   "Nghĩa câu 1": "A: Bạn có mấy người bạn Trung Quốc?\nB: Mình có ba người bạn Trung Quốc.",
+   "Đọc câu 1": "",
+   "Câu 2": "我会写十个汉字。",
+   "Pinyin câu 2": "Wǒ huì xiě shí ge Hànzì.",
+   "Nghĩa câu 2": "Tôi biết viết mười chữ Hán.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0018",
+   "Chữ Hán": "杯子",
+   "Pinyin": "bēizi",
+   "Âm Hán Việt": "BÔI TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cái cốc, cái chén",
+   "Cấp HSK": "1",
+   "Thuận bút": "杯",
+   "Cụm từ": "一个杯子 | yí ge bēizi\n买杯子 | mǎi bēizi\n大杯子 | dà bēizi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我有一个大杯子。",
+   "Pinyin câu 1": "Wǒ yǒu yí ge dà bēizi.",
+   "Nghĩa câu 1": "Tôi có một cái cốc to.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你想买杯子吗？\nB：不想买。",
+   "Pinyin câu 2": "A: Nǐ xiǎng mǎi bēizi ma?\nB: Bù xiǎng mǎi.",
+   "Nghĩa câu 2": "A: Bạn có muốn mua cốc không?\nB: Không muốn mua.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0464",
+   "Chữ Hán": "这",
+   "Pinyin": "zhè",
+   "Âm Hán Việt": "GIÁ",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "này, đây (gần)",
+   "Cấp HSK": "1",
+   "Thuận bút": "这",
+   "Cụm từ": "这个人 | zhè ge rén\n这个杯子 | zhè ge bēizi\n这是 | zhè shì",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这是我的汉语书。",
+   "Pinyin câu 1": "Zhè shì wǒ de Hànyǔ shū.",
+   "Nghĩa câu 1": "Đây là sách tiếng Trung của tôi.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你好！这个杯子多少钱？\nB：二十八块。",
+   "Pinyin câu 2": "A: Nǐ hǎo! Zhè ge bēizi duōshao qián?\nB: Èrshíbā kuài.",
+   "Nghĩa câu 2": "A: Chào chị! Cái cốc này bao nhiêu tiền?\nB: 28 đồng.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0254",
+   "Chữ Hán": "那",
+   "Pinyin": "nà",
+   "Âm Hán Việt": "NA",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "kia, đó (xa)",
+   "Cấp HSK": "1",
+   "Thuận bút": "那",
+   "Cụm từ": "那杯茶 | nà bēi chá\n那位老师 | nà wèi lǎoshī\n那个人 | nà ge rén",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：那个人是谁？\nB：那是我的汉语老师。",
+   "Pinyin câu 1": "A: Nà ge rén shì shéi?\nB: Nà shì wǒ de Hànyǔ lǎoshī.",
+   "Nghĩa câu 1": "A: Người kia là ai?\nB: Đó là cô giáo dạy tiếng Trung của mình.",
+   "Đọc câu 1": "",
+   "Câu 2": "他不喝那杯茶，他喝水。",
+   "Pinyin câu 2": "Tā bù hē nà bēi chá, tā hē shuǐ.",
+   "Nghĩa câu 2": "Anh ấy không uống cốc trà kia, anh ấy uống nước.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0095",
+   "Chữ Hán": "多少",
+   "Pinyin": "duōshao",
+   "Âm Hán Việt": "ĐA THIỂU",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "bao nhiêu",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "多少学生 | duōshao xuésheng\n多少汉字 | duōshao Hànzì\n多少个朋友 | duōshao ge péngyou",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你们学校有多少老师？\nB：有八十个。",
+   "Pinyin câu 1": "A: Nǐmen xuéxiào yǒu duōshao lǎoshī?\nB: Yǒu bāshí ge.",
+   "Nghĩa câu 1": "A: Trường các bạn có bao nhiêu giáo viên?\nB: Có 80 người.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你会写多少汉字？\nB：我会写五十个。",
+   "Pinyin câu 2": "A: Nǐ huì xiě duōshao Hànzì?\nB: Wǒ huì xiě wǔshí ge.",
+   "Nghĩa câu 2": "A: Bạn biết viết bao nhiêu chữ Hán?\nB: Mình biết viết 50 chữ.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0294",
+   "Chữ Hán": "钱",
+   "Pinyin": "qián",
+   "Âm Hán Việt": "TIỀN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "tiền",
+   "Cấp HSK": "1",
+   "Thuận bút": "钱",
+   "Cụm từ": "多少钱 | duōshao qián\n有钱 | yǒu qián\n我的钱 | wǒ de qián",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "中国茶多少钱？",
+   "Pinyin câu 1": "Zhōngguó chá duōshao qián?",
+   "Nghĩa câu 1": "Trà Trung Quốc bao nhiêu tiền?",
+   "Đọc câu 1": "",
+   "Câu 2": "我没有钱。",
+   "Pinyin câu 2": "Wǒ méiyǒu qián.",
+   "Nghĩa câu 2": "Tôi không có tiền.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0203",
+   "Chữ Hán": "块",
+   "Pinyin": "kuài",
+   "Âm Hán Việt": "KHỐI",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "đồng (đơn vị tiền, văn nói)",
+   "Cấp HSK": "1",
+   "Thuận bút": "块",
+   "Cụm từ": "九块 | jiǔ kuài\n十块钱 | shí kuài qián\n二十八块 | èrshíbā kuài",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你的汉语书多少钱？\nB：三十块钱。",
+   "Pinyin câu 1": "A: Nǐ de Hànyǔ shū duōshao qián?\nB: Sānshí kuài qián.",
+   "Nghĩa câu 1": "A: Sách tiếng Trung của bạn bao nhiêu tiền?\nB: 30 đồng.",
+   "Đọc câu 1": "",
+   "Câu 2": "那个杯子十八块钱。",
+   "Pinyin câu 2": "Nà ge bēizi shíbā kuài qián.",
+   "Nghĩa câu 2": "Cái cốc kia 18 đồng.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0345",
+   "Chữ Hán": "水",
+   "Pinyin": "shuǐ",
+   "Âm Hán Việt": "THỦY",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "nước",
+   "Cấp HSK": "1",
+   "Thuận bút": "水",
+   "Cụm từ": "喝水 | hē shuǐ\n想喝水 | xiǎng hē shuǐ",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我想喝一杯水。",
+   "Pinyin câu 1": "Wǒ xiǎng hē yì bēi shuǐ.",
+   "Nghĩa câu 1": "Tôi muốn uống một cốc nước.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你喝什么？\nB：我喝水。",
+   "Pinyin câu 2": "A: Nǐ hē shénme?\nB: Wǒ hē shuǐ.",
+   "Nghĩa câu 2": "A: Bạn uống gì?\nB: Mình uống nước.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0322",
+   "Chữ Hán": "上午",
+   "Pinyin": "shàngwǔ",
+   "Âm Hán Việt": "THƯỢNG NGỌ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "buổi sáng",
+   "Cấp HSK": "1",
+   "Thuận bút": "上",
+   "Cụm từ": "今天上午 | jīntiān shàngwǔ\n明天上午 | míngtiān shàngwǔ\n星期天上午 | xīngqītiān shàngwǔ",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "明天上午我去学校。",
+   "Pinyin câu 1": "Míngtiān shàngwǔ wǒ qù xuéxiào.",
+   "Nghĩa câu 1": "Sáng mai tôi đến trường.",
+   "Đọc câu 1": "",
+   "Câu 2": "星期天上午你做什么？",
+   "Pinyin câu 2": "Xīngqītiān shàngwǔ nǐ zuò shénme?",
+   "Nghĩa câu 2": "Sáng Chủ nhật bạn làm gì?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0480",
+   "Chữ Hán": "中午",
+   "Pinyin": "zhōngwǔ",
+   "Âm Hán Việt": "TRUNG NGỌ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "buổi trưa",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "今天中午 | jīntiān zhōngwǔ\n明天中午 | míngtiān zhōngwǔ\n中午吃饭 | zhōngwǔ chī fàn",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "中午你想吃什么？",
+   "Pinyin câu 1": "Zhōngwǔ nǐ xiǎng chī shénme?",
+   "Nghĩa câu 1": "Buổi trưa bạn muốn ăn gì?",
+   "Đọc câu 1": "",
+   "Câu 2": "今天中午我不吃米饭。",
+   "Pinyin câu 2": "Jīntiān zhōngwǔ wǒ bù chī mǐfàn.",
+   "Nghĩa câu 2": "Trưa nay tôi không ăn cơm.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0086",
+   "Chữ Hán": "东西",
+   "Pinyin": "dōngxi",
+   "Âm Hán Việt": "ĐÔNG TÂY",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "đồ, đồ vật",
+   "Cấp HSK": "1",
+   "Thuận bút": "东西",
+   "Cụm từ": "买东西 | mǎi dōngxi\n什么东西 | shénme dōngxi\n很多东西 | hěn duō dōngxi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "下午我去商店买东西。",
+   "Pinyin câu 1": "Xiàwǔ wǒ qù shāngdiàn mǎi dōngxi.",
+   "Nghĩa câu 1": "Buổi chiều tôi đến cửa hàng mua đồ.",
+   "Đọc câu 1": "",
+   "Câu 2": "这是什么东西？",
+   "Pinyin câu 2": "Zhè shì shénme dōngxi?",
+   "Nghĩa câu 2": "Đây là đồ gì vậy?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0017",
+   "Chữ Hán": "杯",
+   "Pinyin": "bēi",
+   "Âm Hán Việt": "BÔI",
+   "Từ loại": "lượng từ",
+   "Nghĩa tiếng Việt": "cốc, ly (lượng từ)",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一杯茶 | yì bēi chá\n两杯水 | liǎng bēi shuǐ\n几杯 | jǐ bēi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "妈妈想喝一杯茶。",
+   "Pinyin câu 1": "Māma xiǎng hē yì bēi chá.",
+   "Nghĩa câu 1": "Mẹ muốn uống một cốc trà.",
+   "Đọc câu 1": "",
+   "Câu 2": "你想喝几杯水？",
+   "Pinyin câu 2": "Nǐ xiǎng hē jǐ bēi shuǐ?",
+   "Nghĩa câu 2": "Bạn muốn uống mấy cốc nước?",
+   "Đọc câu 2": ""
+  }
+ ],
+ "boThu": [
+  {
+   "boThu": "饣",
+   "ten": "Bộ thực",
+   "pinyin": "shí",
+   "nghia": "ăn",
+   "docAm": "食",
+   "chuChua": [
+    {
+     "hanzi": "饭",
+     "pinyin": "fàn",
+     "nghia": "cơm"
+    }
+   ]
+  },
+  {
+   "boThu": "广",
+   "ten": "Bộ nghiễm",
+   "pinyin": "yǎn",
+   "nghia": "mái nhà",
+   "docAm": "广",
+   "chuChua": [
+    {
+     "hanzi": "店",
+     "pinyin": "diàn",
+     "nghia": "cửa hàng, tiệm"
+    }
+   ],
+   "ghiChu": "Bộ này còn đọc là guǎng (广字旁)."
+  },
+  {
+   "boThu": "辶",
+   "ten": "Bộ quai xước",
+   "pinyin": "chuò",
+   "nghia": "bước đi",
+   "docAm": "走之",
+   "chuChua": [
+    {
+     "hanzi": "这",
+     "pinyin": "zhè",
+     "nghia": "này, đây"
+    }
+   ],
+   "tenGoi": "走之",
+   "tenGoiPinyin": "zǒuzhī"
+  },
+  {
+   "boThu": "阝",
+   "ten": "Bộ ấp",
+   "pinyin": "yì",
+   "nghia": "thành ấp (đứng bên phải chữ)",
+   "docAm": "邑",
+   "chuChua": [
+    {
+     "hanzi": "那",
+     "pinyin": "nà",
+     "nghia": "kia, đó"
+    }
+   ]
+  },
+  {
+   "boThu": "钅",
+   "ten": "Bộ kim",
+   "pinyin": "jīn",
+   "nghia": "kim loại",
+   "docAm": "金",
+   "chuChua": [
+    {
+     "hanzi": "钱",
+     "pinyin": "qián",
+     "nghia": "tiền"
+    }
+   ]
+  }
+ ],
+ "ghepChu": [
+  {
+   "chu": "想",
+   "phan": [
+    "木",
+    "目",
+    "心"
+   ]
+  },
+  {
+   "chu": "茶",
+   "phan": [
+    "艹",
+    "人",
+    "木"
+   ]
+  },
+  {
+   "chu": "饭",
+   "phan": [
+    "饣",
+    "反"
+   ]
+  },
+  {
+   "chu": "店",
+   "phan": [
+    "广",
+    "占"
+   ]
+  },
+  {
+   "chu": "杯",
+   "phan": [
+    "木",
+    "不"
+   ]
+  },
+  {
+   "chu": "这",
+   "phan": [
+    "辶",
+    "文"
+   ]
+  },
+  {
+   "chu": "钱",
+   "phan": [
+    "钅",
+    "戋"
+   ]
+  }
+ ],
+ "thanhPhan": {
+  "反": {
+   "pinyin": "fǎn",
+   "ten": "Chữ 反",
+   "nghia": "ngược lại; phản"
+  },
+  "占": {
+   "pinyin": "zhàn",
+   "ten": "Chữ 占",
+   "nghia": "chiếm giữ"
+  },
+  "戋": {
+   "pinyin": "jiān",
+   "ten": "Chữ 戋",
+   "nghia": "ít ỏi, nhỏ bé"
+  },
+  "木": {
+   "pinyin": "mù",
+   "ten": "Bộ mộc",
+   "nghia": "cây cối"
+  },
+  "目": {
+   "pinyin": "mù",
+   "ten": "Bộ mục",
+   "nghia": "mắt"
+  },
+  "心": {
+   "pinyin": "xīn",
+   "ten": "Bộ tâm",
+   "nghia": "trái tim, chỉ tình cảm và suy nghĩ"
+  },
+  "艹": {
+   "pinyin": "cǎo",
+   "ten": "Bộ thảo",
+   "nghia": "cỏ, cây cỏ, thực vật"
+  },
+  "人": {
+   "pinyin": "rén",
+   "ten": "Bộ nhân",
+   "nghia": "con người"
+  },
+  "不": {
+   "pinyin": "bù",
+   "ten": "Chữ 不",
+   "nghia": "không"
+  },
+  "文": {
+   "pinyin": "wén",
+   "ten": "Chữ 文",
+   "nghia": "văn tự, chữ, ngôn ngữ, tiếng"
+  }
+ },
+ "chang": [
+  {
+   "so": "1",
+   "ten": "Ôn tập từ vựng 1 · Ăn uống",
+   "tu": [
+    "想",
+    "喝",
+    "茶",
+    "吃",
+    "米饭",
+    "水"
+   ],
+   "ghepChu": [
+    "想",
+    "茶",
+    "饭"
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Ôn tập từ vựng 2 · Đi mua đồ",
+   "tu": [
+    "下午",
+    "商店",
+    "买",
+    "个",
+    "杯子",
+    "上午",
+    "中午",
+    "东西",
+    "杯"
+   ],
+   "ghepChu": [
+    "店",
+    "杯"
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Ôn tập từ vựng 3 · Hỏi giá",
+   "tu": [
+    "这",
+    "那",
+    "多少",
+    "钱",
+    "块"
+   ],
+   "ghepChu": [
+    "这",
+    "钱"
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "id": "xiang",
+   "ten": "想 + ĐT · 不想 · 想不想",
+   "congThuc": [
+    [
+     [
+      "想",
+      "codinh"
+     ],
+     [
+      "ĐT",
+      "dgt"
+     ],
+     [
+      "(O)",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "不想",
+      "codinh"
+     ],
+     [
+      "ĐT",
+      "dgt"
+     ]
+    ],
+    [
+     [
+      "想不想",
+      "codinh"
+     ],
+     [
+      "ĐT",
+      "dgt"
+     ],
+     [
+      "？",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "想 là **động từ năng nguyện**, đặt **trước động từ**, nghĩa là **\"muốn (làm gì)\"**, nói mong muốn, dự định. Phủ định **不想**; hỏi **想…吗？** hoặc **想不想…？** Khi 想 đi thẳng với **người** (想妈妈, 想朋友) thì nghĩa là **\"nhớ\"**.",
+   "y": [
+    {
+     "noiDung": "想 + ĐT: muốn làm gì",
+     "cum": [
+      [
+       "想喝茶",
+       "xiǎng hē chá",
+       "",
+       [
+        [
+         "想",
+         "codinh"
+        ],
+        [
+         "喝茶",
+         "dgt"
+        ]
+       ]
+      ],
+      [
+       "想吃米饭",
+       "xiǎng chī mǐfàn",
+       "",
+       [
+        [
+         "想",
+         "codinh"
+        ],
+        [
+         "吃米饭",
+         "dgt"
+        ]
+       ]
+      ],
+      [
+       "想去商店",
+       "xiǎng qù shāngdiàn",
+       "",
+       [
+        [
+         "想",
+         "codinh"
+        ],
+        [
+         "去商店",
+         "dgt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "下午我想去商店。",
+       "Xiàwǔ wǒ xiǎng qù shāngdiàn.",
+       "",
+       [
+        [
+         "下午我",
+         null
+        ],
+        [
+         "想",
+         "codinh"
+        ],
+        [
+         "去商店",
+         "dgt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "不想 + ĐT: không muốn làm gì",
+     "cum": [
+      [
+       "不想去",
+       "bù xiǎng qù",
+       "",
+       [
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "去",
+         "dgt"
+        ]
+       ]
+      ],
+      [
+       "不想买",
+       "bù xiǎng mǎi",
+       "",
+       [
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "买",
+         "dgt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我不想吃米饭。",
+       "Wǒ bù xiǎng chī mǐfàn.",
+       "",
+       [
+        [
+         "我",
+         null
+        ],
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "吃米饭",
+         "dgt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Hỏi: 想…吗？ / 想不想…？",
+     "cum": [
+      [
+       "想不想去",
+       "xiǎng bu xiǎng qù",
+       "",
+       [
+        [
+         "想不想",
+         "codinh"
+        ],
+        [
+         "去",
+         "dgt"
+        ]
+       ]
+      ],
+      [
+       "想不想喝茶",
+       "xiǎng bu xiǎng hē chá",
+       "",
+       [
+        [
+         "想不想",
+         "codinh"
+        ],
+        [
+         "喝茶",
+         "dgt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你想不想买杯子？",
+       "Nǐ xiǎng bu xiǎng mǎi bēizi?",
+       "",
+       [
+        [
+         "你",
+         null
+        ],
+        [
+         "想不想",
+         "codinh"
+        ],
+        [
+         "买杯子",
+         "dgt"
+        ],
+        [
+         "？",
+         "codinh"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "想 + người: nhớ ai",
+     "cum": [
+      [
+       "想妈妈",
+       "xiǎng māma",
+       "",
+       [
+        [
+         "想",
+         "codinh"
+        ],
+        [
+         "妈妈",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "想朋友",
+       "xiǎng péngyou",
+       "",
+       [
+        [
+         "想",
+         "codinh"
+        ],
+        [
+         "朋友",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我很想我的朋友。",
+       "Wǒ hěn xiǎng wǒ de péngyou.",
+       "",
+       [
+        [
+         "我",
+         null
+        ],
+        [
+         "很",
+         "pho"
+        ],
+        [
+         "想",
+         "codinh"
+        ],
+        [
+         "我的朋友",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Trả lời ngắn: **想。/ 不想。**",
+    "Câu đã dùng **想不想** thì **không thêm 吗**; trong 想不想, 不 đọc nhẹ: **xiǎng bu xiǎng**.",
+    "Hỏi muốn làm gì dùng **想 + ĐT + 什么？**: 你想喝什么？ 你想买什么？",
+    "Phân biệt với **会**: 会 = biết (nhờ học); 想 = muốn."
+   ]
+  },
+  {
+   "id": "zhe-na",
+   "ten": "这 / 那 + (số từ) + lượng từ + danh từ",
+   "congThuc": [
+    [
+     [
+      "这 / 那",
+      "codinh"
+     ],
+     [
+      "LT",
+      "st"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "这 / 那",
+      "codinh"
+     ],
+     [
+      "số từ",
+      "st"
+     ],
+     [
+      "LT",
+      "st"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ]
+   ],
+   "giaiThich": "**这** chỉ người, vật **ở gần**; **那** chỉ người, vật **ở xa**. Khi đứng trước danh từ, giữa 这 / 那 và danh từ phải có **lượng từ** (个, 杯, 位, 本…). Đứng một mình làm chủ ngữ thì không cần lượng từ: **这是…, 那是…**",
+   "y": [
+    {
+     "noiDung": "这 / 那 + LT + DT",
+     "cum": [
+      [
+       "这个杯子",
+       "zhè ge bēizi",
+       "",
+       [
+        [
+         "这",
+         "codinh"
+        ],
+        [
+         "个",
+         "st"
+        ],
+        [
+         "杯子",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "那个人",
+       "nà ge rén",
+       "",
+       [
+        [
+         "那",
+         "codinh"
+        ],
+        [
+         "个",
+         "st"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "那杯茶",
+       "nà bēi chá",
+       "",
+       [
+        [
+         "那",
+         "codinh"
+        ],
+        [
+         "杯",
+         "st"
+        ],
+        [
+         "茶",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "那位老师",
+       "nà wèi lǎoshī",
+       "",
+       [
+        [
+         "那",
+         "codinh"
+        ],
+        [
+         "位",
+         "st"
+        ],
+        [
+         "老师",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这个杯子很大。",
+       "Zhè ge bēizi hěn dà.",
+       "",
+       [
+        [
+         "这",
+         "codinh"
+        ],
+        [
+         "个",
+         "st"
+        ],
+        [
+         "杯子",
+         "dt"
+        ],
+        [
+         "很大。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "这 / 那 + số từ + LT + DT",
+     "cum": [
+      [
+       "这两个杯子",
+       "zhè liǎng ge bēizi",
+       "",
+       [
+        [
+         "这",
+         "codinh"
+        ],
+        [
+         "两",
+         "st"
+        ],
+        [
+         "个",
+         "st"
+        ],
+        [
+         "杯子",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "那三个学生",
+       "nà sān ge xuésheng",
+       "",
+       [
+        [
+         "那",
+         "codinh"
+        ],
+        [
+         "三",
+         "st"
+        ],
+        [
+         "个",
+         "st"
+        ],
+        [
+         "学生",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这两本书是我的。",
+       "Zhè liǎng běn shū shì wǒ de.",
+       "",
+       [
+        [
+         "这",
+         "codinh"
+        ],
+        [
+         "两",
+         "st"
+        ],
+        [
+         "本",
+         "st"
+        ],
+        [
+         "书",
+         "dt"
+        ],
+        [
+         "是我的。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "这 / 那 làm chủ ngữ: 这是… / 那是…",
+     "cum": [
+      [
+       "这是我的书",
+       "zhè shì wǒ de shū",
+       "",
+       [
+        [
+         "这",
+         "codinh"
+        ],
+        [
+         "是我的书",
+         null
+        ]
+       ]
+      ],
+      [
+       "那是我妈妈",
+       "nà shì wǒ māma",
+       "",
+       [
+        [
+         "那",
+         "codinh"
+        ],
+        [
+         "是我妈妈",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "那是我的汉语老师。",
+       "Nà shì wǒ de Hànyǔ lǎoshī.",
+       "",
+       [
+        [
+         "那",
+         "codinh"
+        ],
+        [
+         "是我的汉语老师。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Trước danh từ **không bỏ lượng từ**: 这个杯子 (không nói 这杯子 với nghĩa \"cái cốc này\").",
+    "Với số 1, thường **bỏ 一**: 这一个杯子 → **这个杯子**.",
+    "这个, 那个 thường đọc nhẹ: **zhè ge, nà ge**."
+   ]
+  },
+  {
+   "id": "duoshao",
+   "ten": "多少 · Phân biệt 几 và 多少",
+   "congThuc": [
+    [
+     [
+      "多少",
+      "codinh"
+     ],
+     [
+      "(LT)",
+      "st"
+     ],
+     [
+      "DT",
+      "dt"
+     ],
+     [
+      "？",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "DT",
+      "dt"
+     ],
+     [
+      "多少钱",
+      "codinh"
+     ],
+     [
+      "？",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "**多少** dùng để hỏi **số lượng** (thường từ **10 trở lên**, hoặc khi không đoán được), lượng từ sau 多少 **có thể bỏ**. **几** hỏi số **nhỏ (dưới 10)**, sau 几 **bắt buộc có lượng từ**. Hỏi giá: **…多少钱？**",
+   "y": [
+    {
+     "noiDung": "多少 + (LT) + DT: bao nhiêu",
+     "cum": [
+      [
+       "多少学生",
+       "duōshao xuésheng",
+       "",
+       [
+        [
+         "多少",
+         "codinh"
+        ],
+        [
+         "学生",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "多少个朋友",
+       "duōshao ge péngyou",
+       "",
+       [
+        [
+         "多少",
+         "codinh"
+        ],
+        [
+         "个",
+         "st"
+        ],
+        [
+         "朋友",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "多少汉字",
+       "duōshao Hànzì",
+       "",
+       [
+        [
+         "多少",
+         "codinh"
+        ],
+        [
+         "汉字",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你们学校有多少老师？",
+       "Nǐmen xuéxiào yǒu duōshao lǎoshī?",
+       "",
+       [
+        [
+         "你们学校有",
+         null
+        ],
+        [
+         "多少",
+         "codinh"
+        ],
+        [
+         "老师",
+         "dt"
+        ],
+        [
+         "？",
+         "codinh"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Hỏi giá: …多少钱？",
+     "cum": [
+      [
+       "多少钱",
+       "duōshao qián",
+       "",
+       [
+        [
+         "多少",
+         "codinh"
+        ],
+        [
+         "钱",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "这个多少钱",
+       "zhè ge duōshao qián",
+       "",
+       [
+        [
+         "这个",
+         "dt"
+        ],
+        [
+         "多少钱",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这个杯子多少钱？",
+       "Zhè ge bēizi duōshao qián?",
+       "",
+       [
+        [
+         "这个杯子",
+         "dt"
+        ],
+        [
+         "多少钱",
+         "codinh"
+        ],
+        [
+         "？",
+         "codinh"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "几 + LT + DT: số nhỏ; hỏi ngày, tuổi dùng 几",
+     "cum": [
+      [
+       "几个人",
+       "jǐ ge rén",
+       "",
+       [
+        [
+         "几",
+         "codinh"
+        ],
+        [
+         "个",
+         "st"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "几口人",
+       "jǐ kǒu rén",
+       "",
+       [
+        [
+         "几",
+         "codinh"
+        ],
+        [
+         "口",
+         "st"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "几岁",
+       "jǐ suì",
+       "",
+       [
+        [
+         "几",
+         "codinh"
+        ],
+        [
+         "岁",
+         "st"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你家有几口人？",
+       "Nǐ jiā yǒu jǐ kǒu rén?",
+       "",
+       [
+        [
+         "你家有",
+         null
+        ],
+        [
+         "几",
+         "codinh"
+        ],
+        [
+         "口",
+         "st"
+        ],
+        [
+         "人",
+         "dt"
+        ],
+        [
+         "？",
+         "codinh"
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "几 **bắt buộc có lượng từ**: 几个人 (không nói 几人); 多少 có thể bỏ: 多少(个)人.",
+    "Hỏi ngày, thứ, tuổi trẻ nhỏ dùng **几**: 几号, 星期几, 几岁 — không dùng 多少.",
+    "Số lượng lớn hoặc không đoán được → **多少**: 你们学校有多少学生？"
+   ]
+  },
+  {
+   "id": "so-tien",
+   "ten": "Cách nói số tiền · 块",
+   "congThuc": [
+    [
+     [
+      "số",
+      "st"
+     ],
+     [
+      "块",
+      "codinh"
+     ],
+     [
+      "(钱)",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "số",
+      "st"
+     ],
+     [
+      "块",
+      "codinh"
+     ],
+     [
+      "số",
+      "st"
+     ],
+     [
+      "(毛)",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "Đơn vị tiền Trung Quốc: văn viết **元 · 角 · 分**, văn nói **块 · 毛 · 分** (1 块 = 10 毛 = 100 分). Nói giá: **số + 块 (+ 钱)**. Đơn vị cuối cùng **có thể lược**: 三块五(毛) → **三块五**.",
+   "y": [
+    {
+     "noiDung": "Số + 块 (+ 钱)",
+     "cum": [
+      [
+       "八块",
+       "bā kuài",
+       "",
+       [
+        [
+         "八",
+         "st"
+        ],
+        [
+         "块",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "二十五块",
+       "èrshíwǔ kuài",
+       "",
+       [
+        [
+         "二十五",
+         "st"
+        ],
+        [
+         "块",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "十八块钱",
+       "shíbā kuài qián",
+       "",
+       [
+        [
+         "十八",
+         "st"
+        ],
+        [
+         "块钱",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "那个杯子十八块钱。",
+       "Nà ge bēizi shíbā kuài qián.",
+       "",
+       [
+        [
+         "那个杯子",
+         "dt"
+        ],
+        [
+         "十八",
+         "st"
+        ],
+        [
+         "块钱",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Lẻ tiền: 块 + số (lược đơn vị cuối)",
+     "cum": [
+      [
+       "三块五",
+       "sān kuài wǔ",
+       "",
+       [
+        [
+         "三",
+         "st"
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "五",
+         "st"
+        ]
+       ]
+      ],
+      [
+       "两块二",
+       "liǎng kuài èr",
+       "",
+       [
+        [
+         "两",
+         "st"
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "二",
+         "st"
+        ]
+       ]
+      ],
+      [
+       "二十八块五",
+       "èrshíbā kuài wǔ",
+       "",
+       [
+        [
+         "二十八",
+         "st"
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "五",
+         "st"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这个杯子二十八块五。",
+       "Zhè ge bēizi èrshíbā kuài wǔ.",
+       "",
+       [
+        [
+         "这个杯子",
+         "dt"
+        ],
+        [
+         "二十八",
+         "st"
+        ],
+        [
+         "块",
+         "codinh"
+        ],
+        [
+         "五",
+         "st"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Số 2 đứng trước 块 đọc **两**: 两块 (không nói 二块); số lẻ sau 块 vẫn đọc **二**: 两块二.",
+    "Có thể thêm **钱** ở cuối: 十八块钱.",
+    "Hỏi giá: **…多少钱？** Trả lời: **…块(钱)。**"
+   ]
+  }
+ ],
+ "hoiDap": [
+  {
+   "hoi": [
+    "你想喝什么？",
+    "Nǐ xiǎng hē shénme?",
+    "Bạn muốn uống gì?"
+   ],
+   "dap": [
+    "我想喝茶。",
+    "Wǒ xiǎng hē chá.",
+    "Mình muốn uống trà."
+   ],
+   "nhieu": [
+    [
+     "我想吃米饭。",
+     "Wǒ xiǎng chī mǐfàn.",
+     "Mình muốn ăn cơm."
+    ],
+    [
+     "我想去商店。",
+     "Wǒ xiǎng qù shāngdiàn.",
+     "Mình muốn đi cửa hàng."
+    ],
+    [
+     "二十八块。",
+     "Èrshíbā kuài.",
+     "28 đồng."
+    ]
+   ],
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "你想吃什么？",
+    "Nǐ xiǎng chī shénme?",
+    "Bạn muốn ăn gì?"
+   ],
+   "dap": [
+    "我想吃米饭。",
+    "Wǒ xiǎng chī mǐfàn.",
+    "Mình muốn ăn cơm."
+   ],
+   "nhieu": [
+    [
+     "我想喝水。",
+     "Wǒ xiǎng hē shuǐ.",
+     "Mình muốn uống nước."
+    ],
+    [
+     "我想买杯子。",
+     "Wǒ xiǎng mǎi bēizi.",
+     "Mình muốn mua cốc."
+    ],
+    [
+     "我有三个朋友。",
+     "Wǒ yǒu sān ge péngyou.",
+     "Mình có ba người bạn."
+    ]
+   ],
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "下午你想做什么？",
+    "Xiàwǔ nǐ xiǎng zuò shénme?",
+    "Buổi chiều bạn muốn làm gì?"
+   ],
+   "dap": [
+    "下午我想去商店。",
+    "Xiàwǔ wǒ xiǎng qù shāngdiàn.",
+    "Buổi chiều mình muốn đi cửa hàng."
+   ],
+   "nhieu": [
+    [
+     "那个杯子十八块。",
+     "Nà ge bēizi shíbā kuài.",
+     "Cái cốc kia 18 đồng."
+    ],
+    [
+     "我有一个大杯子。",
+     "Wǒ yǒu yí ge dà bēizi.",
+     "Mình có một cái cốc to."
+    ],
+    [
+     "那是我的老师。",
+     "Nà shì wǒ de lǎoshī.",
+     "Đó là cô giáo của mình."
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你想买什么？",
+    "Nǐ xiǎng mǎi shénme?",
+    "Bạn muốn mua gì?"
+   ],
+   "dap": [
+    "我想买一个杯子。",
+    "Wǒ xiǎng mǎi yí ge bēizi.",
+    "Mình muốn mua một cái cốc."
+   ],
+   "nhieu": [
+    [
+     "我想去商店。",
+     "Wǒ xiǎng qù shāngdiàn.",
+     "Mình muốn đi cửa hàng."
+    ],
+    [
+     "这个杯子很大。",
+     "Zhè ge bēizi hěn dà.",
+     "Cái cốc này rất to."
+    ],
+    [
+     "下午我不去。",
+     "Xiàwǔ wǒ bú qù.",
+     "Buổi chiều mình không đi."
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "这个杯子多少钱？",
+    "Zhè ge bēizi duōshao qián?",
+    "Cái cốc này bao nhiêu tiền?"
+   ],
+   "dap": [
+    "二十八块。",
+    "Èrshíbā kuài.",
+    "28 đồng."
+   ],
+   "nhieu": [
+    [
+     "我有一个杯子。",
+     "Wǒ yǒu yí ge bēizi.",
+     "Mình có một cái cốc."
+    ],
+    [
+     "我想买这个杯子。",
+     "Wǒ xiǎng mǎi zhè ge bēizi.",
+     "Mình muốn mua cái cốc này."
+    ],
+    [
+     "这是我的杯子。",
+     "Zhè shì wǒ de bēizi.",
+     "Đây là cốc của mình."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "你去商店买什么？",
+    "Nǐ qù shāngdiàn mǎi shénme?",
+    "Bạn đến cửa hàng mua gì?"
+   ],
+   "dap": [
+    "我去商店买书。",
+    "Wǒ qù shāngdiàn mǎi shū.",
+    "Mình đến cửa hàng mua sách."
+   ],
+   "nhieu": [
+    [
+     "我下午去商店。",
+     "Wǒ xiàwǔ qù shāngdiàn.",
+     "Buổi chiều mình đi cửa hàng."
+    ],
+    [
+     "那个商店很大。",
+     "Nà ge shāngdiàn hěn dà.",
+     "Cửa hàng kia rất to."
+    ],
+    [
+     "我没有钱。",
+     "Wǒ méiyǒu qián.",
+     "Mình không có tiền."
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "那个人是谁？",
+    "Nà ge rén shì shéi?",
+    "Người kia là ai?"
+   ],
+   "dap": [
+    "那是我的汉语老师。",
+    "Nà shì wǒ de Hànyǔ lǎoshī.",
+    "Đó là cô giáo dạy tiếng Trung của mình."
+   ],
+   "nhieu": [
+    [
+     "那是我的汉语书。",
+     "Nà shì wǒ de Hànyǔ shū.",
+     "Đó là sách tiếng Trung của mình."
+    ],
+    [
+     "他想喝茶。",
+     "Tā xiǎng hē chá.",
+     "Anh ấy muốn uống trà."
+    ],
+    [
+     "那个杯子是我的。",
+     "Nà ge bēizi shì wǒ de.",
+     "Cái cốc kia là của mình."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "你会写多少汉字？",
+    "Nǐ huì xiě duōshao Hànzì?",
+    "Bạn biết viết bao nhiêu chữ Hán?"
+   ],
+   "dap": [
+    "我会写五十个。",
+    "Wǒ huì xiě wǔshí ge.",
+    "Mình biết viết 50 chữ."
+   ],
+   "nhieu": [
+    [
+     "我会说汉语。",
+     "Wǒ huì shuō Hànyǔ.",
+     "Mình biết nói tiếng Trung."
+    ],
+    [
+     "五十块钱。",
+     "Wǔshí kuài qián.",
+     "50 đồng."
+    ],
+    [
+     "我想写汉字。",
+     "Wǒ xiǎng xiě Hànzì.",
+     "Mình muốn viết chữ Hán."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "你想喝茶吗？",
+    "Nǐ xiǎng hē chá ma?",
+    "Bạn có muốn uống trà không?"
+   ],
+   "dap": [
+    "不想，我想喝水。",
+    "Bù xiǎng, wǒ xiǎng hē shuǐ.",
+    "Không, mình muốn uống nước."
+   ],
+   "nhieu": [
+    [
+     "我想吃米饭。",
+     "Wǒ xiǎng chī mǐfàn.",
+     "Mình muốn ăn cơm."
+    ],
+    [
+     "中国茶多少钱？",
+     "Zhōngguó chá duōshao qián?",
+     "Trà Trung Quốc bao nhiêu tiền?"
+    ],
+    [
+     "我想去商店。",
+     "Wǒ xiǎng qù shāngdiàn.",
+     "Mình muốn đi cửa hàng."
+    ]
+   ],
+   "chang": "1"
+  }
+ ],
+ "cauLuyen": [
+  {
+   "han": "我想喝茶。",
+   "py": "Wǒ xiǎng hē chá.",
+   "viet": "Tôi muốn uống trà.",
+   "tu": [
+    "想",
+    "喝",
+    "茶"
+   ]
+  },
+  {
+   "han": "你想喝什么？",
+   "py": "Nǐ xiǎng hē shénme?",
+   "viet": "Bạn muốn uống gì?",
+   "tu": [
+    "想",
+    "喝"
+   ]
+  },
+  {
+   "han": "你想吃什么？",
+   "py": "Nǐ xiǎng chī shénme?",
+   "viet": "Bạn muốn ăn gì?",
+   "tu": [
+    "想",
+    "吃"
+   ]
+  },
+  {
+   "han": "我想吃米饭。",
+   "py": "Wǒ xiǎng chī mǐfàn.",
+   "viet": "Tôi muốn ăn cơm.",
+   "tu": [
+    "想",
+    "吃",
+    "米饭"
+   ]
+  },
+  {
+   "han": "我不想喝茶，我想喝水。",
+   "py": "Wǒ bù xiǎng hē chá, wǒ xiǎng hē shuǐ.",
+   "viet": "Tôi không muốn uống trà, tôi muốn uống nước.",
+   "tu": [
+    "想",
+    "喝",
+    "茶",
+    "水"
+   ]
+  },
+  {
+   "han": "你想不想去中国？",
+   "py": "Nǐ xiǎng bu xiǎng qù Zhōngguó?",
+   "viet": "Bạn có muốn đi Trung Quốc không?",
+   "tu": [
+    "想"
+   ]
+  },
+  {
+   "han": "明天你想去学校吗？",
+   "py": "Míngtiān nǐ xiǎng qù xuéxiào ma?",
+   "viet": "Ngày mai bạn có muốn đến trường không?",
+   "tu": [
+    "想"
+   ]
+  },
+  {
+   "han": "他想看汉语书。",
+   "py": "Tā xiǎng kàn Hànyǔ shū.",
+   "viet": "Anh ấy muốn đọc sách tiếng Trung.",
+   "tu": [
+    "想"
+   ]
+  },
+  {
+   "han": "我很想我的朋友。",
+   "py": "Wǒ hěn xiǎng wǒ de péngyou.",
+   "viet": "Tôi rất nhớ bạn tôi.",
+   "tu": [
+    "想"
+   ]
+  },
+  {
+   "han": "中国茶很好喝。",
+   "py": "Zhōngguó chá hěn hǎohē.",
+   "viet": "Trà Trung Quốc rất ngon.",
+   "tu": [
+    "喝",
+    "茶"
+   ]
+  },
+  {
+   "han": "越南米饭很好吃。",
+   "py": "Yuènán mǐfàn hěn hǎochī.",
+   "viet": "Cơm Việt Nam rất ngon.",
+   "tu": [
+    "吃",
+    "米饭"
+   ]
+  },
+  {
+   "han": "妈妈想喝一杯茶。",
+   "py": "Māma xiǎng hē yì bēi chá.",
+   "viet": "Mẹ muốn uống một cốc trà.",
+   "tu": [
+    "想",
+    "喝",
+    "茶",
+    "杯"
+   ]
+  },
+  {
+   "han": "下午你想做什么？",
+   "py": "Xiàwǔ nǐ xiǎng zuò shénme?",
+   "viet": "Buổi chiều bạn muốn làm gì?",
+   "tu": [
+    "想",
+    "下午"
+   ]
+  },
+  {
+   "han": "下午我想去商店。",
+   "py": "Xiàwǔ wǒ xiǎng qù shāngdiàn.",
+   "viet": "Buổi chiều tôi muốn đi cửa hàng.",
+   "tu": [
+    "想",
+    "下午",
+    "商店"
+   ]
+  },
+  {
+   "han": "今天下午我不去学校。",
+   "py": "Jīntiān xiàwǔ wǒ bú qù xuéxiào.",
+   "viet": "Chiều nay tôi không đến trường.",
+   "tu": [
+    "下午"
+   ]
+  },
+  {
+   "han": "明天上午你去哪儿？",
+   "py": "Míngtiān shàngwǔ nǐ qù nǎr?",
+   "viet": "Sáng mai bạn đi đâu?",
+   "tu": [
+    "上午"
+   ]
+  },
+  {
+   "han": "中午我们吃中国菜。",
+   "py": "Zhōngwǔ wǒmen chī Zhōngguó cài.",
+   "viet": "Buổi trưa chúng tôi ăn món Trung Quốc.",
+   "tu": [
+    "吃",
+    "中午"
+   ]
+  },
+  {
+   "han": "你去商店买什么？",
+   "py": "Nǐ qù shāngdiàn mǎi shénme?",
+   "viet": "Bạn đến cửa hàng mua gì?",
+   "tu": [
+    "商店",
+    "买"
+   ]
+  },
+  {
+   "han": "我去商店买东西。",
+   "py": "Wǒ qù shāngdiàn mǎi dōngxi.",
+   "viet": "Tôi đến cửa hàng mua đồ.",
+   "tu": [
+    "商店",
+    "买",
+    "东西"
+   ]
+  },
+  {
+   "han": "我想买一个杯子。",
+   "py": "Wǒ xiǎng mǎi yí ge bēizi.",
+   "viet": "Tôi muốn mua một cái cốc.",
+   "tu": [
+    "想",
+    "买",
+    "个",
+    "杯子"
+   ]
+  },
+  {
+   "han": "你想买杯子吗？",
+   "py": "Nǐ xiǎng mǎi bēizi ma?",
+   "viet": "Bạn có muốn mua cốc không?",
+   "tu": [
+    "想",
+    "买",
+    "杯子"
+   ]
+  },
+  {
+   "han": "今天我不想去商店。",
+   "py": "Jīntiān wǒ bù xiǎng qù shāngdiàn.",
+   "viet": "Hôm nay tôi không muốn đi cửa hàng.",
+   "tu": [
+    "想",
+    "商店"
+   ]
+  },
+  {
+   "han": "我有一个大杯子。",
+   "py": "Wǒ yǒu yí ge dà bēizi.",
+   "viet": "Tôi có một cái cốc to.",
+   "tu": [
+    "个",
+    "杯子"
+   ]
+  },
+  {
+   "han": "你有几个中国朋友？",
+   "py": "Nǐ yǒu jǐ ge Zhōngguó péngyou?",
+   "viet": "Bạn có mấy người bạn Trung Quốc?",
+   "tu": [
+    "个"
+   ]
+  },
+  {
+   "han": "我会写十个汉字。",
+   "py": "Wǒ huì xiě shí ge Hànzì.",
+   "viet": "Tôi biết viết mười chữ Hán.",
+   "tu": [
+    "个"
+   ]
+  },
+  {
+   "han": "这是我的汉语书。",
+   "py": "Zhè shì wǒ de Hànyǔ shū.",
+   "viet": "Đây là sách tiếng Trung của tôi.",
+   "tu": [
+    "这"
+   ]
+  },
+  {
+   "han": "那个人是谁？",
+   "py": "Nà ge rén shì shéi?",
+   "viet": "Người kia là ai?",
+   "tu": [
+    "个",
+    "那"
+   ]
+  },
+  {
+   "han": "那是我的汉语老师。",
+   "py": "Nà shì wǒ de Hànyǔ lǎoshī.",
+   "viet": "Đó là cô giáo dạy tiếng Trung của tôi.",
+   "tu": [
+    "那"
+   ]
+  },
+  {
+   "han": "他不喝那杯茶，他喝水。",
+   "py": "Tā bù hē nà bēi chá, tā hē shuǐ.",
+   "viet": "Anh ấy không uống cốc trà kia, anh ấy uống nước.",
+   "tu": [
+    "喝",
+    "茶",
+    "那",
+    "水",
+    "杯"
+   ]
+  },
+  {
+   "han": "这个杯子多少钱？",
+   "py": "Zhè ge bēizi duōshao qián?",
+   "viet": "Cái cốc này bao nhiêu tiền?",
+   "tu": [
+    "个",
+    "杯子",
+    "这",
+    "多少",
+    "钱"
+   ]
+  },
+  {
+   "han": "这个杯子二十八块。",
+   "py": "Zhè ge bēizi èrshíbā kuài.",
+   "viet": "Cái cốc này 28 đồng.",
+   "tu": [
+    "个",
+    "杯子",
+    "这",
+    "块"
+   ]
+  },
+  {
+   "han": "那个杯子十八块钱。",
+   "py": "Nà ge bēizi shíbā kuài qián.",
+   "viet": "Cái cốc kia 18 đồng.",
+   "tu": [
+    "个",
+    "杯子",
+    "那",
+    "钱",
+    "块"
+   ]
+  },
+  {
+   "han": "中国茶多少钱？",
+   "py": "Zhōngguó chá duōshao qián?",
+   "viet": "Trà Trung Quốc bao nhiêu tiền?",
+   "tu": [
+    "茶",
+    "多少",
+    "钱"
+   ]
+  },
+  {
+   "han": "你的汉语书多少钱？",
+   "py": "Nǐ de Hànyǔ shū duōshao qián?",
+   "viet": "Sách tiếng Trung của bạn bao nhiêu tiền?",
+   "tu": [
+    "多少",
+    "钱"
+   ]
+  },
+  {
+   "han": "我的汉语书三十块钱。",
+   "py": "Wǒ de Hànyǔ shū sānshí kuài qián.",
+   "viet": "Sách tiếng Trung của tôi 30 đồng.",
+   "tu": [
+    "钱",
+    "块"
+   ]
+  },
+  {
+   "han": "米饭三块。",
+   "py": "Mǐfàn sān kuài.",
+   "viet": "Cơm 3 đồng.",
+   "tu": [
+    "米饭",
+    "块"
+   ]
+  },
+  {
+   "han": "你们学校有多少学生？",
+   "py": "Nǐmen xuéxiào yǒu duōshao xuésheng?",
+   "viet": "Trường các bạn có bao nhiêu học sinh?",
+   "tu": [
+    "多少"
+   ]
+  },
+  {
+   "han": "你会写多少汉字？",
+   "py": "Nǐ huì xiě duōshao Hànzì?",
+   "viet": "Bạn biết viết bao nhiêu chữ Hán?",
+   "tu": [
+    "多少"
+   ]
+  },
+  {
+   "han": "我会写五十个汉字。",
+   "py": "Wǒ huì xiě wǔshí ge Hànzì.",
+   "viet": "Tôi biết viết 50 chữ Hán.",
+   "tu": [
+    "个"
+   ]
+  },
+  {
+   "han": "我没有钱，我不买。",
+   "py": "Wǒ méiyǒu qián, wǒ bù mǎi.",
+   "viet": "Tôi không có tiền, tôi không mua.",
+   "tu": [
+    "买",
+    "钱"
+   ]
+  }
+ ],
+ "hoiThoai": [
+  {
+   "ten": "Bài khóa 1 · Ở trường",
+   "luot": [
+    {
+     "han": "你想喝什么？",
+     "py": "Nǐ xiǎng hē shénme?",
+     "viet": "Bạn muốn uống gì?"
+    },
+    {
+     "han": "我想喝茶。",
+     "py": "Wǒ xiǎng hē chá.",
+     "viet": "Mình muốn uống trà."
+    },
+    {
+     "han": "你想吃什么？",
+     "py": "Nǐ xiǎng chī shénme?",
+     "viet": "Bạn muốn ăn gì?"
+    },
+    {
+     "han": "我想吃米饭。",
+     "py": "Wǒ xiǎng chī mǐfàn.",
+     "viet": "Mình muốn ăn cơm."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我想吃米饭。",
+      "py": "Wǒ xiǎng chī mǐfàn."
+     },
+     {
+      "han": "我想去商店。",
+      "py": "Wǒ xiǎng qù shāngdiàn."
+     },
+     {
+      "han": "我有一个杯子。",
+      "py": "Wǒ yǒu yí ge bēizi."
+     }
+    ],
+    "3": [
+     {
+      "han": "我想喝茶。",
+      "py": "Wǒ xiǎng hē chá."
+     },
+     {
+      "han": "我想买杯子。",
+      "py": "Wǒ xiǎng mǎi bēizi."
+     },
+     {
+      "han": "米饭三块。",
+      "py": "Mǐfàn sān kuài."
+     }
+    ]
+   },
+   "chang": "1"
+  },
+  {
+   "ten": "Bài khóa 2 · Ở nhà",
+   "luot": [
+    {
+     "han": "下午你想做什么？",
+     "py": "Xiàwǔ nǐ xiǎng zuò shénme?",
+     "viet": "Buổi chiều bạn muốn làm gì?"
+    },
+    {
+     "han": "下午我想去商店。",
+     "py": "Xiàwǔ wǒ xiǎng qù shāngdiàn.",
+     "viet": "Buổi chiều mình muốn đi cửa hàng."
+    },
+    {
+     "han": "你想买什么？",
+     "py": "Nǐ xiǎng mǎi shénme?",
+     "viet": "Bạn muốn mua gì?"
+    },
+    {
+     "han": "我想买一个杯子。",
+     "py": "Wǒ xiǎng mǎi yí ge bēizi.",
+     "viet": "Mình muốn mua một cái cốc."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "那个杯子十八块。",
+      "py": "Nà ge bēizi shíbā kuài."
+     },
+     {
+      "han": "我有一个杯子。",
+      "py": "Wǒ yǒu yí ge bēizi."
+     },
+     {
+      "han": "那是我的商店。",
+      "py": "Nà shì wǒ de shāngdiàn."
+     }
+    ],
+    "3": [
+     {
+      "han": "我想去商店。",
+      "py": "Wǒ xiǎng qù shāngdiàn."
+     },
+     {
+      "han": "这个杯子很大。",
+      "py": "Zhè ge bēizi hěn dà."
+     },
+     {
+      "han": "十八块钱。",
+      "py": "Shíbā kuài qián."
+     }
+    ]
+   },
+   "chang": "2"
+  },
+  {
+   "ten": "Bài khóa 3 · Ở cửa hàng",
+   "luot": [
+    {
+     "han": "你好！这个杯子多少钱？",
+     "py": "Nǐ hǎo! Zhè ge bēizi duōshao qián?",
+     "viet": "Chào chị! Cái cốc này bao nhiêu tiền?"
+    },
+    {
+     "han": "二十八块。",
+     "py": "Èrshíbā kuài.",
+     "viet": "28 đồng."
+    },
+    {
+     "han": "那个杯子多少钱？",
+     "py": "Nà ge bēizi duōshao qián?",
+     "viet": "Cái cốc kia bao nhiêu tiền?"
+    },
+    {
+     "han": "那个杯子十八块钱。",
+     "py": "Nà ge bēizi shíbā kuài qián.",
+     "viet": "Cái cốc kia 18 đồng."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "这是我的杯子。",
+      "py": "Zhè shì wǒ de bēizi."
+     },
+     {
+      "han": "这个杯子很大。",
+      "py": "Zhè ge bēizi hěn dà."
+     },
+     {
+      "han": "我想买杯子。",
+      "py": "Wǒ xiǎng mǎi bēizi."
+     }
+    ],
+    "3": [
+     {
+      "han": "我有一个杯子。",
+      "py": "Wǒ yǒu yí ge bēizi."
+     },
+     {
+      "han": "那个杯子是我的。",
+      "py": "Nà ge bēizi shì wǒ de."
+     },
+     {
+      "han": "我不想买。",
+      "py": "Wǒ bù xiǎng mǎi."
+     }
+    ]
+   },
+   "chang": "3"
+  },
+  {
+   "ten": "Bài đọc thêm · Đi mua cốc",
+   "luot": [
+    {
+     "han": "今天星期六，我不去学校。下午，我想去商店买一个杯子。",
+     "py": "Jīntiān xīngqīliù, wǒ bú qù xuéxiào. Xiàwǔ, wǒ xiǎng qù shāngdiàn mǎi yí ge bēizi.",
+     "viet": "Hôm nay thứ Bảy, tôi không đến trường. Buổi chiều, tôi muốn đến cửa hàng mua một cái cốc."
+    },
+    {
+     "han": "商店的杯子很多。我问：“这个杯子多少钱？”“二十八块五。”",
+     "py": "Shāngdiàn de bēizi hěn duō. Wǒ wèn: “Zhè ge bēizi duōshao qián?” “Èrshíbā kuài wǔ.”",
+     "viet": "Cốc ở cửa hàng rất nhiều. Tôi hỏi: \"Cái cốc này bao nhiêu tiền?\" \"28 đồng 5.\""
+    },
+    {
+     "han": "“那个杯子多少钱？”“十八块钱。”我想买这个杯子。",
+     "py": "“Nà ge bēizi duōshao qián?” “Shíbā kuài qián.” Wǒ xiǎng mǎi zhè ge bēizi.",
+     "viet": "\"Cái cốc kia bao nhiêu tiền?\" \"18 đồng.\" Tôi muốn mua cái cốc này."
+    },
+    {
+     "han": "明天，我想喝中国茶。",
+     "py": "Míngtiān, wǒ xiǎng hē Zhōngguó chá.",
+     "viet": "Ngày mai, tôi muốn uống trà Trung Quốc."
+    }
+   ],
+   "nhieu": {},
+   "chang": "3"
+  }
+ ],
+ "ctTruoc": {
+  "吃": {
+   "ma": "1-0139",
+   "han": "好吃",
+   "bai": "Bài 6",
+   "url": "chuong-trinh-hsk-2/hsk1/bai-6/tu-vung.html"
+  }
+ }
+}

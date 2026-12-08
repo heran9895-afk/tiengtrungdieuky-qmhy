@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.join(GOC, 'tools'))
 from dung_chung_h2 import CHU2, TEN_RIENG2
 
 CHU2 = dict(CHU2); CHU2['7'] = '请问号星期昨校看书'          # chữ mới Bài 7 (sổ tích lũy HSK 2.0 chưa ghi): 今 天 月 去 大 中 小 学 生 đã có từ trước
-THU_TU = ['1-2', '3', '4', '5', '6', '7']
+THU_TU = ['1-2', '3', '4', '5', '6', '7', '8']
 
 def von(n):
     s = ''
