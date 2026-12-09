@@ -4,7 +4,7 @@
    Chém chữ Hán và Đỉnh luyện chữ cần thêm file data/hsk2/tro-choi/<ma>.json (dựng bằng tools/tro_choi_du_lieu.py).
    ========================================================= */
 (function () {
-  var V = '?v=20261208a', D = '../../../data/hsk2/';
+  var V = '?v=20261209a', D = '../../../data/hsk2/';
   var BAI = [
     { ma: 'bai-1-2', ten: 'Bài 1–2', diem: 'bai1-2' },
     { ma: 'bai-3',   ten: 'Bài 3',   diem: 'bai3' },

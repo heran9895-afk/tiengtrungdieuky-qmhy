@@ -384,7 +384,7 @@
       {
        "ai": "A",
        "han": "这个好喝吗？",
-       "py": "Zhège hǎohē ma?"
+       "py": "Zhè ge hǎohē ma?"
       },
       {
        "ai": "B",
@@ -402,7 +402,7 @@
       {
        "ai": "A",
        "han": "这个好吃吗？",
-       "py": "Zhège hǎochī ma?"
+       "py": "Zhè ge hǎochī ma?"
       },
       {
        "ai": "B",
@@ -533,7 +533,7 @@
       {
        "ai": "",
        "han": "这个字我会读，不会写。",
-       "py": "Zhège zì wǒ huì dú, bú huì xiě."
+       "py": "Zhè ge zì wǒ huì dú, bú huì xiě."
       },
       {
        "ai": "问",
@@ -568,7 +568,7 @@
       {
        "ai": "",
        "han": "这个菜很好吃，那个菜不好吃。",
-       "py": "Zhège cài hěn hǎochī, nàge cài bù hǎochī."
+       "py": "Zhè ge cài hěn hǎochī, nà ge cài bù hǎochī."
       },
       {
        "ai": "问",
@@ -580,12 +580,12 @@
       {
        "k": "A",
        "han": "这个",
-       "py": "zhège"
+       "py": "zhè ge"
       },
       {
        "k": "B",
        "han": "那个",
-       "py": "nàge"
+       "py": "nà ge"
       },
       {
        "k": "C",
@@ -661,14 +661,14 @@
     {
      "ma": "d1-3",
      "han": "这个很好吃。",
-     "py": "Zhège hěn hǎochī.",
+     "py": "Zhè ge hěn hǎochī.",
      "dap": "D",
      "vi": ""
     },
     {
      "ma": "d1-4",
      "han": "这个很好喝。",
-     "py": "Zhège hěn hǎohē.",
+     "py": "Zhè ge hěn hǎohē.",
      "dap": "E",
      "vi": ""
     },
@@ -743,7 +743,7 @@
     {
      "ma": "d2-3",
      "han": "这个菜好吃吗？",
-     "py": "Zhège cài hǎochī ma?",
+     "py": "Zhè ge cài hǎochī ma?",
      "dap": "D",
      "vi": ""
     },
@@ -813,14 +813,14 @@
     {
      "ma": "d3a-2",
      "han": "这个字（　）读？",
-     "py": "Zhège zì (　) dú?",
+     "py": "Zhè ge zì (　) dú?",
      "dap": "C",
      "vi": ""
     },
     {
      "ma": "d3a-3",
      "han": "这个菜（　）好吃。",
-     "py": "Zhège cài (　) hǎochī.",
+     "py": "Zhè ge cài (　) hǎochī.",
      "dap": "D",
      "vi": ""
     },
@@ -871,7 +871,7 @@
     {
      "ma": "d3b-2",
      "han": "这个字我会（　），不会写。",
-     "py": "Zhège zì wǒ huì (　), bú huì xiě.",
+     "py": "Zhè ge zì wǒ huì (　), bú huì xiě.",
      "dap": "B",
      "vi": ""
     },
@@ -885,7 +885,7 @@
     {
      "ma": "d3b-4",
      "han": "这个（　）很好吃。",
-     "py": "Zhège (　) hěn hǎochī.",
+     "py": "Zhè ge (　) hěn hǎochī.",
      "dap": "D",
      "vi": ""
     }

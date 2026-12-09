@@ -15,7 +15,7 @@ NGOAI_KHUNG = {}
 # (chữ, pinyin, từ loại, nghĩa, nhóm, chặng, [cụm (chữ, pinyin)], câu 1, câu 2)
 TU = [
  # ===== Bảng 生词 =====
- ('想', 'xiǎng', 'động từ', 'muốn; nhớ', 'tuVung', 1,
+ ('想', 'xiǎng', 'động từ năng nguyện', 'muốn; (想 + người) nhớ', 'tuVung', 1,
   [('想去', 'xiǎng qù'), ('想喝茶', 'xiǎng hē chá'), ('不想写', 'bù xiǎng xiě'), ('想朋友', 'xiǎng péngyou')],
   ('你们想不想去中国？', 'Nǐmen xiǎng bu xiǎng qù Zhōngguó?', 'Các bạn có muốn đi Trung Quốc không?', 'slide'),
   ('我很想我的爸爸妈妈。', 'Wǒ hěn xiǎng wǒ de bàba māma.', 'Tôi rất nhớ bố mẹ tôi.', 'slide')),

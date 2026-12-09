@@ -357,7 +357,8 @@
       }
      ],
      "dap": "B",
-     "vi": "A: Bạn muốn uống gì? — B: Mình muốn uống trà."
+     "vi": "A: Bạn muốn uống gì? — B: Mình muốn uống trà.",
+     "doc": "assets/am/nam1/7b27b514a2.mp3|assets/am/cau/f9a4a54946.mp3"
     },
     {
      "ma": "n3-2",
@@ -374,7 +375,8 @@
       }
      ],
      "dap": "C",
-     "vi": "A: Bạn muốn ăn gì? — B: Mình muốn ăn cơm."
+     "vi": "A: Bạn muốn ăn gì? — B: Mình muốn ăn cơm.",
+     "doc": "assets/am/nam1/3a30b55fcc.mp3|assets/am/cau/07cfb97588.mp3"
     },
     {
      "ma": "n3-3",
@@ -382,7 +384,7 @@
       {
        "ai": "A",
        "han": "这个杯子多少钱？",
-       "py": "Zhège bēizi duōshao qián?"
+       "py": "Zhè ge bēizi duōshao qián?"
       },
       {
        "ai": "B",
@@ -391,7 +393,8 @@
       }
      ],
      "dap": "D",
-     "vi": "A: Cái cốc này bao nhiêu tiền? — B: 28 đồng."
+     "vi": "A: Cái cốc này bao nhiêu tiền? — B: 28 đồng.",
+     "doc": "assets/am/nam1/0ad01eb7b3.mp3|assets/am/cau/482763df4b.mp3"
     },
     {
      "ma": "n3-4",
@@ -408,7 +411,8 @@
       }
      ],
      "dap": "E",
-     "vi": "A: Buổi chiều bạn đi đâu? — B: Mình đến cửa hàng mua đồ."
+     "vi": "A: Buổi chiều bạn đi đâu? — B: Mình đến cửa hàng mua đồ.",
+     "doc": "assets/am/nam1/3122b3943c.mp3|assets/am/cau/4aecc27ee1.mp3"
     }
    ]
   },
@@ -485,7 +489,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Tôi không muốn uống trà, tôi muốn uống nước. — Hỏi: Anh ấy muốn uống gì? — Nước"
+     "vi": "Tôi không muốn uống trà, tôi muốn uống nước. — Hỏi: Anh ấy muốn uống gì? — Nước",
+     "doc": "assets/am/nam1/9b6c4c3bbc.mp3|assets/am/cau/1822b60148.mp3"
     },
     {
      "ma": "n4-2",
@@ -519,7 +524,8 @@
       }
      ],
      "dap": "A",
-     "vi": "Chiều nay tôi muốn đến cửa hàng mua một cái cốc. — Hỏi: Anh ấy muốn mua gì? — Cái cốc"
+     "vi": "Chiều nay tôi muốn đến cửa hàng mua một cái cốc. — Hỏi: Anh ấy muốn mua gì? — Cái cốc",
+     "doc": "assets/am/nam1/9e77da7120.mp3|assets/am/cau/a33e773c91.mp3"
     },
     {
      "ma": "n4-3",
@@ -527,12 +533,12 @@
       {
        "ai": "",
        "han": "这个杯子二十八块，那个杯子十八块。",
-       "py": "Zhège bēizi èrshíbā kuài, nàge bēizi shíbā kuài."
+       "py": "Zhè ge bēizi èrshíbā kuài, nà ge bēizi shíbā kuài."
       },
       {
        "ai": "问",
        "han": "那个杯子多少钱？",
-       "py": "Nàge bēizi duōshao qián?"
+       "py": "Nà ge bēizi duōshao qián?"
       }
      ],
      "pa": [
@@ -553,7 +559,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Cái cốc này 28 đồng, cái cốc kia 18 đồng. — Hỏi: Cái cốc kia bao nhiêu tiền? — 18 đồng"
+     "vi": "Cái cốc này 28 đồng, cái cốc kia 18 đồng. — Hỏi: Cái cốc kia bao nhiêu tiền? — 18 đồng",
+     "doc": "assets/am/nam1/00e874ea20.mp3|assets/am/cau/2c319e3c63.mp3"
     },
     {
      "ma": "n4-4",
@@ -587,7 +594,8 @@
       }
      ],
      "dap": "C",
-     "vi": "Sách tiếng Trung của tôi 30 đồng. — Hỏi: Sách tiếng Trung của anh ấy bao nhiêu tiền? — 30 đồng"
+     "vi": "Sách tiếng Trung của tôi 30 đồng. — Hỏi: Sách tiếng Trung của anh ấy bao nhiêu tiền? — 30 đồng",
+     "doc": "assets/am/nam1/d5d98bb0b4.mp3|assets/am/cau/5b82a5d716.mp3"
     }
    ]
   },
@@ -728,7 +736,7 @@
     {
      "ma": "d2-2",
      "han": "这个杯子多少钱？",
-     "py": "Zhège bēizi duōshao qián?",
+     "py": "Zhè ge bēizi duōshao qián?",
      "dap": "C",
      "vi": ""
     },
@@ -749,7 +757,7 @@
     {
      "ma": "d2-5",
      "han": "那个人是谁？",
-     "py": "Nàge rén shì shéi?",
+     "py": "Nà ge rén shì shéi?",
      "dap": "F",
      "vi": ""
     }
@@ -819,7 +827,7 @@
     {
      "ma": "d3a-4",
      "han": "这个杯子二十八（　）。",
-     "py": "Zhège bēizi èrshíbā (　).",
+     "py": "Zhè ge bēizi èrshíbā (　).",
      "dap": "E",
      "vi": ""
     }

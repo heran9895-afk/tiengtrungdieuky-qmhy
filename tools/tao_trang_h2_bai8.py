@@ -2,7 +2,7 @@
 """Tạo chuong-trinh-hsk-2/hsk1/bai-8/ (trang bài HSK 2.0) từ khuôn Bài 7. Chạy: python3 tools/tao_trang_h2_bai8.py"""
 import os, re
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-H2 = os.path.join(GOC, 'chuong-trinh-hsk-2/hsk1'); V = '20261208a'
+H2 = os.path.join(GOC, 'chuong-trinh-hsk-2/hsk1'); V = '20261209a'
 T = ['index', 'tu-vung', 'ngu-phap', 'on-tap-1', 'on-tap-2', 'on-tap-3', 'bai-tap', 'test-dau-gio', 'bang-xep-hang', 'sach-bai-tap']
 C1, C2, C3 = 'Ăn uống', 'Đi mua đồ', 'Hỏi giá'
 DS1 = '想、喝、茶、吃、米饭、水'; DS2 = '下午、商店、买、个、杯子、上午、中午、东西、杯'; DS3 = '这、那、多少、钱、块'
