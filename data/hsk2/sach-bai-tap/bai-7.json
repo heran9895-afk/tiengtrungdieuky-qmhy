@@ -545,29 +545,29 @@
       {
        "ai": "",
        "han": "我是大学生，我哥哥是中学生，我妹妹是小学生。",
-       "py": "Wǒ shì dàxuésheng, wǒ gēge shì zhōngxuésheng, wǒ mèimei shì xiǎoxuésheng."
+       "py": "Wǒ shì dàxué·shēng, wǒ gēge shì zhōngxué·shēng, wǒ mèimei shì xiǎoxué·shēng."
       },
       {
        "ai": "问",
        "han": "他哥哥是什么学生？",
-       "py": "Tā gēge shì shénme xuésheng?"
+       "py": "Tā gēge shì shénme xué·shēng?"
       }
      ],
      "pa": [
       {
        "k": "A",
        "han": "大学生",
-       "py": "dàxuésheng"
+       "py": "dàxué·shēng"
       },
       {
        "k": "B",
        "han": "中学生",
-       "py": "zhōngxuésheng"
+       "py": "zhōngxué·shēng"
       },
       {
        "k": "C",
        "han": "小学生",
-       "py": "xiǎoxuésheng"
+       "py": "xiǎoxué·shēng"
       }
      ],
      "dap": "B",

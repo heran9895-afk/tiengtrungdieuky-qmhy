@@ -184,7 +184,7 @@
    "Nghĩa tiếng Việt": "cái, chiếc (lượng từ dùng chung)",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "一个人 | yí ge rén\n三个学生 | sān ge xuésheng\n几个朋友 | jǐ ge péngyou",
+   "Cụm từ": "一个人 | yí ge rén\n三个学生 | sān ge xué·shēng\n几个朋友 | jǐ ge péngyou",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你有几个中国朋友？\nB：我有三个中国朋友。",
@@ -268,7 +268,7 @@
    "Nghĩa tiếng Việt": "bao nhiêu",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "多少学生 | duōshao xuésheng\n多少汉字 | duōshao Hànzì\n多少个朋友 | duōshao ge péngyou",
+   "Cụm từ": "多少学生 | duōshao xué·shēng\n多少汉字 | duōshao Hànzì\n多少个朋友 | duōshao ge péngyou",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你们学校有多少老师？\nB：有八十个。",
@@ -297,7 +297,7 @@
    "Nghĩa câu 1": "Trà Trung Quốc bao nhiêu tiền?",
    "Đọc câu 1": "",
    "Câu 2": "我没有钱。",
-   "Pinyin câu 2": "Wǒ méiyǒu qián.",
+   "Pinyin câu 2": "Wǒ méi·yǒu qián.",
    "Nghĩa câu 2": "Tôi không có tiền.",
    "Đọc câu 2": ""
   },
@@ -1147,7 +1147,7 @@
       ],
       [
        "那三个学生",
-       "nà sān ge xuésheng",
+       "nà sān ge xué·shēng",
        "",
        [
         [
@@ -1173,7 +1173,7 @@
       [
        "这两本书是我的。",
        "Zhè liǎng běn shū shì wǒ de.",
-       "",
+       "Hai quyển sách này là của tôi.",
        [
         [
          "这",
@@ -1302,7 +1302,7 @@
      "cum": [
       [
        "多少学生",
-       "duōshao xuésheng",
+       "duōshao xué·shēng",
        "",
        [
         [
@@ -1920,7 +1920,7 @@
     ],
     [
      "我没有钱。",
-     "Wǒ méiyǒu qián.",
+     "Wǒ méi·yǒu qián.",
      "Mình không có tiền."
     ]
    ],
@@ -2360,7 +2360,7 @@
   },
   {
    "han": "你们学校有多少学生？",
-   "py": "Nǐmen xuéxiào yǒu duōshao xuésheng?",
+   "py": "Nǐmen xuéxiào yǒu duōshao xué·shēng?",
    "viet": "Trường các bạn có bao nhiêu học sinh?",
    "tu": [
     "多少"
@@ -2384,7 +2384,7 @@
   },
   {
    "han": "我没有钱，我不买。",
-   "py": "Wǒ méiyǒu qián, wǒ bù mǎi.",
+   "py": "Wǒ méi·yǒu qián, wǒ bù mǎi.",
    "viet": "Tôi không có tiền, tôi không mua.",
    "tu": [
     "买",

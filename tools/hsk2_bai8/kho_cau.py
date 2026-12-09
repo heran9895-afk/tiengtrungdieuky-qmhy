@@ -39,10 +39,10 @@ CAU = [
  ('你的汉语书多少钱？', 'Nǐ de Hànyǔ shū duōshao qián?', 'Sách tiếng Trung của bạn bao nhiêu tiền?', ''),
  ('我的汉语书三十块钱。', 'Wǒ de Hànyǔ shū sānshí kuài qián.', 'Sách tiếng Trung của tôi 30 đồng.', ''),
  ('米饭三块。', 'Mǐfàn sān kuài.', 'Cơm 3 đồng.', ''),
- ('你们学校有多少学生？', 'Nǐmen xuéxiào yǒu duōshao xuésheng?', 'Trường các bạn có bao nhiêu học sinh?', ''),
+ ('你们学校有多少学生？', 'Nǐmen xuéxiào yǒu duōshao xué·shēng?', 'Trường các bạn có bao nhiêu học sinh?', ''),
  ('你会写多少汉字？', 'Nǐ huì xiě duōshao Hànzì?', 'Bạn biết viết bao nhiêu chữ Hán?', ''),
  ('我会写五十个汉字。', 'Wǒ huì xiě wǔshí ge Hànzì.', 'Tôi biết viết 50 chữ Hán.', ''),
- ('我没有钱，我不买。', 'Wǒ méiyǒu qián, wǒ bù mǎi.', 'Tôi không có tiền, tôi không mua.', ''),
+ ('我没有钱，我不买。', 'Wǒ méi·yǒu qián, wǒ bù mǎi.', 'Tôi không có tiền, tôi không mua.', ''),
 ]
 
 HD = [
@@ -63,7 +63,7 @@ HD = [
   'nhieu': [('我有一个杯子。', 'Wǒ yǒu yí ge bēizi.', 'Mình có một cái cốc.'), ('我想买这个杯子。', 'Wǒ xiǎng mǎi zhè ge bēizi.', 'Mình muốn mua cái cốc này.'), ('这是我的杯子。', 'Zhè shì wǒ de bēizi.', 'Đây là cốc của mình.')]},
  {'hoi': ('你去商店买什么？', 'Nǐ qù shāngdiàn mǎi shénme?', 'Bạn đến cửa hàng mua gì?'),
   'dap': ('我去商店买书。', 'Wǒ qù shāngdiàn mǎi shū.', 'Mình đến cửa hàng mua sách.'),
-  'nhieu': [('我下午去商店。', 'Wǒ xiàwǔ qù shāngdiàn.', 'Buổi chiều mình đi cửa hàng.'), ('那个商店很大。', 'Nà ge shāngdiàn hěn dà.', 'Cửa hàng kia rất to.'), ('我没有钱。', 'Wǒ méiyǒu qián.', 'Mình không có tiền.')]},
+  'nhieu': [('我下午去商店。', 'Wǒ xiàwǔ qù shāngdiàn.', 'Buổi chiều mình đi cửa hàng.'), ('那个商店很大。', 'Nà ge shāngdiàn hěn dà.', 'Cửa hàng kia rất to.'), ('我没有钱。', 'Wǒ méi·yǒu qián.', 'Mình không có tiền.')]},
  {'hoi': ('那个人是谁？', 'Nà ge rén shì shéi?', 'Người kia là ai?'),
   'dap': ('那是我的汉语老师。', 'Nà shì wǒ de Hànyǔ lǎoshī.', 'Đó là cô giáo dạy tiếng Trung của mình.'),
   'nhieu': [('那是我的汉语书。', 'Nà shì wǒ de Hànyǔ shū.', 'Đó là sách tiếng Trung của mình.'), ('他想喝茶。', 'Tā xiǎng hē chá.', 'Anh ấy muốn uống trà.'), ('那个杯子是我的。', 'Nà ge bēizi shì wǒ de.', 'Cái cốc kia là của mình.')]},

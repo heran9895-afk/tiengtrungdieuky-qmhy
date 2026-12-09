@@ -533,7 +533,7 @@
       {
        "ai": "",
        "han": "我有两个弟弟，没有妹妹。",
-       "py": "Wǒ yǒu liǎng ge dìdi, méiyǒu mèimei."
+       "py": "Wǒ yǒu liǎng ge dìdi, méi·yǒu mèimei."
       },
       {
        "ai": "问",
@@ -705,7 +705,7 @@
     {
      "k": "D",
      "han": "没有，我有一个妹妹。",
-     "py": "Méiyǒu, wǒ yǒu yí ge mèimei."
+     "py": "Méi·yǒu, wǒ yǒu yí ge mèimei."
     },
     {
      "k": "E",
@@ -715,7 +715,7 @@
     {
      "k": "F",
      "han": "我们班有二十个学生。",
-     "py": "Wǒmen bān yǒu èrshí ge xuésheng."
+     "py": "Wǒmen bān yǒu èrshí ge xué·shēng."
     }
    ],
    "vd": {
@@ -757,7 +757,7 @@
     {
      "ma": "d2-5",
      "han": "你们班有多少个学生？",
-     "py": "Nǐmen bān yǒu duōshao ge xuésheng?",
+     "py": "Nǐmen bān yǒu duōshao ge xué·shēng?",
      "dap": "F",
      "vi": ""
     }
@@ -885,7 +885,7 @@
     {
      "ma": "d3b-4",
      "han": "我们（　）有二十个学生。",
-     "py": "Wǒmen (　) yǒu èrshí ge xuésheng.",
+     "py": "Wǒmen (　) yǒu èrshí ge xué·shēng.",
      "dap": "D",
      "vi": ""
     }

@@ -19,9 +19,9 @@ OV = {'了': 'le', '的': 'de', '们': 'men', '吗': 'ma', '呢': 'ne', '个': '
       '两': 'liǎng', '几': 'jǐ', '不': 'bù', '一': 'yī', '好': 'hǎo', '会': 'huì', '都': 'dōu', '还': 'hái', '少': 'shǎo', '说': 'shuō', '读': 'dú',
       '美国': 'Měiguó', '越南': 'Yuènán', '英国': 'Yīngguó', '日本': 'Rìběn', '韩国': 'Hánguó', '李月': 'Lǐ Yuè', '大卫': 'Dàwèi', '小明': 'Xiǎomíng',
       '李老师': 'Lǐ lǎoshī', '多大': 'duō dà', '多少': 'duōshao', '哪儿': 'nǎr', '女儿': "nǚ'ér", '越南语': 'Yuènányǔ', '日语': 'Rìyǔ', '英语': 'Yīngyǔ',
-      '中国': 'Zhōngguó', '汉语': 'Hànyǔ', '汉字': 'Hànzì', '中文': 'Zhōngwén', '韩语': 'Hányǔ', '学生': 'xuésheng', '没有': 'méiyǒu', '同学': 'tóngxué',
+      '中国': 'Zhōngguó', '汉语': 'Hànyǔ', '汉字': 'Hànzì', '中文': 'Zhōngwén', '韩语': 'Hányǔ', '学生': 'xué·shēng', '没有': 'méi·yǒu', '同学': 'tóngxué',
       '朋友': 'péngyou', '谢谢': 'xièxie', '没关系': 'méi guānxi', '不客气': 'bú kèqi', '对不起': 'duìbuqǐ', '客气': 'kèqi', '大学': 'dàxué',
-      '大学生': 'dàxuésheng', '中学生': 'zhōngxuésheng', '小学生': 'xiǎoxuésheng', '中学': 'zhōngxué', '小学': 'xiǎoxué', '爸爸': 'bàba', '妈妈': 'māma',
+      '大学生': 'dàxué·shēng', '中学生': 'zhōngxué·shēng', '小学生': 'xiǎoxué·shēng', '中学': 'zhōngxué', '小学': 'xiǎoxué', '爸爸': 'bàba', '妈妈': 'māma',
       '哥哥': 'gēge', '姐姐': 'jiějie', '弟弟': 'dìdi', '妹妹': 'mèimei', '爷爷': 'yéye', '奶奶': 'nǎinai', '儿子': 'érzi', '名字': 'míngzi',
       '今天': 'jīntiān', '昨天': 'zuótiān', '明天': 'míngtiān', '年纪': 'niánjì', '好吃': 'hǎochī', '好喝': 'hǎohē', '汉语老师': 'Hànyǔ lǎoshī',
       '这个': 'zhè ge', '那个': 'nà ge'}   # như trang bài (Bài 7, 8): zhè ge, nà ge

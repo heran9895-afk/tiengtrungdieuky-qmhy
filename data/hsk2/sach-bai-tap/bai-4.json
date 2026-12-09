@@ -715,7 +715,7 @@
     {
      "k": "F",
      "han": "我也是学生。",
-     "py": "Wǒ yě shì xuésheng."
+     "py": "Wǒ yě shì xué·shēng."
     }
    ],
    "vd": {
@@ -757,7 +757,7 @@
     {
      "ma": "d2-5",
      "han": "我是学生，你呢？",
-     "py": "Wǒ shì xuésheng, nǐ ne?",
+     "py": "Wǒ shì xué·shēng, nǐ ne?",
      "dap": "F",
      "vi": ""
     }
@@ -864,7 +864,7 @@
     {
      "ma": "d3b-1",
      "han": "我是学生，我（　）汉语。",
-     "py": "Wǒ shì xuésheng, wǒ (　) Hànyǔ.",
+     "py": "Wǒ shì xué·shēng, wǒ (　) Hànyǔ.",
      "dap": "A",
      "vi": ""
     },

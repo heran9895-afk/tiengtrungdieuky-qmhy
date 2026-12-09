@@ -6,7 +6,7 @@ H2 = os.path.join(GOC, 'chuong-trinh-hsk-2/hsk1'); V = '20261209a'
 T = ['index', 'tu-vung', 'ngu-phap', 'on-tap-1', 'on-tap-2', 'on-tap-3', 'bai-tap', 'test-dau-gio', 'bang-xep-hang', 'sach-bai-tap']
 C1, C2, C3 = 'Ăn uống', 'Đi mua đồ', 'Hỏi giá'
 DS1 = '想、喝、茶、吃、米饭、水'; DS2 = '下午、商店、买、个、杯子、上午、中午、东西、杯'; DS3 = '这、那、多少、钱、块'
-B7 = "'../../../data/hsk2/bai-7.json?v=20261124b'"
+B7 = "'../../../data/hsk2/bai-7.json?v=20261209a'"
 os.makedirs(os.path.join(H2, 'bai-8'), exist_ok=True)
 for t in T:
     s = open(os.path.join(H2, 'bai-7', t + '.html'), encoding='utf-8').read()

@@ -291,11 +291,11 @@
    "Nghĩa tiếng Việt": "đại học",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "大学生 | dàxuéshēng\n我的大学 | wǒ de dàxué\n去大学 | qù dàxué",
+   "Cụm từ": "大学生 | dàxué·shēng\n我的大学 | wǒ de dàxué\n去大学 | qù dàxué",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我哥哥是大学生。",
-   "Pinyin câu 1": "Wǒ gēge shì dàxuéshēng.",
+   "Pinyin câu 1": "Wǒ gēge shì dàxué·shēng.",
    "Nghĩa câu 1": "Anh trai tôi là sinh viên đại học.",
    "Đọc câu 1": "",
    "Câu 2": "我的大学很大。",
@@ -312,7 +312,7 @@
    "Nghĩa tiếng Việt": "trung học",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "中学生 | zhōngxuéshēng\n我的中学 | wǒ de zhōngxué\n去中学 | qù zhōngxué",
+   "Cụm từ": "中学生 | zhōngxué·shēng\n我的中学 | wǒ de zhōngxué\n去中学 | qù zhōngxué",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我们的中学不大。",
@@ -320,7 +320,7 @@
    "Nghĩa câu 1": "Trường trung học của chúng tôi không to.",
    "Đọc câu 1": "",
    "Câu 2": "我妹妹是中学生。",
-   "Pinyin câu 2": "Wǒ mèimei shì zhōngxuéshēng.",
+   "Pinyin câu 2": "Wǒ mèimei shì zhōngxué·shēng.",
    "Nghĩa câu 2": "Em gái tôi là học sinh trung học.",
    "Đọc câu 2": ""
   },
@@ -333,11 +333,11 @@
    "Nghĩa tiếng Việt": "tiểu học",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "小学生 | xiǎoxuéshēng\n我的小学 | wǒ de xiǎoxué\n去小学 | qù xiǎoxué",
+   "Cụm từ": "小学生 | xiǎoxué·shēng\n我的小学 | wǒ de xiǎoxué\n去小学 | qù xiǎoxué",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我弟弟是小学生。",
-   "Pinyin câu 1": "Wǒ dìdi shì xiǎoxuéshēng.",
+   "Pinyin câu 1": "Wǒ dìdi shì xiǎoxué·shēng.",
    "Nghĩa câu 1": "Em trai tôi là học sinh tiểu học.",
    "Đọc câu 1": "",
    "Câu 2": "小学的老师是我妈妈。",
@@ -1281,7 +1281,7 @@
     ],
     [
      "我是学生。",
-     "Wǒ shì xuésheng.",
+     "Wǒ shì xué·shēng.",
      "Mình là học sinh."
     ],
     [
@@ -1338,7 +1338,7 @@
    "nhieu": [
     [
      "我是大学生。",
-     "Wǒ shì dàxuéshēng.",
+     "Wǒ shì dàxué·shēng.",
      "Mình là sinh viên đại học."
     ],
     [
@@ -1441,7 +1441,7 @@
     ],
     [
      "我是小学生。",
-     "Wǒ shì xiǎoxuéshēng.",
+     "Wǒ shì xiǎoxué·shēng.",
      "Mình là học sinh tiểu học."
     ]
    ],
@@ -1825,7 +1825,7 @@
   },
   {
    "han": "我姐姐是大学生。",
-   "py": "Wǒ jiějie shì dàxuéshēng.",
+   "py": "Wǒ jiějie shì dàxué·shēng.",
    "viet": "Chị gái tôi là sinh viên đại học.",
    "tu": [
     "大学"
@@ -1833,7 +1833,7 @@
   },
   {
    "han": "你弟弟是中学生吗？",
-   "py": "Nǐ dìdi shì zhōngxuéshēng ma?",
+   "py": "Nǐ dìdi shì zhōngxué·shēng ma?",
    "viet": "Em trai bạn là học sinh trung học à?",
    "tu": [
     "中学"
@@ -1841,7 +1841,7 @@
   },
   {
    "han": "我妹妹是小学生。",
-   "py": "Wǒ mèimei shì xiǎoxuéshēng.",
+   "py": "Wǒ mèimei shì xiǎoxué·shēng.",
    "viet": "Em gái tôi là học sinh tiểu học.",
    "tu": [
     "小学"
@@ -1910,7 +1910,7 @@
      },
      {
       "han": "我是学生。",
-      "py": "Wǒ shì xuésheng."
+      "py": "Wǒ shì xué·shēng."
      }
     ],
     "3": [
@@ -2026,7 +2026,7 @@
      },
      {
       "han": "我是大学生。",
-      "py": "Wǒ shì dàxuéshēng."
+      "py": "Wǒ shì dàxué·shēng."
      }
     ],
     "3": [
@@ -2051,7 +2051,7 @@
    "luot": [
     {
      "han": "我叫小月，是学生。今天十月五号，星期六。",
-     "py": "Wǒ jiào Xiǎo Yuè, shì xuésheng. Jīntiān shí yuè wǔ hào, xīngqī liù.",
+     "py": "Wǒ jiào Xiǎo Yuè, shì xué·shēng. Jīntiān shí yuè wǔ hào, xīngqī liù.",
      "viet": "Tôi tên là Tiểu Nguyệt, là học sinh. Hôm nay là ngày 5 tháng 10, thứ Bảy."
     },
     {

@@ -235,7 +235,7 @@
       {
        "ai": "",
        "han": "学生们",
-       "py": "Xuéshengmen"
+       "py": "Xué·shēngmen"
       }
      ],
      "anh": [
@@ -545,7 +545,7 @@
       {
        "ai": "",
        "han": "我们三个人，我是老师，他们是学生。",
-       "py": "Wǒmen sān ge rén, wǒ shì lǎoshī, tāmen shì xuésheng."
+       "py": "Wǒmen sān ge rén, wǒ shì lǎoshī, tāmen shì xué·shēng."
       },
       {
        "ai": "问",
@@ -562,7 +562,7 @@
       {
        "k": "B",
        "han": "学生",
-       "py": "xuésheng"
+       "py": "xué·shēng"
       },
       {
        "k": "C",
@@ -687,7 +687,7 @@
     {
      "k": "E",
      "han": "是，我们是学生。",
-     "py": "Shì, wǒmen shì xuésheng."
+     "py": "Shì, wǒmen shì xué·shēng."
     },
     {
      "k": "F",
@@ -727,7 +727,7 @@
     {
      "ma": "d2-4",
      "han": "你们是学生吗？",
-     "py": "Nǐmen shì xuésheng ma?",
+     "py": "Nǐmen shì xué·shēng ma?",
      "dap": "E",
      "vi": ""
     },
@@ -804,7 +804,7 @@
     {
      "ma": "d3a-4",
      "han": "我（　）学生，不是老师。",
-     "py": "Wǒ (　) xuésheng, bú shì lǎoshī.",
+     "py": "Wǒ (　) xué·shēng, bú shì lǎoshī.",
      "dap": "E",
      "vi": ""
     }
@@ -841,14 +841,14 @@
     {
      "ma": "d3b-1",
      "han": "他是学生，我（　）是学生，我们是同学。",
-     "py": "Tā shì xuésheng, wǒ (　) shì xuésheng, wǒmen shì tóngxué.",
+     "py": "Tā shì xué·shēng, wǒ (　) shì xué·shēng, wǒmen shì tóngxué.",
      "dap": "A",
      "vi": ""
     },
     {
      "ma": "d3b-2",
      "han": "我（　）是老师，我是学生。",
-     "py": "Wǒ (　) shì lǎoshī, wǒ shì xuésheng.",
+     "py": "Wǒ (　) shì lǎoshī, wǒ shì xué·shēng.",
      "dap": "B",
      "vi": ""
     },
