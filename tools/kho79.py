@@ -332,11 +332,15 @@ def kiem(ten):
     # đếm mức dùng lại các từ 7–9 trong toàn cấp (câu đã có + đợt này)
     from collections import Counter
     dem = Counter()
-    cau_dot = {cc[0] for e in dot for cc in e['c']}
-    tat = [x.get('Câu %d' % n) for x in d for n in (1, 2) if x.get('Câu %d' % n) and x.get('Câu %d' % n) not in cau_dot]
-    for s in tat + list(cau_dot):
+    cau_dot = {cc[0]: e['w'] if 'w' in e else None for e in dot for cc in e['c']}
+    tat = [(x.get('Câu %d' % n), x.get('Chữ Hán')) for x in d for n in (1, 2) if x.get('Câu %d' % n) and x.get('Câu %d' % n) not in cau_dot]
+    tu_dot = {e['m']: e for e in dot}
+    ma_tu = {x['Mã']: x.get('Chữ Hán') for x in d}
+    cap_dot = [(cc[0], ma_tu.get(e['m'])) for e in dot for cc in e['c']]
+    for s, chu in tat + cap_dot:
         for t in set(cat(s, lv)):
-            if lv.get(t) == '7-9' and len(t) > 1:
+            # câu ví dụ của chính mục từ đó không tính vào trần 20 câu
+            if lv.get(t) == '7-9' and len(t) > 1 and t != chu:
                 dem[t] += 1
     for t, n in dem.most_common():
         if n > 20:

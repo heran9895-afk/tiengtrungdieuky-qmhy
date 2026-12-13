@@ -1,0 +1,672 @@
+// Đợt AC: 79-4898 → 79-5077 (soạn 14/12/2026). Cột Đọc để trống — chờ giọng thu sau.
+@79-4898 | nghia=vứt bỏ, ruồng bỏ, bỏ rơi | hv=DI KHÍ
+cum: 遗弃宠物; 被遗弃
+c: 这只小狗被主人遗弃在路边，幸亏好心人把它带回了家。 || Chú chó nhỏ này bị chủ bỏ rơi bên đường, may mà có người tốt bụng đưa nó về nhà.
+c: 遗弃老人是违法行为，子女应该孝顺父母，照顾他们的晚年。 || Bỏ rơi người già là hành vi phạm pháp, con cái phải hiếu thảo với cha mẹ, chăm lo tuổi già của họ.
+@79-4899 | nghia=thi thể, di hài (người đã mất) | hv=DI THỂ
+cum: 告别遗体; 捐献遗体
+c: 这位老教授生前决定去世后捐献遗体，供医学研究使用。 || Vị giáo sư già này lúc sinh thời quyết định sau khi mất sẽ hiến xác cho nghiên cứu y học.
+c: 亲友们怀着悲痛的心情，向英雄的遗体告别，场面十分心酸。 || Người thân bạn bè mang tâm trạng đau buồn vĩnh biệt di hài người anh hùng, cảnh tượng rất xót xa.
+@79-4900 | nghia=quên lãng, quên mất | hv=DI VONG
+cum: 被人遗忘; 不能遗忘
+c: 这段历史不应该被遗忘，我们要让下一代牢牢记住。 || Đoạn lịch sử này không nên bị lãng quên, chúng ta phải để thế hệ sau ghi nhớ.
+c: 这座偏僻的小村庄好像被世界遗忘了，生活十分安静。 || Ngôi làng nhỏ hẻo lánh này như bị thế giới lãng quên, cuộc sống rất yên tĩnh.
+@79-4901 | nghia=di vật, đồ vật người mất để lại | hv=DI VẬT
+cum: 父亲的遗物; 整理遗物
+c: 整理父亲的遗物时，他发现了一本详尽的日记，忍不住流下了眼泪。 || Khi sắp xếp di vật của cha, anh tìm thấy một cuốn nhật ký ghi chép kỹ lưỡng, không kìm được nước mắt.
+c: 这块手表是外公留下的遗物，她一直小心翼翼地保管着。 || Chiếc đồng hồ này là di vật ông ngoại để lại, cô luôn cất giữ hết sức cẩn thận.
+@79-4902 | nghia=nguyện vọng của người đã khuất, di nguyện | hv=DI NGUYỆN
+cum: 完成遗愿; 最后的遗愿
+c: 为了完成父亲的遗愿，他回到家乡办了一所学校。 || Để hoàn thành di nguyện của cha, anh trở về quê mở một ngôi trường.
+c: 老人最后的遗愿是再回故乡看看，家人想方设法满足了他。 || Di nguyện cuối cùng của cụ là được về quê một lần nữa, người nhà tìm mọi cách đáp ứng.
+@79-4903 | nghia=di chỉ, khu di tích | hv=DI CHỈ
+cum: 古城遗址; 历史遗址
+c: 考古学家在这里发现了一处几千年前的古城遗址。 || Các nhà khảo cổ phát hiện ở đây một di chỉ cổ thành từ mấy nghìn năm trước. || !Kǎogǔxuéjiā zài zhè·lǐ fāxiànle yí chù jǐ qiān nián qián de gǔchéng yízhǐ.
+c: 这座遗址保存得相当完好，每年都吸引着大量游客前来参观。 || Di chỉ này được bảo tồn khá nguyên vẹn, năm nào cũng thu hút đông đảo du khách đến tham quan.
+@79-4904 | nghia=di chúc | hv=DI CHÚC
+cum: 立遗嘱; 按照遗嘱
+c: 老人生前立了遗嘱，把大部分财产捐给了慈善机构。 || Cụ già lúc sinh thời đã lập di chúc, quyên phần lớn tài sản cho tổ chức từ thiện. || !Lǎorén shēngqián lìle yízhǔ, bǎ dà bùfen cáichǎn juāngěile císhàn jīgòu.
+c: 按照遗嘱的内容，这座老房子由他的小儿子继承，大家都没有异议。 || Theo nội dung di chúc, ngôi nhà cũ này do con trai út thừa kế, mọi người đều không phản đối.
+@79-4905 | nghia=điểm đáng ngờ, điểm khả nghi | hv=NGHI ĐIỂM
+cum: 发现疑点; 存在疑点
+c: 警察仔细查看现场，发现了好几个疑点，决定继续调查。 || Cảnh sát xem xét kỹ hiện trường, phát hiện mấy điểm đáng ngờ, quyết định tiếp tục điều tra.
+c: 这份报告存在很多疑点，需要严谨地重新核实。 || Báo cáo này còn nhiều điểm đáng ngờ, cần kiểm tra lại một cách nghiêm cẩn.
+@79-4906 | nghia=① (tt) nghi hoặc, băn khoăn ② (đgt) thắc mắc, ngờ vực | hv=NGHI HOẶC
+cum: 感到疑惑; 疑惑不解
+c: 看到他一言不发地离开，大家都感到很疑惑。 || Thấy anh chẳng nói câu nào bỏ đi, mọi người đều thấy rất khó hiểu.
+c: 学生们对这道题有很多疑惑，老师耐心地逐个解答，十分细心。 || Học sinh có nhiều thắc mắc về câu này, thầy kiên nhẫn giải đáp từng cái, rất tỉ mỉ.
+@79-4907 | nghia=lo ngại, nghi ngại | hv=NGHI LỰ
+cum: 打消疑虑; 心存疑虑=!xīncún yílǜ
+c: 专家详尽的解释打消了大家心中的疑虑。 || Lời giải thích tường tận của chuyên gia đã xua tan những nghi ngại trong lòng mọi người.
+c: 对于这个新方案，有些员工还心存疑虑，需要领导耐心地沟通。 || Với phương án mới này, một số nhân viên vẫn còn băn khoăn, lãnh đạo cần kiên nhẫn trao đổi. || !Duìyú zhè ge xīn fāng'àn, yǒuxiē yuángōng hái xīncún yílǜ, xūyào lǐngdǎo nàixīn de gōutōng.
+@79-4908 | nghia=① (giới từ) lấy, dùng, bằng; theo ② (liên từ) để, nhằm | hv=DĨ
+c: 他以优异的成绩考上了理想的大学，父母十分欣慰。 || Cậu thi đỗ trường đại học mơ ước với thành tích xuất sắc, cha mẹ rất mãn nguyện.
+c: 我们要以实际行动帮助有困难的人，而不是只说空话。 || Chúng ta phải giúp người gặp khó khăn bằng hành động thực tế, chứ không chỉ nói suông.
+@79-4909 | nghia=để tránh, để khỏi | hv=DĨ MIỄN
+c: 出门前要检查门窗是否关好，以免发生意外，这样才稳妥。 || Trước khi ra ngoài phải kiểm tra cửa đã đóng kỹ chưa để tránh sự cố, như vậy mới ổn thỏa.
+c: 开会时请把手机调成静音，以免打扰别人发言。 || Khi họp xin để điện thoại chế độ im lặng, để tránh làm phiền người khác phát biểu. || !Kāihuì shí qǐng bǎ shǒujī tiáochéng jìngyīn, yǐmiǎn dǎrǎo bié·rén fāyán.
+@79-4910 | nghia=lấy mình làm gương | hv=DĨ THÂN TÁC TẮC
+c: 领导处处以身作则，员工们才会心服口服，工作也更加用心。 || Lãnh đạo mọi lúc làm gương thì nhân viên mới tâm phục khẩu phục, làm việc cũng tận tâm hơn. || !Lǐngdǎo chùchù yǐshēn-zuòzé, yuángōngmen cái huì xīnfú-kǒufú, gōngzuò yě gèngjiā yòngxīn.
+c: 父母以身作则，每天坚持读书，孩子也受到了很好的熏陶。 || Cha mẹ làm gương, ngày nào cũng đọc sách, con cái cũng được hun đúc rất tốt.
+@79-4911 | nghia=đến mức, đến nỗi | hv=DĨ CHÍ Ư
+c: 他工作太投入了，以至于忘了吃午饭，连胃口也没有了。 || Anh mải mê làm việc quá đến mức quên cả ăn trưa, chẳng còn thấy đói nữa.
+c: 这部小说太引人入胜了，以至于她一口气读到了半夜。 || Cuốn tiểu thuyết này hấp dẫn quá, đến nỗi cô đọc một mạch tới nửa đêm.
+@79-4912 | nghia=đến nỗi, dẫn đến (kết quả xấu) | hv=DĨ TRÍ
+c: 他平时不注意休息，以致身体越来越虚弱，只好住院治疗。 || Thường ngày anh không chú ý nghỉ ngơi, đến nỗi cơ thể ngày càng suy nhược, đành phải nhập viện điều trị.
+c: 司机开车时一味地看手机，以致发生了严重的交通事故。 || Tài xế cứ mải xem điện thoại khi lái xe, dẫn đến tai nạn giao thông nghiêm trọng.
+@79-4913 | nghia=(trợ từ văn ngôn) rồi, vậy | hv=HĨ
+c: 古人说“悔之晚矣”，意思是后悔已经来不及了。 || Người xưa nói “hối chi vãn hĩ”, nghĩa là hối hận thì đã muộn rồi.
+c: 这件事一旦发生，就悔之晚矣，所以做决定之前一定要稳重。 || Việc này một khi xảy ra thì hối không kịp nữa, nên trước khi quyết định phải chín chắn.
+@79-4914 | nghia=① dựa, tựa ② cậy, ỷ vào | hv=Ỷ
+cum: 倚着门; 倚老卖老=!yǐlǎo-màilǎo
+c: 小女孩倚着门站在那里，依依不舍地看着远去的妈妈。 || Cô bé tựa cửa đứng đó, lưu luyến nhìn theo bóng mẹ đi xa.
+c: 他年纪大了就倚老卖老，总是看不起年轻人的想法。 || Ông ta lớn tuổi rồi thì cậy già lên mặt, lúc nào cũng coi thường ý kiến của người trẻ. || !Tā niánjì dàle jiù yǐlǎo-màilǎo, zǒngshì kànbuqǐ niánqīngrén de xiǎng·fǎ.
+@79-4915 | nghia=kể lể dài dòng, nói lể mể (chuyện dài chuyện ngắn) | hv=NHẤT TRƯỜNG NHẤT ĐOẢN
+c: 奶奶一长一短地跟邻居聊着家里的事，一聊就是一下午。 || Bà nội kể lể chuyện nhà với hàng xóm hết chuyện này sang chuyện khác, ngồi tán cả buổi chiều.
+c: 她把这几年的经历一长一短地讲给我们听，大家都很心酸。 || Cô kể tỉ mỉ cho chúng tôi nghe những trải nghiệm mấy năm qua, ai cũng thấy xót xa.
+@79-4916 | nghia=bất di bất dịch, không hề thay đổi | hv=NHẤT THÀNH BẤT BIẾN
+c: 世界上没有一成不变的事物，我们要用发展的眼光看问题。 || Trên đời không có sự vật nào bất biến, chúng ta phải nhìn vấn đề bằng con mắt phát triển.
+c: 教学方法不能一成不变，要根据学生的情况不断调整，循序渐进。 || Phương pháp dạy học không thể cứng nhắc, phải liên tục điều chỉnh theo học sinh, từng bước một.
+@79-4917 | nghia=bó tay, không nghĩ ra cách nào | hv=NHẤT TRÙ MẠC TRIỂN
+c: 面对这个难题，大家都一筹莫展，只好向专家请教。 || Trước bài toán khó này, ai cũng bó tay, đành phải hỏi ý chuyên gia.
+c: 公司的资金出了问题，老板一筹莫展，整天心急如焚。 || Vốn của công ty gặp vấn đề, ông chủ hết cách, suốt ngày ruột gan như lửa đốt.
+@79-4918 | nghia=thuận buồm xuôi gió | hv=NHẤT PHÀM PHONG THUẬN
+c: 祝你这次出国留学一帆风顺，早日学成归来。 || Chúc bạn chuyến du học lần này thuận buồm xuôi gió, sớm học thành trở về.
+c: 人生不可能一帆风顺，遇到困难时千万不要泄气。 || Đời người không thể lúc nào cũng thuận buồm xuôi gió, gặp khó khăn tuyệt đối đừng nản.
+@79-4919 | nghia=sạch trơn, sạch sành sanh | hv=NHẤT CAN NHỊ TỊNH
+c: 孩子们饿坏了，一会工夫就把桌上的菜吃得一干二净。 || Bọn trẻ đói lả, loáng một cái đã ăn sạch sành sanh thức ăn trên bàn.
+c: 他把老师交代的事情忘得一干二净，结局被批评了一顿。 || Cậu quên sạch trơn việc thầy dặn, rốt cuộc bị phê bình một trận.
+@79-4920 | nghia=một hơi làm liền, dồn sức làm một mạch | hv=NHẤT CỔ TÁC KHÍ
+c: 我们一鼓作气爬上了山，站在山上欣赏整个城市的风景。 || Chúng tôi một mạch leo lên núi, đứng trên núi ngắm toàn cảnh thành phố.
+c: 他一鼓作气写完了论文，然后才安心地睡了一觉。 || Anh viết liền một mạch xong luận văn, rồi mới yên tâm ngủ một giấc.
+@79-4921 | nghia=hỗn loạn, rối như canh hẹ | hv=NHẤT OA CHÚC
+cum: 乱成一锅粥
+c: 老师不在的时候，教室里乱成了一锅粥，吵得要命。 || Lúc thầy vắng mặt, lớp học loạn như cái chợ, ồn ào kinh khủng.
+c: 突然停电了，商场里顿时乱成一锅粥，幸亏保安及时维持秩序。 || Đột nhiên mất điện, trung tâm thương mại lập tức hỗn loạn, may mà bảo vệ kịp thời giữ trật tự.
+@79-4922 | nghia=① cùng một chuyện ② chuyện, việc (có thật, đáng kể) | hv=NHẤT HỒI SỰ
+cum: 不是一回事; 怎么一回事
+c: 喜欢和爱不是一回事，你要想清楚再做决定。 || Thích và yêu không phải là một chuyện, bạn phải nghĩ kỹ rồi hãy quyết định.
+c: 他说身体不舒服，其实根本没有这么一回事，只是想偷懒。 || Anh nói không khỏe, thật ra chẳng có chuyện đó, chỉ là muốn lười biếng.
+@79-4923 | nghia=người một nhà | hv=NHẤT GIA NHÂN
+cum: 一家人团聚; 像一家人
+c: 春节的时候，一家人围坐在一起吃团圆饭，其乐融融。 || Dịp Tết, cả nhà quây quần bên nhau ăn bữa cơm đoàn viên, vui vẻ hòa thuận. || !Chūnjié de shíhou, yìjiārén wéizuò zài yìqǐ chī tuányuánfàn, qílè-róngróng.
+c: 我们公司的同事相处得像一家人一样，互相体谅，互相帮助。 || Đồng nghiệp công ty chúng tôi đối xử với nhau như người một nhà, thông cảm và giúp đỡ lẫn nhau.
+@79-4924 | nghia=một khi đã, hễ đã | hv=NHẤT KINH
+cum: 一经发现; 一经确定
+c: 考试时一经发现作弊，成绩一律作废，绝不宽容。 || Trong kỳ thi, một khi phát hiện gian lận thì kết quả bị hủy hết, tuyệt không khoan nhượng.
+c: 这个方案一经确定，就不能随意更改，大家务必严格执行。 || Phương án này một khi đã chốt thì không được tùy tiện thay đổi, mọi người nhất thiết phải thực hiện nghiêm.
+@79-4925 | nghia=① (dt) việc làm, hành động ② (pht) một lần làm (mà đạt), một lần ra tay | hv=NHẤT CỬ
+cum: 一举成名=!yìjǔ chéngmíng; 一举两得=!yìjǔ-liǎngdé
+c: 他凭借这部小说一举成名，成了大家羡慕的对象。 || Nhờ cuốn tiểu thuyết này anh nổi tiếng chỉ sau một lần, trở thành người ai cũng ngưỡng mộ. || !Tā píngjiè zhè bù xiǎoshuō yìjǔ chéngmíng, chéngle dàjiā xiànmù de duìxiàng.
+c: 骑自行车上班既能锻炼身体，又能节省钱，真是一举两得。 || Đạp xe đi làm vừa rèn luyện thân thể vừa tiết kiệm tiền, đúng là một công đôi việc. || !Qí zìxíngchē shàngbān jì néng duànliàn shēntǐ, yòu néng jiéshěng qián, zhēn shì yìjǔ-liǎngdé.
+@79-4926 | nghia=nhất cử nhất động, mọi cử chỉ hành vi | hv=NHẤT CỬ NHẤT ĐỘNG
+c: 明星的一举一动都受到媒体的关注，生活很不自由。 || Nhất cử nhất động của người nổi tiếng đều được truyền thông chú ý, cuộc sống rất không tự do.
+c: 父母的一举一动都能影响孩子，所以要以身作则。 || Mọi cử chỉ hành động của cha mẹ đều có thể ảnh hưởng đến con cái, nên phải làm gương.
+@79-4927 | nghia=thẻ đa năng (thẻ dùng chung đi xe, mua hàng...) | hv=NHẤT CA THÔNG
+cum: 校园一卡通; 办一卡通
+c: 有了校园一卡通，学生们吃饭、借书都非常方便，性价比也高。 || Có thẻ đa năng của trường, học sinh ăn cơm, mượn sách đều rất tiện, lại tiết kiệm.
+c: 他不小心把一卡通弄丢了，只好去办公室重新办了一张。 || Anh sơ ý làm mất thẻ đa năng, đành lên văn phòng làm lại một chiếc.
+@79-4928 | nghia=trọn gói, toàn bộ, tổng thể | hv=NHẤT LÃM TỬ
+cum: 一揽子计划; 一揽子方案
+c: 政府推出了一揽子计划，帮助小企业渡过严峻的难关。 || Chính phủ đưa ra gói kế hoạch tổng thể giúp doanh nghiệp nhỏ vượt qua giai đoạn khó khăn gay gắt.
+c: 双方经过谈判，达成了一揽子协议，解决了遗留的问题。 || Hai bên qua đàm phán đạt được thỏa thuận trọn gói, giải quyết những vấn đề tồn đọng.
+@79-4929 | nghia=liên tiếp, liền một mạch | hv=NHẤT LIÊN
+cum: 一连几天; 一连好几次
+c: 一连下了好几天的雨，路上到处都是积水。 || Mưa liền mấy ngày, đường sá đâu đâu cũng đọng nước.
+c: 他一连打了好几个电话都没人接，心里越来越心慌。 || Anh gọi liền mấy cuộc mà không ai nghe, trong lòng càng lúc càng hoảng.
+@79-4930 | nghia=một chuỗi, liên tiếp | hv=NHẤT LIÊN XUYẾN
+cum: 一连串的问题; 一连串的事故
+c: 记者向他提出了一连串的问题，他都胸有成竹地回答了。 || Phóng viên đặt cho anh một loạt câu hỏi, anh đều trả lời một cách tự tin.
+c: 最近发生了一连串的意外，让大家感到十分心慌。 || Gần đây liên tiếp xảy ra mấy chuyện bất ngờ, khiến mọi người rất hoang mang.
+@79-4931 | nghia=vắt cổ chày ra nước, keo kiệt bủn xỉn | hv=NHẤT MAO BẤT BẠT
+c: 他是个一毛不拔的人，朋友们聚会他总是找借口不付钱。 || Anh ta là người vắt cổ chày ra nước, bạn bè tụ tập lúc nào anh cũng tìm cớ không trả tiền.
+c: 别看他平时一毛不拔，捐款的时候却出手大方，令人意外。 || Đừng thấy thường ngày anh keo kiệt, lúc quyên góp lại rất hào phóng, khiến người ta bất ngờ. || !Bié kàn tā píngshí yìmáo-bùbá, juānkuǎn de shíhou què chūshǒu dàfang, lìngrén yìwài.
+@79-4932 | nghia=quanh năm suốt tháng | hv=NHẤT NIÊN ĐÁO ĐẦU
+c: 农民们一年到头辛勤劳动，终于迎来了丰收。 || Nông dân quanh năm cần cù lao động, cuối cùng đón được mùa bội thu.
+c: 他一年到头都在外地工作，只有春节才能回家和家人团聚。 || Anh quanh năm làm việc xa nhà, chỉ có Tết mới về đoàn tụ với gia đình.
+@79-4933 | nghia=bên cạnh, một bên | hv=NHẤT BÀNG
+cum: 站在一旁; 一旁观看
+c: 他们吵架的时候，他一直站在一旁一声不吭。 || Lúc họ cãi nhau, anh cứ đứng một bên không nói tiếng nào.
+c: 孩子们在院子里玩耍，妈妈在一旁细心地看着，生怕他们摔倒。 || Bọn trẻ chơi đùa ngoài sân, mẹ đứng bên cạnh trông chừng cẩn thận, sợ chúng ngã.
+@79-4934 | nghia=trước sau như một, như mọi khi | hv=NHẤT NHƯ KÝ VÃNG
+c: 不管遇到什么困难，我们都将一如既往地支持你，你不必忧虑。 || Dù gặp khó khăn gì, chúng tôi cũng sẽ ủng hộ bạn trước sau như một, bạn không cần lo lắng.
+c: 退休以后，他一如既往地关心学校的发展，常常回去看看，十分牵挂。 || Sau khi nghỉ hưu, ông vẫn quan tâm sự phát triển của trường như xưa, thường xuyên về thăm, luôn canh cánh trong lòng.
+@79-4935 | nghia=chẳng nói chẳng rằng, không hé răng | hv=NHẤT THANH BẤT HÀNG
+c: 被老师批评以后，他一声不吭地坐在座位上，十分羞愧。 || Bị thầy phê bình, cậu ngồi im lặng trên ghế, vô cùng xấu hổ.
+c: 他一声不吭地干完了所有的活，一句也没有抱怨，大家都很信赖他。 || Anh lặng lẽ làm xong mọi việc, không một lời than phiền, mọi người đều rất tin cậy anh.
+@79-4936 | nghia=① (dt) tài nghệ, ngón nghề ② (pht) một tay (tự mình làm) | hv=NHẤT THỦ
+cum: 一手包办; 露一手=!lòu yìshǒu
+c: 这家公司是他一手创办的，倾注了他全部的心血。 || Công ty này do một tay ông gây dựng, dồn hết tâm huyết của ông vào đó.
+c: 他做饭很有一手，今天特意给大家露一手，做了一桌好菜。 || Anh nấu ăn rất có tài, hôm nay đặc biệt trổ tài cho mọi người, làm một mâm món ngon. || !Tā zuò fàn hěn yǒu yìshǒu, jīntiān tèyì gěi dàjiā lòu yìshǒu, zuòle yì zhuō hǎo cài.
+@79-4937 | nghia=rối tinh rối mù, bê bết, tệ hại | hv=NHẤT THÁP HỒ ĐỒ
+c: 他的房间乱得一塌糊涂，衣服和书扔得到处都是。 || Phòng anh bừa bộn kinh khủng, quần áo sách vở vứt khắp nơi.
+c: 这次考试他考得一塌糊涂，心情十分消沉，连饭也不想吃。 || Kỳ thi này cậu làm bài tệ hại, tâm trạng rất chán nản, đến cơm cũng không muốn ăn.
+@79-4938 | nghia=một khối, thể thống nhất | hv=NHẤT THỂ
+cum: 融为一体; 一体化
+c: 这座建筑和周围的自然环境融为一体，显得非常和谐。 || Công trình này hòa làm một với môi trường tự nhiên xung quanh, trông vô cùng hài hòa.
+c: 这个地区正在推进交通一体化，往返各城市更加方便了。 || Khu vực này đang thúc đẩy nhất thể hóa giao thông, đi lại giữa các thành phố tiện hơn.
+@79-4939 | nghia=từ sáng đến tối, suốt ngày | hv=NHẤT THIÊN ĐÁO VÃN
+c: 他一天到晚待在家里玩游戏，无所事事，父母十分忧虑。 || Cậu suốt ngày ở nhà chơi game, ăn không ngồi rồi, cha mẹ vô cùng lo lắng.
+c: 妈妈一天到晚忙着做家务，从来没有抱怨过一句。 || Mẹ từ sáng đến tối bận rộn việc nhà, chưa từng than một câu.
+@79-4940 | nghia=① một đầu ② (pht) lao thẳng, cắm đầu ③ (pht) vừa…vừa… | hv=NHẤT ĐẦU
+cum: 一头扎进=!yìtóu zhājìn; 一头雾水
+c: 他一头扎进实验室，夜以继日地研究新产品。 || Anh lao đầu vào phòng thí nghiệm, ngày đêm nghiên cứu sản phẩm mới. || !Tā yìtóu zhājìn shíyànshì, yèyǐjìrì de yánjiū xīn chǎnpǐn.
+c: 听了他的解释，我还是一头雾水，完全不明白是怎么回事。 || Nghe anh giải thích xong tôi vẫn mù tịt, hoàn toàn không hiểu là chuyện gì.
+@79-4941 | nghia=hai bàn tay trắng, chẳng có gì | hv=NHẤT VÔ SỞ HỮU
+c: 他年轻时一无所有，靠自己的努力才有了今天的成就。 || Thời trẻ anh hai bàn tay trắng, nhờ nỗ lực bản thân mới có thành tựu hôm nay.
+c: 突如其来的大火烧掉了他的全部财产，让他一下子变得一无所有。 || Trận cháy bất ngờ thiêu rụi toàn bộ tài sản, khiến anh bỗng chốc trắng tay.
+@79-4942 | nghia=hoàn toàn không biết gì | hv=NHẤT VÔ SỞ TRI
+c: 刚来中国的时候，他对这里的习俗一无所知，闹了不少笑话。 || Lúc mới đến Trung Quốc, anh không biết gì về tập tục ở đây, gây ra không ít chuyện cười.
+c: 对于这件事的真相，大家都一无所知，只能耐心等待调查。 || Về sự thật của việc này ai cũng chẳng biết gì, chỉ có thể kiên nhẫn chờ điều tra.
+@79-4943 | nghia=một lòng, toàn tâm | hv=NHẤT TÂM
+cum: 一心想; 一心为民
+c: 他一心想成为一名医生，所以学习特别用功。 || Cậu một lòng muốn trở thành bác sĩ nên học hành đặc biệt chăm chỉ.
+c: 这位老干部一生一心为民，很受老百姓的爱戴和信赖。 || Vị cán bộ già này cả đời một lòng vì dân, rất được nhân dân yêu kính và tin cậy.
+@79-4944 | nghia=một lòng một dạ, toàn tâm toàn ý | hv=NHẤT TÂM NHẤT Ý
+c: 他一心一意地照顾生病的妻子，十几年如一日。 || Anh một lòng một dạ chăm sóc người vợ bị bệnh, hơn chục năm như một ngày. || !Tā yìxīn-yíyì de zhàogù shēngbìng de qīzi, shíjǐ nián rú yí rì.
+c: 只要一心一意地做好一件事，就一定能有所收获，不会一事无成。 || Chỉ cần toàn tâm toàn ý làm tốt một việc thì nhất định sẽ có thu hoạch, không đến nỗi chẳng nên trò trống gì. || !Zhǐyào yìxīn-yíyì de zuòhǎo yí jiàn shì, jiù yídìng néng yǒusuǒ shōuhuò, bú huì yíshì-wúchéng.
+@79-4945 | nghia=không nói một lời, im lặng | hv=NHẤT NGÔN BẤT PHÁT
+c: 开会的时候，他一直一言不发，好像有什么心事。 || Trong cuộc họp anh cứ im lặng không nói, như có tâm sự gì.
+c: 面对大家的批评，他一言不发地低下了头，脸上满是羞愧。 || Trước lời phê bình của mọi người, anh lặng lẽ cúi đầu, mặt đầy hổ thẹn.
+@79-4946 | nghia=mỗi lời nói, mỗi việc làm | hv=NHẤT NGÔN NHẤT HÀNH
+c: 老师的一言一行都能对学生产生很大的影响。 || Mỗi lời nói việc làm của thầy cô đều có thể ảnh hưởng lớn đến học sinh.
+c: 作为公众人物，他的一言一行都要稳重，以免误导年轻人。 || Là người của công chúng, mỗi lời nói việc làm của anh đều phải chín chắn, để tránh dẫn dắt sai giới trẻ.
+@79-4947 | nghia=① liếc mắt một cái, nhìn qua ② (cái) nhìn thoáng | hv=NHẤT NHÃN
+c: 在人群中，她一眼就认出了多年不见的老同学，喜出望外。 || Giữa đám đông, cô nhận ra ngay người bạn học cũ nhiều năm không gặp, vui mừng khôn xiết.
+c: 他只看了一眼，就知道这幅画是假的，眼界实在太高了。 || Anh chỉ nhìn qua một cái đã biết bức tranh này là giả, con mắt thật tinh tường.
+@79-4948 | nghia=đầy đủ mọi thứ, có đủ cả | hv=NHẤT ƯNG CÂU TOÀN
+c: 这家超市的商品一应俱全，生活用品基本都能买到。 || Siêu thị này hàng hóa đủ cả, đồ dùng sinh hoạt về cơ bản đều mua được.
+c: 新房子里的家具一应俱全，我们可以直接搬进去住，十分方便。 || Đồ nội thất trong nhà mới có đủ cả, chúng tôi có thể dọn vào ở ngay, rất tiện. || !Xīn fángzi li de jiājù yìyīng-jùquán, wǒmen kěyǐ zhíjiē bān jìn·qù zhù, shífēn fāngbiàn.
+@79-4949 | nghia=sáng sớm, sớm tinh mơ | hv=NHẤT TẢO
+cum: 明天一早; 一早就出发
+c: 我们明天一早就出发，争取中午以前到达目的地。 || Sáng sớm mai chúng ta xuất phát, cố gắng đến nơi trước buổi trưa.
+c: 爷爷一早就去公园锻炼身体，这是他多年来的养生习惯。 || Ông nội sáng sớm đã ra công viên tập thể dục, đây là thói quen dưỡng sinh nhiều năm của ông.
+@79-4950 | nghia=tình nguyện viên; việc làm tình nguyện | hv=NGHĨA CÔNG
+cum: 做义工; 社区义工
+c: 他每个周末都去养老院做义工，陪老人们聊天下棋。 || Cuối tuần nào anh cũng đến viện dưỡng lão làm tình nguyện, trò chuyện đánh cờ với các cụ.
+c: 这些义工无偿为游客提供帮助，受到了大家的称赞。 || Những tình nguyện viên này giúp đỡ du khách không lấy công, được mọi người khen ngợi.
+@79-4951 | nghia=bàn bạc, thảo luận; ý kiến | hv=NGHỊ
+cum: 议一议; 商议
+c: 这件事关系到大家的利益，我们一起来议一议，找一个稳妥的办法。 || Việc này liên quan đến lợi ích mọi người, chúng ta cùng bàn bạc tìm một cách ổn thỏa. || !Zhè jiàn shì guān·xì dào dàjiā de lìyì, wǒmen yìqǐ lái yì yi yì, zhǎo yí ge wěntuǒ de bànfǎ.
+c: 经过大家的商议，最后决定把活动的时间推迟到下个月。 || Qua sự bàn bạc của mọi người, cuối cùng quyết định lùi thời gian hoạt động sang tháng sau.
+@79-4952 | nghia=chương trình nghị sự | hv=NGHỊ TRÌNH
+cum: 会议议程; 列入议程
+c: 这个问题已经被列入下周会议的议程，大家可以提前准备详尽的材料。 || Vấn đề này đã được đưa vào chương trình nghị sự tuần sau, mọi người có thể chuẩn bị trước tài liệu chi tiết.
+c: 主持人按照议程，有条不紊地主持了这次会议。 || Người chủ trì theo chương trình nghị sự, điều hành cuộc họp lần này một cách mạch lạc. || !Zhǔchírén ànzhào yìchéng, yǒutiáo-bùwěn de zhǔchíle zhè cì huìyì.
+@79-4953 | nghia=nghị viện, quốc hội | hv=NGHỊ HỘI
+cum: 议会选举; 议会通过
+c: 这项新法律已经在议会获得了通过，受到了选民的欢迎。 || Luật mới này đã được nghị viện thông qua, được cử tri hoan nghênh.
+c: 议会中的各个党派对这个问题存在很大的异议。 || Các đảng phái trong nghị viện có ý kiến bất đồng rất lớn về vấn đề này.
+@79-4954 | nghia=nghị sĩ, nghị viên | hv=NGHỊ VIÊN
+cum: 当选议员; 议员们
+c: 他在选举中获得了大多数选民的支持，当选为议员。 || Ông nhận được sự ủng hộ của đa số cử tri trong cuộc bầu cử, đắc cử nghị sĩ.
+c: 几位议员在会上提出了一系列关于教育改革的建议。 || Mấy vị nghị sĩ đã đưa ra một loạt kiến nghị về cải cách giáo dục trong cuộc họp. || !Jǐ wèi yìyuán zài huì shang tíchūle yíxìliè guānyú jiàoyù gǎigé de jiànyì.
+@79-4955 | nghia=đứng sừng sững, sừng sững | hv=NGẬT LẬP
+cum: 屹立不倒; 屹立在
+c: 这座古塔经历了几百年的风雨，至今仍然屹立不倒。 || Ngôi tháp cổ này trải qua mấy trăm năm mưa gió, đến nay vẫn sừng sững không đổ.
+c: 一座座高楼屹立在江边，构成了这座城市耀眼的风景。 || Từng tòa nhà cao sừng sững bên bờ sông, tạo nên cảnh quan rực rỡ của thành phố.
+@79-4956 | nghia=cũng (văn viết) | hv=DIỆC
+cum: 亦是如此; 亦可
+c: 学习是这样，工作亦是如此，都需要循序渐进。 || Học tập là như vậy, công việc cũng thế, đều cần đi từng bước một.
+c: 你可以当面交给老师，亦可通过网络提交作业。 || Bạn có thể nộp trực tiếp cho thầy, cũng có thể nộp bài qua mạng.
+@79-4957 | nghia=trăm miệng một lời, đồng thanh | hv=DỊ KHẨU ĐỒNG THANH
+c: 老师问大家想不想去春游，同学们兴高采烈地异口同声说“想”。 || Thầy hỏi mọi người có muốn đi chơi xuân không, học sinh hớn hở đồng thanh nói “muốn”.
+c: 对于这个方案，大家异口同声地表示赞同，没有任何异议。 || Với phương án này, mọi người đều đồng thanh tán thành, không có ý kiến phản đối nào.
+@79-4958 | nghia=nghĩ chuyện viển vông, hão huyền | hv=DỊ TƯỞNG THIÊN KHAI
+c: 不努力就想一夜成名，简直是异想天开，最后只能一事无成。 || Không cố gắng mà muốn nổi tiếng sau một đêm, đúng là mơ mộng hão huyền, cuối cùng chỉ chẳng nên trò trống gì. || !Bù nǔlì jiù xiǎng yí yè chéngmíng, jiǎnzhí shì yìxiǎng-tiānkāi, zuìhòu zhǐ néng yíshì-wúchéng.
+c: 很多发明在当时看起来都是异想天开，后来却改变了世界。 || Nhiều phát minh vào thời điểm đó trông như chuyện viển vông, về sau lại thay đổi cả thế giới.
+@79-4959 | nghia=① (dt) người khác giới ② (tt) khác giới, khác tính chất | hv=DỊ TÍNH
+cum: 异性朋友; 吸引异性
+c: 进入青春期以后，孩子们会开始对异性产生好奇心。 || Bước vào tuổi dậy thì, trẻ sẽ bắt đầu tò mò về người khác giới.
+c: 他性格开朗，人缘很好，同性和异性朋友都很多。 || Anh tính cởi mở, quan hệ tốt, bạn cùng giới và khác giới đều rất nhiều.
+@79-4960 | nghia=ý kiến khác, ý kiến phản đối | hv=DỊ NGHỊ
+cum: 提出异议; 没有异议
+c: 如果大家对这个决定没有异议，我们就按照这个方案执行。 || Nếu mọi người không có ý kiến phản đối quyết định này, chúng ta sẽ làm theo phương án này.
+c: 有几位委员对预算提出了异议，要求重新讨论。 || Có mấy ủy viên nêu ý kiến phản đối về dự toán, yêu cầu thảo luận lại.
+@79-4961 | nghia=trầm bổng, lên bổng xuống trầm (giọng đọc, âm điệu) | hv=ỨC DƯƠNG ĐỐN TỎA
+c: 她朗读课文时抑扬顿挫，大家都听得入了迷。 || Cô đọc bài văn giọng trầm bổng, ai nghe cũng say mê.
+c: 这位老师讲课声音响亮，抑扬顿挫，学生们都很喜欢。 || Thầy giáo này giảng bài giọng vang, lên bổng xuống trầm, học sinh ai cũng thích.
+@79-4962 | nghia=u uất, buồn bực, trầm uất | hv=ỨC UẤT
+cum: 心情抑郁; 抑郁寡欢=!yìyù-guǎhuān
+c: 失业以后，他整天心情抑郁，一言不发，家人十分担心。 || Sau khi thất nghiệp, anh suốt ngày u uất, chẳng nói câu nào, người nhà rất lo lắng.
+c: 长期压抑自己的情绪，容易让人变得抑郁，要学会宣泄。 || Kìm nén cảm xúc lâu ngày dễ khiến người ta trở nên u uất, phải học cách giải tỏa.
+@79-4963 | nghia=bệnh trầm cảm | hv=ỨC UẤT CHỨNG
+cum: 患抑郁症; 治疗抑郁症
+c: 抑郁症是一种常见的心理疾病，需要及时就医和家人的体谅。 || Trầm cảm là một bệnh tâm lý thường gặp, cần kịp thời đi khám và sự cảm thông của gia đình.
+c: 在医生和家人的帮助下，她慢慢走出了抑郁症的阴影。 || Với sự giúp đỡ của bác sĩ và người nhà, cô dần thoát khỏi bóng đen của bệnh trầm cảm.
+@79-4964 | nghia=kìm nén, kiềm chế, ức chế | hv=ỨC CHẾ
+cum: 抑制情绪; 抑制细菌
+c: 听到这个好消息，他抑制不住内心的喜悦，高兴得跳了起来。 || Nghe tin vui này, anh không kìm được niềm vui trong lòng, sướng đến nhảy cẫng lên.
+c: 这种药可以有效地抑制细菌的生长，防止伤口发炎。 || Loại thuốc này có thể ức chế hiệu quả sự sinh sôi của vi khuẩn, phòng vết thương bị viêm.
+@79-4965 | nghia=dịch (ngôn ngữ) | hv=DỊCH
+cum: 译成中文; 翻译
+c: 这本小说已经被译成了二十多种语言，很受世界各地读者的喜爱。 || Cuốn tiểu thuyết này đã được dịch ra hơn hai mươi thứ tiếng, rất được độc giả khắp thế giới yêu thích.
+c: 把古诗译成外语非常难，很难保留原文抑扬顿挫的韵味。 || Dịch thơ cổ ra tiếng nước ngoài rất khó, khó giữ được âm hưởng trầm bổng của nguyên văn.
+@79-4966 | nghia=lon (đồ uống) mở nắp giật | hv=DỊ LẠP QUÁN
+cum: 一个易拉罐; 回收易拉罐
+c: 喝完饮料以后，请把易拉罐扔进可回收的垃圾桶。 || Uống xong đồ uống, xin bỏ vỏ lon vào thùng rác tái chế. || !Hēwán yǐnliào yǐhòu, qǐng bǎ yìlāguàn rēngjìn kě huíshōu de lājītǒng.
+c: 这位老人每天收集易拉罐卖钱，日子过得很辛酸。 || Cụ già này ngày ngày nhặt vỏ lon đem bán, cuộc sống rất chua xót.
+@79-4967 | nghia=vắc-xin | hv=DỊCH MIÊU
+cum: 接种疫苗; 研发疫苗
+c: 孩子出生以后，要按时接种各种疫苗，以防感染疾病。 || Trẻ sinh ra phải tiêm đủ các loại vắc-xin đúng lịch để phòng nhiễm bệnh.
+c: 科学家们夜以继日地工作，终于研发出了新的疫苗。 || Các nhà khoa học làm việc ngày đêm, cuối cùng đã nghiên cứu ra loại vắc-xin mới.
+@79-4968 | nghia=lợi ích, chỗ có ích | hv=ÍCH XỨ
+cum: 有益处; 很多益处
+c: 经常运动对身体有很多益处，还能让人心情舒畅。 || Thường xuyên vận động có nhiều lợi ích cho cơ thể, còn khiến tâm trạng thoải mái.
+c: 多读书的益处显而易见，可以开阔眼界，丰富知识。 || Lợi ích của việc đọc nhiều sách là rõ ràng, có thể mở rộng tầm mắt, làm phong phú kiến thức.
+@79-4969 | nghia=dự liệu, đoán trước | hv=Ý LIỆU
+cum: 出乎意料; 意料中
+c: 比赛的结局出乎大家的意料，实力较弱的球队赢了。 || Kết cục trận đấu nằm ngoài dự đoán của mọi người, đội yếu hơn lại thắng.
+c: 这次考试的题目比意料中的简单，大家都考得不错。 || Đề thi lần này dễ hơn dự đoán, mọi người đều làm bài khá tốt.
+@79-4970 | nghia=ngoài dự liệu, bất ngờ | hv=Ý LIỆU CHI NGOẠI
+c: 他竟然拿了冠军，这完全在大家的意料之外，令人惊喜。 || Anh lại giành chức vô địch, điều này hoàn toàn nằm ngoài dự đoán của mọi người, khiến ai cũng vui bất ngờ.
+c: 旅途中发生了很多意料之外的事情，但也给我们留下了难忘的回忆。 || Trên đường đi xảy ra nhiều chuyện ngoài dự liệu, nhưng cũng để lại cho chúng tôi những kỷ niệm khó quên.
+@79-4971 | nghia=ý đồ, ý định | hv=Ý ĐỒ
+cum: 真实意图; 意图不明
+c: 他说了半天，我们还是不明白他的真实意图。 || Anh nói cả buổi mà chúng tôi vẫn không hiểu ý đồ thật của anh.
+c: 对方的意图还不清楚，我们要稳重应对，不能轻易表态。 || Ý đồ của đối phương còn chưa rõ, chúng ta phải ứng phó chín chắn, không được dễ dàng tỏ thái độ.
+@79-4972 | nghia=ý hướng, ý định, dự định | hv=Ý HƯỚNG
+cum: 合作意向; 购买意向
+c: 两家公司签订了合作意向书，准备携手开发新产品。 || Hai công ty ký thư ý định hợp tác, chuẩn bị chung tay phát triển sản phẩm mới. || !Liǎng jiā gōngsī qiāndìngle hézuò yìxiàngshū, zhǔnbèi xiéshǒu kāifā xīn chǎnpǐn.
+c: 不少顾客对这款新车表示出了强烈的购买意向。 || Không ít khách hàng bày tỏ ý định mua mạnh mẽ với mẫu xe mới này.
+@79-4973 | nghia=tràn ra, trào ra | hv=DẬT
+cum: 溢出来=!yì chū·lái; 洋溢
+c: 水开了，锅里的汤都溢出来了，赶紧把火关小一点。 || Nước sôi rồi, canh trong nồi trào cả ra, mau vặn nhỏ lửa lại. || !Shuǐ kāi le, guō li de tāng dōu yì chū·lái le, gǎnjǐn bǎ huǒ guān xiǎo yìdiǎn.
+c: 他把杯子倒得太满，咖啡都溢了出来，弄湿了桌子。 || Anh rót cốc đầy quá, cà phê tràn cả ra, làm ướt bàn.
+@79-4974 | nghia=nghị lực | hv=NGHỊ LỰC
+cum: 有毅力; 坚强的毅力
+c: 学好一门外语需要很大的毅力，不能三天打鱼两天晒网。 || Học giỏi một ngoại ngữ cần nghị lực rất lớn, không được bữa đực bữa cái.
+c: 他凭着顽强的毅力战胜了病魔，重新站了起来，大家都很欣慰。 || Anh nhờ nghị lực ngoan cường đã chiến thắng bệnh tật, đứng dậy được, mọi người đều rất mừng.
+@79-4975 | nghia=quả quyết, dứt khoát, không do dự | hv=NGHỊ NHIÊN
+cum: 毅然决定; 毅然离开
+c: 他毅然放弃了国外的高薪工作，回到遥远的家乡报效祖国。 || Anh dứt khoát từ bỏ công việc lương cao ở nước ngoài, trở về quê hương xa xôi cống hiến cho tổ quốc. || !Tā yìrán fàngqìle guówài de gāoxīn gōngzuò, huídào yáoyuǎn de jiāxiāng bàoxiào zǔguó.
+c: 为了追求自己的梦想，她毅然辞职，开始了新的人生。 || Để theo đuổi ước mơ, cô quả quyết thôi việc, bắt đầu cuộc đời mới.
+@79-4976 | nghia=tùy người mà khác, mỗi người mỗi khác | hv=NHÂN NHÂN NHI DỊ
+c: 学习方法因人而异，适合别人的不一定适合你。 || Phương pháp học mỗi người mỗi khác, cái hợp với người khác chưa chắc hợp với bạn.
+c: 这种药的效果因人而异，用药前最好先咨询医生，以防危及健康。 || Hiệu quả của thuốc này tùy người, trước khi dùng tốt nhất nên hỏi bác sĩ để tránh hại sức khỏe.
+@79-4977 | nghia=① tối tăm, âm u ② (bóng) đen tối, u ám | hv=ÂM ÁM
+cum: 阴暗的角落; 阴暗面=!yīn'ànmiàn
+c: 这间地下室又潮湿又阴暗，长期住在里面对身体不好。 || Căn hầm này vừa ẩm vừa tối tăm, ở lâu trong đó không tốt cho sức khỏe. || !Zhè jiān dìxiàshì yòu cháoshī yòu yīn'àn, chángqī zhù zài lǐmiàn duì shēntǐ bù hǎo.
+c: 这部小说揭露了社会的阴暗面，引起了很大的反响。 || Cuốn tiểu thuyết này vạch trần mặt tối của xã hội, gây được tiếng vang lớn. || !Zhè bù xiǎoshuō jiēlùle shèhuì de yīn'ànmiàn, yǐnqǐle hěn dà de fǎnxiǎng.
+@79-4978 | nghia=âm tính | hv=ÂM TÍNH
+cum: 检测呈阴性; 阴性报告
+c: 经过检测，他的报告呈阴性，大家终于松了一口气。 || Qua xét nghiệm, kết quả của anh âm tính, mọi người cuối cùng thở phào.
+c: 所有乘客的检测报告都是阴性，航班可以按时起飞了。 || Báo cáo xét nghiệm của tất cả hành khách đều âm tính, chuyến bay có thể cất cánh đúng giờ.
+@79-4979 | nghia=dàn âm thanh, loa; âm hưởng | hv=ÂM HƯỞNG
+cum: 音响设备; 一套音响
+c: 他花了不少钱买了一套音响，性价比很高，在家听音乐效果特别好。 || Anh tốn không ít tiền mua một bộ dàn âm thanh, rất đáng tiền, nghe nhạc ở nhà hiệu quả cực tốt.
+c: 晚会开始前，工作人员仔细地检查了音响设备。 || Trước khi buổi dạ hội bắt đầu, nhân viên kiểm tra kỹ thiết bị âm thanh.
+@79-4980 | nghia=ân cần, niềm nở | hv=ÂN CẦN
+cum: 殷勤招待; 献殷勤
+c: 主人殷勤地招待我们，准备了一桌丰盛的饭菜。 || Chủ nhà niềm nở tiếp đãi chúng tôi, chuẩn bị một mâm cơm thịnh soạn.
+c: 服务员对每位顾客都很殷勤，让人感到宾至如归。 || Nhân viên phục vụ rất ân cần với mỗi khách hàng, khiến người ta cảm thấy như ở nhà. || !Fúwùyuán duì měi wèi gùkè dōu hěn yīnqín, ràng rén gǎndào bīnzhì-rúguī.
+@79-4981 | nghia=màn ảnh, màn bạc | hv=NGÂN MẠC
+cum: 大银幕; 走上银幕
+c: 这部小说被改编成电影，搬上了大银幕。 || Cuốn tiểu thuyết này được chuyển thể thành phim, đưa lên màn ảnh rộng.
+c: 她在银幕上塑造了许多鲜活的人物形象，很受观众的喜爱。 || Cô đã khắc họa nhiều hình tượng nhân vật sống động trên màn ảnh, rất được khán giả yêu mến.
+@79-4982 | nghia=gây ra, dẫn đến, làm nảy sinh | hv=DẪN PHÁT
+cum: 引发火灾; 引发争议
+c: 电线老化很容易引发火灾，要及时检查更换。 || Dây điện cũ rất dễ gây cháy, phải kịp thời kiểm tra thay thế.
+c: 他的一番话在网上引发了激烈的争议，网民们议论纷纷。 || Một phen phát ngôn của anh gây tranh cãi dữ dội trên mạng, cư dân mạng bàn tán xôn xao.
+@79-4983 | nghia=dẫn kinh điển, trích dẫn sách xưa (nói có sách mách có chứng) | hv=DẪN KINH CỨ ĐIỂN
+c: 这位教授讲课时经常引经据典，学生们受益匪浅。 || Vị giáo sư này khi giảng bài thường dẫn kinh điển, học trò thu được rất nhiều. || !Zhè wèi jiàoshòu jiǎngkè shí jīngcháng yǐnjīng-jùdiǎn, xué·shēngmen shòuyì-fěiqiǎn.
+c: 他写文章喜欢引经据典，使论证更加严谨有力。 || Anh viết văn thích trích dẫn kinh điển, khiến lập luận càng chặt chẽ có sức thuyết phục.
+@79-4984 | nghia=dẫn dắt, dẫn đầu | hv=DẪN LĨNH
+cum: 引领潮流; 引领发展
+c: 这家公司的产品新颖，一直引领着行业的潮流，很受年轻人喜爱。 || Sản phẩm của công ty này mới mẻ, luôn dẫn đầu xu hướng của ngành, rất được giới trẻ yêu thích.
+c: 在老师的引领下，同学们参观了学校的实验室。 || Dưới sự dẫn dắt của thầy, các bạn học sinh tham quan phòng thí nghiệm của trường.
+@79-4985 | nghia=động cơ | hv=DẪN KÌNH
+cum: 汽车引擎; 发动引擎
+c: 司机发动了引擎，汽车慢慢地开出了停车场。 || Tài xế khởi động máy, ô tô chầm chậm chạy ra khỏi bãi đỗ xe.
+c: 科技创新是推动经济发展的重要引擎，地位显而易见。 || Đổi mới khoa học công nghệ là động cơ quan trọng thúc đẩy phát triển kinh tế, vai trò rõ ràng.
+@79-4986 | nghia=hấp dẫn, lôi cuốn người ta | hv=DẪN NHÂN NHẬP THẮNG
+c: 这部小说情节引人入胜，我一拿起来就放不下了，一鼓作气读完了。 || Cuốn tiểu thuyết này tình tiết hấp dẫn, tôi cầm lên là không đặt xuống được, đọc một mạch hết luôn.
+c: 这里的风景引人入胜，每年吸引着大量游客前来游览。 || Phong cảnh ở đây cuốn hút lòng người, năm nào cũng thu hút đông đảo du khách đến tham quan.
+@79-4987 | nghia=gây chú ý, thu hút sự chú ý | hv=DẪN NHÂN CHÚ MỤC
+c: 他在这次比赛中取得了引人注目的成绩，让人刮目相看，十分欣喜。 || Anh đạt thành tích gây chú ý trong cuộc thi này, khiến người ta nhìn bằng con mắt khác, vô cùng vui mừng. || !Tā zài zhè cì bǐsài zhōng qǔdéle yǐnrén-zhùmù de chéngjì, ràng rén guāmù-xiāngkàn, shífēn xīnxǐ.
+c: 广场中央那座高大的雕像十分引人注目，游客们纷纷拍照。 || Bức tượng cao lớn giữa quảng trường rất thu hút sự chú ý, du khách nhao nhao chụp ảnh.
+@79-4988 | nghia=đưa vào, du nhập | hv=DẪN NHẬP
+cum: 引入新技术; 引入资金
+c: 工厂引入了国外的先进技术，产品质量大大提高。 || Nhà máy du nhập kỹ thuật tiên tiến nước ngoài, chất lượng sản phẩm nâng cao đáng kể.
+c: 学校引入了新式的教学方法，学生们学习的兴致更高了。 || Trường đưa vào phương pháp giảng dạy kiểu mới, hứng thú học tập của học sinh càng cao.
+@79-4989 | nghia=trích dẫn; sử dụng (người) | hv=DẪN DỤNG
+cum: 引用名言; 引用数据
+c: 他在演讲中引用了几句名言，使内容更加生动。 || Anh trích dẫn mấy câu danh ngôn trong bài diễn thuyết, khiến nội dung sinh động hơn.
+c: 写论文时引用别人的观点，一定要如实注明出处。 || Khi viết luận văn trích dẫn quan điểm của người khác, nhất định phải ghi rõ trung thực nguồn.
+@79-4990 | nghia=dụ dỗ, cám dỗ | hv=DẪN DỤ
+cum: 引诱孩子; 经不起引诱
+c: 有些坏人用糖果引诱小孩子，家长一定要提高警惕。 || Một số kẻ xấu dùng kẹo dụ dỗ trẻ nhỏ, phụ huynh nhất định phải nâng cao cảnh giác.
+c: 他经不起金钱的引诱，走上了犯罪的道路，令人惋惜。 || Anh không cưỡng lại được sự cám dỗ của đồng tiền, sa vào con đường phạm tội, thật đáng tiếc.
+@79-4991 | nghia=uống nước; nước uống | hv=ẨM THỦY
+c: 饮水思源，我们不能忘记那些帮助过我们的人。 || Uống nước nhớ nguồn, chúng ta không được quên những người từng giúp đỡ mình.
+c: 这个偏僻的村子过去饮水困难，现在终于通了自来水。 || Ngôi làng hẻo lánh này trước kia khó khăn về nước uống, giờ cuối cùng đã có nước máy.
+@79-4992 | nghia=nước uống, nước sinh hoạt | hv=ẨM DỤNG THỦY
+cum: 安全的饮用水; 饮用水源=!yǐnyòngshuǐyuán
+c: 地震过后，灾区最急需的是食品和干净的饮用水。 || Sau động đất, vùng thiên tai cần gấp nhất là lương thực và nước uống sạch.
+c: 保护饮用水源，就是保护我们的生命和健康。 || Bảo vệ nguồn nước uống chính là bảo vệ tính mạng và sức khỏe của chúng ta. || !Bǎohù yǐnyòngshuǐyuán, jiù shì bǎohù wǒmen de shēngmìng hé jiànkāng.
+@79-4993 | nghia=① (đgt) ẩn nấp, che giấu ② (tt) kín đáo, bí mật | hv=ẨN TẾ
+cum: 隐蔽的地方; 隐蔽起来
+c: 士兵们在树林里隐蔽起来，等待着敌人的到来。 || Các chiến sĩ ẩn nấp trong rừng cây, chờ quân địch đến.
+c: 小偷把偷来的东西藏在一个很隐蔽的地方，警察想方设法找到了。 || Tên trộm giấu đồ trộm được ở một nơi rất kín đáo, cảnh sát tìm mọi cách đã tìm thấy.
+@79-4994 | nghia=hiểm họa tiềm ẩn, mối nguy ngầm | hv=ẨN HOẠN
+cum: 安全隐患; 消除隐患
+c: 这座老楼存在很多安全隐患，必须尽快进行维修。 || Tòa nhà cũ này có nhiều mối nguy hiểm tiềm ẩn, phải sửa chữa càng sớm càng tốt.
+c: 工作人员对工厂进行了严密的检查，及时消除了火灾隐患。 || Nhân viên kiểm tra nhà máy chặt chẽ, kịp thời loại bỏ nguy cơ hỏa hoạn tiềm ẩn.
+@79-4995 | nghia=giấu giếm, che giấu | hv=ẨN MAN
+cum: 隐瞒真相; 隐瞒病情
+c: 他想隐瞒事情的真相，掩饰自己的错误，但最终还是被大家发现了。 || Anh muốn giấu sự thật, che đậy lỗi lầm của mình, nhưng cuối cùng vẫn bị mọi người phát hiện.
+c: 为了不让家人担心，她隐瞒了自己的病情，独自承受着痛苦。 || Để người nhà khỏi lo, cô giấu bệnh tình của mình, một mình chịu đựng đau đớn.
+@79-4996 | nghia=uẩn khúc, nỗi niềm khó nói | hv=ẨN TÌNH
+cum: 另有隐情; 说出隐情
+c: 他这样做一定另有隐情，我们不要急着下结论，要体谅他。 || Anh làm vậy chắc chắn có uẩn khúc, chúng ta đừng vội kết luận, phải thông cảm cho anh.
+c: 经过耐心地询问，她终于说出了藏在心里多年的隐情。 || Qua sự hỏi han kiên nhẫn, cô cuối cùng đã nói ra uẩn khúc giấu trong lòng nhiều năm.
+@79-4997 | nghia=ẩn mình, tàng hình | hv=ẨN THÂN
+cum: 隐身术=!yǐnshēnshù; 隐身在
+c: 童话故事里的主人公穿上神奇的衣服就能隐身，十分新奇。 || Nhân vật chính trong truyện cổ tích mặc chiếc áo thần kỳ vào là có thể tàng hình, rất mới lạ.
+c: 他发完消息就隐身了，大家怎么找都找不到他，十分心急。 || Anh gửi tin xong là ẩn mình, mọi người tìm thế nào cũng không thấy, vô cùng sốt ruột.
+@79-4998 | nghia=vô hình, tàng hình, ẩn | hv=ẨN HÌNH
+cum: 隐形眼镜; 隐形飞机
+c: 她不喜欢戴普通眼镜，就配了一副隐形眼镜，显得更加潇洒。 || Cô không thích đeo kính thường nên làm một cặp kính áp tròng, trông phong cách hơn.
+c: 长期戴隐形眼镜容易引起眼睛发炎，一定要注意卫生。 || Đeo kính áp tròng lâu ngày dễ gây viêm mắt, nhất định phải chú ý vệ sinh.
+@79-4999 | nghia=tiềm ẩn, ẩn (không lộ ra ngoài) | hv=ẨN TÍNH
+cum: 隐性成本; 隐性问题
+c: 买车除了车价以外，还有很多隐性的费用需要考虑，性价比要综合判断。 || Mua xe ngoài giá xe còn có nhiều chi phí ẩn cần tính đến, đáng tiền hay không phải xét tổng thể.
+c: 有些疾病属于隐性遗传，父母健康不代表孩子一定没事。 || Một số bệnh thuộc di truyền lặn, cha mẹ khỏe mạnh không có nghĩa con chắc chắn không sao.
+@79-5000 | nghia=lờ mờ, thấp thoáng, mơ hồ | hv=ẨN ƯỚC
+cum: 隐约可见; 隐约听到
+c: 透过薄雾，远处的雪山隐约可见，景色十分秀丽。 || Xuyên qua màn sương mỏng, núi tuyết đằng xa thấp thoáng hiện ra, cảnh sắc rất đẹp. || !Tòuguò bó wù, yuǎnchù de xuěshān yǐnyuē kějiàn, jǐngsè shífēn xiùlì.
+c: 半夜里，他隐约听到楼下有人说话的声音。 || Nửa đêm, anh loáng thoáng nghe thấy tiếng người nói chuyện dưới lầu.
+@79-5001 | nghia=① cơn nghiện, nghiện ② sự ham mê, ghiền | hv=ẨN
+cum: 上瘾; 烟瘾
+c: 玩游戏很容易上瘾，家长要帮助孩子控制时间。 || Chơi game rất dễ nghiện, phụ huynh phải giúp con kiểm soát thời gian.
+c: 他的烟瘾很大，家人一再劝说，他才下决心戒烟。 || Anh nghiện thuốc nặng, người nhà khuyên mãi anh mới quyết tâm bỏ thuốc.
+@79-5002 | nghia=kỹ thuật in ấn, thuật in | hv=ẤN LOÁT THUẬT
+cum: 活字印刷术; 发明印刷术
+c: 印刷术是中国古代的四大发明之一，对世界文明影响深远。 || Thuật in là một trong bốn phát minh lớn của Trung Quốc cổ đại, ảnh hưởng sâu xa đến văn minh thế giới.
+c: 印刷术发明以前，人们只能用手抄写书籍，十分辛苦。 || Trước khi có thuật in, người ta chỉ có thể chép sách bằng tay, vô cùng vất vả.
+@79-5003 | nghia=con dấu, ấn chương | hv=ẤN CHƯƠNG
+cum: 盖印章; 刻印章
+c: 这份合同必须盖上公司的印章才有效。 || Hợp đồng này phải đóng dấu công ty mới có hiệu lực.
+c: 爷爷喜欢书法，还请人刻了一枚自己名字的印章，小心翼翼地收藏着。 || Ông nội thích thư pháp, còn nhờ người khắc một con dấu tên mình, cất giữ hết sức cẩn thận.
+@79-5004 | nghia=① (đgt) chứng thực, kiểm chứng ② (dt) bằng chứng | hv=ẤN CHỨNG
+cum: 得到印证; 互相印证
+c: 这个学说后来得到了大量实验的印证。 || Học thuyết này về sau được nhiều thí nghiệm chứng thực.
+c: 他的话和现场的证据互相印证，证明他说的是实话。 || Lời anh nói và chứng cứ hiện trường khớp với nhau, chứng minh anh nói thật.
+@79-5005 | nghia=cái gì cũng có, có đủ mọi thứ | hv=ƯNG HỮU TẬN HỮU
+c: 这家商场的商品应有尽有，价格也比较合理。 || Trung tâm thương mại này hàng hóa thứ gì cũng có, giá cả cũng khá hợp lý.
+c: 夜市上的小吃应有尽有，熙熙攘攘的人群让人眼花。 || Đồ ăn vặt ở chợ đêm thứ gì cũng có, dòng người tấp nập khiến ta hoa cả mắt.
+@79-5006 | nghia=bảng Anh (đơn vị tiền tệ) | hv=ANH BẢNG
+cum: 一英镑; 兑换英镑
+c: 出国留学前，他去银行兑换了一些英镑。 || Trước khi đi du học, anh ra ngân hàng đổi một ít bảng Anh.
+c: 最近英镑的汇率有所下降，很多留学生的家长十分忧虑。 || Gần đây tỷ giá bảng Anh có phần giảm, nhiều phụ huynh du học sinh rất lo lắng.
+@79-5007 | nghia=anh tuấn, đẹp trai, khôi ngô | hv=ANH TUẤN
+cum: 英俊潇洒; 长得英俊
+c: 这位男演员长得英俊潇洒，演技也很出色。 || Nam diễn viên này đẹp trai phong độ, diễn xuất cũng rất xuất sắc.
+c: 婚礼上，新郎身穿笔挺的西装，显得格外英俊潇洒。 || Trong lễ cưới, chú rể mặc bộ vest phẳng phiu, trông đặc biệt khôi ngô phong độ. || !Hūnlǐ shang, xīnláng shēnchuān bǐtǐng de xīzhuāng, xiǎnde géwài yīngjùn xiāosǎ.
+@79-5008 | nghia=trẻ sơ sinh, em bé | hv=ANH NHI
+cum: 刚出生的婴儿; 婴儿用品
+c: 刚出生的婴儿需要妈妈无微不至的照顾。 || Trẻ sơ sinh cần sự chăm sóc từng li từng tí của mẹ.
+c: 这家商店专门卖婴儿用品，性价比很高，很受年轻父母欢迎。 || Cửa hàng này chuyên bán đồ dùng trẻ sơ sinh, rất đáng tiền, được các bố mẹ trẻ ưa chuộng.
+@79-5009 | nghia=chim ưng, diều hâu | hv=ƯNG
+cum: 一只鹰; 老鹰=!lǎoyīng
+c: 一只老鹰在天空中盘旋，寻找着地面上的猎物。 || Một con diều hâu lượn vòng trên trời, tìm kiếm con mồi dưới mặt đất. || !Yì zhī lǎoyīng zài tiānkōng zhōng pánxuán, xúnzhǎozhe dìmiàn shang de lièwù.
+c: 鹰的眼睛非常锐利，能在遥远的高空看清草丛里的小动物。 || Mắt chim ưng rất tinh, có thể nhìn rõ con vật nhỏ trong bụi cỏ từ trên cao xa xôi.
+@79-5010 | nghia=đón, nghênh đón; ngược hướng | hv=NGHÊNH
+cum: 迎客; 迎风
+c: 春节前，家家户户贴春联、挂灯笼，喜气洋洋地迎新年。 || Trước Tết, nhà nhà dán câu đối, treo đèn lồng, hân hoan đón năm mới.
+c: 一面红旗在山上迎风飘扬，显得格外醒目。 || Một lá cờ đỏ tung bay trước gió trên núi, trông đặc biệt nổi bật. || !Yí miàn hóngqí zài shān shang yíngfēng piāoyáng, xiǎnde géwài xǐngmù.
+@79-5011 | nghia=chiều theo, chiều lòng, đón ý | hv=NGHÊNH HỢP
+cum: 迎合观众; 迎合市场
+c: 有些电视节目为了迎合观众，内容变得越来越庸俗。 || Một số chương trình truyền hình vì chiều lòng khán giả mà nội dung ngày càng dung tục.
+c: 他总是迎合领导的意思，很少说自己的真实想法，大家都觉得他很虚伪。 || Anh ta luôn chiều theo ý lãnh đạo, ít khi nói suy nghĩ thật, mọi người đều thấy anh ta giả dối.
+@79-5012 | nghia=ánh sáng huỳnh quang | hv=HUỲNH QUANG
+cum: 荧光灯=!yíngguāngdēng; 荧光笔=!yíngguāngbǐ
+c: 他用荧光笔把课本上的要点都画了出来，复习起来一目了然。 || Anh dùng bút dạ quang đánh dấu các ý chính trong sách, khi ôn tập nhìn là hiểu ngay. || !Tā yòng yíngguāngbǐ bǎ kèběn shang de yàodiǎn dōu huàle chū·lái, fùxí qǐ·lái yímù-liǎorán.
+c: 夜里，这种材料会发出淡淡的荧光，非常神奇。 || Ban đêm, loại vật liệu này phát ra ánh huỳnh quang nhè nhẹ, rất kỳ diệu. || !Yèli, zhè zhǒng cáiliào huì fāchū dàndàn de yíngguāng, fēicháng shénqí.
+@79-5013 | nghia=① (đgt) có lãi, sinh lời ② (dt) lợi nhuận | hv=DOANH LỢI
+cum: 开始盈利; 盈利能力
+c: 这家小店开业半年就开始盈利了，老板十分欣喜。 || Cửa hàng nhỏ này khai trương nửa năm đã bắt đầu có lãi, ông chủ rất vui mừng.
+c: 公司今年的盈利比去年增加了一倍，员工们都拿到了奖金。 || Lợi nhuận năm nay của công ty tăng gấp đôi năm ngoái, nhân viên ai cũng được thưởng.
+@79-5014 | nghia=giải cứu, cứu viện | hv=DOANH CỨU
+cum: 营救人质; 全力营救
+c: 警察想方设法营救人质，终于把他们安全地救了出来。 || Cảnh sát tìm mọi cách giải cứu con tin, cuối cùng đã cứu họ ra an toàn.
+c: 救援队员冒着生命危险营救被困的矿工。 || Đội cứu hộ liều mạng giải cứu những thợ mỏ bị mắc kẹt.
+@79-5015 | nghia=tạo dựng, tạo nên (không khí, môi trường) | hv=DOANH TẠO
+cum: 营造气氛; 营造环境
+c: 老师们努力为学生营造一个舒心的学习环境，无微不至。 || Các thầy cô cố gắng tạo cho học sinh một môi trường học tập dễ chịu, chu đáo từng li từng tí.
+c: 晚会上，主持人用幽默的语言营造了轻松愉快的气氛。 || Trong buổi dạ hội, người dẫn chương trình dùng lời lẽ hài hước tạo nên bầu không khí vui vẻ thoải mái.
+@79-5016 | nghia=bên thắng, người thắng cuộc | hv=DOANH GIA
+cum: 最大的赢家=!zuìdà de yíngjiā; 成为赢家
+c: 在这场比赛中，坚持到最后的人才是真正的赢家。 || Trong cuộc thi này, người kiên trì đến cuối cùng mới là người thắng thật sự. || !Zài zhè chǎng bǐsài zhōng, jiānchí dào zuìhòu de rén cái shì zhēnzhèng de yíngjiā.
+c: 这次合作对双方都有利，没有输家，大家都是赢家。 || Lần hợp tác này có lợi cho cả hai bên, không có ai thua, ai cũng là người thắng.
+@79-5017 | nghia=hình ảnh (ghi lại); ảnh chụp | hv=ẢNH TƯỢNG
+cum: 影像资料; 影像清晰
+c: 这些珍贵的影像资料记录了城市几十年的演变。 || Những tư liệu hình ảnh quý giá này ghi lại sự thay đổi mấy chục năm của thành phố.
+c: 医生仔细观察了病人的影像报告，决定立即手术。 || Bác sĩ quan sát kỹ báo cáo chẩn đoán hình ảnh của bệnh nhân, quyết định phẫu thuật ngay.
+@79-5018 | nghia=① (đgt) giao thiệp, xã giao, tiếp đãi ② (dt) bữa tiệc xã giao | hv=ỨNG THÙ
+cum: 应酬客人; 有个应酬
+c: 他晚上有个应酬，不能回家吃饭了，让家人别等他。 || Tối nay anh có bữa tiệc xã giao, không về ăn cơm được, dặn người nhà đừng chờ.
+c: 他不喜欢应酬，每次参加饭局都觉得很厌烦。 || Anh không thích xã giao, mỗi lần đi ăn tiệc đều thấy rất chán.
+@79-5019 | nghia=① ứng phó, đối phó ② làm qua loa, chiếu lệ | hv=ỨNG PHÓ
+cum: 应付考试; 应付了事
+c: 面对突如其来的变化，他冷静地想办法应付。 || Trước biến đổi bất ngờ, anh bình tĩnh nghĩ cách ứng phó.
+c: 做作业要认真，不能只是应付了事，要循序渐进地学习。 || Làm bài tập phải nghiêm túc, không được làm qua loa cho xong, phải học từng bước một.
+@79-5020 | nghia=ứng tuyển, xin việc | hv=ỨNG SÍNH
+cum: 应聘工作; 应聘者
+c: 这次招聘吸引了上千名应聘者，竞争十分激烈。 || Đợt tuyển dụng này thu hút hơn nghìn ứng viên, cạnh tranh vô cùng khốc liệt.
+c: 他去一家外企应聘，凭借出色的表现脱颖而出。 || Anh đến ứng tuyển ở một doanh nghiệp nước ngoài, nhờ biểu hiện xuất sắc mà nổi bật.
+@79-5021 | nghia=nhận lời mời, theo lời mời | hv=ỨNG YÊU
+cum: 应邀出席; 应邀访问
+c: 这位著名作家应邀来我们学校做了一次精彩的演讲。 || Nhà văn nổi tiếng này nhận lời mời đến trường chúng tôi có một buổi diễn thuyết đặc sắc.
+c: 总统应邀对邻国进行了国事访问，受到了殷勤的接待。 || Tổng thống nhận lời mời thăm cấp nhà nước nước láng giềng, được tiếp đón niềm nở. || !Zǒngtǒng yìngyāo duì línguó jìnxíngle guóshì fǎngwèn, shòudàole yīnqín de jiēdài.
+@79-5022 | nghia=chiếu, rọi; phản chiếu; chiếu (phim) | hv=ÁNH
+cum: 映在; 放映
+c: 夕阳映在湖面上，像铺了一层金子，景色秀美极了。 || Ánh hoàng hôn phản chiếu trên mặt hồ như trải một lớp vàng, cảnh sắc đẹp tuyệt.
+c: 这部电影上映以后，在全国掀起了一股热潮。 || Bộ phim này công chiếu xong đã dấy lên một làn sóng trên cả nước.
+@79-5023 | nghia=tiền xu, đồng xu | hv=NGẠNH TỆ
+cum: 一枚硬币; 收集硬币
+c: 他从小就喜欢收集各个国家的硬币，现在已经有几百枚了。 || Từ nhỏ anh đã thích sưu tầm tiền xu các nước, giờ đã có mấy trăm đồng.
+c: 坐公交车的时候，要提前准备好零钱或者硬币。 || Khi đi xe buýt phải chuẩn bị sẵn tiền lẻ hoặc tiền xu.
+@79-5024 | nghia=(người già) khỏe mạnh, cứng cáp | hv=NGẠNH LÃNG
+cum: 身体硬朗; 很硬朗
+c: 爷爷虽然八十多岁了，身体还很硬朗，每天坚持锻炼。 || Ông nội tuy đã ngoài tám mươi nhưng người vẫn rất khỏe, ngày nào cũng kiên trì tập luyện.
+c: 祝愿您老人家身体硬朗，晚年幸福，心想事成。 || Chúc cụ thân thể khỏe mạnh, tuổi già hạnh phúc, muốn gì được nấy. || !Zhùyuàn nín lǎorénjia shēntǐ yìnglang, wǎnnián xìngfú, xīnxiǎng-shìchéng.
+@79-5025 | nghia=ổ cứng | hv=NGẠNH BÀN
+cum: 电脑硬盘; 移动硬盘
+c: 他把重要的文件都备份到移动硬盘里，以防丢失。 || Anh sao lưu các tài liệu quan trọng vào ổ cứng di động để phòng bị mất.
+c: 电脑的硬盘坏了，里面的资料全都没了，他心急如焚。 || Ổ cứng máy tính hỏng, tài liệu bên trong mất sạch, anh ruột gan như lửa đốt.
+@79-5026 | nghia=ủng hộ, tán thành | hv=ỦNG HỘ
+cum: 拥护政策; 受到拥护
+c: 这项惠民政策受到了广大群众的热烈拥护。 || Chính sách vì dân này được đông đảo quần chúng nhiệt liệt ủng hộ.
+c: 他一心为民，做事公正，深得老百姓的拥护和信赖。 || Ông một lòng vì dân, làm việc công tâm, rất được dân chúng ủng hộ và tin cậy. || !Tā yìxīn wèimín, zuòshì gōngzhèng, shēndé lǎobǎixìng de yōnghù hé xìnlài.
+@79-5027 | nghia=① (tt) đông đúc, chật chội ② (đgt) chen chúc, chen lấn | hv=ỦNG TỄ
+cum: 交通拥挤; 不要拥挤
+c: 上下班高峰时，地铁里非常拥挤，大家都要小心翼翼。 || Giờ cao điểm đi làm tan làm, tàu điện ngầm rất đông đúc, ai cũng phải hết sức cẩn thận.
+c: 请大家按顺序上车，不要拥挤，以防发生危险。 || Mời mọi người lên xe theo thứ tự, đừng chen lấn để phòng nguy hiểm. || !Qǐng dàjiā àn shùnxù shàng chē, búyào yōngjǐ, yǐfáng fāshēng wēixiǎn.
+@79-5028 | nghia=dung tục, tầm thường, thô tục | hv=DUNG TỤC
+cum: 庸俗的趣味; 内容庸俗
+c: 这部电影的内容很庸俗，看了让人觉得很厌烦。 || Nội dung bộ phim này rất dung tục, xem xong khiến người ta thấy chán ghét.
+c: 我们要追求健康的生活方式，远离庸俗的东西。 || Chúng ta phải theo đuổi lối sống lành mạnh, tránh xa những thứ thô tục.
+@79-5029 | nghia=không bao giờ, vĩnh viễn không | hv=VĨNH BẤT
+c: 我们之间的友谊永不改变，无论走到哪里都将互相牵挂。 || Tình bạn giữa chúng ta mãi không thay đổi, dù đi đâu cũng sẽ nhớ thương nhau.
+c: 英雄们的精神永不磨灭，永远激励着我们前进。 || Tinh thần của các anh hùng mãi không phai mờ, mãi mãi cổ vũ chúng ta tiến lên.
+@79-5030 | nghia=vĩnh hằng, vĩnh cửu, bất diệt | hv=VĨNH HẰNG
+cum: 永恒的主题; 永恒的爱
+c: 爱是文学作品中永恒的主题，打动了一代又一代的读者。 || Tình yêu là chủ đề muôn thuở trong tác phẩm văn học, lay động hết thế hệ độc giả này đến thế hệ khác.
+c: 母亲对孩子的爱是最无私、最永恒的，从来不求回报。 || Tình yêu của mẹ dành cho con là vô tư nhất, bất diệt nhất, chưa bao giờ đòi báo đáp.
+@79-5031 | nghia=vĩnh viễn, lâu dài mãi mãi | hv=VĨNH CỬU
+cum: 永久保存; 永久居住
+c: 这些珍贵的文物将被永久保存在博物馆里。 || Những cổ vật quý giá này sẽ được lưu giữ vĩnh viễn trong bảo tàng. || !Zhèxiē zhēnguì de wénwù jiāng bèi yǒngjiǔ bǎocún zài bó wùguǎn li.
+c: 他获得了这个国家的永久居住权，打算在这里安度晚年。 || Ông được quyền thường trú vĩnh viễn ở nước này, định an hưởng tuổi già ở đây. || !Tā huòdéle zhè ge guójiā de yǒngjiǔ jūzhùquán, dǎ·suàn zài zhè·lǐ āndù wǎnnián.
+@79-5032 | nghia=dũng cảm tiến lên, hiên ngang tiến tới | hv=DŨNG VÃNG TRỰC TIỀN
+c: 无论遇到多大的困难，我们都要勇往直前，绝不泄气。 || Dù gặp khó khăn lớn đến đâu, chúng ta cũng phải dũng cảm tiến lên, quyết không nản lòng.
+c: 年轻人应该有勇往直前的精神，敢于挑战自我。 || Người trẻ nên có tinh thần dũng cảm tiến lên, dám thử thách bản thân.
+@79-5033 | nghia=dũng cảm (làm), mạnh dạn (làm) | hv=DŨNG Ư
+cum: 勇于创新; 勇于承认错误
+c: 一个人要勇于承认自己的错误，并及时改正。 || Một người phải dám thừa nhận sai lầm của mình và kịp thời sửa chữa.
+c: 年轻人要勇于创新，不能总是一成不变地重复别人的做法。 || Người trẻ phải mạnh dạn đổi mới, không thể cứ rập khuôn lặp lại cách làm của người khác.
+@79-5034 | nghia=tuôn ra, trào ra, ùa ra, dâng lên | hv=DŨNG
+cum: 涌上心头=!yǒngshàng xīntóu; 涌出
+c: 看到家乡的老照片，往事一下子涌上心头。 || Nhìn những tấm ảnh cũ của quê hương, chuyện xưa ùa về trong lòng. || !Kàndào jiāxiāng de lǎo zhàopiàn, wǎngshì yíxiàzi yǒngshàng xīntóu.
+c: 下课铃一响，学生们就从教室里涌了出来，熙熙攘攘。 || Chuông tan học vừa reo, học sinh từ trong lớp ùa ra, tấp nập đông vui.
+@79-5035 | nghia=ồ ạt đổ vào, tràn vào | hv=DŨNG NHẬP
+cum: 大量涌入; 涌入城市
+c: 春节过后，大量外地人涌入这座城市找工作。 || Sau Tết, lượng lớn người nơi khác đổ về thành phố này tìm việc.
+c: 旺季的时候，大批游客涌入景区，到处都非常拥挤。 || Mùa cao điểm, rất đông du khách đổ vào khu thắng cảnh, đâu đâu cũng chen chúc.
+@79-5036 | nghia=xuất hiện lớp lớp, nảy sinh hàng loạt | hv=DŨNG HIỆN
+cum: 涌现出; 不断涌现
+c: 近年来，这个领域不断涌现出新的技术和产品。 || Những năm gần đây, lĩnh vực này liên tục xuất hiện công nghệ và sản phẩm mới.
+c: 在这次救灾中，涌现出了一大批无私奉献的英雄人物。 || Trong đợt cứu trợ thiên tai lần này đã xuất hiện hàng loạt anh hùng cống hiến vô tư.
+@79-5037 | nghia=hăng hái, sôi nổi, tích cực (tham gia) | hv=DŨNG DƯỢC
+cum: 踊跃发言; 踊跃报名
+c: 课堂上，同学们踊跃发言，气氛非常热烈。 || Trong giờ học, các bạn hăng hái phát biểu, không khí vô cùng sôi nổi.
+c: 学校组织义工活动，学生们踊跃报名，积极响应号召。 || Trường tổ chức hoạt động tình nguyện, học sinh hăng hái đăng ký, tích cực hưởng ứng lời kêu gọi.
+@79-5038 | nghia=dùng bữa, ăn cơm | hv=DỤNG XAN
+c: 欢迎光临，请问您几位？这边请，祝您用餐愉快，心想事成。 || Hoan nghênh quý khách, xin hỏi mấy người ạ? Mời đi lối này, chúc quý khách ngon miệng, vạn sự như ý.
+c: 餐厅里用餐的客人很多，服务员忙得不可开交。 || Trong nhà hàng có rất nhiều khách đang dùng bữa, nhân viên bận tối mắt tối mũi. || !Cāntīng li yòngcān de kè·rén hěn duō, fúwùyuán máng de bùkě-kāijiāo.
+@79-5039 | nghia=chăm chỉ, chịu khó (học tập) | hv=DỤNG CÔNG
+cum: 学习用功; 用功读书
+c: 他学习非常用功，每天都要温习功课到很晚。 || Cậu học hành rất chăm chỉ, ngày nào cũng ôn bài đến rất muộn.
+c: 只要你用功学习，循序渐进，就一定能考上理想的大学。 || Chỉ cần bạn chăm chỉ học tập, đi từng bước một thì nhất định thi đỗ trường đại học mơ ước.
+@79-5040 | nghia=dùng sức, gắng sức | hv=DỤNG LỰC
+c: 他用力地推开了那扇沉重的大门，小心翼翼地走了进去。 || Anh dùng sức đẩy cánh cửa lớn nặng nề ra, rồi cẩn thận bước vào.
+c: 写字的时候不要太用力，否则手很容易累，字也写不好。 || Khi viết chữ đừng dùng sức quá, nếu không tay rất dễ mỏi, chữ cũng không đẹp.
+@79-5041 | nghia=dùng người, tuyển người | hv=DỤNG NHÂN
+c: 一个好领导要善于用人，让每个员工发挥自己的特长。 || Người lãnh đạo giỏi phải biết dùng người, để mỗi nhân viên phát huy sở trường.
+c: 公司正是用人的时候，你来得正好，明天就可以上班。 || Công ty đang lúc cần người, bạn đến thật đúng lúc, mai có thể đi làm ngay.
+@79-5042 | nghia=dụng ý, ý định | hv=DỤNG Ý
+cum: 一番用意; 真正的用意
+c: 老师这样严格要求我们，用意是希望我们早日成才。 || Thầy yêu cầu chúng tôi khắt khe như vậy, dụng ý là mong chúng tôi sớm thành tài.
+c: 我一时没有明白他的用意，后来才知道他是一片心意。 || Tôi nhất thời không hiểu dụng ý của anh, sau mới biết đó là cả tấm lòng của anh.
+@79-5043 | nghia=ưu, tốt, xuất sắc; (bậc) ưu | hv=ƯU
+cum: 品学兼优=!pǐnxué-jiānyōu; 优等=!yōuděng
+c: 她是一名品学兼优的学生，每年都获得奖学金。 || Cô là học sinh giỏi cả đạo đức lẫn học vấn, năm nào cũng nhận học bổng. || !Tā shì yì míng pǐnxué-jiānyōu de xué·shēng, měi nián dōu huòdé jiǎngxuéjīn.
+c: 这批产品质量优、价格低，性价比很高，很受顾客欢迎。 || Lô sản phẩm này chất lượng tốt, giá thấp, rất đáng đồng tiền, được khách hàng ưa chuộng.
+@79-5044 | nghia=tối ưu hóa | hv=ƯU HÓA
+cum: 优化结构; 优化管理
+c: 公司不断优化管理流程，提高了工作效率。 || Công ty không ngừng tối ưu hóa quy trình quản lý, nâng cao hiệu suất làm việc.
+c: 为了让手机运行得更快，工程师们对系统进行了优化。 || Để điện thoại chạy nhanh hơn, các kỹ sư đã tối ưu hóa hệ thống.
+@79-5045 | nghia=tao nhã, thanh lịch | hv=ƯU NHÃ
+cum: 举止优雅; 优雅的环境
+c: 她举止优雅，说话轻声细语，给大家留下了很好的印象。 || Cô cử chỉ thanh lịch, nói năng nhỏ nhẹ, để lại cho mọi người ấn tượng rất tốt. || !Tā jǔzhǐ yōuyǎ, shuōhuà qīngshēng-xìyǔ, gěi dàjiā liúxiale hěn hǎo de yìnxiàng.
+c: 这家咖啡馆环境优雅，音乐优美，很适合朋友聊天。 || Quán cà phê này không gian tao nhã, nhạc du dương, rất hợp để bạn bè trò chuyện.
+@79-5046 | nghia=xuất sắc, ưu tú (vượt trội) | hv=ƯU DỊ
+cum: 成绩优异; 表现优异
+c: 他以优异的成绩从名牌大学毕业，被多家公司录取。 || Anh tốt nghiệp trường đại học danh tiếng với thành tích xuất sắc, được nhiều công ty tuyển.
+c: 这位运动员在比赛中表现优异，打破了世界纪录，令人欣喜。 || Vận động viên này thi đấu xuất sắc, phá kỷ lục thế giới, khiến mọi người vui mừng.
+@79-5047 | nghia=ưu việt, vượt trội, ưu thế | hv=ƯU VIỆT
+cum: 优越的条件; 优越感=!yōuyuègǎn
+c: 他出生在一个富裕的家庭，从小就有很优越的生活条件。 || Anh sinh ra trong một gia đình giàu có, từ nhỏ đã có điều kiện sống rất ưu việt.
+c: 这里地理位置优越，交通便利，吸引了很多企业来投资。 || Nơi đây vị trí địa lý thuận lợi, giao thông tiện lợi, thu hút nhiều doanh nghiệp đến đầu tư.
+@79-5048 | nghia=buồn rầu, âu sầu | hv=ƯU SẦU
+cum: 满面忧愁; 忧愁的样子
+c: 看到母亲满面忧愁的样子，他心里十分难过。 || Thấy mẹ mặt mày âu sầu, trong lòng anh vô cùng buồn.
+c: 孩子们无忧无虑，根本不懂什么是忧愁。 || Bọn trẻ vô lo vô nghĩ, căn bản không hiểu buồn rầu là gì.
+@79-5049 | nghia=lo âu, lo nghĩ | hv=ƯU LỰ
+cum: 感到忧虑; 忧虑重重=!yōulǜ-chóngchóng
+c: 经济形势日益严峻，很多人对未来感到忧虑。 || Tình hình kinh tế ngày càng gay gắt, nhiều người lo lắng về tương lai.
+c: 父母对孩子的健康忧虑重重，四处求医。 || Cha mẹ lo lắng chồng chất về sức khỏe của con, đi khắp nơi tìm thầy chữa bệnh. || !Fùmǔ duì háizi de jiànkāng yōulǜ-chóngchóng, sìchù qiúyī.
+@79-5050 | nghia=u buồn, sầu muộn | hv=ƯU UẤT
+cum: 忧郁的眼神; 性格忧郁
+c: 她总是带着忧郁的眼神，好像心里藏着很多心事。 || Cô lúc nào cũng mang ánh mắt u buồn, như trong lòng giấu nhiều tâm sự.
+c: 这首歌的旋律有些忧郁，听了让人想起过去的往事。 || Giai điệu bài hát này hơi u buồn, nghe xong khiến người ta nhớ lại chuyện cũ. || !Zhè shǒu gē de xuánlǜ yǒuxiē yōuyù, tīngle ràng rén xiǎngqǐ guò·qù de wǎngshì.
+@79-5051 | nghia=lâu đời, lâu dài | hv=DU CỬU
+cum: 历史悠久; 悠久的文化
+c: 中国是一个历史悠久的国家，有着灿烂的文化。 || Trung Quốc là quốc gia có lịch sử lâu đời, có nền văn hóa rực rỡ.
+c: 这家老店历史悠久，至今仍然保持着传统的手艺。 || Tiệm lâu đời này lịch sử lâu năm, đến nay vẫn giữ được tay nghề truyền thống.
+@79-5052 | nghia=nhàn nhã, thong thả | hv=DU NHÀN
+cum: 悠闲的生活; 悠闲自在
+c: 退休以后，爷爷在乡下过着悠闲的生活，养花种菜。 || Nghỉ hưu rồi, ông nội sống cuộc sống nhàn nhã ở quê, trồng hoa trồng rau.
+c: 周末的下午，她坐在阳台上悠闲地喝着茶，看着书。 || Chiều cuối tuần, cô ngồi trên ban công thong thả uống trà, đọc sách.
+@79-5053 | nghia=đặc biệt, càng (văn viết) | hv=VƯU VI
+cum: 尤为重要; 尤为突出
+c: 在学习外语的过程中，坚持练习尤为重要。 || Trong quá trình học ngoại ngữ, kiên trì luyện tập là đặc biệt quan trọng.
+c: 今年的销售业绩尤为突出，比去年增长了一倍多。 || Thành tích bán hàng năm nay đặc biệt nổi bật, tăng hơn gấp đôi năm ngoái.
+@79-5054 | nghia=xem ra, từ đó mà nói | hv=DO THỬ KHÁN LAI
+c: 他已经三天没来上课了，由此看来，他一定是生病了，大家都很牵挂他。 || Cậu đã ba ngày không đi học, xem ra chắc chắn là bị ốm rồi, mọi người đều rất lo cho cậu.
+c: 这家店每天都排着长队，由此看来，他们的菜一定很好吃。 || Quán này ngày nào cũng xếp hàng dài, xem ra món ăn của họ chắc chắn rất ngon.
+@79-5055 | nghia=từ đó có thể thấy | hv=DO THỬ KHẢ KIẾN
+c: 他每天坚持锻炼，很少生病，由此可见运动的益处。 || Anh ngày nào cũng kiên trì tập luyện, hiếm khi ốm, từ đó có thể thấy lợi ích của vận động.
+c: 这本书已经印刷了十几次，由此可见它有多受欢迎。 || Cuốn sách này đã in mười mấy lần, từ đó có thể thấy nó được yêu thích thế nào.
+@79-5056 | nghia=nguồn gốc, căn nguyên | hv=DO LAI
+cum: 节日的由来; 名字的由来
+c: 老师给我们讲了春节的由来，大家听得津津有味。 || Thầy kể cho chúng tôi nguồn gốc của Tết, mọi người nghe say sưa.
+c: 很多地名的由来都和历史上的传说有关，十分有趣。 || Nguồn gốc nhiều địa danh đều liên quan đến truyền thuyết lịch sử, vô cùng thú vị.
+@79-5057 | nghia=từ đáy lòng, chân thành | hv=DO TRUNG
+cum: 由衷地感谢; 由衷的敬佩
+c: 对于大家的帮助，我们全家表示由衷的感谢。 || Với sự giúp đỡ của mọi người, cả nhà chúng tôi xin bày tỏ lòng biết ơn chân thành.
+c: 看到学生们取得了优异的成绩，老师由衷地感到欣慰。 || Thấy học trò đạt thành tích xuất sắc, thầy cảm thấy mãn nguyện từ đáy lòng.
+@79-5058 | nghia=mã bưu chính | hv=BƯU BIÊN
+cum: 填写邮编; 邮编号码
+c: 寄信的时候，一定要写清楚地址和邮编，免得寄错。 || Khi gửi thư nhất định phải ghi rõ địa chỉ và mã bưu chính kẻo gửi nhầm.
+c: 他在网上查到了老家的邮编，把礼物寄给了远在乡下的外婆。 || Anh tra trên mạng mã bưu chính quê nhà, gửi quà cho bà ngoại ở quê xa.
+@79-5059 | nghia=bưu chính, bưu điện | hv=BƯU CHÍNH
+cum: 邮政局=!yóuzhèngjú; 邮政编码
+c: 他每个月都要去邮政局给远方的父母寄钱。 || Tháng nào anh cũng ra bưu điện gửi tiền cho cha mẹ ở xa. || !Tā měi ge yuè dōu yào qù yóuzhèngjú gěi yuǎnfāng de fùmǔ jì qián.
+c: 随着物流行业的发展，传统的邮政业务也在不断改革。 || Cùng với sự phát triển của ngành logistics, nghiệp vụ bưu chính truyền thống cũng không ngừng cải cách.
+@79-5060 | nghia=giống như, tựa như | hv=DO NHƯ
+cum: 犹如仙境; 犹如白昼
+c: 雪后的山村犹如仙境一般，美得让人舍不得离开。 || Bản làng sau tuyết như chốn bồng lai, đẹp đến không nỡ rời đi.
+c: 广场上灯火通明，犹如白昼，到处洋溢着节日的气氛。 || Quảng trường đèn đuốc sáng trưng như ban ngày, khắp nơi tràn ngập không khí lễ hội.
+@79-5061 | nghia=do dự, chần chừ không quyết | hv=DO DỰ BẤT QUYẾT
+c: 面对两份工作，他犹豫不决，拿不准该选择哪一个。 || Trước hai công việc, anh do dự không quyết, không chắc nên chọn cái nào.
+c: 机会来了就要抓住，犹豫不决只会让你错过。 || Cơ hội đến thì phải nắm lấy, do dự chần chừ chỉ khiến bạn bỏ lỡ.
+@79-5062 | nghia=tranh sơn dầu | hv=DU HỌA
+cum: 一幅油画; 画油画
+c: 客厅的墙上挂着一幅风景油画，显得非常优雅。 || Trên tường phòng khách treo một bức tranh sơn dầu phong cảnh, trông rất thanh lịch.
+c: 她从小学习画油画，作品曾经在全国比赛中获奖。 || Cô học vẽ tranh sơn dầu từ nhỏ, tác phẩm từng đoạt giải trong cuộc thi toàn quốc.
+@79-5063 | nghia=tàu du lịch, thuyền du ngoạn | hv=DU THUYỀN
+cum: 坐游船; 豪华游船
+c: 晚上坐游船游览江景，两岸的灯光美丽极了。 || Buổi tối đi tàu du lịch ngắm cảnh sông, ánh đèn hai bên bờ đẹp tuyệt. || !Wǎnshang zuò yóuchuán yóulǎn jiāngjǐng, liǎng'àn de dēngguāng měilì jí le.
+c: 这艘豪华游船上设施一应俱全，游客们玩得十分开心。 || Con tàu du lịch sang trọng này cơ sở vật chất đầy đủ, du khách chơi rất vui.
+@79-5064 | nghia=du lãm, tham quan, ngắm cảnh | hv=DU LÃM
+cum: 游览名胜; 游览路线
+c: 我们花了一整天的时间游览了这座历史悠久的古城。 || Chúng tôi dành trọn một ngày tham quan cổ thành lâu đời này.
+c: 导游为我们设计了一条详尽的游览路线，十分周到。 || Hướng dẫn viên thiết kế cho chúng tôi một lộ trình tham quan chi tiết, rất chu đáo.
+@79-5065 | nghia=tình bạn, tình hữu nghị | hv=HỮU TÌNH
+cum: 珍惜友情; 深厚的友情
+c: 我们之间深厚的友情经受住了时间的考验。 || Tình bạn sâu đậm giữa chúng tôi đã vượt qua thử thách của thời gian.
+c: 毕业的时候，大家依依不舍，约定要永远珍惜这份友情。 || Lúc tốt nghiệp, mọi người lưu luyến không rời, hẹn mãi mãi trân trọng tình bạn này.
+@79-5066 | nghia=bạn bè (văn viết), bằng hữu | hv=HỮU NHÂN
+cum: 国际友人; 外国友人
+c: 很多国际友人来参加这次文化节，气氛十分热闹。 || Nhiều bạn bè quốc tế đến dự lễ hội văn hóa lần này, không khí rất náo nhiệt. || !Hěn duō guójì yǒurén lái cānjiā zhè cì wénhuàjié, qì·fēn shífēn rènao.
+c: 他热情地接待了远道而来的外国友人，带他们游览了古城。 || Anh nhiệt tình tiếp đón những người bạn nước ngoài từ xa đến, đưa họ tham quan cổ thành.
+@79-5067 | nghia=thân thiện, hữu hảo | hv=HỮU THIỆN
+cum: 态度友善; 友善的人
+c: 这里的人对外地游客都很友善，让人感到十分亲切。 || Người dân ở đây rất thân thiện với du khách nơi khác, khiến người ta thấy rất thân thuộc.
+c: 他待人友善，乐于助人，在单位里很有威信。 || Anh đối xử thân thiện, vui vẻ giúp người, rất có uy tín ở cơ quan.
+@79-5068 | nghia=còn chờ, cần phải (được giải quyết, nâng cao) | hv=HỮU ĐÃI
+cum: 有待提高; 有待解决
+c: 他的汉语水平还有待提高，需要多下功夫练习口语。 || Trình độ tiếng Hán của anh còn cần nâng cao, phải bỏ nhiều công luyện khẩu ngữ.
+c: 这个问题有待进一步研究，现在还不能下结论。 || Vấn đề này còn chờ nghiên cứu thêm, hiện chưa thể kết luận. || !Zhè ge wèntí yǒudài jìnyíbù yánjiū, xiànzài hái bù néng xià jiélùn.
+@79-5069 | nghia=bắn tên có đích, làm việc có mục tiêu rõ ràng | hv=HỮU ĐÍCH PHÓNG THỈ
+c: 老师根据每个学生的特点进行辅导，做到了有的放矢。 || Thầy phụ đạo theo đặc điểm từng học sinh, làm việc có mục tiêu rõ ràng.
+c: 解决问题要有的放矢，先找出问题的要害，再想办法。 || Giải quyết vấn đề phải nhắm đúng đích, trước hết tìm ra mấu chốt rồi mới nghĩ cách.
+@79-5070 | nghia=hữu cơ; gắn bó hữu cơ, chặt chẽ | hv=HỮU CƠ
+cum: 有机蔬菜; 有机结合
+c: 这家超市的有机蔬菜虽然贵一点，但是更加健康。 || Rau hữu cơ ở siêu thị này tuy đắt hơn chút nhưng tốt cho sức khỏe hơn.
+c: 学习要把理论和实践有机地结合起来，才能学以致用。 || Học tập phải kết hợp chặt chẽ lý thuyết với thực hành thì mới học đi đôi với hành. || !Xuéxí yào bǎ lǐlùn hé shíjiàn yǒujī de jiéhé qǐ·lái, cáinéng xuéyǐzhìyòng.
+@79-5071 | nghia=nói vậy chứ không có ý, nói mà không để bụng (ruột để ngoài da) | hv=HỮU KHẨU VÔ TÂM
+c: 他这个人有口无心，说话直，你别往心里去。 || Anh ấy là người nói vậy chứ không có ý gì, ăn nói thẳng, bạn đừng để bụng.
+c: 奶奶虽然常常唠叨，但都是有口无心，其实她很体谅我们。 || Bà nội tuy hay cằn nhằn nhưng chỉ nói vậy thôi, thật ra bà rất thông cảm cho chúng tôi.
+@79-5072 | nghia=có tài, có bản lĩnh, có nghề | hv=HỮU LƯỠNG HẠ TỬ
+c: 别看他年纪小，修电脑还真有两下子，大家都很佩服。 || Đừng thấy cậu ấy nhỏ tuổi, sửa máy tính thật có nghề, ai cũng khâm phục. || !Bié kàn tā niánjì xiǎo, xiū diànnǎo hái zhēn yǒu liǎngxiàzi, dàjiā dōu hěn pèifu.
+c: 她做菜真有两下子，几道家常菜做得色香味俱全，令人羡慕。 || Cô nấu ăn thật có tài, mấy món cơm nhà làm đủ cả sắc hương vị, khiến người ta ngưỡng mộ. || !Tā zuò cài zhēn yǒu liǎngxiàzi, jǐ dào jiāchángcài zuò de sè xiāng wèi jùquán, lìngrén xiànmù.
+@79-5073 | nghia=sinh động, đặc sắc (có thanh có sắc) | hv=HỮU THANH HỮU SẮC
+c: 他把旅途中的见闻讲得有声有色，大家都听入了迷。 || Anh kể những điều mắt thấy tai nghe trên đường đi rất sinh động, ai nghe cũng say mê.
+c: 在大家的努力下，这次文化活动办得有声有色，非常成功。 || Nhờ nỗ lực của mọi người, hoạt động văn hóa lần này tổ chức rất đặc sắc, vô cùng thành công.
+@79-5074 | nghia=có phần, ít nhiều có | hv=HỮU SỞ
+cum: 有所提高; 有所下降
+c: 经过一年的努力，他的汉语水平有所提高。 || Qua một năm nỗ lực, trình độ tiếng Hán của anh đã có phần nâng cao.
+c: 受经济萧条的影响，今年的销量有所下降，大家都很忧虑。 || Chịu ảnh hưởng kinh tế đình trệ, doanh số năm nay có phần giảm, mọi người đều lo lắng.
+@79-5075 | nghia=có phần khác nhau, có sự khác biệt | hv=HỮU SỞ BẤT ĐỒNG
+c: 每个地方的习俗有所不同，我们要互相尊重。 || Tập tục mỗi nơi có phần khác nhau, chúng ta phải tôn trọng lẫn nhau. || !Měi ge dìfang de xísú yǒusuǒ bùtóng, wǒmen yào hùxiāng zūnzhòng.
+c: 这次的考试题目和往常有所不同，很多同学感到不太适应。 || Đề thi lần này khác mọi khi, nhiều bạn cảm thấy chưa quen. || !Zhè cì de kǎoshì tímù hé wǎngcháng yǒusuǒ bùtóng, hěn duō tóngxué gǎndào bú tài shìyìng.
+@79-5076 | nghia=có hy vọng, có triển vọng | hv=HỮU VỌNG
+cum: 有望成功; 有望夺冠
+c: 这支球队今年状态很好，有望夺得联赛的冠军。 || Đội bóng này năm nay phong độ rất tốt, có hy vọng giành chức vô địch giải đấu.
+c: 新药的研究进展顺利，有望在明年正式上市。 || Nghiên cứu thuốc mới tiến triển thuận lợi, có triển vọng chính thức ra mắt vào năm sau.
+@79-5077 | nghia=thời hạn hiệu lực, hạn sử dụng | hv=HỮU HIỆU KỲ
+cum: 过了有效期; 有效期内
+c: 买食品的时候，务必注意看有效期，以防吃坏肚子。 || Khi mua thực phẩm nhất thiết phải chú ý xem hạn sử dụng, để phòng đau bụng. || !Mǎi shípǐn de shíhou, wùbì zhùyì kàn yǒuxiàoqī, yǐfáng chīhuài dùzi.
+c: 护照的有效期快到了，他赶紧去办理了延期手续。 || Hộ chiếu sắp hết hạn, anh vội đi làm thủ tục gia hạn.
