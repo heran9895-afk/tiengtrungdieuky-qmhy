@@ -700,3 +700,54 @@ body.vc-trang.co-sf{padding-bottom:0}
 .tc-thanh.tc-co-cap{grid-template-columns:.8fr 1.4fr auto}
 .tc-thanh.tc-co-cap.tc-khong-bxh{grid-template-columns:.8fr 1.4fr}
 .tc-thanh.tc-khong-bxh:not(.tc-co-cap){grid-template-columns:1fr}
+/* ===== Khung trò chơi từ vựng (tro-choi-tu.js): Gõ chữ rơi, Rắn săn chữ — 13/12/2026 ===== */
+.gt-thanh{grid-template-columns:1.4fr 1fr auto;max-width:760px}
+.gt-thanh.gt-tv{grid-template-columns:.9fr 1.2fr 1fr}
+.gt-thanh.khoa,.gt-kb.khoa{opacity:.5;pointer-events:none}
+@media(max-width:600px){.gt-thanh,.gt-thanh.gt-tv{grid-template-columns:1fr 1fr}.gt-thanh .tc-bxh{grid-column:1/-1}}
+.gt-kb .kb-hang{max-width:760px}
+.gt-game{max-width:760px;margin:0 auto}
+.gt-cho{background:#fff;border:1.5px solid var(--line);border-radius:var(--r-card);padding:30px 10px}
+.gc-khung,.rc-khung{background:#fff;border:1.5px solid var(--line);border-radius:var(--r-card);padding:10px;box-shadow:var(--shadow)}
+.gc-hud{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-weight:800}
+.gc-hud[hidden]{display:none}
+.gc-mang{letter-spacing:2px;font-size:20px;color:var(--red)}.gc-mang .lost{color:#dcd3c3}
+.gc-gio{margin-left:auto;color:var(--muted)}.gc-gio.low{color:var(--red)}
+.gc-gio.thuong{animation:cc-thuong .9s ease}
+.gc-diem{color:var(--brand);min-width:70px;text-align:right}
+.gc-troi{position:relative;height:min(52vh,460px);min-height:300px;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#eef7f0 0%,#fbf8ee 70%)}
+.gc-troi.an .gc-chu{visibility:hidden}
+.gc-dat{position:absolute;left:0;right:0;bottom:0;height:34px;background:repeating-linear-gradient(90deg,#d9c58f 0 18px,#cdb77c 18px 36px);border-top:3px solid #b8861a}
+.gc-chu{position:absolute;top:0;display:flex;flex-direction:column;align-items:center;gap:1px;background:#fff;border:2px solid #e6d6a8;border-radius:12px;padding:4px 10px 5px;box-shadow:0 3px 0 #d8c28a;will-change:transform;transition:opacity .4s,scale .4s}
+.gc-chu b{font-size:28px;color:var(--red);line-height:1.1}
+.gc-chu small{font-size:11px;color:var(--brand);max-width:130px;text-align:center;line-height:1.2}
+.gc-chu.gan{border-color:var(--gold);box-shadow:0 0 0 3px rgba(226,173,40,.45),0 3px 0 #b8861a}
+.gc-chu.no{opacity:0;scale:1.6}
+.gc-chu.cham{opacity:0;border-color:var(--red);background:#fdeeee}
+.gc-bao{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:5;background:#fff;border:2px solid var(--brand);color:var(--ink);border-radius:var(--r-box);padding:6px 14px;font-size:14px;width:max-content;max-width:92%;text-align:center;line-height:1.45;opacity:0;transition:opacity .2s;pointer-events:none}
+.gc-bao.show{opacity:1}.gc-bao.sai{border-color:var(--red)}.gc-bao.thuong{border-color:var(--gold)}
+.gc-bao .hanzi{font-size:18px;color:var(--red)}
+.gc-man{position:absolute;inset:0;z-index:6;display:none;align-items:center;justify-content:center;padding:10px;background:rgba(255,255,255,.72);overflow:auto}
+.gc-man.on{display:flex}
+.gc-man .nc-the{max-height:100%;overflow:auto}
+.gc-go{display:flex;gap:8px;margin-top:8px}
+.gc-o{flex:1;min-width:0;font:inherit;font-size:20px;font-weight:800;padding:10px 14px;border:2px solid var(--line);border-radius:14px;outline:none;color:var(--brand);letter-spacing:1px}
+.gc-o:focus{border-color:var(--brand)}
+.gc-o.rung{animation:nc-rung .35s;border-color:var(--red)}
+.rc-hud .rc-tien{margin-left:auto;color:var(--muted);font-size:14px}
+.rc-de{text-align:center;margin-bottom:8px}
+.rc-de[hidden]{display:none}
+.rc-nghia{font-size:20px;font-weight:800;color:var(--brand);line-height:1.3}
+.rc-py{color:var(--muted);font-size:15px}
+.rc-o-chu{display:flex;justify-content:center;gap:6px;margin-top:6px}
+.rc-o-chu span{width:38px;height:38px;border:2px dashed var(--line);border-radius:10px;display:grid;place-items:center}
+.rc-o-chu span.xong{border-style:solid;border-color:var(--brand);background:var(--brand-soft)}
+.rc-o-chu b{font-size:24px;color:var(--red)}
+.rc-ban{position:relative;display:flex;justify-content:center;min-height:300px}
+.rc-cv{display:block;border-radius:12px;border:2px solid #d8c28a;max-width:100%}
+.rc-phim{display:none;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(2,52px);gap:6px;justify-content:center;margin-top:10px}
+.rc-phim button{font-size:22px;border:2px solid var(--line);background:#fff;border-radius:14px;color:var(--brand);touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.rc-phim button:active{background:var(--brand-soft)}
+.rc-phim [data-h="0"]{grid-column:2;grid-row:1}.rc-phim [data-h="3"]{grid-column:1;grid-row:2}.rc-phim [data-h="2"]{grid-column:2;grid-row:2}.rc-phim [data-h="1"]{grid-column:3;grid-row:2}
+@media(hover:none),(max-width:700px){.rc-phim{display:grid}}
+.rc-bao{top:auto;bottom:10px}

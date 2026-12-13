@@ -177,6 +177,7 @@
   window.QM_TV = {
     ROOT: ROOT, CAP: CAP, tenCap: tenCap, taiCap: taiCap, taiTatCa: taiTatCa, taiCauTao: taiCauTao, KHO: KHO, DL: DL,
     esc: esc, pyHtml: pyHtml, boDau: boDau, doc: doc, dungDoc: dungDoc, baoLoi: baoLoi, nutLoa: nutLoa,
-    coNhiHoa: coNhiHoa, GHI_NHI: GHI_NHI, LOA: LOA, coGiong: coGiong
+    coNhiHoa: coNhiHoa, GHI_NHI: GHI_NHI, LOA: LOA, coGiong: coGiong,
+    coFile: function (t) { return laFileAm(t) || laDsAm(t) || !!(BAN_DO && BAN_DO[chuanAm(t)]); }   // đã có file giọng thu (trò chơi chỉ phát khi có file)
   };
 })();
