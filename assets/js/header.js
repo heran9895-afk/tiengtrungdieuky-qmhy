@@ -102,7 +102,7 @@
       { ten: 'Tiếng Trung theo chủ đề', link: 'thu-vien/chu-de/',    ico: '🗂️', mota: 'Từ vựng và mẫu câu cho từng tình huống trong đời sống, công việc.', sapCo: true },
       { ten: 'Phân biệt từ',            link: 'thu-vien/phan-biet/', ico: '⚖️', mota: 'Gỡ rối những cặp từ dễ nhầm, có ví dụ và bài luyện kèm theo.', sapCo: true },
       { ten: 'Sách hay',                link: 'thu-vien/sach-hay/',  ico: '📖', mota: 'Những cuốn sách cô chọn lọc giới thiệu, giúp học tiếng Trung hiệu quả hơn.', sapCo: true },
-      { ten: 'Chơi vui, học thật',      link: 'thu-vien/tro-choi/',  ico: '🎮', mota: 'Trò chơi ôn từ vựng, vừa giải trí vừa nhớ bài lâu hơn.', sapCo: true }
+      { ten: 'Chơi vui, học thật',      link: 'thu-vien/tro-choi/',  ico: '🎮', mota: 'Trò chơi ôn từ vựng, vừa giải trí vừa nhớ bài lâu hơn.' }
     ]},
     // Cấp nào chưa có bài: để "sapCo: true" (hiện mờ, chữ "Sắp có"). Có bài rồi: xoá "sapCo: true" là mở.
     { ten: 'Chương trình HSK 3.0', link: 'chuong-trinh-hsk/', con: [

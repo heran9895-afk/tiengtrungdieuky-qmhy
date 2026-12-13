@@ -404,6 +404,7 @@ body::after{content:"";position:fixed;left:50%;top:56%;width:min(72vw,560px);asp
 .tv-sao-hang{display:flex;justify-content:center;margin-top:10px}
 .tv-sao-nho{position:absolute;top:8px;left:10px;color:var(--gold);font-size:16px;line-height:1}
 .tv-luyen{white-space:nowrap;padding:10px 16px}
+.tv-luyen+.tv-luyen{margin-left:0}
 @media(max-width:600px){.tv-thanh{flex-wrap:wrap}.tv-thanh .tv-tim{flex-basis:100%}.tv-luyen{margin-left:auto}}
 
 /* =========================================================

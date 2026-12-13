@@ -28,7 +28,8 @@
       return '<button type="button" role="tab" data-cap="' + c + '"' + (c === 'MR' ? ' class="tv-cap-mr"' : '') + '>' + tenCap(c) + '</button>'; }).join('')) + '</div>' +
     '<p class="tv-mr-note" hidden>Mục <b>Mở rộng</b>: từ và cụm từ hay gặp nằm ngoài danh sách chuẩn HSK 3.0, không chia cấp. Phiên âm theo tài liệu của cô.</p>' +
     '<div class="tv-thanh"><input type="search" class="tv-tim" placeholder="' + (MOT_KHO ? 'Tìm trong bài' : 'Tìm trong cả 9 cấp') + ': chữ Hán, pinyin, nghĩa, Hán Việt…"><span class="tv-dem"></span>' +
-      (MOT_KHO ? '' : '<a class="btn solid tv-luyen" href="' + ROOT + 'thu-vien/tu-vung/luyen-tap/">✍️ Luyện tập</a>') + '</div>' +
+      (MOT_KHO ? '' : '<a class="btn solid tv-luyen" href="' + ROOT + 'thu-vien/tu-vung/luyen-tap/">✍️ Luyện tập</a>' +
+        '<a class="btn tv-luyen tv-noi-chu" href="' + ROOT + 'thu-vien/tu-vung/noi-chu/">🀄 Nối chữ</a>') + '</div>' +
     '<div class="tv-che-do" role="group" aria-label="Cách xem từ vựng" hidden><button type="button" data-cd="luoi">▦ Danh sách</button>' +
       (MOT_KHO ? '<button type="button" data-cd="bo" hidden>🀄 Thẻ bộ thủ</button>' : '') + '</div>' +
     '<nav class="tv-muc-luc" aria-label="Mục lục theo khoảng từ" hidden></nav>' +
@@ -319,6 +320,7 @@
       if (mh) { var ma = decodeURIComponent(mh[1]), u = d.filter(function (x) { return x.ma === ma; })[0]; if (u) denTu(ma, u.han); } })
       .catch(function () { ds = []; luoi.innerHTML = '<div class="tv-trong">Chưa tải được dữ liệu, bạn kiểm tra mạng rồi thử lại nhé.</div>'; });
     if (nutLuyen) nutLuyen.href = ROOT + 'thu-vien/tu-vung/luyen-tap/' + (c === 'MR' ? '#hskMR' : '#hsk' + c);
+    var nutNoi = el.querySelector('.tv-noi-chu'); if (nutNoi) nutNoi.href = ROOT + 'thu-vien/tu-vung/noi-chu/?cap=' + c + '&chang=1';
     if (!MOT_KHO) try { history.replaceState(null, '', '#hsk' + c); } catch (e) {}
   }
   function chonNhom(n) {
