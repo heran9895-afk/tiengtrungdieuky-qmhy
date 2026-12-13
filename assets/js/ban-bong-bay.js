@@ -30,9 +30,10 @@
 
   // Nhóm từ (bài) của trang; "Tổng hợp" gộp mọi bài
   var NHOM = (CF.nhom || []).slice();
+  var KB = window.QM_KB && CF.tongHop && NHOM.length > 1 ? QM_KB(NHOM.slice()) : null;   // Tổng hợp: chọn Từ bài … Đến bài …
   if (CF.tongHop && NHOM.length > 1) NHOM.push({ ma: 'tong-hop', ten: 'Tổng hợp', tongHop: true });
   function taiNhom(n) {
-    var ds = n.tongHop ? NHOM.filter(function (x) { return !x.tongHop; }) : [n], tep = [];
+    var ds = n.tongHop ? (KB ? KB.ds() : NHOM.filter(function (x) { return !x.tongHop; })) : [n], tep = [];
     ds.forEach(function (x) { tep = tep.concat(x.tep); });
     return CH.taiNguon(tep);
   }
@@ -52,14 +53,16 @@
   if (!MUC[S.muc]) S.muc = 'de';
   var PC = window.QM_PC && QM_PC.on ? QM_PC : null;   // phiên chơi của cô: bài + mức cố định, dạng Trộn (tính điểm)
   if (PC) { if (NHOM.some(function (n) { return n.ma === PC.bai; })) S.nhom = PC.bai; S.dang = 'tron'; if (MUC[PC.muc]) S.muc = PC.muc; }
-  function khoaKL() { return (CF.phamVi || 'bb') + '|' + S.nhom + '|' + S.dang + '|' + S.muc; }
+  if (PC && KB) KB.datDu();
+  function laTH() { var n = nhomDangChon(); return !!(n && n.tongHop); }
+  function khoaKL() { return (CF.phamVi || 'bb') + '|' + S.nhom + (laTH() && KB ? KB.khoa() : '') + '|' + S.dang + '|' + S.muc; }
 
   el.innerHTML =
     '<div class="lt-thanh bb-thanh">' +
       '<label class="lt-o"><span class="lt-o-nhan">' + esc(CF.nhanNhom || 'Bài') + '</span><select class="bb-chon-nhom" aria-label="Chọn bài"></select></label>' +
       '<label class="lt-o"><span class="lt-o-nhan">Dạng</span><select class="bb-chon-dang" aria-label="Chọn dạng"></select></label>' +
       '<label class="lt-o"><span class="lt-o-nhan">Mức độ</span><select class="bb-chon-muc" aria-label="Chọn mức độ"></select></label>' +
-    '</div>' +
+    '</div>' + (KB ? KB.html() : '') +
     '<div class="bb-khung">' +
       '<div class="bb-hud" hidden>' +
         '<span class="bb-hud-o bb-so-cau"></span><span class="bb-hud-o bb-diem"></span><span class="bb-hud-o bb-chuoi" hidden></span>' +
@@ -87,6 +90,8 @@
   selMuc.innerHTML = Object.keys(MUC).map(function (k) { return '<option value="' + k + '">' + MUC[k].ten + '</option>'; }).join('');
   selNhom.value = S.nhom; selDang.value = S.dang; selMuc.value = S.muc;
   if (PC) [selNhom, selDang, selMuc].forEach(function (s) { s.disabled = true; s.title = 'Cô đã chọn sẵn cho phiên chơi'; });
+  function datURL() { if (!CF.tongHop) return; try { history.replaceState(null, '', '?bai=' + S.nhom + (laTH() && KB ? KB.thamSo() : '')); } catch (e) {} }
+  if (KB) { KB.gan(el, function () { if (G && !G.xong) return; datURL(); manChao(); }); KB.hien(laTH()); KB.khoaChon(!!PC); }
   function veNutAm() { nutAm.textContent = AM.bat ? '🔔' : '🔕'; nutAm.setAttribute('aria-label', (AM.bat ? 'Tắt' : 'Bật') + ' âm thanh hiệu ứng'); }
   veNutAm();
   nutAm.addEventListener('click', function () { AM.bat = !AM.bat; try { localStorage.setItem('qm-am-hieu-ung', AM.bat ? '1' : '0'); } catch (e) {} veNutAm(); });
@@ -94,6 +99,8 @@
   [selNhom, selDang, selMuc].forEach(function (s) { s.addEventListener('change', function () {
     S.nhom = selNhom.value; S.dang = selDang.value; S.muc = selMuc.value;
     try { localStorage.setItem('qm-bb-chon', JSON.stringify({ dang: S.dang, muc: S.muc })); } catch (e) {}
+    if (KB) KB.hien(laTH());
+    if (s === selNhom) datURL();
     if (!G || G.xong) manChao();
   }); });
 
@@ -110,10 +117,11 @@
       '<div class="bb-the-ico">🎈</div>' +
       '<h3>Bắn bóng bay</h3>' +
       '<p>Nghe máy đọc, rồi bắn trúng quả bóng mang đáp án đúng trước khi bóng bay mất.</p>' +
+      (laTH() && KB ? '<p class="bb-kl">📚 ' + esc(KB.ten()) + '</p>' : '') +
       '<div class="bb-chip"><span>' + (S.dang === 'tron' ? '🔀 Trộn tất cả' : DANG[S.dang].ico + ' ' + DANG[S.dang].ten) + '</span>' +
         '<span>' + soBong + ' bóng</span><span>' + m.giay + ' giây / câu</span><span>' + SO_CAU + ' câu</span></div>' +
       (kl ? '<p class="bb-kl">🏆 Kỷ lục của bạn: <b>' + kl + '</b> điểm</p>' : '') +
-      (window.QM_DIEM ? (S.dang === 'tron' ? QM_DIEM.oNhap() : '<p class="dd-ghi">Chỉ dạng <b>🔀 Trộn tất cả</b> tính điểm lên Bảng xếp hạng. Dạng riêng để luyện thêm.</p>') : '') +
+      (window.QM_DIEM ? (laTH() && KB && !KB.du() ? KB.baoKhongLuu() : S.dang === 'tron' ? QM_DIEM.oNhap() : '<p class="dd-ghi">Chỉ dạng <b>🔀 Trộn tất cả</b> tính điểm lên Bảng xếp hạng. Dạng riêng để luyện thêm.</p>') : '') +
       '<button type="button" class="btn gold bb-bat-dau">▶ Bắt đầu</button>' +
       '<p class="bb-meo">Máy tính: bấm phím <b>1–5</b> để bắn bóng theo thứ tự từ trái sang, phím <b>cách</b> để nghe lại.</p>' +
     '</div>';
@@ -407,7 +415,8 @@
     if (PC && !G.laLai) PC.xong({ c: tong, n: tong, d: G.diem, dg: G.dung, tong: tong * 170, tg: Math.round((Date.now() - G.batDauLuc) / 1000) });
     // Bảng xếp hạng: chỉ lượt Trộn tất cả (không phải luyện lại câu sai), mỗi bài × mức một bảng
     var khuDiem = man.querySelector('.dd-khu');
-    if (window.QM_DIEM && S.dang === 'tron' && !G.laLai) {
+    if (window.QM_DIEM && S.dang === 'tron' && !G.laLai && laTH() && KB && !KB.du()) khuDiem.innerHTML = KB.baoKhongLuu();
+    else if (window.QM_DIEM && S.dang === 'tron' && !G.laLai) {
       var n = nhomDangChon();
       QM_DIEM.gui({ lesson: QM_DIEM.maBai((CF.maDiem == null ? 'h2' : CF.maDiem), n.tongHop ? (CF.tongHopDiem || 'tong-hop-bai0') : n.diem, 'bong-bay', S.muc),
         lessonTitle: (CF.tenDiem || '') + n.ten + ' · Bắn bóng bay · ' + MUC[S.muc].ten,

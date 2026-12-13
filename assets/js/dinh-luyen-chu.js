@@ -12,17 +12,24 @@
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   const NHOM = (CF.nhom || []).slice();
+  const KB = window.QM_KB ? QM_KB(NHOM.slice()) : null;   // Tổng hợp: chọn Từ bài … Đến bài …
   if (CF.tongHop && NHOM.length > 1) NHOM.push({ ma: 'tong-hop', ten: 'Tổng hợp', tongHop: true });
   const thamSo = new URLSearchParams(location.search).get('bai');
   let maNhom = NHOM.some(n => n.ma === thamSo) ? thamSo : (NHOM[0] || {}).ma;
   const PC = window.QM_PC && QM_PC.on ? QM_PC : null;   // phiên chơi của cô: bài cố định, báo tiến trình
   if (PC && NHOM.some(n => n.ma === PC.bai)) maNhom = PC.bai;
+  if (PC && KB) KB.datDu();
+  const laTH = () => !!(NHOM.find(x => x.ma === maNhom) || {}).tongHop;
 
   app.innerHTML = `<div class="lt-thanh tc-thanh"><label class="lt-o"><span class="lt-o-nhan">Bài</span><select class="dl-chon-bai" aria-label="Chọn bài">${NHOM.map(n => `<option value="${esc(n.ma)}">${esc(n.ten)}</option>`).join('')}</select></label>
     <a class="lt-o tc-bxh" href="${esc(CF.bxh || 'bang-xep-hang.html')}?tro=dinh-luyen-chu"><span class="lt-o-nhan">Xếp hạng</span><b>🏆 Xem bảng</b></a></div>
+    ${KB ? KB.html() : ''}
     <div class="dl-box" id="dl-app"></div>`;
   const selBai = app.querySelector('.dl-chon-bai'); selBai.value = maNhom;
   if (PC) selBai.title = 'Cô đã chọn sẵn cho phiên chơi';
+  const datURL = () => history.replaceState(null, '', '?bai=' + maNhom + (laTH() && KB ? KB.thamSo() : ''));
+  let dangChoi = false;
+  if (KB) { KB.gan(app, () => { if (dangChoi) return; datURL(); moNhom(); }); KB.hien(laTH()); KB.khoaChon(!!PC); }
   const box = document.getElementById('dl-app');
   const $ = id => document.getElementById(id);
 
@@ -30,7 +37,7 @@
   let PART = {}, CHARS = [], D = null;
   const DA_TAI = {};
   function tai(n) {
-    const ds = n.tongHop ? NHOM.filter(x => !x.tongHop) : [n];
+    const ds = n.tongHop ? (KB ? KB.ds() : NHOM.filter(x => !x.tongHop)) : [n];
     return Promise.all(ds.map(x => DA_TAI[x.tep] || (DA_TAI[x.tep] = fetch(x.tep).then(r => { if (!r.ok) throw r; return r.json(); }))))
       .then(list => gop(list.map(d => d.ghep)));
   }
@@ -54,7 +61,7 @@
   /* ===== CÀI ĐẶT ===== */
   const Q_TIME = 15, BASE = 50, PER_SEC = 10;   // đúng: 50 điểm + 10 điểm cho mỗi giây còn lại
   const MUTE_KEY = 'qm-am-hieu-ung';
-  const bestKey = () => 'qmhy:dinh-luyen-chu-' + (CF.phamVi || 'h2') + '-' + maNhom + ':best';
+  const bestKey = () => 'qmhy:dinh-luyen-chu-' + (CF.phamVi || 'h2') + '-' + maNhom + (laTH() && KB ? KB.khoa() : '') + ':best';
 
   /* ===== ÂM THANH: máy tự tạo, không cần file mp3 ===== */
   let actx = null, muted = store.get(MUTE_KEY) === '0';
@@ -79,7 +86,7 @@
 
   /* ===== MÀN BẮT ĐẦU ===== */
   function intro() {
-    stop(); selBai.disabled = !!PC;
+    stop(); selBai.disabled = !!PC; dangChoi = false; if (KB) KB.khoaChon(!!PC);
     const best = +store.get(bestKey()) || 0;
     box.innerHTML = `<div class="dl-panel">
       <h2>Đỉnh luyện chữ · ${esc(D.ten)}</h2>
@@ -89,7 +96,7 @@
         <li>Mỗi câu có ${Q_TIME} giây. Đúng được ${BASE} điểm, cộng thêm ${PER_SEC} điểm cho mỗi giây còn lại.</li>
       </ol>
       <p class="dd-ghi">${CHARS.length} chữ trong lượt này.</p>
-      ${window.QM_DIEM ? QM_DIEM.oNhap() : ''}
+      ${window.QM_DIEM ? (laTH() && KB && !KB.du() ? KB.baoKhongLuu() : QM_DIEM.oNhap()) : ''}
       ${best ? `<p class="dl-send">Kỷ lục trên máy này: ${best} điểm</p>` : ''}
       <button class="btn gold" id="dl-go">▶ Bắt đầu</button></div>`;
     box.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') begin(); }));
@@ -101,7 +108,7 @@
   }
   function restart() {
     qs = shuffle(CHARS); idx = 0; score = 0; streak = 0; bestStreak = 0; answers = []; log = [];
-    playStart = Date.now(); selBai.disabled = true;
+    playStart = Date.now(); selBai.disabled = true; dangChoi = true; if (KB) KB.khoaChon(true);
     if (PC) PC.bat({ n: qs.length });
     ask();
     const h = document.querySelector('.sh-header'), cao = h ? h.getBoundingClientRect().height : 0, r = box.getBoundingClientRect();
@@ -201,7 +208,7 @@
 
   /* ===== KẾT QUẢ ===== */
   function result() {
-    stop(); selBai.disabled = !!PC;
+    stop(); selBai.disabled = !!PC; dangChoi = false; if (KB) KB.khoaChon(!!PC);
     const n = answers.filter(a => a.ok).length, t = answers.length;
     const best = +store.get(bestKey()) || 0, isNew = score > best;
     if (PC) PC.xong({ c: t, n: t, d: score, dg: n, tong: t * (BASE + PER_SEC * Q_TIME), tg: Math.round((Date.now() - playStart) / 1000) });
@@ -219,22 +226,25 @@
       <button class="btn solid" id="dl-again">↻ Chơi lại</button></div>`;
     $('dl-again').onclick = restart;
     const nh = NHOM.find(x => x.ma === maNhom);
+    if (nh.tongHop && KB && !KB.du()) { box.querySelector('.dd-khu').innerHTML = KB.baoKhongLuu(); return; }
     if (window.QM_DIEM) QM_DIEM.gui({ lesson: QM_DIEM.maBai((CF.maDiem == null ? 'h2' : CF.maDiem), nh.tongHop ? (CF.tongHopDiem || 'tong-hop-bai0') : nh.diem, 'dinh-luyen-chu'),
       lessonTitle: (CF.tenDiem || '') + nh.ten + ' · Đỉnh luyện chữ', score, total: qs.length * (BASE + PER_SEC * Q_TIME), bestStreak,
       durationSeconds: (Date.now() - playStart) / 1000, chiTiet: log, hoTen: hs ? hs.hoTen : '', lop: hs ? hs.lop : '',
       linkBxh: (CF.bxh || 'bang-xep-hang.html') + '?tro=dinh-luyen-chu&bai=' + maNhom }, box.querySelector('.dd-khu'));
   }
 
+  let luotTai = 0;
   function moNhom() {
-    stop();
+    stop(); dangChoi = false;
     const n = NHOM.find(x => x.ma === maNhom);
     box.innerHTML = '<div class="dl-panel"><div class="tv-trong">Đang tải chữ…</div></div>';
+    const luot = ++luotTai;
     tai(n).then(d => {
-      if (maNhom !== n.ma) return;
-      PART = d.PART; CHARS = d.CHARS; D = { ten: n.ten };
+      if (maNhom !== n.ma || luot !== luotTai) return;
+      PART = d.PART; CHARS = d.CHARS; D = { ten: n.tongHop && KB ? KB.ten() : n.ten };
       intro();
     }).catch(() => { box.innerHTML = '<div class="dl-panel"><div class="tv-trong">Chưa tải được dữ liệu, bạn kiểm tra mạng rồi thử lại nhé.</div></div>'; });
   }
-  selBai.addEventListener('change', () => { maNhom = selBai.value; history.replaceState(null, '', '?bai=' + maNhom); moNhom(); });
+  selBai.addEventListener('change', () => { maNhom = selBai.value; if (KB) KB.hien(laTH()); datURL(); moNhom(); });
   moNhom();
 })();

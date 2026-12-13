@@ -634,3 +634,10 @@ body.vc-trang.co-sf{padding-bottom:0}
 .vc-cuoc button b{font-size:24px}
 .vc-cuoc button small{font-size:13px;color:#8a6200}
 .vc-tg .vc-chot{border-color:#d8403a;background:#fff3f2;color:#b0342c}
+/* Tổng hợp: chọn Từ bài … Đến bài … (khoang-bai.js, 13/12/2026) */
+.kb-hang{grid-template-columns:1fr 1fr;max-width:720px}
+.kb-hang[hidden]{display:none}
+.bb-thanh.khoa + .kb-hang{opacity:.5;pointer-events:none}
+/* Chém chữ: thưởng mốc 500 điểm */
+.cc-time.thuong{animation:cc-thuong .9s ease}
+@keyframes cc-thuong{0%{color:#b8860b;transform:scale(1)}30%{color:#b8860b;transform:scale(1.35)}100%{transform:scale(1)}}

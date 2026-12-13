@@ -1,6 +1,8 @@
 /* =========================================================
    CHÉM CHỮ HÁN · Tiếng Trung Diệu Kỳ (trò của cô Nhiên, đưa lên web 28/10/2026)
    Đề là nghĩa tiếng Việt; quả mang chữ Hán bay lên, vuốt chém quả đúng nghĩa. 3 mạng, thời gian theo số từ.
+   Mỗi mốc 500 điểm (500, 1000, 1500…): +10 giây và hồi 1 mạng (tối đa luôn 3 mạng) — cô chốt 13/12/2026.
+   Tổng hợp: chọn Từ bài … Đến bài … (khoang-bai.js); Bảng xếp hạng chỉ nhận lượt đủ mọi bài.
    Dữ liệu: data/hsk2/tro-choi/bai-*.json (khoá "chem": P, CONF, MEAN, TRANH) — dựng bằng tools/tro_choi_du_lieu.py.
    Trang đặt cấu hình TRƯỚC khi nhúng: window.QM_TC = { maDiem, tenDiem, tongHop, tongHopDiem, bxh, nhom: [{ ma, ten, diem, tep }] }
    Điểm gửi lên máy chủ điểm của web (diem-tro-choi.js): mã <maDiem>-<bài>-tro-choi-chem-chu.
@@ -11,15 +13,19 @@
   if (!goc) return;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const NHOM = (CF.nhom || []).slice();
+  const KB = window.QM_KB ? QM_KB(NHOM.slice()) : null;
   if (CF.tongHop && NHOM.length > 1) NHOM.push({ ma: 'tong-hop', ten: 'Tổng hợp', tongHop: true });
   const thamSo = new URLSearchParams(location.search).get('bai');
   let maNhom = NHOM.some(n => n.ma === thamSo) ? thamSo : (NHOM[0] || {}).ma;
   const PC = window.QM_PC && QM_PC.on ? QM_PC : null;   // phiên chơi của cô: bài cố định, báo tiến trình
   if (PC && NHOM.some(n => n.ma === PC.bai)) maNhom = PC.bai;
+  if (PC && KB) KB.datDu();
+  const laTH = () => !!(NHOM.find(x => x.ma === maNhom) || {}).tongHop;
 
   goc.innerHTML = `
     <div class="lt-thanh tc-thanh"><label class="lt-o"><span class="lt-o-nhan">Bài</span><select class="cc-chon-bai" aria-label="Chọn bài">${NHOM.map(n => `<option value="${esc(n.ma)}">${esc(n.ten)}</option>`).join('')}</select></label>
       <a class="lt-o tc-bxh" href="${esc(CF.bxh || 'bang-xep-hang.html')}?tro=chem-chu"><span class="lt-o-nhan">Xếp hạng</span><b>🏆 Xem bảng</b></a></div>
+    ${KB ? KB.html() : ''}
     <div class="cc-game">
       <div class="cc-hud">
         <span class="cc-lives" id="cc-lives"></span>
@@ -40,13 +46,15 @@
   const selBai = goc.querySelector('.cc-chon-bai');
   selBai.value = maNhom;
   if (PC) { selBai.disabled = true; selBai.title = 'Cô đã chọn sẵn cho phiên chơi'; }
+  const datURL = () => history.replaceState(null, '', '?bai=' + maNhom + (laTH() && KB ? KB.thamSo() : ''));
+  if (KB) { KB.gan(goc, () => { if (state === 'play') return; datURL(); moNhom(); }); KB.hien(laTH()); KB.khoaChon(!!PC); }
 
   /* ===== DỮ LIỆU ===== */
   let P = {}, CONF = {}, MEAN = {}, TRANH = {}, KEYS = [], D = null, ROUND_TIME = 60;
   const DA_TAI = {};
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   function tai(n) {
-    const ds = n.tongHop ? NHOM.filter(x => !x.tongHop) : [n];
+    const ds = n.tongHop ? (KB ? KB.ds() : NHOM.filter(x => !x.tongHop)) : [n];
     return Promise.all(ds.map(x => DA_TAI[x.tep] || (DA_TAI[x.tep] = fetch(x.tep).then(r => { if (!r.ok) throw r; return r.json(); }))))
       .then(list => gop(list.map(d => d.chem)));
   }
@@ -69,7 +77,7 @@
 
   /* ===== CÀI ĐẶT GAME ===== */
   /* Thời gian ván tính theo số từ của bài: 3 giây mỗi từ, làm tròn lên bội số của 5, ít nhất 60 giây. */
-  const SEC_PER_WORD = 3, LIVES = 3;
+  const SEC_PER_WORD = 3, LIVES = 3, MOC_DIEM = 500, GIAY_THUONG = 10;   // mỗi 500 điểm: +10 giây, hồi 1 mạng (không quá 3)
   const FRUITS = [
     { rim: '#f08a24', hi: '#ffb45e', flesh: '#ffd59a' },
     { rim: '#7cb342', hi: '#a6d46a', flesh: '#e8f5c8' },
@@ -81,11 +89,11 @@
   let W = 0, H = 0, R = 36, dpr = 1;
   let state = 'idle', paused = false;
   let fruits = [], halves = [], parts = [], floats = [], trail = [];
-  let cur = null, pid = 0, score = 0, lives = LIVES, timeLeft = 60, combo = 0;
+  let cur = null, pid = 0, score = 0, lives = LIVES, timeLeft = 60, combo = 0, mocToi = MOC_DIEM, giayThem = 0;
   let maxCombo = 0, log = [], hs = null;
   let hits = 0, wrongs = 0, misses = 0, mistakes = [], nextWave = 0, lastT = 0, toastT = 0;
   const rand = (a, b) => a + Math.random() * (b - a);
-  const bestKey = () => 'qmhy:chem-' + (CF.phamVi || 'h2') + '-' + maNhom + ':best';
+  const bestKey = () => 'qmhy:chem-' + (CF.phamVi || 'h2') + '-' + maNhom + (laTH() && KB ? KB.khoa() : '') + ':best';
   const readBest = () => { try { return +localStorage.getItem(bestKey()) || 0; } catch (e) { return 0; } };
   const saveBest = v => { try { localStorage.setItem(bestKey(), v); } catch (e) {} };
 
@@ -135,6 +143,7 @@
     miss() { tone(130, .3, 'sine', .45, 45); noise(.15, .15, 300, 120); },
     tick(hi) { tone(hi ? 1320 : 990, .05, 'square', .12); },
     beat(fast) { tone(70, .14, 'sine', fast ? .55 : .4, 40); tone(62, .12, 'sine', fast ? .45 : .3, 38, .17); },
+    bonus() { [784, 988, 1175, 1568].forEach((f, i) => tone(f, .16, 'triangle', .26, null, i * .07)); },
     start() { [523, 659, 784].forEach((f, i) => tone(f, .14, 'triangle', .28, null, i * .1)); },
     end(best) { (best ? [523, 659, 784, 1047] : [523, 440, 349, 262]).forEach((f, i) => tone(f, .22, 'triangle', .3, null, i * .15)); }
   };
@@ -202,6 +211,7 @@
       score += gain;
       floats.push({ x: f.x, y: f.y - R, text: '+' + gain, col: '#0b5a2a', t: 0 });
       sfx.correct(combo);
+      thuongMoc(f.x, f.y);
       newPrompt();
     } else {
       combo = 0; wrongs++; lives--;
@@ -212,6 +222,20 @@
       toast(`“${esc(MEAN[cur.k].vi)}” là <span class="hanzi">${cur.k}</span> (${esc(P[cur.k].py)}), không phải <span class="hanzi">${f.k}</span>`);
     }
     hud();
+  }
+  /* Qua mỗi mốc 500 điểm: +10 giây, hồi 1 mạng nếu chưa đủ 3 */
+  function thuongMoc(x, y) {
+    let giay = 0, mang = 0;
+    while (score >= mocToi) {
+      mocToi += MOC_DIEM; giay += GIAY_THUONG;
+      if (lives < LIVES) { lives++; mang++; }
+    }
+    if (!giay) return;
+    timeLeft += giay; giayThem += giay;
+    floats.push({ x, y: y - R * 1.8, text: '+' + giay + ' giây' + (mang ? ' · +' + mang + ' ♥' : ''), col: '#b8860b', t: 0 });
+    sfx.bonus();
+    toast(`🎉 Đạt ${mocToi - MOC_DIEM} điểm: thêm ${giay} giây${mang ? ' và hồi ' + mang + ' mạng ♥' : ''}!`);
+    const el = $('cc-time'); el.classList.remove('thuong'); void el.offsetWidth; el.classList.add('thuong');
   }
   function logIt(k, pick, ok) {
     log.push({ stt: log.length + 1, dang: 'Chém chữ Hán', cauHoi: MEAN[k].vi + (MEAN[k].note ? ' (' + MEAN[k].note + ')' : ''), dapAn: k, chon: pick || '(để rơi)', dung: ok });
@@ -331,7 +355,7 @@
     const s = Math.ceil(timeLeft); $('cc-time').textContent = s + ' giây';
     $('cc-time').classList.toggle('low', s <= 10);
     $('cc-score').textContent = score + ' điểm';
-    if (PC && state === 'play') PC.cap({ c: Math.min(ROUND_TIME, Math.round(ROUND_TIME - timeLeft)), n: ROUND_TIME, d: score, dg: hits, s: wrongs + misses, mang: lives });
+    if (PC && state === 'play') PC.cap({ c: Math.min(ROUND_TIME + giayThem, Math.round(ROUND_TIME + giayThem - timeLeft)), n: ROUND_TIME + giayThem, d: score, dg: hits, s: wrongs + misses, mang: lives });
   }
   function toast(html) { const el = $('cc-toast'); el.innerHTML = html; el.classList.add('show'); toastT = 1.6; }
   let batDauLuc = 0;
@@ -341,20 +365,20 @@
     if (!st.hidden && window.QM_DIEM) hs = QM_DIEM.docNhap(st);
     log = []; maxCombo = 0;
     fruits = []; halves = []; parts = []; floats = []; mistakes = [];
-    score = 0; lives = LIVES; timeLeft = ROUND_TIME; combo = 0; hits = wrongs = misses = 0;
+    score = 0; lives = LIVES; timeLeft = ROUND_TIME; combo = 0; hits = wrongs = misses = 0; mocToi = MOC_DIEM; giayThem = 0;
     cur = null; bag = []; newPrompt(); nextWave = 0.5;
     $('cc-start').hidden = true; $('cc-end').hidden = true;
     $('cc-toast').classList.remove('show');
     lastSec = ROUND_TIME; beatT = 0.6; batDauLuc = Date.now();
     ac(); sfx.start();
     if (PC) PC.bat({ n: ROUND_TIME, mang: lives });
-    state = 'play'; selBai.disabled = true; hud();
+    state = 'play'; selBai.disabled = true; if (KB) KB.khoaChon(true); hud();
     const h = document.querySelector('.sh-header'), cao = h ? h.getBoundingClientRect().height : 0, r = goc.querySelector('.cc-game').getBoundingClientRect();
     if (r.top < cao || field.getBoundingClientRect().bottom > window.innerHeight) window.scrollTo({ top: r.top + window.scrollY - cao - 6, behavior: 'smooth' });
   }
   function end() {
-    state = 'over'; selBai.disabled = !!PC; $('cc-toast').classList.remove('show');
-    if (PC) PC.xong({ c: Math.min(ROUND_TIME, Math.round(ROUND_TIME - timeLeft)), n: ROUND_TIME, d: score, dg: hits, s: wrongs + misses, mang: lives, tong: ROUND_TIME * 30, tg: Math.round((Date.now() - batDauLuc) / 1000) });
+    state = 'over'; selBai.disabled = !!PC; if (KB) KB.khoaChon(!!PC); $('cc-toast').classList.remove('show');
+    if (PC) PC.xong({ c: Math.min(ROUND_TIME + giayThem, Math.round(ROUND_TIME + giayThem - timeLeft)), n: ROUND_TIME + giayThem, d: score, dg: hits, s: wrongs + misses, mang: lives, tong: ROUND_TIME * 30, tg: Math.round((Date.now() - batDauLuc) / 1000) });
     const cu = readBest(), best = Math.max(cu, score), isNew = score > 0 && score > cu;
     saveBest(best);
     sfx.end(isNew);
@@ -364,12 +388,14 @@
       <div class="cc-big">${score}</div><p>điểm${hs && hs.hoTen ? ' · ' + esc(hs.hoTen) + (hs.lop ? ', lớp ' + esc(hs.lop) : '') : ''}</p>
       <div class="dd-khu"></div>
       <div class="cc-stats"><span><b>${hits}</b>chém đúng</span><span><b>${wrongs}</b>chém nhầm</span><span><b>${misses}</b>để rơi</span></div>
+      ${giayThem ? `<p class="cc-best">🎉 Được thưởng thêm ${giayThem} giây nhờ các mốc ${MOC_DIEM} điểm.</p>` : ''}
       <p class="cc-best">${isNew ? '🏆 Kỷ lục mới trên máy này!' : 'Kỷ lục trên máy này: ' + best + ' điểm'}</p>
       ${list.length ? `<ul class="cc-miss">${list.map(m => `<li>“${esc(MEAN[m.k].vi)}” là <span class="hanzi">${m.k}</span> (${esc(P[m.k].py)})${m.pick ? `, em chém <span class="hanzi">${m.pick}</span>` : ', em để rơi'}. ${esc(P[m.k].why)}</li>`).join('')}</ul>` : ''}
       <button class="btn solid" id="cc-again">↻ Chơi lại</button></div>`;
     $('cc-end').hidden = false;
     $('cc-again').onclick = start;
     const n = NHOM.find(x => x.ma === maNhom);
+    if (n.tongHop && KB && !KB.du()) { $('cc-end').querySelector('.dd-khu').innerHTML = KB.baoKhongLuu(); return; }
     if (window.QM_DIEM) QM_DIEM.gui({ lesson: QM_DIEM.maBai((CF.maDiem == null ? 'h2' : CF.maDiem), n.tongHop ? (CF.tongHopDiem || 'tong-hop-bai0') : n.diem, 'chem-chu'),
       lessonTitle: (CF.tenDiem || '') + n.ten + ' · Chém chữ Hán', score, total: ROUND_TIME * 30, bestStreak: maxCombo,
       durationSeconds: (Date.now() - batDauLuc) / 1000, chiTiet: log, hoTen: hs ? hs.hoTen : '', lop: hs ? hs.lop : '',
@@ -385,8 +411,9 @@
         <li><svg width="40" height="40" viewBox="0 0 40 40"><rect x="3" y="8" width="34" height="24" rx="8" fill="#eaf8ef" stroke="#0b5a2a" stroke-width="2"/><text x="20" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5a2a">Aa</text></svg><span>Đề là nghĩa tiếng Việt. Dòng chữ nhỏ giúp phân biệt các từ gần nghĩa.</span></li>
         <li><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#f08a24"/><circle cx="20" cy="20" r="11" fill="#fffaf0"/><path d="M4 34 L36 6" stroke="#e2ad28" stroke-width="4" stroke-linecap="round"/></svg><span>Vuốt qua quả có chữ Hán đúng nghĩa để chém.</span></li>
         <li><svg width="40" height="40" viewBox="0 0 40 40"><text x="20" y="28" text-anchor="middle" font-size="24" fill="#b31916">♥</text></svg><span>${LIVES} mạng, ${ROUND_TIME} giây. Chém nhầm hoặc để rơi quả đúng thì mất 1 mạng.</span></li>
+        <li><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#fff6dc" stroke="#e2ad28" stroke-width="2.5"/><text x="20" y="25" text-anchor="middle" font-size="12" font-weight="800" fill="#b8860b">+10</text></svg><span>Cứ đạt thêm ${MOC_DIEM} điểm (${MOC_DIEM}, ${MOC_DIEM * 2}, ${MOC_DIEM * 3}…): <b>+${GIAY_THUONG} giây</b> và <b>hồi 1 mạng</b> (tối đa ${LIVES} mạng).</span></li>
       </ul>
-      ${window.QM_DIEM ? QM_DIEM.oNhap() : ''}
+      ${window.QM_DIEM ? (laTH() && KB && !KB.du() ? KB.baoKhongLuu() : QM_DIEM.oNhap()) : ''}
       ${readBest() ? `<p class="cc-best">Kỷ lục trên máy này: ${readBest()} điểm</p>` : ''}
       <button class="btn gold" id="cc-go">▶ Bắt đầu</button></div>`;
     $('cc-go').onclick = start;
@@ -394,15 +421,17 @@
     $('cc-prompt').innerHTML = promptHTML(KEYS[0]);
     hud();
   }
+  let luotTai = 0;
   function moNhom() {
     state = 'idle';
     const n = NHOM.find(x => x.ma === maNhom);
     $('cc-start').hidden = false; $('cc-end').hidden = true;
     $('cc-start').innerHTML = '<div class="cc-panel"><div class="tv-trong">Đang tải từ vựng…</div></div>';
+    const luot = ++luotTai;
     tai(n).then(d => {
-      if (maNhom !== n.ma) return;
+      if (maNhom !== n.ma || luot !== luotTai) return;
       ({ P, CONF, MEAN, TRANH } = d); KEYS = Object.keys(P);
-      D = { ten: n.ten };
+      D = { ten: n.tongHop && KB ? KB.ten() : n.ten };
       ROUND_TIME = Math.max(60, Math.ceil(KEYS.length * SEC_PER_WORD / 5) * 5); timeLeft = ROUND_TIME;
       fruits = []; halves = []; parts = []; floats = [];
       manBatDau();
@@ -411,7 +440,8 @@
   selBai.addEventListener('change', () => {
     if (state === 'play') return;
     maNhom = selBai.value;
-    history.replaceState(null, '', '?bai=' + maNhom);
+    if (KB) KB.hien(laTH());
+    datURL();
     moNhom();
   });
 
