@@ -14,7 +14,7 @@
   if (!goc) return;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const NHOM = (CF.nhom || []).slice();
-  const KB = window.QM_KB ? QM_KB(NHOM.slice()) : null;
+  const KB = window.QM_KB ? QM_KB(NHOM.slice(), { toiDa: CF.kbToiDa, nhan: CF.kbNhan }) : null;
   if (CF.tongHop && NHOM.length > 1) NHOM.push({ ma: 'tong-hop', ten: 'Tổng hợp', tongHop: true });
   const thamSo = new URLSearchParams(location.search).get('bai');
   let maNhom = NHOM.some(n => n.ma === thamSo) ? thamSo : (NHOM[0] || {}).ma;
@@ -23,9 +23,10 @@
   if (PC && KB) KB.datDu();
   const laTH = () => !!(NHOM.find(x => x.ma === maNhom) || {}).tongHop;
 
+  const CAPC = CF.capChon;   // Thư viện: ô chọn cấp (đổi cấp = mở lại trang với ?cap=)
   goc.innerHTML = `
-    <div class="lt-thanh tc-thanh"><label class="lt-o"><span class="lt-o-nhan">Bài</span><select class="cc-chon-bai" aria-label="Chọn bài">${NHOM.map(n => `<option value="${esc(n.ma)}">${esc(n.ten)}</option>`).join('')}</select></label>
-      <a class="lt-o tc-bxh" href="${esc(CF.bxh || 'bang-xep-hang.html')}?tro=chem-chu"><span class="lt-o-nhan">Xếp hạng</span><b>🏆 Xem bảng</b></a></div>
+    <div class="lt-thanh tc-thanh${CAPC ? ' tc-co-cap' : ''}${CF.bxh === false ? ' tc-khong-bxh' : ''}">${CAPC ? `<label class="lt-o"><span class="lt-o-nhan">Cấp</span><select class="cc-chon-cap" aria-label="Chọn cấp">${CAPC.ds.map(c => `<option value="${esc(c[0])}"${c[0] === CAPC.dang ? ' selected' : ''}>${esc(c[1])}</option>`).join('')}</select></label>` : ''}<label class="lt-o"><span class="lt-o-nhan">${esc(CF.nhanNhom || 'Bài')}</span><select class="cc-chon-bai" aria-label="Chọn ${esc((CF.nhanNhom || 'bài').toLowerCase())}">${NHOM.map(n => `<option value="${esc(n.ma)}">${esc(n.ten)}</option>`).join('')}</select></label>
+      ${CF.bxh === false ? '' : `<a class="lt-o tc-bxh" href="${esc(CF.bxh || 'bang-xep-hang.html')}?tro=chem-chu"><span class="lt-o-nhan">Xếp hạng</span><b>🏆 Xem bảng</b></a>`}</div>
     ${KB ? KB.html() : ''}
     <div class="cc-game">
       <div class="cc-hud">
@@ -47,7 +48,9 @@
   const selBai = goc.querySelector('.cc-chon-bai');
   selBai.value = maNhom;
   if (PC) { selBai.disabled = true; selBai.title = 'Cô đã chọn sẵn cho phiên chơi'; }
-  const datURL = () => history.replaceState(null, '', '?bai=' + maNhom + (laTH() && KB ? KB.thamSo() : ''));
+  const datURL = () => history.replaceState(null, '', '?' + (CF.thamSo ? CF.thamSo + '&' : '') + 'bai=' + maNhom + (laTH() && KB ? KB.thamSo() : ''));
+  const selCap = goc.querySelector('.cc-chon-cap');
+  if (selCap) selCap.addEventListener('change', () => { if (state !== 'play') CAPC.doi(selCap.value); else selCap.value = CAPC.dang; });
   if (KB) { KB.gan(goc, () => { if (state === 'play') return; datURL(); moNhom(); }); KB.hien(laTH()); KB.khoaChon(!!PC); }
 
   /* ===== DỮ LIỆU ===== */
@@ -375,12 +378,12 @@
     lastSec = ROUND_TIME; beatT = 0.6; batDauLuc = Date.now();
     ac(); sfx.start();
     if (PC) PC.bat({ n: ROUND_TIME, mang: lives });
-    state = 'play'; selBai.disabled = true; if (KB) KB.khoaChon(true); hud();
+    state = 'play'; selBai.disabled = true; if (selCap) selCap.disabled = true; if (KB) KB.khoaChon(true); hud();
     const h = document.querySelector('.sh-header'), cao = h ? h.getBoundingClientRect().height : 0, r = goc.querySelector('.cc-game').getBoundingClientRect();
     if (r.top < cao || field.getBoundingClientRect().bottom > window.innerHeight) window.scrollTo({ top: r.top + window.scrollY - cao - 6, behavior: 'smooth' });
   }
   function end() {
-    state = 'over'; selBai.disabled = !!PC; if (KB) KB.khoaChon(!!PC); $('cc-toast').classList.remove('show');
+    state = 'over'; selBai.disabled = !!PC; if (selCap) selCap.disabled = false; if (KB) KB.khoaChon(!!PC); $('cc-toast').classList.remove('show');
     if (PC) PC.xong({ c: Math.min(ROUND_TIME + giayThem, Math.round(ROUND_TIME + giayThem - timeLeft)), n: ROUND_TIME + giayThem, d: score, dg: hits, s: wrongs + misses, mang: lives, tong: ROUND_TIME * 30, tg: Math.round((Date.now() - batDauLuc) / 1000) });
     const cu = readBest(), best = Math.max(cu, score), isNew = score > 0 && score > cu;
     saveBest(best);
@@ -398,7 +401,7 @@
     $('cc-end').hidden = false;
     $('cc-again').onclick = start;
     const n = NHOM.find(x => x.ma === maNhom);
-    if (n.tongHop && KB && !KB.du()) { $('cc-end').querySelector('.dd-khu').innerHTML = KB.baoKhongLuu(); return; }
+    if (window.QM_DIEM && n.tongHop && KB && !KB.du()) { $('cc-end').querySelector('.dd-khu').innerHTML = KB.baoKhongLuu(); return; }
     if (window.QM_DIEM) QM_DIEM.gui({ lesson: QM_DIEM.maBai((CF.maDiem == null ? 'h2' : CF.maDiem), n.tongHop ? (CF.tongHopDiem || 'tong-hop-bai0') : n.diem, 'chem-chu'),
       lessonTitle: (CF.tenDiem || '') + n.ten + ' · Chém chữ Hán', score, total: ROUND_TIME * 30, bestStreak: maxCombo,
       durationSeconds: (Date.now() - batDauLuc) / 1000, chiTiet: log, hoTen: hs ? hs.hoTen : '', lop: hs ? hs.lop : '',

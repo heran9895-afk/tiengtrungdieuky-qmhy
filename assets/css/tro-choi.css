@@ -696,3 +696,7 @@ body.vc-trang.co-sf{padding-bottom:0}
 .nc-on li .hanzi{font-size:18px;color:var(--red)}
 .nc-on li.sai{background:#fdeeee}.nc-on li.chua{opacity:.65}
 .nc-nut-ket{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+/* Chém chữ ở Thư viện: ô Cấp, không có Bảng xếp hạng */
+.tc-thanh.tc-co-cap{grid-template-columns:.8fr 1.4fr auto}
+.tc-thanh.tc-co-cap.tc-khong-bxh{grid-template-columns:.8fr 1.4fr}
+.tc-thanh.tc-khong-bxh:not(.tc-co-cap){grid-template-columns:1fr}
