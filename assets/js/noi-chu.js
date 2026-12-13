@@ -104,20 +104,31 @@
   }
   /* Ghép chữ: lấy từ 2 chữ của chặng; thiếu (dưới 10 từ) thì bù từ chặng trước rồi chặng sau.
      Không lấy hai từ có chung chữ, để mỗi ô chữ chỉ ghép được với đúng một ô → bàn luôn giải được. */
+  /* Từ điển từ 2 chữ của cả kho (tools/tu_2_chu.py): nhận ra từ đúng ngoài bàn + tránh chữ ghép chéo (13/12/2026) */
+  let TU2 = null;
+  const taiTu2 = () => TU2 ? Promise.resolve(TU2) : fetch((TV.ROOT || '../../../') + 'data/tu-vung/tu-2-chu.json?v=20261213a')
+    .then(r => r.json()).then(d => (TU2 = d)).catch(() => (TU2 = {}));
+  // Ưu tiên: từ trong chặng (không ghép chéo trước) → thiếu dưới 10 từ thì bù từ chặng gần đó, không ghép chéo → nới nếu vẫn thiếu.
+  // "Ghép chéo" = một chữ của từ này với một chữ đã có trên bàn tạo thành một từ khác có trong kho (学 + 生 khi bàn có 学习, 生日).
   function chonTuGhep() {
     const a = S.chang * CHANG, b = a + CHANG;
-    const thuTu = DS.slice(a, b).concat(DS.slice(0, a).reverse(), DS.slice(b));
-    const dung = new Set(), chon = [];
+    const trong = DS.slice(a, b).filter(la2Chu), ngoai = DS.slice(0, a).reverse().concat(DS.slice(b)).filter(la2Chu);
+    const dung = new Set(), chon = [], tu = new Set();
     let them = 0;
-    for (const w of thuTu) {
-      if (!la2Chu(w)) continue;
-      const chu = [...new Set(w.han)];
-      if (chu.some(c => dung.has(c))) continue;
-      const trongChang = w._i >= a && w._i < b;
-      if (!trongChang && chon.length >= 10) break;
-      chu.forEach(c => dung.add(c)); chon.push(w); if (!trongChang) them++;
-      if (chon.length >= CHANG) break;
-    }
+    const cheo = w => [...w.han].some(c => [...dung].some(d => (TU2[c + d] && !tu.has(c + d)) || (TU2[d + c] && !tu.has(d + c))));
+    const thu = (ds, chat, toiDa, laNgoai) => {
+      for (const w of ds) {
+        if (chon.length >= toiDa) return;
+        if (chon.includes(w)) continue;
+        const chu = [...new Set(w.han)];
+        if (chu.some(c => dung.has(c)) || (chat && cheo(w))) continue;
+        chu.forEach(c => dung.add(c)); chon.push(w); tu.add(w.han); if (laNgoai) them++;
+      }
+    };
+    thu(trong, true, CHANG);       // từ của chặng, không ghép chéo
+    thu(trong, false, CHANG);      // vẫn ưu tiên giữ từ của chặng (lỡ ghép chéo thì trò khen "từ đúng ngoài bàn", không tính sai)
+    thu(ngoai, true, 10, true);    // thiếu dưới 10 từ: bù từ chặng gần đó, không ghép chéo
+    thu(ngoai, false, 10, true);
     return { ds: chon, them };
   }
 
@@ -213,7 +224,7 @@
     if (S.kieu === 'ghep') { const k = chonTuGhep(); tu = k.ds; them = k.them; }
     else tu = DS.slice(S.chang * CHANG, (S.chang + 1) * CHANG);
     G = { kieu: S.kieu, muc: MUC[S.muc], tu, them, tuGhep: {}, diem: 0, chuoi: 0, chuoiMax: 0, luc: 0, sai: 0, goiY: MUC[S.muc].goiY, dao: 0,
-      daNoi: [], tuSai: new Set(), con: MUC[S.muc].giay, xong: false };
+      daNoi: [], tuSai: new Set(), ngoai: [], con: MUC[S.muc].giay, xong: false };
     const ds = [];
     let id = 1;
     if (S.kieu === 'nghia') tu.forEach(w => { ds.push({ id: id++, loai: 'han', txt: w.han, w }, { id: id++, loai: 'nghia', txt: nghiaNgan(w.nghia), w }); });
@@ -232,6 +243,7 @@
   }
   function batDau() {
     if (!DS.length) return;
+    if (S.kieu === 'ghep' && !TU2) { taiTu2().then(batDau); return; }
     taoLuot();
     if (G.tu.length < 2) { manChao('Chặng này chưa đủ từ hai chữ để ghép. Bạn chọn chặng khác nhé.'); return; }
     chon = null; tamDung = false; svg.innerHTML = '';
@@ -299,6 +311,15 @@
     }
     // sai: chưa đúng cặp, hoặc đúng cặp mà đường nối phải rẽ quá 2 lần
     G.chuoi = 0; sfx.sai();
+    const tuNgoai = !w && G.kieu === 'ghep' && TU2 ? (TU2[a.txt + x.txt] ? a.txt + x.txt : TU2[x.txt + a.txt] ? x.txt + a.txt : '') : '';
+    if (tuNgoai) {   // từ đúng nhưng không thuộc bàn này: khen, không tính sai
+      const t = TU2[tuNgoai];
+      if (!G.ngoai.includes(tuNgoai)) G.ngoai.push(tuNgoai);
+      bao.innerHTML = `<span class="nc-tu ok">✓ <b class="hanzi">${esc(tuNgoai)}</b> ${TV.pyHtml(t[0])} · ${esc(t[1])} (${esc(TV.tenCap(t[2]))}) cũng là một từ đúng!</span> <span class="nc-ghi">Ở bàn này hai chữ đó đi với chữ khác, tìm tiếp nhé.</span>`;
+      [elA, el].forEach(b => b.classList.remove('chon'));
+      chon = null; sfx.chon();
+      return;
+    }
     if (!w) { G.sai++; [a, x].forEach(t => { if (t.w) G.tuSai.add(t.w); }); bao.innerHTML = '<span class="nc-ghi sai">Hai ô này chưa phải một cặp.</span>'; }
     else bao.innerHTML = '<span class="nc-ghi">Đúng cặp rồi, nhưng đường nối phải rẽ quá 2 lần. Tìm cặp khác trước nhé.</span>';
     [elA, el].forEach(b => { b.classList.remove('chon'); b.classList.add('rung'); setTimeout(() => b.classList.remove('rung'), 400); });
@@ -347,6 +368,7 @@
       <div class="bb-chip"><span>✓ ${xong}/${tong} cặp</span><span>🔥 Chuỗi ${G.chuoiMax}</span><span>✗ Nối nhầm ${G.sai}</span>${thuong ? `<span>⏱ +${thuong} điểm thời gian</span>` : ''}</div>
       <p class="nc-kl">${moi ? '🏆 Kỷ lục mới trên máy này!' : 'Kỷ lục trên máy này: ' + (cu.diem || 0) + ' điểm'}</p>
       <details class="nc-on"${G.tuSai.size || !thang ? ' open' : ''}><summary>Xem lại ${tong} từ của lượt này${G.tuSai.size ? ` · ${G.tuSai.size} từ nối nhầm (tô đỏ)` : ''}</summary><ul>${ds}</ul></details>
+      ${G.ngoai.length ? `<p class="nc-kl">✨ Từ đúng ngoài bàn bạn đã ghép ra: ${G.ngoai.map(k => `<b class="hanzi">${esc(k)}</b> (${esc(TU2[k][1])})`).join(' · ')}</p>` : ''}
       <div class="nc-nut-ket"><button type="button" class="btn gold nc-lai">↻ Chơi lại</button>${thang && (S.chang + 1) * CHANG < DS.length ? '<button type="button" class="btn solid nc-sau">Chặng sau ›</button>' : ''}</div>
     </div>`;
     man.querySelector('.nc-lai').onclick = batDau;
@@ -364,7 +386,7 @@
       <h3>Pikachu chữ Hán · ${esc(TV.tenCap(S.cap))} · Chặng ${S.chang + 1}</h3>
       ${loi ? `<p class="nc-loi">${esc(loi)}</p>` : ''}
       <ul class="nc-luat">
-        ${S.kieu === 'nghia' ? '<li>Nối ô <b>chữ Hán</b> với ô <b>nghĩa tiếng Việt</b> của nó.</li>' : '<li>Nối <b>hai chữ</b> ghép thành một <b>từ</b> (bấm theo thứ tự nào cũng được).</li>'}
+        ${S.kieu === 'nghia' ? '<li>Nối ô <b>chữ Hán</b> với ô <b>nghĩa tiếng Việt</b> của nó.</li>' : '<li>Nối <b>hai chữ</b> ghép thành một <b>từ</b> (bấm theo thứ tự nào cũng được). Ghép ra từ đúng nhưng không thuộc bàn này thì không tính sai.</li>'}
         <li>Đường nối đi qua ô trống hoặc vòng ra ngoài mép bàn, <b>rẽ tối đa 2 lần</b>.</li>
         <li>Nối nhanh liên tiếp được cộng điểm chuỗi; xóa sạch bàn được cộng 1 điểm cho mỗi giây còn lại.</li>
         <li>${G_MUC()}</li>
