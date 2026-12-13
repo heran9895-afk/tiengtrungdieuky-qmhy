@@ -32,7 +32,8 @@
     var CAP = THU_VIEN ? TV.CAP.filter(function (c) { return c !== 'BAI'; }) : null;
     if (THU_VIEN) { S.cap = CAP.indexOf(q.get('cap')) >= 0 ? q.get('cap') : (CAP.indexOf(cu.cap) >= 0 ? cu.cap : '1'); }
 
-    var NHOM = [], KB = null, DS_CAP = [], daTai = {};
+    var NHOM = [], KB = null, DS_CAP = [], DS_DUNG = [], daTai = {};
+    var CO = opt.chang || CHANG;   // số từ mỗi chặng (Một nét thành từ: 10 từ dài)
     el.innerHTML = '<div class="lt-thanh gt-thanh' + (THU_VIEN ? ' gt-tv' : '') + '">' +
       (THU_VIEN ? '<label class="lt-o"><span class="lt-o-nhan">Cấp</span><select class="gt-cap" aria-label="Chọn cấp">' +
         CAP.map(function (c) { return '<option value="' + c + '">' + esc(TV.tenCap(c)) + '</option>'; }).join('') + '</select></label>' : '') +
@@ -55,13 +56,20 @@
     // Danh sách nhóm: Thư viện = các chặng 20 từ của cấp; Chương trình = các bài trong nguon.js. Cuối cùng là Tổng hợp.
     function dungNhom() {
       if (THU_VIEN) {
-        var n = Math.ceil(DS_CAP.length / CHANG);
+        // opt.locTruoc: lọc từ hợp trò TRƯỚC rồi mới chia chặng (Một nét thành từ chỉ lấy từ 3 chữ trở lên)
+        DS_DUNG = opt.locTruoc ? DS_CAP.filter(function (w) { return opt.loc(chuan(w, S.cap)); }) : DS_CAP;
+        var n = Math.ceil(DS_DUNG.length / CO);
         NHOM = [];
-        for (var i = 0; i < n; i++) NHOM.push({ ma: 'chang-' + (i + 1), ten: 'Chặng ' + (i + 1), cat: [i * CHANG, (i + 1) * CHANG] });
+        for (var i = 0; i < n; i++) NHOM.push({ ma: 'chang-' + (i + 1), ten: 'Chặng ' + (i + 1), cat: [i * CO, (i + 1) * CO] });
       } else NHOM = (CF.nhom || []).map(function (x) { return { ma: x.ma, ten: x.ten, diem: x.diem, tep: x.tep }; });
       var goc = NHOM.slice();
-      KB = window.QM_KB && goc.length > 1 ? QM_KB(goc, THU_VIEN ? { toiDa: TOI_DA_TV, nhan: 'chặng' } : {}) : null;
-      if (KB) NHOM.push({ ma: 'tong-hop', ten: 'Tổng hợp', tongHop: true });
+      if (!THU_VIEN && opt.chiTongHop) {   // Chương trình: mỗi bài quá ít từ → chỉ có một mục Tổng hợp gồm mọi bài
+        NHOM = [{ ma: 'tong-hop', ten: 'Tổng hợp ' + goc[0].ten + ' – ' + goc[goc.length - 1].ten, tongHop: true, ds: goc }];
+        KB = null;
+      } else {
+        KB = window.QM_KB && goc.length > 1 ? QM_KB(goc, THU_VIEN ? { toiDa: TOI_DA_TV, nhan: 'chặng' } : {}) : null;
+        if (KB) NHOM.push({ ma: 'tong-hop', ten: 'Tổng hợp', tongHop: true });
+      }
       sNhom.innerHTML = NHOM.map(function (x) { return '<option value="' + x.ma + '">' + esc(x.ten) + '</option>'; }).join('');
       var muon = q.get('bai');
       S.nhom = NHOM.some(function (x) { return x.ma === muon; }) ? muon : NHOM[0].ma;
@@ -72,10 +80,10 @@
     }
     function taiTep(t) { return daTai[t] || (daTai[t] = fetch(t).then(function (r) { if (!r.ok) throw r; return r.json(); })); }
     function taiNhom(n) {
-      var ds = n.tongHop ? KB.ds() : [n];
+      var ds = n.tongHop ? (KB ? KB.ds() : n.ds) : [n];
       if (THU_VIEN) {
         var a = ds[0].cat[0], b = ds[ds.length - 1].cat[1];
-        return Promise.resolve(DS_CAP.slice(a, b).map(function (w) { return chuan(w, S.cap); }));
+        return Promise.resolve(DS_DUNG.slice(a, b).map(function (w) { return chuan(w, S.cap); }));
       }
       var tep = []; ds.forEach(function (x) { tep = tep.concat(x.tep); });
       return Promise.all(tep.map(taiTep)).then(function (list) {

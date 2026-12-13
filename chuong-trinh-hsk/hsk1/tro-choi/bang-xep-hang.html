@@ -21,7 +21,7 @@
     </div>
     <div class="bxh-tc-chon">
       <label class="lt-o"><span class="lt-o-nhan">Trò chơi</span><select class="bxh-tc-tro">
-        <option value="bong-bay">🎈 Bắn bóng bay</option><option value="chem-chu">🍉 Chém chữ Hán</option><option value="dinh-luyen-chu">🧩 Đỉnh luyện chữ</option><option value="go-chu">⌨️ Gõ chữ rơi</option><option value="ran-chu">🐍 Rắn săn chữ</option></select></label>
+        <option value="bong-bay">🎈 Bắn bóng bay</option><option value="chem-chu">🍉 Chém chữ Hán</option><option value="dinh-luyen-chu">🧩 Đỉnh luyện chữ</option><option value="go-chu">⌨️ Gõ chữ rơi</option><option value="ran-chu">🐍 Rắn săn chữ</option><option value="mot-net">✍️ Một nét thành từ</option></select></label>
       <label class="lt-o"><span class="lt-o-nhan">Bài</span><select class="bxh-tc-bai"></select></label>
       <label class="lt-o bxh-tc-o-muc"><span class="lt-o-nhan">Mức độ</span><select class="bxh-tc-muc">
         <option value="de">Dễ</option><option value="tb">Trung bình</option><option value="kho">Khó</option></select></label>
@@ -40,9 +40,9 @@
   (function () {
     var N = window.QM_NGUON_TC, C = N.CHUNG, el = document.getElementById('bang-xep-hang');
     var sTro = document.querySelector('.bxh-tc-tro'), sBai = document.querySelector('.bxh-tc-bai'), sMuc = document.querySelector('.bxh-tc-muc'), oMuc = document.querySelector('.bxh-tc-o-muc');
-    var TEN = { 'bong-bay': 'Bắn bóng bay', 'chem-chu': 'Chém chữ Hán', 'dinh-luyen-chu': 'Đỉnh luyện chữ', 'go-chu': 'Gõ chữ rơi', 'ran-chu': 'Rắn săn chữ' };
-    var TRANG = { 'bong-bay': 'ban-bong-bay.html', 'chem-chu': 'chem-chu.html', 'dinh-luyen-chu': 'dinh-luyen-chu.html', 'go-chu': 'go-chu.html', 'ran-chu': 'ran-chu.html' };
-    var CO_MUC = { 'bong-bay': 1, 'go-chu': 1, 'ran-chu': 1 };   // trò có mức độ: mỗi bài × mức một bảng
+    var TEN = { 'bong-bay': 'Bắn bóng bay', 'chem-chu': 'Chém chữ Hán', 'dinh-luyen-chu': 'Đỉnh luyện chữ', 'go-chu': 'Gõ chữ rơi', 'ran-chu': 'Rắn săn chữ', 'mot-net': 'Một nét thành từ' };
+    var TRANG = { 'bong-bay': 'ban-bong-bay.html', 'chem-chu': 'chem-chu.html', 'dinh-luyen-chu': 'dinh-luyen-chu.html', 'go-chu': 'go-chu.html', 'ran-chu': 'ran-chu.html', 'mot-net': 'mot-net.html' };
+    var CO_MUC = { 'bong-bay': 1, 'go-chu': 1, 'ran-chu': 1, 'mot-net': 1 };   // trò có mức độ: mỗi bài × mức một bảng
     sBai.innerHTML = N.BAI.map(function (b) { return '<option value="' + b.ma + '">' + b.ten + '</option>'; }).join('') + '<option value="tong-hop">Tổng hợp</option>';
     var q = new URLSearchParams(location.search);
     if (TEN[q.get('tro')]) sTro.value = q.get('tro');
