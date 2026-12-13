@@ -1,6 +1,7 @@
 /* =========================================================
    CHÉM CHỮ HÁN · Tiếng Trung Diệu Kỳ (trò của cô Nhiên, đưa lên web 28/10/2026)
    Đề là nghĩa tiếng Việt; quả mang chữ Hán bay lên, vuốt chém quả đúng nghĩa. 3 mạng, thời gian theo số từ.
+   Mỗi câu (một đề) chỉ mất tối đa 1 mạng dù chém nhầm nhiều lần hay để rơi sau khi chém nhầm — cô chốt 13/12/2026.
    Mỗi mốc 500 điểm (500, 1000, 1500…): +10 giây và hồi 1 mạng (tối đa luôn 3 mạng) — cô chốt 13/12/2026.
    Tổng hợp: chọn Từ bài … Đến bài … (khoang-bai.js); Bảng xếp hạng chỉ nhận lượt đủ mọi bài.
    Dữ liệu: data/hsk2/tro-choi/bai-*.json (khoá "chem": P, CONF, MEAN, TRANH) — dựng bằng tools/tro_choi_du_lieu.py.
@@ -89,7 +90,7 @@
   let W = 0, H = 0, R = 36, dpr = 1;
   let state = 'idle', paused = false;
   let fruits = [], halves = [], parts = [], floats = [], trail = [];
-  let cur = null, pid = 0, score = 0, lives = LIVES, timeLeft = 60, combo = 0, mocToi = MOC_DIEM, giayThem = 0;
+  let cur = null, pid = 0, score = 0, lives = LIVES, timeLeft = 60, combo = 0, mocToi = MOC_DIEM, giayThem = 0, pidMatMang = -1;
   let maxCombo = 0, log = [], hs = null;
   let hits = 0, wrongs = 0, misses = 0, mistakes = [], nextWave = 0, lastT = 0, toastT = 0;
   const rand = (a, b) => a + Math.random() * (b - a);
@@ -214,7 +215,7 @@
       thuongMoc(f.x, f.y);
       newPrompt();
     } else {
-      combo = 0; wrongs++; lives--;
+      combo = 0; wrongs++; truMang();
       logIt(cur.k, f.k, false);
       mistakes.push({ k: cur.k, pick: f.k });
       floats.push({ x: f.x, y: f.y - R, text: 'Sai', col: '#b31916', t: 0 });
@@ -237,11 +238,13 @@
     toast(`🎉 Đạt ${mocToi - MOC_DIEM} điểm: thêm ${giay} giây${mang ? ' và hồi ' + mang + ' mạng ♥' : ''}!`);
     const el = $('cc-time'); el.classList.remove('thuong'); void el.offsetWidth; el.classList.add('thuong');
   }
+  /* Mỗi câu chỉ trừ 1 mạng: chém nhầm rồi không kịp chém lại (để rơi) hay chém nhầm thêm quả khác không mất thêm */
+  function truMang() { if (pidMatMang === pid) return; pidMatMang = pid; lives--; }
   function logIt(k, pick, ok) {
     log.push({ stt: log.length + 1, dang: 'Chém chữ Hán', cauHoi: MEAN[k].vi + (MEAN[k].note ? ' (' + MEAN[k].note + ')' : ''), dapAn: k, chon: pick || '(để rơi)', dung: ok });
   }
   function missed() {
-    combo = 0; misses++; lives--; sfx.miss();
+    combo = 0; misses++; truMang(); sfx.miss();
     logIt(cur.k, '', false);
     mistakes.push({ k: cur.k, pick: null });
     toast(`Để rơi mất <span class="hanzi">${cur.k}</span> (${esc(P[cur.k].py)})`);
@@ -365,7 +368,7 @@
     if (!st.hidden && window.QM_DIEM) hs = QM_DIEM.docNhap(st);
     log = []; maxCombo = 0;
     fruits = []; halves = []; parts = []; floats = []; mistakes = [];
-    score = 0; lives = LIVES; timeLeft = ROUND_TIME; combo = 0; hits = wrongs = misses = 0; mocToi = MOC_DIEM; giayThem = 0;
+    score = 0; lives = LIVES; timeLeft = ROUND_TIME; combo = 0; hits = wrongs = misses = 0; mocToi = MOC_DIEM; giayThem = 0; pidMatMang = -1;
     cur = null; bag = []; newPrompt(); nextWave = 0.5;
     $('cc-start').hidden = true; $('cc-end').hidden = true;
     $('cc-toast').classList.remove('show');
@@ -410,7 +413,7 @@
       <ul class="cc-rules">
         <li><svg width="40" height="40" viewBox="0 0 40 40"><rect x="3" y="8" width="34" height="24" rx="8" fill="#eaf8ef" stroke="#0b5a2a" stroke-width="2"/><text x="20" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5a2a">Aa</text></svg><span>Đề là nghĩa tiếng Việt. Dòng chữ nhỏ giúp phân biệt các từ gần nghĩa.</span></li>
         <li><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#f08a24"/><circle cx="20" cy="20" r="11" fill="#fffaf0"/><path d="M4 34 L36 6" stroke="#e2ad28" stroke-width="4" stroke-linecap="round"/></svg><span>Vuốt qua quả có chữ Hán đúng nghĩa để chém.</span></li>
-        <li><svg width="40" height="40" viewBox="0 0 40 40"><text x="20" y="28" text-anchor="middle" font-size="24" fill="#b31916">♥</text></svg><span>${LIVES} mạng, ${ROUND_TIME} giây. Chém nhầm hoặc để rơi quả đúng thì mất 1 mạng.</span></li>
+        <li><svg width="40" height="40" viewBox="0 0 40 40"><text x="20" y="28" text-anchor="middle" font-size="24" fill="#b31916">♥</text></svg><span>${LIVES} mạng, ${ROUND_TIME} giây. Chém nhầm hoặc để rơi quả đúng thì mất 1 mạng (mỗi câu mất tối đa 1 mạng).</span></li>
         <li><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#fff6dc" stroke="#e2ad28" stroke-width="2.5"/><text x="20" y="25" text-anchor="middle" font-size="12" font-weight="800" fill="#b8860b">+10</text></svg><span>Cứ đạt thêm ${MOC_DIEM} điểm (${MOC_DIEM}, ${MOC_DIEM * 2}, ${MOC_DIEM * 3}…): <b>+${GIAY_THUONG} giây</b> và <b>hồi 1 mạng</b> (tối đa ${LIVES} mạng).</span></li>
       </ul>
       ${window.QM_DIEM ? (laTH() && KB && !KB.du() ? KB.baoKhongLuu() : QM_DIEM.oNhap()) : ''}
