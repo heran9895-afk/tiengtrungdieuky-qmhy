@@ -1,5 +1,5 @@
 /* =========================================================
-   NỐI CHỮ 连连看 (kiểu Pikachu) · Kho từ vựng 9 cấp · Tiếng Trung Diệu Kỳ (13/12/2026)
+   PIKACHU CHỮ HÁN 连连看 (tên cô chốt 13/12/2026; thư mục giữ noi-chu) · Kho từ vựng 9 cấp · Tiếng Trung Diệu Kỳ (13/12/2026)
    Chọn cấp + chặng 20 từ (cùng cách chia chặng với Luyện tập) + kiểu + mức.
    Kiểu: 🀄 Chữ Hán ↔ Nghĩa (mỗi từ một cặp ô) · 🧩 Ghép chữ thành từ (từ 2 chữ, mỗi chữ một ô, ghép 2 ô thành từ).
    Luật nối: đường nối gồm tối đa 3 đoạn thẳng (rẽ tối đa 2 lần), đi qua ô trống hoặc vòng ra ngoài mép bàn.
@@ -361,7 +361,7 @@
     man.className = 'nc-man on mo';
     man.innerHTML = `<div class="nc-the">
       <div class="nc-the-ico">🀄</div>
-      <h3>Nối chữ · ${esc(TV.tenCap(S.cap))} · Chặng ${S.chang + 1}</h3>
+      <h3>Pikachu chữ Hán · ${esc(TV.tenCap(S.cap))} · Chặng ${S.chang + 1}</h3>
       ${loi ? `<p class="nc-loi">${esc(loi)}</p>` : ''}
       <ul class="nc-luat">
         ${S.kieu === 'nghia' ? '<li>Nối ô <b>chữ Hán</b> với ô <b>nghĩa tiếng Việt</b> của nó.</li>' : '<li>Nối <b>hai chữ</b> ghép thành một <b>từ</b> (bấm theo thứ tự nào cũng được).</li>'}

@@ -120,6 +120,8 @@ TAT_CA = {}
 for b in BAI:
     P, MEAN, LOAI, NGHIA, cu = CHEM[b]
     for k in P: TAT_CA.setdefault(k, (MEAN[k], NGHIA[k], LOAI[k]))
+import sys as _sys; _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from chem_long_nhau import long_nhau
 def tranh(k):
     """Từ không được làm quả nhiễu cho k: đề của k (nghĩa + ghi chú) cũng đúng với từ đó.
     Hai đề trùng cụm nghĩa mà một trong hai có ghi chú phân biệt (他们 'họ · nhóm nam…' / 姓 'họ là') thì vẫn cho làm nhiễu."""
@@ -129,6 +131,7 @@ def tranh(k):
         if x == k: continue
         if gon(m['vi'].lower()) == gon(m2['vi'].lower()) and m.get('note', '') == m2.get('note', ''): kq.append(x)
         elif trung_nghia(m['vi'], m2['vi']) and not (m.get('note') or m2.get('note')): kq.append(x)
+        elif long_nhau(k, m['vi'], x, m2['vi']): kq.append(x)   # 杯 ⊂ 杯子, 常 ⊂ 常常 (13/12/2026)
     return sorted(kq)
 def gan_nghia(k, x):   # dùng cho chọn nhiễu MỚI: chặt hơn, tránh mọi từ chung cụm nghĩa
     return trung_nghia(TAT_CA[k][0]['vi'], TAT_CA[x][0]['vi']) or trung_nghia(TAT_CA[k][1], TAT_CA[x][1])

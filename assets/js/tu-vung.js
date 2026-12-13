@@ -29,7 +29,7 @@
     '<p class="tv-mr-note" hidden>Mục <b>Mở rộng</b>: từ và cụm từ hay gặp nằm ngoài danh sách chuẩn HSK 3.0, không chia cấp. Phiên âm theo tài liệu của cô.</p>' +
     '<div class="tv-thanh"><input type="search" class="tv-tim" placeholder="' + (MOT_KHO ? 'Tìm trong bài' : 'Tìm trong cả 9 cấp') + ': chữ Hán, pinyin, nghĩa, Hán Việt…"><span class="tv-dem"></span>' +
       (MOT_KHO ? '' : '<a class="btn solid tv-luyen" href="' + ROOT + 'thu-vien/tu-vung/luyen-tap/">✍️ Luyện tập</a>' +
-        '<a class="btn tv-luyen tv-noi-chu" href="' + ROOT + 'thu-vien/tu-vung/noi-chu/">🀄 Nối chữ</a>') + '</div>' +
+        '<a class="btn tv-luyen tv-noi-chu" href="' + ROOT + 'thu-vien/tu-vung/noi-chu/">🀄 Pikachu chữ Hán</a>') + '</div>' +
     '<div class="tv-che-do" role="group" aria-label="Cách xem từ vựng" hidden><button type="button" data-cd="luoi">▦ Danh sách</button>' +
       (MOT_KHO ? '<button type="button" data-cd="bo" hidden>🀄 Thẻ bộ thủ</button>' : '') + '</div>' +
     '<nav class="tv-muc-luc" aria-label="Mục lục theo khoảng từ" hidden></nav>' +

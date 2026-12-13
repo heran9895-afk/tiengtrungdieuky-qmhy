@@ -11,7 +11,9 @@ Máy dựng (cô cho lên web luôn, thấy lỗi thì báo):
 Bỏ: từ có hai cách đọc ghi bằng "/", mục không có chữ Hán.
 Chạy:  python3 tools/chem_kho.py
 """
-import json, os, random, re, unicodedata
+import json, os, random, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from chem_long_nhau import long_nhau
 
 GOC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 CAP = ['1', '2', '3', '4', '5', '6', '7-9', 'MR']
@@ -63,6 +65,14 @@ for cap in CAP:
     for k, cs in CUM.items():
         for c in cs: chi_muc.setdefault(c, set()).add(k)
     TRANH = {k: sorted(set().union(*[chi_muc[c] for c in CUM[k]]) - {k}) for k in CUM}
+    # từ lồng nhau trùng nghĩa (杯 ⊂ 杯子, 常 ⊂ 常常) — tools/chem_long_nhau.py
+    for b in MEAN:
+        for i in range(len(b)):
+            for j in range(i + 1, len(b) + 1):
+                a = b[i:j]
+                if a != b and a in MEAN and long_nhau(a, MEAN[a]['vi'], b, MEAN[b]['vi']):
+                    if b not in TRANH[a]: TRANH[a].append(b)
+                    if a not in TRANH[b]: TRANH[b].append(a)
     n_chang = (len(kho) + CHANG - 1) // CHANG
     ds_chang[cap] = n_chang
     thu_muc = os.path.join(GOC, 'data/tu-vung/chem/cap-%s' % cap)
