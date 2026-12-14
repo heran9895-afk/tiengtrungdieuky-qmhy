@@ -564,7 +564,7 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
     ten_tep: tên file mp3 từng dòng. Trả về {id: {...}} + thông tin vùng."""
     import numpy as np
     os.makedirs(ra_dir, exist_ok=True)
-    pcm = ra_dir + '_pcm.wav'
+    pcm = '/tmp/_cat_pcm.wav'   # 14/12/2026: làm ở ổ máy Colab, không ghi tạm lên Drive (lỗi I/O mã 251)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ignore_length', '1', '-i', wav, '-ac', '1', '-ar', str(SR), '-c:a', 'pcm_s16le', pcm], check=True)
     with wave.open(pcm) as w: x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
     x16 = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', pcm, '-f', 's16le', '-ac', '1', '-ar', '16000', '-'],
@@ -623,12 +623,21 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
             # hoặc máy nghe đoạn đã cắt kém hơn đoạn đủ thì giữ nguyên đoạn đủ.
             if (b - a) / nc < 0.2 or r_dong(i, _nhan(seg16(a, b))) < r - 0.05: b = b0
         d = b - a
-        tmp = ra_dir + '_c.wav'
+        # 14/12/2026: ffmpeg ghi thẳng vào Google Drive đôi khi lỗi I/O (mã 251) → làm ở ổ máy Colab rồi chép sang Drive, thử lại vài lần
+        tmp = '/tmp/_cat_c.wav'
         dich = ra_dir + ten_tep[i] + '.mp3'
+        dich_tam = '/tmp/_cat_' + ten_tep[i] + '.mp3'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '%.3f' % a, '-t', '%.3f' % d, '-i', pcm,
                         '-af', 'afade=t=in:d=0.04,afade=t=out:st=%.3f:d=0.08,apad=pad_dur=0.3,loudnorm=I=-16:TP=-1.5:LRA=11' % max(0, d - 0.08),
                         '-ar', str(SR), tmp], check=True)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', 'atrim=end=%.3f' % (d + 0.05), '-ac', '1', '-ar', str(SR), '-b:a', '48k', dich], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', 'atrim=end=%.3f' % (d + 0.05), '-ac', '1', '-ar', str(SR), '-b:a', '48k', dich_tam], check=True)
+        for _lan in range(5):
+            try:
+                os.makedirs(ra_dir, exist_ok=True); shutil.copyfile(dich_tam, dich); break
+            except OSError:
+                if _lan == 4: raise
+                time.sleep(2 + 3 * _lan)
+        os.remove(dich_tam)
         loi = []
         if nc == 1:   # chữ lẻ: lặp đoạn 3 lần cho máy nghe (quet2.py); đạt một trong hai cách kiểm là được
             seg = seg16(a, b); g = np.zeros(int(0.17 * 16000), np.float32)
