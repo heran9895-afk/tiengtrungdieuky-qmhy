@@ -216,6 +216,39 @@ def can_cum(x):
     return '∥' not in x['Pinyin'] and any(l in loai for l in LOAI_CUM)
 
 
+LAP_KHUNG, LAP_TOI_DA = 10, 2
+LAP_BO = {'都会'}   # thường là 都 + 会, không phải từ 都会
+
+def lap_gan(d, lv, dot=()):
+    """Từ 7–9 bị lặp dày: > LAP_TOI_DA câu trong LAP_KHUNG mục liền nhau."""
+    from collections import Counter
+    thay = {e['m']: [cc[0] for cc in e['c']] for e in dot}
+    seq = sorted([x for x in d if str(x.get('Mã', '')).startswith('79-')], key=lambda x: x['Mã'])
+    dem = []
+    for x in seq:
+        cau = thay.get(x['Mã']) or [x.get('Câu %d' % n) for n in (1, 2)]
+        c = Counter()
+        for s in cau:
+            if s:
+                for t in set(cat(s, lv)):
+                    if lv.get(t) == '7-9' and len(t) > 1 and t != x.get('Chữ Hán') and t not in LAP_BO:
+                        c[t] += 1
+        dem.append(c)
+    trong = [x['Mã'] in thay for x in seq]
+    gap = {}
+    for i in range(max(0, len(seq) - LAP_KHUNG + 1)):
+        if thay and not any(trong[i:i + LAP_KHUNG]):
+            continue
+        tong = Counter()
+        for c in dem[i:i + LAP_KHUNG]:
+            tong.update(c)
+        for t, n in tong.items():
+            if n > LAP_TOI_DA:
+                ma = [seq[j]['Mã'] for j in range(i, i + LAP_KHUNG) if dem[j][t]]
+                gap.setdefault(t, set()).update(ma)
+    return [f'{t}: lặp {len(v)} mục gần nhau ({", ".join(sorted(v))}) — tối đa {LAP_TOI_DA} câu / {LAP_KHUNG} mục liền nhau'
+            for t, v in gap.items()]
+
 def kiem(ten):
     d = doc_kho()
     idx = {x['Mã']: i for i, x in enumerate(d)}
@@ -342,9 +375,13 @@ def kiem(ten):
             # câu ví dụ của chính mục từ đó không tính vào trần 20 câu
             if lv.get(t) == '7-9' and len(t) > 1 and t != chu:
                 dem[t] += 1
+    # Trần cả cấp chỉ còn là gợi ý (cô chốt 14/12/2026): điều cần tránh là lặp từ ở các mục liền nhau.
     for t, n in dem.most_common():
         if n > 20:
-            canh.append(f'{t}: dùng {n} câu trong cấp (> 20)')
+            canh.append(f'(gợi ý) {t}: dùng {n} câu trong cấp')
+    # Lặp gần: trong 10 mục liền nhau, một từ 7–9 (nhiều chữ) chỉ được xuất hiện tối đa 2 câu
+    # (không tính câu của chính mục từ đó). Chỉ chặn ở các khung có chạm mục của đợt này.
+    canh.extend(lap_gan(d, lv, dot))
     canh.append('(gợi ý) dùng nhiều nhất: ' + ', '.join(f'{t} {n}' for t, n in dem.most_common(12)))
     return dot, canh
 
