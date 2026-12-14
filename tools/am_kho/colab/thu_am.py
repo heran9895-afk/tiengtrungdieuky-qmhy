@@ -1078,6 +1078,8 @@ def bang_nghe(cap, tu, den, tat_ca=False):
     chua.sort(key=lambda it: 0 if it.get('loi') else 1)   # mục máy thấy lỗi (khớp thấp, cụt…) lên trước; chỉ "đa âm" để sau
     NHOM['chua'] = ('Chưa nghe lần nào (lỗi trước, đa âm sau)', chua)
     NHOM['cho'] = ('Đã chọn Thu lại, chờ chạy ô 5', [it for it in co_file if it.get('quyet') == 'thu_lai'])
+    # 15/12/2026: bấm nhầm Đạt thì vào nhóm này nghe lại, đổi sang Thu lại (kể cả mục đã đẩy lên web: thu xong ô 6 đẩy đè file cũ)
+    NHOM['dat'] = ('Đã chọn Đạt (bấm nhầm thì sửa ở đây)', [it for it in co_file if (it.get('co') or it.get('loi')) and it.get('quyet') == 'dat'])
     if tat_ca: NHOM['het'] = ('Tất cả mục có file', co_file)
     thieu = [it for it in ds if not it.get('file') and it.get('trang') != 'chan']
     display(HTML('Bấm ▶ nghe, rồi chọn <b>Đạt</b> hoặc <b>Thu lại</b> (có thể ghi cách đọc đúng vào ô ghi chú). Lựa chọn tự lưu. '
@@ -1109,23 +1111,37 @@ def bang_nghe(cap, tu, den, tat_ca=False):
     # 27/11/2026: Colab chỉ nhúng được một lượng âm thanh có hạn trong một ô; quá ~80 mục thì các nút ▶ sau hiện 0:00, không phát.
     # → chia trang (mỗi trang MOI_TRANG mục), đổi trang thì xóa trang cũ khỏi ô.
     # 27/11/2026: nghe TỪNG MỤC, tự chuyển sang mục sau khi bấm Đạt / Thu lại, tự phát — không phải cuộn, không giới hạn số mục
-    st = {'hien': hien, 'i': 0}
+    st = {'hien': hien, 'i': 0, 'tim': ''}
     vung = W.Output()
 
+    def loc(L):   # 15/12/2026: ô Tìm — gõ chữ Hán (vd. 那) để chỉ hiện các mục có chữ đó
+        return [it for it in L if st['tim'] in it['text']] if st['tim'] else L
+
     def ve():
-        L, i = st['hien'], st['i']
+        L = loc(st['hien']); i = st['i']
         vung.clear_output(wait=True)
         with vung:
-            if not L: display(HTML('<b>Nhóm này không có mục nào.</b>')); return
+            if not L: display(HTML('<b>Nhóm này không có mục nào%s.</b>' % (' có chữ “%s”' % st['tim'] if st['tim'] else ''))); return
+            # 15/12/2026: danh sách để nhảy thẳng tới bất kỳ mục nào (kể cả mục đã chọn), không chỉ ◀ Mục trước
+            nhan = {'dat': '✓', 'thu_lai': '↻'}
+            ds_muc = W.Dropdown(options=[('%d. %s %s%s' % (k + 1, nhan.get(x.get('quyet'), '·'), x['text'][:24], ' (đã đẩy)' if x.get('da_day') else ''), k)
+                                         for k, x in enumerate(L)] + [('— hết danh sách —', len(L))],
+                                value=min(i, len(L)), description='Đến mục', layout=W.Layout(width='520px'))
+            ds_muc.observe(lambda ch: (st.__setitem__('i', ch['new']), ve()), 'value')
+            display(ds_muc)
             if i >= len(L):
-                display(HTML('<b>✔ Đã nghe hết %d mục của nhóm này.</b> Có mục chọn Thu lại thì chạy ô 5; xong thì chạy ô 6 để đẩy lên web.' % len(L))); return
+                b_ve = W.Button(description='◀ Quay lại mục cuối', layout=W.Layout(width='180px'))
+                b_ve.on_click(lambda _: (st.__setitem__('i', len(L) - 1), ve()))
+                display(HTML('<b>✔ Đã nghe hết %d mục của nhóm này.</b> Chọn nhầm thì bấm “Đến mục” hoặc nút dưới để quay lại sửa. '
+                             'Có mục chọn Thu lại thì chạy ô 5; xong thì chạy ô 6 để đẩy lên web.' % len(L)), b_ve); return
             it = L[i]
             ly_do = ', '.join((it.get('co') or []) + (it.get('loi') or []))
-            display(HTML('<div style="font-size:15px;line-height:1.6"><b>Mục %d / %d</b> &nbsp; <span style="color:#888">(đã chọn: %s)</span><br>'
-                         '<span style="font-size:30px">%s</span> &nbsp; <i style="font-size:18px">%s</i><br>'
-                         '<span style="color:#b45309">%s</span> <span style="color:#888">· máy nghe: %s · khớp %.2f</span></div>' % (
-                             i + 1, len(L), {'dat': 'Đạt', 'thu_lai': 'Thu lại'}.get(it.get('quyet'), 'chưa'),
-                             it['text'], it['py'], ly_do or '—', it.get('asr', ''), it.get('r', 0))))
+            day_ = ' <span style="color:#2563eb">· đã đẩy lên web — chọn Thu lại thì thu xong ô 6 đẩy đè</span>' if it.get('da_day') else ''
+            mau = ('<div style="font-size:15px;line-height:1.6"><b>Mục %d / %d</b> &nbsp; <span style="color:#888">(đã chọn: %s)</span>%s<br>'
+                   '<span style="font-size:30px">%s</span> &nbsp; <i style="font-size:18px">%s</i><br>'
+                   '<span style="color:#b45309">%s</span> <span style="color:#888">· máy nghe: %s · khớp %.2f</span></div>')
+            display(HTML(mau % (i + 1, len(L), {'dat': 'Đạt', 'thu_lai': 'Thu lại'}.get(it.get('quyet'), 'chưa'), day_,
+                                it['text'], it['py'], ly_do or '—', it.get('asr', ''), it.get('r', 0))))
             display(Audio(it['file'], autoplay=True))
             gc = W.Text(value=it.get('ghi_chu', ''), placeholder='ghi chú cách đọc (khi Thu lại), vd. 池 = chí', layout=W.Layout(width='420px'))
             b_dat = W.Button(description='✓ Đạt → mục sau', button_style='success', layout=W.Layout(width='180px'))
@@ -1144,7 +1160,13 @@ def bang_nghe(cap, tu, den, tat_ca=False):
     def doi_nhom(ch):
         st['hien'] = NHOM[ch['new']][1]; st['i'] = 0; ve()
     chon.observe(doi_nhom, 'value')
-    display(chon, W.HTML('<i>Mỗi lần hiện một mục, tự phát tiếng. Bấm <b>Đạt</b> hoặc <b>Thu lại</b> là sang mục sau (không phải cuộn).</i>'), vung)
+    tim = W.Text(placeholder='Tìm mục có chữ… (vd. 那), để trống = tất cả', description='Tìm', layout=W.Layout(width='520px'))
+
+    def doi_tim(ch):
+        st['tim'] = ch['new'].strip(); st['i'] = 0; ve()
+    tim.observe(doi_tim, 'value')
+    display(chon, tim, W.HTML('<i>Mỗi lần hiện một mục, tự phát tiếng. Bấm <b>Đạt</b> hoặc <b>Thu lại</b> là sang mục sau. '
+                              'Bấm nhầm: dùng <b>◀ Mục trước</b> hoặc ô <b>Đến mục</b>; đã chạy lại ô này thì vào nhóm <b>Đã chọn Đạt</b>.</i>'), vung)
     ve()
 
 
