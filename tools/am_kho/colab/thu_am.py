@@ -1078,6 +1078,17 @@ def bang_nghe(cap, tu, den, tat_ca=False):
     chua.sort(key=lambda it: 0 if it.get('loi') else 1)   # mục máy thấy lỗi (khớp thấp, cụt…) lên trước; chỉ "đa âm" để sau
     NHOM['chua'] = ('Chưa nghe lần nào (lỗi trước, đa âm sau)', chua)
     NHOM['cho'] = ('Đã chọn Thu lại, chờ chạy ô 5', [it for it in co_file if it.get('quyet') == 'thu_lai'])
+    # 15/12/2026: nhóm "Lần nghe gần nhất" — đúng những mục cô vừa nghe & chọn ở lần chạy ô 4 trước (sửa nhanh chỗ bấm nhầm).
+    # Mục chọn trước khi có mốc giờ: lấy các mục đã chọn có file thu trong vòng 12 giờ quanh file mới nhất.
+    da_chon = [it for it in co_file if (it.get('co') or it.get('loi')) and it.get('quyet') in ('dat', 'thu_lai')]
+    moc = max((it.get('quyet_luc', '') for it in da_chon), default='')
+    if moc:
+        gan = [it for it in da_chon if it.get('quyet_luc') == moc]
+    else:
+        tg = {id(it): os.path.getmtime(it['file']) for it in da_chon if os.path.exists(it['file'])}
+        moi = max(tg.values(), default=0)
+        gan = [it for it in da_chon if tg.get(id(it), 0) >= moi - 12 * 3600]
+    NHOM['gan'] = ('Lần nghe gần nhất — sửa nhanh chỗ bấm nhầm', gan)
     # 15/12/2026: bấm nhầm Đạt thì vào nhóm này nghe lại, đổi sang Thu lại (kể cả mục đã đẩy lên web: thu xong ô 6 đẩy đè file cũ)
     NHOM['dat'] = ('Đã chọn Đạt (bấm nhầm thì sửa ở đây)', [it for it in co_file if (it.get('co') or it.get('loi')) and it.get('quyet') == 'dat'])
     if tat_ca: NHOM['het'] = ('Tất cả mục có file', co_file)
@@ -1086,7 +1097,8 @@ def bang_nghe(cap, tu, den, tat_ca=False):
                  'Danh sách mỗi nhóm <b>giữ nguyên</b> tới khi chạy lại ô này; mục mới (do ô 3 / ô 5 vừa thu) chỉ hiện ở lần chạy sau, trong nhóm riêng.%s' % (
                      '<br><span style="color:#888">Còn %d mục chưa thu (ô 3 sẽ thu tiếp).</span>' % len(thieu) if thieu else '')))
     chon = W.Dropdown(options=[('%s: %d mục' % (ten, len(L)), k) for k, (ten, L) in NHOM.items()],
-                      value='vua' if NHOM['vua'][1] else 'chua', description='Xem', layout=W.Layout(width='520px'))
+                      value='vua' if NHOM['vua'][1] else 'chua' if NHOM['chua'][1] else 'gan', description='Xem', layout=W.Layout(width='520px'))
+    phien = time.strftime('%Y%m%d-%H%M%S')   # mốc lần nghe này: mọi lựa chọn ghi kèm để lần sau gom lại nhóm "Lần nghe gần nhất"
     hien = NHOM[chon.value][1]
 
     def luu(): _ghi(D + 'ds.json', ds)
@@ -1101,7 +1113,7 @@ def bang_nghe(cap, tu, den, tat_ca=False):
         tb = W.ToggleButtons(options=[('Chưa chọn', None), ('Đạt', 'dat'), ('Thu lại', 'thu_lai')], value=it.get('quyet'))
         gc = W.Text(value=it.get('ghi_chu', ''), placeholder='ghi chú cách đọc (khi Thu lại)', layout=W.Layout(width='320px'))
 
-        def doi(ch, it=it): it['quyet'] = ch['new']; luu()
+        def doi(ch, it=it): it['quyet'] = ch['new']; it['quyet_luc'] = phien; luu()
 
         def doi_gc(ch, it=it): it['ghi_chu'] = ch['new']; luu()
         tb.observe(doi, 'value'); gc.observe(doi_gc, 'value')
@@ -1150,7 +1162,7 @@ def bang_nghe(cap, tu, den, tat_ca=False):
             b_bo = W.Button(description='Bỏ qua ▶', layout=W.Layout(width='120px'))
 
             def chon_(q):
-                it['quyet'] = q; it['ghi_chu'] = gc.value.strip(); luu(); st['i'] += 1; ve()
+                it['quyet'] = q; it['quyet_luc'] = phien; it['ghi_chu'] = gc.value.strip(); luu(); st['i'] += 1; ve()
             b_dat.on_click(lambda _: chon_('dat'))
             b_lai.on_click(lambda _: chon_('thu_lai'))
             b_bo.on_click(lambda _: (st.__setitem__('i', st['i'] + 1), ve()))
