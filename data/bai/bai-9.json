@@ -3550,6 +3550,52 @@
    ],
    "nguon": "baiKhoa",
    "np": "zhuangyu"
+  },
+  {
+   "han": "弟弟晚上在家里玩手机。",
+   "py": "Dìdi wǎnshang zài jiā li wán shǒujī.",
+   "viet": "Em trai buổi tối chơi điện thoại ở nhà.",
+   "tu": [
+    "家",
+    "玩",
+    "手机"
+   ],
+   "np": "zhuangyu"
+  },
+  {
+   "han": "哥哥和朋友在房间里玩电脑。",
+   "py": "Gēge hé péngyou zài fángjiān li wán diànnǎo.",
+   "viet": "Anh trai và bạn chơi máy tính trong phòng.",
+   "tu": [
+    "和",
+    "朋友",
+    "玩",
+    "电脑"
+   ],
+   "np": "he"
+  },
+  {
+   "han": "星期六我在家里玩电脑、看电视。",
+   "py": "Xīngqīliù wǒ zài jiā li wán diànnǎo, kàn diànshì.",
+   "viet": "Thứ Bảy tôi ở nhà chơi máy tính, xem ti vi.",
+   "tu": [
+    "家",
+    "玩",
+    "电脑",
+    "电视"
+   ],
+   "np": "zhuangyu"
+  },
+  {
+   "han": "孩子们不要在桌子上边玩手机。",
+   "py": "Háizimen búyào zài zhuōzi shàngbian wán shǒujī.",
+   "viet": "Các con đừng chơi điện thoại ở trên bàn.",
+   "tu": [
+    "上边",
+    "玩",
+    "手机"
+   ],
+   "np": "bian"
   }
  ],
  "hoiThoai": [
