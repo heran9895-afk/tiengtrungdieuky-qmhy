@@ -40,9 +40,10 @@
   //   HSK 2.0: chuong-trinh-hsk-2/hsk1/bai-1-2/tu-vung.html →  khoá "h2/hsk1/bai-1-2/tu-vung"
   var CT_KHOA = { 'chuong-trinh-hsk': '', 'chuong-trinh-hsk-2': 'h2/' };
   var CT_DATA = { 'chuong-trinh-hsk': 'data/bai/', 'chuong-trinh-hsk-2': 'data/hsk2/' };
-  var RE_BAI = 'bai-\\d+(?:-\\d+)?';
+  var RE_BAI = 'bai-\\d+(?:-\\d+)?', RE_ON = 'on-tap-\\d+-\\d+';   // on-tap-1-5: Ôn tập tổng hợp, giao được từng phần (15/12/2026)
+  function laOnTap(slug) { return /^on-tap-/.test(slug); }
   function khoaTuDuongDan(p) {
-    var m = String(p).split('#')[0].split('?')[0].match(new RegExp('(chuong-trinh-hsk(?:-2)?)\\/(hsk[^\\/]+)\\/(' + RE_BAI + ')\\/([a-z0-9-]+)\\.html$'));
+    var m = String(p).split('#')[0].split('?')[0].match(new RegExp('(chuong-trinh-hsk(?:-2)?)\\/(hsk[^\\/]+)\\/(' + RE_BAI + '|' + RE_ON + ')\\/([a-z0-9-]+)\\.html$'));
     if (!m || m[4] === 'index' || m[4] === 'bang-xep-hang') return null;
     var tien = CT_KHOA[m[1]];
     return { khoa: tien + m[2] + '/' + m[3] + '/' + m[4], bai: tien + m[2] + '/' + m[3], phan: m[4], ct: m[1], cap: m[2], slug: m[3],
@@ -50,7 +51,7 @@
   }
   function urlTuKhoa(k) { return (k.indexOf('h2/') === 0 ? 'chuong-trinh-hsk-2/' + k.slice(3) : 'chuong-trinh-hsk/' + k) + '.html'; }
   function soBai(slug, cuoi) { var so = slug.match(/\d+/g) || ['0']; return +(cuoi ? so[so.length - 1] : so[0]); }
-  function tenBai(slug) { return 'Bài ' + slug.slice(4).replace('-', '–'); }
+  function tenBai(slug) { return laOnTap(slug) ? 'Ôn tập tổng hợp Bài ' + slug.slice(7).replace('-', '–') : 'Bài ' + slug.slice(4).replace('-', '–'); }
   function tenCap(ct, cap) { return (ct === 'chuong-trinh-hsk-2' ? 'HSK 2.0 · ' : '') + cap.toUpperCase().replace('HSK', 'HSK '); }
   var TRANG_NAY = khoaTuDuongDan(location.pathname);
   function tenTrangNay() {                                   // "HSK 1 · Bài 3 · Ôn tập từ vựng 2" từ dòng đường dẫn
@@ -118,7 +119,7 @@
 
   // Trang bài (…/bai-N/): dấu trạng thái trên từng thẻ / liên kết phần
   function veDauTich() {
-    if (!new RegExp('\\/' + RE_BAI + '\\/(index\\.html)?$').test(location.pathname)) return;
+    if (!new RegExp('\\/(?:' + RE_BAI + '|' + RE_ON + ')\\/(index\\.html)?$').test(location.pathname)) return;
     document.querySelectorAll('.grid a[href]').forEach(function (a) {
       var k = khoaTuDuongDan(a.pathname); if (!k) return;
       var x = PHAN.phan[k.khoa], cu = a.querySelector('.tk-dau'); if (cu) cu.remove();
@@ -169,6 +170,7 @@
       if (cho) cho.parentNode.insertBefore(o, cho.nextSibling);
     };
     if (moi.x.tt !== 'xong') return hien(moi.x.url, moi.x.ten || tenPhan(k.phan), 'Đang học dở');
+    if (laOnTap(k.slug)) return hien(k.ct + '/' + k.cap + '/' + k.slug + '/', tenCap(k.ct, k.cap) + ' · ' + tenBai(k.slug), 'Đang ôn tập');   // chọn phần khác để ôn tiếp
     taiBai(k.ct, k.cap, k.slug).then(function (b) {
       if (!b) return;
       var con = b.ds.filter(function (p) { var x = PHAN.phan[k.bai + '/' + p]; return !x || x.tt !== 'xong'; })[0];
@@ -187,11 +189,34 @@
   // 3. LƯỢT TRUY CẬP — mỗi lần mở trang một dòng (không cần đăng nhập)
   // =====================================================================
   var TK = BAT ? doc(K_TK) : null;
+  // Máy chủ chỉ nhận giao bài với mã "bai-…" / "kiem-tra-…". Phần của Ôn tập tổng hợp (hsk1/on-tap-1-5/…) gửi đi dưới mã hsk1/bai-1-5/…
+  // và đổi lại ngay khi nhận về, nên mọi nơi khác trên web chỉ thấy mã on-tap. (HSK 2.0 có bài gộp thật "h2/…/bai-1-2": không đụng tới.)
+  function maGui(k) { return String(k).replace(/^(hsk[^\/]*\/)on-tap-(\d+-\d+)(?=\/|$)/, '$1bai-$2'); }
+  function maNhan(k) { return String(k).replace(/^(hsk[^\/]*\/)bai-(\d+-\d+)(?=\/|$)/, '$1on-tap-$2'); }
+  function doiGui(a, d) {
+    if (a === 'gvGiaoBai') return Object.assign({}, d, { phan: [].concat(d.phan || []).map(function (p) { return Object.assign({}, p, { phan: maGui(p.phan) }); }) });
+    if (a === 'gvGiuc') return Object.assign({}, d, { muc: [].concat(d.muc || []).map(function (m) { return Object.assign({}, m, { phan: maGui(m.phan) }); }) });
+    if (a === 'gvMoBai' && !d.mo) { var bs = [].concat(d.bai || []); return Object.assign({}, d, { bai: bs.concat(bs.map(maGui).filter(function (b) { return bs.indexOf(b) < 0; })) }); }   // khoá: xoá cả dòng máy chủ tự mở khi giao
+    return d;
+  }
+  function doiNhan(d) {
+    [d, d.lop].forEach(function (o) {
+      if (!o || Array.isArray(o)) return;
+      ['giaoBai', 'giuc'].forEach(function (n) { if (Array.isArray(o[n])) o[n].forEach(function (g) { if (g && g.phan) g.phan = maNhan(g.phan); }); });
+      if (Array.isArray(o.moBai)) {
+        var co = {};
+        o.moBai = o.moBai.map(function (m) { return typeof m === 'string' ? maNhan(m) : Object.assign({}, m, { bai: maNhan(m.bai) }); })
+          .filter(function (m) { var k = typeof m === 'string' ? m : m.maLop + '|' + m.bai; if (co[k]) return false; co[k] = 1; return true; });
+      }
+    });
+    return d;
+  }
   function goi(action, data, giuKetNoi) {
+    data = doiGui(action, data || {});
     var body = JSON.stringify(Object.assign({ action: action, phien: TK && TK.phien }, data || {}));
     return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: body, keepalive: !!giuKetNoi })
       .then(function (r) { return r.json(); })
-      .then(function (d) { if (!d || !d.ok) { if (d && d.hetPhien) hetPhien(); throw new Error((d && d.loi) || 'Máy chủ không phản hồi'); } return d; });
+      .then(function (d) { if (!d || !d.ok) { if (d && d.hetPhien) hetPhien(); throw new Error((d && d.loi) || 'Máy chủ không phản hồi'); } return doiNhan(d); });
   }
   if (API) {
     var maPhien = ssDoc('qm-ma-phien'); if (!maPhien) { maPhien = Math.random().toString(36).slice(2, 10) + Date.now().toString(36); ssGhi('qm-ma-phien', maPhien); }

@@ -418,6 +418,7 @@
       '<div class="lt-xem-ct" hidden>' + L.kq.map(function (k) {
         return '<div class="lt-ct ' + (k.dung || k.tuDanhGia === 'dung' ? 'dung' : 'sai') + '"><b>' + k.stt + '.</b> ' + esc(k.deBai) + '<br>Đáp án: ' + tron(k.dapAn) + '<br>Bạn dịch: ' + tron(k.chon) + '</div>'; }).join('') + '</div></div>';
     if (LD) LD.xoa(khoaLD());
+    if (L.che === 'cau' && window.QM_PHAN) QM_PHAN.danhDau('xong');   // trạng thái phần (bài cô giao): trọn một lượt Dịch câu là xong
     if (window.QM_NK && L.nk) QM_NK.xongLuot(L.ma, L.giay);
     G.gui({ maLuot: L.ma, phan: 'dich', che: CHE, phienBanDe: DE.phienBanDe || '', hoTen: L.hoTen, lop: L.lop, batDau: L.batDau, giay: L.giay, soCau: tong, soDung: dungY,
       cau: L.kq.map(function (k) { return Object.assign({ phienBanDe: DE.phienBanDe || '' }, k); }) }, el.querySelector('.ot-luu'), 'Dịch Việt → Trung');

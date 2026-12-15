@@ -396,6 +396,10 @@
       }).join('') + '</div></div>';
     amThanh(tl >= 80 ? 'xong' : 'xongVua');
     if (LD) LD.xoa(khoaLD(BAI_DOC));
+    if (window.QM_PHAN) {                                     // trạng thái phần (bài cô giao): làm trọn một lượt là xong
+      if (PHAN === 'doc-hieu') QM_PHAN.xemTu(BAI_DOC.ma, '', P.bai.map(function (b) { return b.ma; }), []);   // Đọc hiểu: làm đủ các bài đọc
+      else if (PHAN !== 'tu-vung') QM_PHAN.danhDau('xong');   // Từ vựng: tính theo lượt Trộn tất cả ở khối trên (luyen-tap.js)
+    }
     if (window.QM_NK && L.nk) QM_NK.xongLuot(L.ma, L.giay);
     G.gui({ maLuot: L.ma, phan: PHAN + (BAI_DOC ? '-' + BAI_DOC.ma : ''), hoTen: L.hoTen, lop: L.lop, batDau: L.batDau, giay: L.giay, soCau: tong, soDung: dung,
       cau: L.kq.map(function (k) { var o = Object.assign({}, k); delete o.tenNhom; return o; }) }, el.querySelector('.ot-luu'), TEN);

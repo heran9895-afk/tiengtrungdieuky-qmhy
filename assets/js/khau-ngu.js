@@ -2,7 +2,7 @@
    - 10 gói nhỏ (5 dạng: nghe nhắc lại 6 · đặt câu 3+3 · nhìn hình 4 · thực tế 4 · nói đoạn 1) + gói tổng hợp rút ngẫu nhiên từ 10 gói.
    - Chia gói cho lớp: quay lần lượt từng bạn (tên chạy rồi dừng → gói), chia đều, nhớ gói đã làm để lần sau không trùng.
    - Gọi tên từng câu chỉ ở gói tổng hợp (dùng QM_GOI_TEN của goi-ten.js).
-   - Mỗi câu có đồng hồ; hết giờ tự sang câu sau. Làm hết gói mới hiện lời đề + đáp án tham khảo (cô chốt 02/12). Giọng: file Sulafat qua assets/am/ban-do.json, chưa có thì giọng máy.
+   - Mỗi câu có đồng hồ; hết giờ (hoặc bấm Xong) tự sang câu sau và chạy luôn, chỉ câu đầu bấm Bắt đầu (cô chốt 15/12). Làm hết gói mới hiện lời đề + đáp án tham khảo (cô chốt 02/12). Giọng: file Sulafat qua assets/am/ban-do.json, chưa có thì giọng máy.
    Dữ liệu: data/bai/khau-ngu-1-5.json (tools/khau_ngu/xuat.py). */
 (function () {
   'use strict';
@@ -105,18 +105,20 @@
       (laTongHop() ? '<div class="kn-hs"><button class="kn-b r" type="button" id="knGoiBan">🎲 Gọi bạn trả lời</button><span class="kn-ten an" id="knTenCau"></span></div>' : '') +
       noi + '<div id="knPha" class="kn-noi an"></div><div class="kn-dong an" id="knDong"></div>' +
       '<div class="kn-nut"><button class="kn-b c" type="button" id="knBd">▶ Bắt đầu</button><button class="kn-b v an" type="button" id="knXong">⏭ Xong, sang câu sau</button></div>';
-    if (laTongHop()) { $('#knGoiBan').onclick = goiTen; veTenCau(); }
+    if (laTongHop()) { $('#knGoiBan').onclick = function () { goiTen(); }; veTenCau(); }
     $('#knBd').onclick = function () { batDauCau(c); };
   }
-  function goiTen() {
-    if (!window.QM_GOI_TEN) return;
-    QM_GOI_TEN.mo({ khiChon: function (hs) { tenCau = hs.hoTen || ''; veTenCau(); }, khiHuy: function () {} });
+  function goiTen(tuChay) {                                  // tuChay === true: gọi được bạn rồi thì câu chạy luôn
+    if (!window.QM_GOI_TEN) { if (tuChay === true) chayLuon(); return; }
+    var my = phien;
+    QM_GOI_TEN.mo({ khiChon: function (hs) { tenCau = hs.hoTen || ''; veTenCau(); if (tuChay === true && my === phien) chayLuon(); }, khiHuy: function () {} });
   }
+  function chayLuon() { var b = $('#knBd'); if (i < C.length && b && !b.classList.contains('an')) batDauCau(C[i]); }   // bỏ qua nếu câu đã chạy
   function veTenCau() { var e = $('#knTenCau'); if (e) { e.textContent = tenCau ? '🙋 ' + tenCau : ''; e.classList.toggle('an', !tenCau); } }
   function sangCau() {
     phien++; clearInterval(hen); dungAm();
     i++; tenCau = ''; veCau();
-    if (laTongHop() && $('#knTuGoi').checked && i < C.length) goiTen();
+    if (i < C.length) { if (laTongHop() && $('#knTuGoi').checked) goiTen(true); else chayLuon(); }
     window.scrollTo(0, GOC_EL.getBoundingClientRect().top + window.scrollY - 90);
   }
   function hetCau() {   // hết giờ: báo xong rồi tự sang câu sau
@@ -129,7 +131,8 @@
     var my = phien, con = function () { if (my !== phien) throw 'huy'; };
     ac(); $('#knBd').classList.add('an');
     var xong = $('#knXong'); xong.classList.remove('an'); xong.onclick = sangCau;
-    var pha = $('#knPha');
+    var pha = $('#knPha'), nhac = $('#knThe .kn-noi > .kn-vi');
+    if (nhac) nhac.textContent = c.d === 'nghe' ? 'Nghe 2 lần rồi nhắc lại.' : 'Nghe câu hỏi rồi trả lời.';
     if (c.d === 'nghe') {
       pha.classList.remove('an'); pha.innerHTML = '<span class="kn-pha">🔊 Nghe lần 1</span>';
       dungAm(); var t0 = performance.now(), dai = 0;
@@ -151,6 +154,7 @@
     return '<div class="kn-da-mau"><span class="hanzi">' + esc(c.h) + '</span>' + loa(c.h) + '<div class="kn-py nho">' + esc(c.p) + '</div><div class="kn-vi">' + esc(c.v) + '</div></div>';
   }
   function veDapAn() {
+    if (window.QM_PHAN) QM_PHAN.danhDau('xong');              // làm trọn một gói: phần Khẩu ngữ đã xong (để cô giao bài theo dõi)
     var ten = GD.ten ? esc(GD.ten) + ' đã làm xong ' : 'Đã làm xong ';
     var nhom = {}, thu = []; C.forEach(function (c) { if (!nhom[c.d]) { nhom[c.d] = []; thu.push(c.d); } nhom[c.d].push(c); });
     var noi = thu.map(function (d) {

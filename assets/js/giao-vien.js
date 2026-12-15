@@ -123,7 +123,7 @@
           ds.push({ slug: slug, laBai: /^bai-\d/.test(slug), tenNgan: (tag ? tag.textContent.trim() : slug), tieuDe: h3 ? h3.textContent.trim() : '' });
         });
         var dsBai = ds.filter(function (b) { return b.laBai; });
-        ds.filter(function (b) { return !b.laBai; }).forEach(function (b) {   // Ôn tập tổng hợp, Trò chơi…: chỉ mở / khoá, không giao từng phần
+        ds.filter(function (b) { return !b.laBai; }).forEach(function (b) {   // Trò chơi…: chỉ mở / khoá; Ôn tập tổng hợp (15/12/2026) và bài kiểm tra: giao được
           b.khoa = (c.ct === 'chuong-trinh-hsk-2' ? 'h2/' : '') + c.cap + '/' + b.slug; b.ct = c.ct; b.cap = c.cap; b.phan = [];
           var tag = b.tenNgan; b.tenNgan = b.tieuDe.replace(/^[^\wÀ-ỹ]+/, '') || b.slug; b.tieuDe = tag; b.ten = (c.ct === 'chuong-trinh-hsk-2' ? 'HSK 2.0 · ' : '') + b.tenNgan;
           if (/^kiem-tra-/.test(b.slug)) {                 // bài kiểm tra (2026-11-05): giao được, có giờ bắt đầu / hạn nộp; học sinh chỉ thấy khi được giao
@@ -131,7 +131,17 @@
             b.phan = [{ p: 'bai-kiem-tra', ten: 'Bài kiểm tra', ma: '', k: b.khoa + '/bai-kiem-tra', tenDu: b.ten }];
           }
         });
-        return Promise.all(dsBai.map(function (b, i) {
+        // Ôn tập tổng hợp: các phần lấy theo thẻ ở trang on-tap-…/ (thêm phần / thêm trang ôn tập mới thì tự có ở đây)
+        var dsOn = ds.filter(function (b) { return c.ct === 'chuong-trinh-hsk' && /^on-tap-\d+-\d+$/.test(b.slug); }).map(function (b) {
+          return fetch(ROOT + c.ct + '/' + c.cap + '/' + b.slug + '/index.html').then(function (r) { if (!r.ok) throw r; return r.text(); }).then(function (h) {
+            new DOMParser().parseFromString(h, 'text/html').querySelectorAll('a.ot-the[href]').forEach(function (a) {
+              var p = (a.getAttribute('href').match(/^([a-z0-9-]+)\.html$/) || [])[1], h3 = a.querySelector('h3'); if (!p || !h3) return;
+              var ten = h3.textContent.trim().replace(/^\d+\.\s*/, '');
+              b.phan.push({ p: p, ten: ten, ma: '', k: b.khoa + '/' + p, tenDu: b.ten + ' · ' + ten });
+            });
+          }).catch(function () {});
+        });
+        return Promise.all(dsOn.concat(dsBai.map(function (b, i) {
           return fetch(ROOT + CT_DATA[c.ct] + b.slug + '.json' + (V ? '?v=' + V : '')).then(function (r) { return r.json(); }).catch(function () { return {}; }).then(function (d) {
             var tien = c.ct === 'chuong-trinh-hsk-2' ? 'h2/' : '', khoa = tien + c.cap + '/' + b.slug;
             var maBai = String(d.maBaiTap || '').replace(/-bai-tap$/, ''), so = b.slug.match(/\d+/g);
@@ -145,7 +155,7 @@
             b.phan.push({ p: 'bai-tap', ten: 'Bài tập', ma: maBai ? maBai + '-bai-tap' : '' });
             b.phan.forEach(function (p) { p.k = khoa + '/' + p.p; p.tenDu = b.ten + ' · ' + p.ten; });
           });
-        })).then(function () { c.bai = ds; return c; });
+        }))).then(function () { c.bai = ds; return c; });
       }).catch(function () { c.bai = []; return c; });
     }));
   }
@@ -947,7 +957,7 @@
         '<label>Hạn nộp<input type="datetime-local" name="hanNop" value="' + chuoiDL(han) + '" required></label>' +
         '<label>Lời nhắn cho học sinh <span class="gv-phu">(tuỳ chọn)</span><input name="ghiChu" maxlength="300" placeholder="VD: Làm trước buổi thứ Năm"></label>' +
         '<div class="gv-tom"></div><button type="submit" class="gv-nut chinh to">Giao bài</button>' +
-        '<p class="gv-trong">“Xong” = học sinh làm trọn một lượt (Bài tập, Ôn tập, Test: lượt Trộn tất cả · Từ vựng: xem đủ các từ chung (từ mở rộng không bắt buộc) · Ngữ pháp: xem đủ mọi điểm).</p></form></div></div>' +
+        '<p class="gv-trong">“Xong” = học sinh làm trọn một lượt (Bài tập, Ôn tập, Test: lượt Trộn tất cả · Từ vựng: xem đủ các từ chung (từ mở rộng không bắt buộc) · Ngữ pháp: xem đủ mọi điểm). <b>Ôn tập tổng hợp</b>: mỗi phần làm trọn một lượt (Từ vựng: lượt Trộn tất cả · Đọc hiểu: đủ các bài đọc · Khẩu ngữ: một gói · Dịch: một lượt Dịch câu).</p></form></div></div>' +
       '</div>' +
       '<div class="gv-the"><div class="gv-the-dau"><h3>🗂 Các đợt đã giao</h3></div><div class="gv-ds-dot"></div></div>';
     veDsBai(noi); veTom(noi); veDsDot(noi);
