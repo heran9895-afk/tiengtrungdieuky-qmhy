@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "mot-ngay",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我的一天",
+  "vi": "Một ngày của mình",
+  "cap": "HSK 1–2",
+  "dang": "Đoạn văn",
+  "dai": 44.4,
+  "cau": [
+   {
+    "han": "我叫小月，我是大学生。",
+    "py": "Wǒ jiào Xiǎoyuè, wǒ shì dàxuéshēng.",
+    "vi": "Mình tên là Tiểu Nguyệt, mình là sinh viên.",
+    "a": 0.3,
+    "b": 4.59
+   },
+   {
+    "han": "早上七点，我起床。",
+    "py": "Zǎoshang qī diǎn, wǒ qǐchuáng.",
+    "vi": "Bảy giờ sáng, mình thức dậy.",
+    "a": 5.29,
+    "b": 8.27
+   },
+   {
+    "han": "七点半，我吃早饭，我喜欢喝牛奶。",
+    "py": "Qī diǎn bàn, wǒ chī zǎofàn, wǒ xǐhuan hē niúnǎi.",
+    "vi": "Bảy rưỡi, mình ăn sáng, mình thích uống sữa.",
+    "a": 8.97,
+    "b": 14.33
+   },
+   {
+    "han": "八点，我坐车去学校。",
+    "py": "Bā diǎn, wǒ zuò chē qù xuéxiào.",
+    "vi": "Tám giờ, mình đi xe đến trường.",
+    "a": 15.03,
+    "b": 18.07
+   },
+   {
+    "han": "上午我有四节课。",
+    "py": "Shàngwǔ wǒ yǒu sì jié kè.",
+    "vi": "Buổi sáng mình có bốn tiết học.",
+    "a": 18.77,
+    "b": 21.59
+   },
+   {
+    "han": "中午，我和同学一起吃午饭。",
+    "py": "Zhōngwǔ, wǒ hé tóngxué yìqǐ chī wǔfàn.",
+    "vi": "Buổi trưa, mình ăn trưa cùng bạn học.",
+    "a": 22.29,
+    "b": 26.39
+   },
+   {
+    "han": "下午，我去图书馆看书。",
+    "py": "Xiàwǔ, wǒ qù túshūguǎn kàn shū.",
+    "vi": "Buổi chiều, mình đến thư viện đọc sách.",
+    "a": 27.09,
+    "b": 30.4
+   },
+   {
+    "han": "晚上，我在家做作业，也看电视。",
+    "py": "Wǎnshang, wǒ zài jiā zuò zuòyè, yě kàn diànshì.",
+    "vi": "Buổi tối, mình làm bài tập ở nhà, rồi xem tivi.",
+    "a": 31.1,
+    "b": 35.6
+   },
+   {
+    "han": "十点半，我睡觉。",
+    "py": "Shí diǎn bàn, wǒ shuìjiào.",
+    "vi": "Mười rưỡi, mình đi ngủ.",
+    "a": 36.3,
+    "b": 38.65
+   },
+   {
+    "han": "我的一天很忙，可是我很高兴。",
+    "py": "Wǒ de yì tiān hěn máng, kěshì wǒ hěn gāoxìng.",
+    "vi": "Một ngày của mình rất bận, nhưng mình rất vui.",
+    "a": 39.35,
+    "b": 43.72
+   }
+  ]
+ },
+ {
+  "id": "gia-dinh",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我的家",
+  "vi": "Gia đình mình",
+  "cap": "HSK 1–2",
+  "dang": "Đoạn văn",
+  "dai": 51.6,
+  "cau": [
+   {
+    "han": "我家有五口人。",
+    "py": "Wǒ jiā yǒu wǔ kǒu rén.",
+    "vi": "Nhà mình có năm người.",
+    "a": 0.3,
+    "b": 3.46
+   },
+   {
+    "han": "爸爸、妈妈、哥哥、妹妹和我。",
+    "py": "Bàba, māma, gēge, mèimei hé wǒ.",
+    "vi": "Bố, mẹ, anh trai, em gái và mình.",
+    "a": 4.16,
+    "b": 10.14
+   },
+   {
+    "han": "我爸爸是医生，他在医院工作。",
+    "py": "Wǒ bàba shì yīshēng, tā zài yīyuàn gōngzuò.",
+    "vi": "Bố mình là bác sĩ, bố làm việc ở bệnh viện.",
+    "a": 10.84,
+    "b": 15.72
+   },
+   {
+    "han": "我妈妈是老师，她很喜欢她的学生。",
+    "py": "Wǒ māma shì lǎoshī, tā hěn xǐhuan tā de xué·shēng.",
+    "vi": "Mẹ mình là giáo viên, mẹ rất quý học sinh của mẹ.",
+    "a": 16.42,
+    "b": 21.78
+   },
+   {
+    "han": "我哥哥今年二十岁，他是大学生。",
+    "py": "Wǒ gēge jīnnián èrshí suì, tā shì dàxuéshēng.",
+    "vi": "Anh trai mình năm nay hai mươi tuổi, anh ấy là sinh viên.",
+    "a": 22.48,
+    "b": 27.89
+   },
+   {
+    "han": "我妹妹八岁，她喜欢唱歌。",
+    "py": "Wǒ mèimei bā suì, tā xǐhuan chàng gē.",
+    "vi": "Em gái mình tám tuổi, em ấy thích hát.",
+    "a": 28.59,
+    "b": 32.86
+   },
+   {
+    "han": "我们家还有一只小猫。",
+    "py": "Wǒmen jiā hái yǒu yì zhī xiǎo māo.",
+    "vi": "Nhà mình còn có một chú mèo.",
+    "a": 33.56,
+    "b": 36.36
+   },
+   {
+    "han": "晚上，我们一起吃饭，一起看电视。",
+    "py": "Wǎnshang, wǒmen yìqǐ chī fàn, yìqǐ kàn diànshì.",
+    "vi": "Buổi tối, cả nhà cùng ăn cơm, cùng xem tivi.",
+    "a": 37.06,
+    "b": 42.13
+   },
+   {
+    "han": "周末，爸爸妈妈带我们去公园。",
+    "py": "Zhōumò, bàba māma dài wǒmen qù gōngyuán.",
+    "vi": "Cuối tuần, bố mẹ đưa bọn mình đi công viên.",
+    "a": 42.83,
+    "b": 47.53
+   },
+   {
+    "han": "我很爱我的家人。",
+    "py": "Wǒ hěn ài wǒ de jiārén.",
+    "vi": "Mình rất yêu người nhà của mình.",
+    "a": 48.23,
+    "b": 50.89
+   }
+  ]
+ },
+ {
+  "id": "ban-than",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我的好朋友",
+  "vi": "Người bạn thân của mình",
+  "cap": "HSK 1–2",
+  "dang": "Đoạn văn",
+  "dai": 47.5,
+  "cau": [
+   {
+    "han": "我有一个好朋友，她叫王小月。",
+    "py": "Wǒ yǒu yí ge hǎo péngyou, tā jiào Wáng Xiǎoyuè.",
+    "vi": "Mình có một người bạn thân, bạn ấy tên là Vương Tiểu Nguyệt.",
+    "a": 0.3,
+    "b": 5.93
+   },
+   {
+    "han": "她是中国人，今年二十岁。",
+    "py": "Tā shì Zhōngguó rén, jīnnián èrshí suì.",
+    "vi": "Bạn ấy là người Trung Quốc, năm nay hai mươi tuổi.",
+    "a": 6.63,
+    "b": 11.04
+   },
+   {
+    "han": "她是大学生，在北京学习。",
+    "py": "Tā shì dàxuéshēng, zài Běijīng xuéxí.",
+    "vi": "Bạn ấy là sinh viên, học ở Bắc Kinh.",
+    "a": 11.74,
+    "b": 15.82
+   },
+   {
+    "han": "她很高，也很漂亮。",
+    "py": "Tā hěn gāo, yě hěn piàoliang.",
+    "vi": "Bạn ấy rất cao, cũng rất xinh.",
+    "a": 16.52,
+    "b": 19.17
+   },
+   {
+    "han": "她喜欢看书，也喜欢唱歌。",
+    "py": "Tā xǐhuan kàn shū, yě xǐhuan chànggē.",
+    "vi": "Bạn ấy thích đọc sách, cũng thích hát.",
+    "a": 19.87,
+    "b": 23.47
+   },
+   {
+    "han": "我们常常一起去图书馆。",
+    "py": "Wǒmen chángcháng yìqǐ qù túshūguǎn.",
+    "vi": "Bọn mình thường cùng nhau đến thư viện.",
+    "a": 24.17,
+    "b": 27.74
+   },
+   {
+    "han": "星期六，我们一起去商店买东西。",
+    "py": "Xīngqīliù, wǒmen yìqǐ qù shāngdiàn mǎi dōngxi.",
+    "vi": "Thứ Bảy, bọn mình cùng đi cửa hàng mua đồ.",
+    "a": 28.44,
+    "b": 33.21
+   },
+   {
+    "han": "她教我说汉语，我教她说越南语。",
+    "py": "Tā jiāo wǒ shuō Hànyǔ, wǒ jiāo tā shuō Yuènányǔ.",
+    "vi": "Bạn ấy dạy mình nói tiếng Trung, mình dạy bạn ấy nói tiếng Việt.",
+    "a": 33.91,
+    "b": 39.01
+   },
+   {
+    "han": "我说错了，她就告诉我怎么说。",
+    "py": "Wǒ shuō cuò le, tā jiù gàosu wǒ zěnme shuō.",
+    "vi": "Mình nói sai, bạn ấy liền chỉ cho mình cách nói.",
+    "a": 39.71,
+    "b": 43.76
+   },
+   {
+    "han": "她是我最好的朋友。",
+    "py": "Tā shì wǒ zuì hǎo de péngyou.",
+    "vi": "Bạn ấy là người bạn thân nhất của mình.",
+    "a": 44.46,
+    "b": 46.8
+   }
+  ]
+ },
+ {
+  "id": "truong-hoc",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我的学校",
+  "vi": "Trường của mình",
+  "cap": "HSK 1–4",
+  "dang": "Đoạn văn",
+  "dai": 53.9,
+  "cau": [
+   {
+    "han": "我是中学生，我的学校很大，也很漂亮。",
+    "py": "Wǒ shì zhōngxuéshēng, wǒ de xuéxiào hěn dà, yě hěn piàoliang.",
+    "vi": "Mình là học sinh trung học, trường của mình rất to, cũng rất đẹp.",
+    "a": 0.3,
+    "b": 6.21
+   },
+   {
+    "han": "学校里有很多树，也有很多花。",
+    "py": "Xuéxiào li yǒu hěn duō shù, yě yǒu hěn duō huā.",
+    "vi": "Trong trường có rất nhiều cây, cũng có rất nhiều hoa.",
+    "a": 6.91,
+    "b": 11.45
+   },
+   {
+    "han": "我们的教室在三楼，班里有四十个学生。",
+    "py": "Wǒmen de jiàoshì zài sān lóu, bān li yǒu sìshí ge xué·shēng.",
+    "vi": "Lớp học của bọn mình ở tầng ba, trong lớp có bốn mươi học sinh.",
+    "a": 12.15,
+    "b": 17.89
+   },
+   {
+    "han": "我们的汉语老师是中国人。",
+    "py": "Wǒmen de Hànyǔ lǎoshī shì Zhōngguó rén.",
+    "vi": "Cô giáo tiếng Trung của bọn mình là người Trung Quốc.",
+    "a": 18.59,
+    "b": 21.79
+   },
+   {
+    "han": "她上课很认真，也很有意思。",
+    "py": "Tā shàngkè hěn rènzhēn, yě hěn yǒu yìsi.",
+    "vi": "Cô ấy dạy rất nghiêm túc, cũng rất thú vị.",
+    "a": 22.49,
+    "b": 26.35
+   },
+   {
+    "han": "下课以后，我们常常去操场打篮球。",
+    "py": "Xiàkè yǐhòu, wǒmen chángcháng qù cāochǎng dǎ lánqiú.",
+    "vi": "Sau khi hết tiết, bọn mình thường ra sân chơi bóng rổ.",
+    "a": 27.05,
+    "b": 32.05
+   },
+   {
+    "han": "中午，我们在学校食堂吃午饭。",
+    "py": "Zhōngwǔ, wǒmen zài xuéxiào shítáng chī wǔfàn.",
+    "vi": "Buổi trưa, bọn mình ăn trưa ở căng-tin trường.",
+    "a": 32.75,
+    "b": 36.71
+   },
+   {
+    "han": "食堂的饭菜又便宜又好吃。",
+    "py": "Shítáng de fàncài yòu piányi yòu hǎochī.",
+    "vi": "Cơm ở căng-tin vừa rẻ vừa ngon.",
+    "a": 37.41,
+    "b": 41.51
+   },
+   {
+    "han": "放学以后，我和同学一起骑自行车回家。",
+    "py": "Fàngxué yǐhòu, wǒ hé tóngxué yìqǐ qí zìxíngchē huí jiā.",
+    "vi": "Tan học, mình cùng bạn học đạp xe về nhà.",
+    "a": 42.21,
+    "b": 47.73
+   },
+   {
+    "han": "我很喜欢我的学校，也很喜欢我的同学。",
+    "py": "Wǒ hěn xǐhuan wǒ de xuéxiào, yě hěn xǐhuan wǒ de tóngxué.",
+    "vi": "Mình rất thích trường của mình, cũng rất thích các bạn học của mình.",
+    "a": 48.43,
+    "b": 53.22
+   }
+  ]
+ },
+ {
+  "id": "so-thich",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我的爱好",
+  "vi": "Sở thích của mình",
+  "cap": "HSK 1–3",
+  "dang": "Đoạn văn",
+  "dai": 51.3,
+  "cau": [
+   {
+    "han": "我的爱好是听音乐和唱歌。",
+    "py": "Wǒ de àihào shì tīng yīnyuè hé chànggē.",
+    "vi": "Sở thích của mình là nghe nhạc và hát.",
+    "a": 0.3,
+    "b": 5.08
+   },
+   {
+    "han": "我每天晚上都听一会儿中国歌。",
+    "py": "Wǒ měi tiān wǎnshang dōu tīng yíhuìr Zhōngguó gē.",
+    "vi": "Tối nào mình cũng nghe bài hát Trung Quốc một lúc.",
+    "a": 5.78,
+    "b": 11.72
+   },
+   {
+    "han": "我也喜欢运动，特别是打篮球。",
+    "py": "Wǒ yě xǐhuan yùndòng, tèbié shì dǎ lánqiú.",
+    "vi": "Mình cũng thích thể thao, nhất là đánh bóng rổ.",
+    "a": 12.42,
+    "b": 17.49
+   },
+   {
+    "han": "周末，我常常和朋友去公园跑步。",
+    "py": "Zhōumò, wǒ chángcháng hé péngyou qù gōngyuán pǎobù.",
+    "vi": "Cuối tuần, mình thường cùng bạn bè ra công viên chạy bộ.",
+    "a": 18.19,
+    "b": 23.3
+   },
+   {
+    "han": "我妹妹喜欢画画儿。",
+    "py": "Wǒ mèimei xǐhuan huà huàr.",
+    "vi": "Em gái mình thích vẽ tranh.",
+    "a": 24.0,
+    "b": 26.64
+   },
+   {
+    "han": "她画的小猫非常可爱。",
+    "py": "Tā huà de xiǎo māo fēicháng kě'ài.",
+    "vi": "Chú mèo em ấy vẽ cực kỳ đáng yêu.",
+    "a": 27.34,
+    "b": 30.42
+   },
+   {
+    "han": "我爸爸喜欢看新闻，也喜欢喝茶。",
+    "py": "Wǒ bàba xǐhuan kàn xīnwén, yě xǐhuan hē chá.",
+    "vi": "Bố mình thích xem thời sự, cũng thích uống trà.",
+    "a": 31.12,
+    "b": 36.67
+   },
+   {
+    "han": "我妈妈喜欢做饭，她做的菜特别好吃。",
+    "py": "Wǒ māma xǐhuan zuòfàn, tā zuò de cài tèbié hǎochī.",
+    "vi": "Mẹ mình thích nấu ăn, món mẹ nấu ngon cực kì.",
+    "a": 37.37,
+    "b": 43.05
+   },
+   {
+    "han": "你的爱好是什么？",
+    "py": "Nǐ de àihào shì shénme?",
+    "vi": "Sở thích của bạn là gì?",
+    "a": 43.75,
+    "b": 45.84
+   },
+   {
+    "han": "有空的时候，我们一起去唱歌吧！",
+    "py": "Yǒu kòng de shíhou, wǒmen yìqǐ qù chànggē ba!",
+    "vi": "Lúc nào rảnh, bọn mình cùng đi hát nhé!",
+    "a": 46.54,
+    "b": 50.65
+   }
+  ]
+ },
+ {
+  "id": "thoi-tiet",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "今天的天气",
+  "vi": "Thời tiết hôm nay",
+  "cap": "HSK 1–2",
+  "dang": "Đoạn văn",
+  "dai": 47.7,
+  "cau": [
+   {
+    "han": "今天天气很好，不冷也不热。",
+    "py": "Jīntiān tiānqì hěn hǎo, bù lěng yě bú rè.",
+    "vi": "Hôm nay thời tiết rất đẹp, không lạnh cũng không nóng.",
+    "a": 0.3,
+    "b": 4.78
+   },
+   {
+    "han": "太阳出来了，外边一点儿风也没有。",
+    "py": "Tài·yáng chū·lái le, wàibian yìdiǎnr fēng yě méi·yǒu.",
+    "vi": "Mặt trời lên rồi, bên ngoài không có chút gió nào.",
+    "a": 5.48,
+    "b": 10.18
+   },
+   {
+    "han": "昨天下了一天雨，非常冷。",
+    "py": "Zuótiān xiàle yì tiān yǔ, fēicháng lěng.",
+    "vi": "Hôm qua mưa cả ngày, cực kỳ lạnh.",
+    "a": 10.88,
+    "b": 14.73
+   },
+   {
+    "han": "我穿了很多衣服，还是觉得冷。",
+    "py": "Wǒ chuānle hěn duō yīfu, háishi juéde lěng.",
+    "vi": "Mình mặc rất nhiều áo mà vẫn thấy lạnh.",
+    "a": 15.43,
+    "b": 19.32
+   },
+   {
+    "han": "今天天气这么好，我想出去走一走。",
+    "py": "Jīntiān tiānqì zhème hǎo, wǒ xiǎng chū·qù zǒu yi zǒu.",
+    "vi": "Hôm nay trời đẹp thế này, mình muốn ra ngoài đi dạo một chút.",
+    "a": 20.02,
+    "b": 25.07
+   },
+   {
+    "han": "听说明天也是晴天。",
+    "py": "Tīngshuō míngtiān yě shì qíngtiān.",
+    "vi": "Nghe nói ngày mai trời cũng nắng.",
+    "a": 25.77,
+    "b": 28.95
+   },
+   {
+    "han": "明天是星期六，我不用上课。",
+    "py": "Míngtiān shì xīngqīliù, wǒ búyòng shàngkè.",
+    "vi": "Ngày mai là thứ Bảy, mình không phải đi học.",
+    "a": 29.65,
+    "b": 33.88
+   },
+   {
+    "han": "我打算和朋友去公园玩儿。",
+    "py": "Wǒ dǎ·suàn hé péngyou qù gōngyuán wánr.",
+    "vi": "Mình định cùng bạn đi công viên chơi.",
+    "a": 34.58,
+    "b": 37.86
+   },
+   {
+    "han": "我们还要一起去饭店吃饭。",
+    "py": "Wǒmen hái yào yìqǐ qù fàndiàn chīfàn.",
+    "vi": "Bọn mình sẽ cùng đi nhà hàng ăn cơm nữa.",
+    "a": 38.56,
+    "b": 41.92
+   },
+   {
+    "han": "天气好的时候，心情也会很好。",
+    "py": "Tiānqì hǎo de shíhou, xīnqíng yě huì hěn hǎo.",
+    "vi": "Khi thời tiết đẹp, tâm trạng cũng sẽ rất tốt.",
+    "a": 42.62,
+    "b": 47.01
+   }
+  ]
+ },
+ {
+  "id": "di-hoc",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我怎么去学校",
+  "vi": "Mình đi học bằng gì",
+  "cap": "HSK 1–3",
+  "dang": "Đoạn văn",
+  "dai": 50.9,
+  "cau": [
+   {
+    "han": "我家离学校不太远，大概三公里。",
+    "py": "Wǒ jiā lí xuéxiào bú tài yuǎn, dàgài sān gōnglǐ.",
+    "vi": "Nhà mình cách trường không xa lắm, khoảng ba cây số.",
+    "a": 0.3,
+    "b": 5.39
+   },
+   {
+    "han": "以前我每天坐公共汽车去学校。",
+    "py": "Yǐqián wǒ měi tiān zuò gōnggòng qìchē qù xuéxiào.",
+    "vi": "Trước đây ngày nào mình cũng đi xe buýt đến trường.",
+    "a": 6.09,
+    "b": 10.63
+   },
+   {
+    "han": "公共汽车上人很多，常常没有座位。",
+    "py": "Gōnggòng qìchē shang rén hěn duō, chángcháng méi·yǒu zuò·wèi.",
+    "vi": "Trên xe buýt rất đông người, thường không có chỗ ngồi.",
+    "a": 11.33,
+    "b": 15.93
+   },
+   {
+    "han": "今年爸爸给我买了一辆自行车。",
+    "py": "Jīnnián bàba gěi wǒ mǎile yí liàng zìxíngchē.",
+    "vi": "Năm nay bố mua cho mình một chiếc xe đạp.",
+    "a": 16.63,
+    "b": 20.56
+   },
+   {
+    "han": "现在我每天骑自行车去学校。",
+    "py": "Xiànzài wǒ měi tiān qí zìxíngchē qù xuéxiào.",
+    "vi": "Bây giờ ngày nào mình cũng đạp xe đến trường.",
+    "a": 21.26,
+    "b": 25.35
+   },
+   {
+    "han": "骑车只要十五分钟，比坐车快多了。",
+    "py": "Qí chē zhǐyào shíwǔ fēnzhōng, bǐ zuò chē kuài duō le.",
+    "vi": "Đạp xe chỉ mất mười lăm phút, nhanh hơn đi xe buýt nhiều.",
+    "a": 26.05,
+    "b": 30.88
+   },
+   {
+    "han": "下雨的时候，妈妈开车送我去。",
+    "py": "Xià yǔ de shíhou, māma kāichē sòng wǒ qù.",
+    "vi": "Lúc trời mưa, mẹ lái xe đưa mình đi.",
+    "a": 31.58,
+    "b": 35.37
+   },
+   {
+    "han": "我的同学小明家很近，他走路去学校。",
+    "py": "Wǒ de tóngxué Xiǎo Míng jiā hěn jìn, tā zǒulù qù xuéxiào.",
+    "vi": "Nhà bạn học Tiểu Minh của mình rất gần, bạn ấy đi bộ đến trường.",
+    "a": 36.07,
+    "b": 41.68
+   },
+   {
+    "han": "骑自行车不但很方便，而且对身体好。",
+    "py": "Qí zìxíngchē búdàn hěn fāngbiàn, érqiě duì shēntǐ hǎo.",
+    "vi": "Đạp xe không những rất tiện mà còn tốt cho sức khỏe.",
+    "a": 42.38,
+    "b": 47.26
+   },
+   {
+    "han": "你每天怎么去学校？",
+    "py": "Nǐ měi tiān zěnme qù xuéxiào?",
+    "vi": "Mỗi ngày bạn đến trường bằng gì?",
+    "a": 47.96,
+    "b": 50.2
+   }
+  ]
+ },
+ {
+  "id": "sinh-nhat",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "过生日",
+  "vi": "Đón sinh nhật",
+  "cap": "HSK 1–4",
+  "dang": "Đoạn văn",
+  "dai": 51.7,
+  "cau": [
+   {
+    "han": "今天是我的生日，我十八岁了。",
+    "py": "Jīntiān shì wǒ de shēngrì, wǒ shíbā suì le.",
+    "vi": "Hôm nay là sinh nhật mình, mình mười tám tuổi rồi.",
+    "a": 0.3,
+    "b": 5.3
+   },
+   {
+    "han": "早上妈妈给我做了我最喜欢吃的菜。",
+    "py": "Zǎoshang māma gěi wǒ zuòle wǒ zuì xǐhuan chī de cài.",
+    "vi": "Buổi sáng mẹ nấu cho mình món mình thích ăn nhất.",
+    "a": 6.0,
+    "b": 11.79
+   },
+   {
+    "han": "在越南，年轻人常常和朋友一起过生日。",
+    "py": "Zài Yuènán, niánqīng rén chángcháng hé péngyou yìqǐ guò shēngrì.",
+    "vi": "Ở Việt Nam, người trẻ thường đón sinh nhật cùng bạn bè.",
+    "a": 12.49,
+    "b": 18.63
+   },
+   {
+    "han": "爸爸送给我一台新手机。",
+    "py": "Bàba sòng gěi wǒ yì tái xīn shǒujī.",
+    "vi": "Bố tặng mình một chiếc điện thoại mới.",
+    "a": 19.33,
+    "b": 23.33
+   },
+   {
+    "han": "晚上我的几个好朋友都来我家了。",
+    "py": "Wǎnshang wǒ de jǐ ge hǎo péngyou dōu lái wǒ jiā le.",
+    "vi": "Buổi tối mấy người bạn thân của mình đều đến nhà mình.",
+    "a": 24.03,
+    "b": 28.88
+   },
+   {
+    "han": "他们给我买了一个很大的蛋糕。",
+    "py": "Tāmen gěi wǒ mǎile yí ge hěn dà de dàngāo.",
+    "vi": "Các bạn mua cho mình một chiếc bánh kem rất to.",
+    "a": 29.58,
+    "b": 33.23
+   },
+   {
+    "han": "我们一起唱生日歌，吃蛋糕。",
+    "py": "Wǒmen yìqǐ chàng shēngrì gē, chī dàngāo.",
+    "vi": "Bọn mình cùng hát bài chúc mừng sinh nhật, ăn bánh kem.",
+    "a": 33.93,
+    "b": 37.79
+   },
+   {
+    "han": "朋友们祝我生日快乐。",
+    "py": "Péngyoumen zhù wǒ shēngrì kuàilè.",
+    "vi": "Các bạn chúc mình sinh nhật vui vẻ.",
+    "a": 38.49,
+    "b": 41.34
+   },
+   {
+    "han": "我收到了很多礼物，非常感动。",
+    "py": "Wǒ shōudàole hěn duō lǐwù, fēicháng gǎndòng.",
+    "vi": "Mình nhận được rất nhiều quà, vô cùng cảm động.",
+    "a": 42.04,
+    "b": 46.32
+   },
+   {
+    "han": "这是我过得最快乐的一个生日。",
+    "py": "Zhè shì wǒ guò de zuì kuàilè de yí ge shēngrì.",
+    "vi": "Đây là sinh nhật vui nhất mà mình từng đón.",
+    "a": 47.02,
+    "b": 51.01
+   }
+  ]
+ },
+ {
+  "id": "phong-cua-minh",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我的房间",
+  "vi": "Phòng của mình",
+  "cap": "HSK 1–4",
+  "dang": "Đoạn văn",
+  "dai": 44.5,
+  "cau": [
+   {
+    "han": "我的房间不大，但是很干净。",
+    "py": "Wǒ de fángjiān bú dà, dànshì hěn gānjìng.",
+    "vi": "Phòng của mình không to, nhưng rất sạch sẽ.",
+    "a": 0.3,
+    "b": 4.84
+   },
+   {
+    "han": "门的左边是我的床。",
+    "py": "Mén de zuǒbian shì wǒ de chuáng.",
+    "vi": "Bên trái cửa là giường của mình.",
+    "a": 5.54,
+    "b": 8.05
+   },
+   {
+    "han": "床旁边有一把椅子。",
+    "py": "Chuáng pángbiān yǒu yì bǎ yǐzi.",
+    "vi": "Bên cạnh giường có một cái ghế.",
+    "a": 8.75,
+    "b": 11.38
+   },
+   {
+    "han": "窗户下边是我的桌子。",
+    "py": "Chuānghu xiàbian shì wǒ de zhuōzi.",
+    "vi": "Bên dưới cửa sổ là bàn của mình.",
+    "a": 12.08,
+    "b": 14.79
+   },
+   {
+    "han": "桌子上有一台电脑和很多书。",
+    "py": "Zhuōzi shang yǒu yì tái diànnǎo hé hěn duō shū.",
+    "vi": "Trên bàn có một chiếc máy tính và rất nhiều sách.",
+    "a": 15.49,
+    "b": 19.55
+   },
+   {
+    "han": "我常常在这里学习、上网。",
+    "py": "Wǒ chángcháng zài zhè·lǐ xuéxí, shàngwǎng.",
+    "vi": "Mình thường học bài, lên mạng ở đây.",
+    "a": 20.25,
+    "b": 23.78
+   },
+   {
+    "han": "墙上有一张越南地图。",
+    "py": "Qiáng shang yǒu yì zhāng Yuènán dìtú.",
+    "vi": "Trên tường có một tấm bản đồ Việt Nam.",
+    "a": 24.48,
+    "b": 28.04
+   },
+   {
+    "han": "地图旁边是我和家人的照片。",
+    "py": "Dìtú pángbiān shì wǒ hé jiārén de zhàopiàn.",
+    "vi": "Bên cạnh bản đồ là ảnh của mình và gia đình.",
+    "a": 28.74,
+    "b": 32.27
+   },
+   {
+    "han": "晚上我喜欢坐在床上听音乐。",
+    "py": "Wǎnshang wǒ xǐhuan zuò zài chuáng shang tīng yīnyuè.",
+    "vi": "Buổi tối mình thích ngồi trên giường nghe nhạc.",
+    "a": 32.97,
+    "b": 36.99
+   },
+   {
+    "han": "我很喜欢我的房间，因为在这里我觉得很舒服。",
+    "py": "Wǒ hěn xǐhuan wǒ de fángjiān, yīn·wèi zài zhè·lǐ wǒ juéde hěn shūfu.",
+    "vi": "Mình rất thích phòng của mình, vì ở đây mình thấy rất thoải mái.",
+    "a": 37.69,
+    "b": 43.84
+   }
+  ]
+ },
+ {
+  "id": "di-kham-benh",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "去医院看病",
+  "vi": "Đi khám bệnh",
+  "cap": "HSK 1–4",
+  "dang": "Đoạn văn",
+  "dai": 47.7,
+  "cau": [
+   {
+    "han": "昨天晚上我觉得很不舒服。",
+    "py": "Zuótiān wǎnshang wǒ juéde hěn bù shūfu.",
+    "vi": "Tối hôm qua mình thấy trong người rất khó chịu.",
+    "a": 0.3,
+    "b": 4.78
+   },
+   {
+    "han": "我的头很疼，还有一点儿发烧。",
+    "py": "Wǒ de tóu hěn téng, hái yǒu yìdiǎnr fāshāo.",
+    "vi": "Đầu mình rất đau, còn hơi sốt nữa.",
+    "a": 5.48,
+    "b": 10.05
+   },
+   {
+    "han": "今天早上妈妈带我去医院看病。",
+    "py": "Jīntiān zǎoshang māma dài wǒ qù yīyuàn kànbìng.",
+    "vi": "Sáng nay mẹ đưa mình đến bệnh viện khám bệnh.",
+    "a": 10.75,
+    "b": 14.79
+   },
+   {
+    "han": "医院里人很多，我们等了半个小时。",
+    "py": "Yīyuàn li rén hěn duō, wǒmen děngle bàn ge xiǎoshí.",
+    "vi": "Trong bệnh viện rất đông người, mẹ con mình đợi nửa tiếng.",
+    "a": 15.49,
+    "b": 20.31
+   },
+   {
+    "han": "医生问我哪儿不舒服。",
+    "py": "Yīshēng wèn wǒ nǎr bù shūfu.",
+    "vi": "Bác sĩ hỏi mình khó chịu ở đâu.",
+    "a": 21.01,
+    "b": 23.75
+   },
+   {
+    "han": "他给我检查了一下身体。",
+    "py": "Tā gěi wǒ jiǎnchále yíxià shēntǐ.",
+    "vi": "Bác sĩ khám qua cho mình.",
+    "a": 24.45,
+    "b": 27.31
+   },
+   {
+    "han": "医生说我感冒了，问题不大。",
+    "py": "Yīshēng shuō wǒ gǎnmào le, wèntí bú dà.",
+    "vi": "Bác sĩ nói mình bị cảm, không có gì nghiêm trọng.",
+    "a": 28.01,
+    "b": 31.72
+   },
+   {
+    "han": "他给我开了一些药，让我多喝水。",
+    "py": "Tā gěi wǒ kāile yìxiē yào, ràng wǒ duō hē shuǐ.",
+    "vi": "Bác sĩ kê cho mình ít thuốc, dặn mình uống nhiều nước.",
+    "a": 32.42,
+    "b": 37.05
+   },
+   {
+    "han": "我每天吃三次药，在家好好休息。",
+    "py": "Wǒ měi tiān chī sān cì yào, zài jiā hǎohǎo xiūxi.",
+    "vi": "Mỗi ngày mình uống thuốc ba lần, ở nhà nghỉ ngơi đàng hoàng.",
+    "a": 37.75,
+    "b": 42.9
+   },
+   {
+    "han": "三天以后，我的病就好了。",
+    "py": "Sān tiān yǐhòu, wǒ de bìng jiù hǎo le.",
+    "vi": "Ba ngày sau là mình khỏi bệnh rồi.",
+    "a": 43.6,
+    "b": 46.96
+   }
+  ]
+ },
+ {
+  "id": "don-tet",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "过春节",
+  "vi": "Đón Tết",
+  "cap": "HSK 1–4",
+  "dang": "Đoạn văn",
+  "dai": 57.0,
+  "cau": [
+   {
+    "han": "春节是越南人最重要的节日。",
+    "py": "Chūnjié shì Yuènán rén zuì zhòngyào de jiérì.",
+    "vi": "Tết là ngày lễ quan trọng nhất của người Việt Nam.",
+    "a": 0.3,
+    "b": 4.69
+   },
+   {
+    "han": "春节以前，大家都要打扫房子，买很多好吃的东西。",
+    "py": "Chūnjié yǐqián, dàjiā dōu yào dǎsǎo fángzi, mǎi hěn duō hǎochī de dōngxi.",
+    "vi": "Trước Tết, mọi người đều dọn dẹp nhà cửa, mua rất nhiều đồ ăn ngon.",
+    "a": 5.39,
+    "b": 12.64
+   },
+   {
+    "han": "在外地工作的人都要回老家过年。",
+    "py": "Zài wàidì gōngzuò de rén dōu yào huí lǎojiā guònián.",
+    "vi": "Những người làm việc xa quê đều về quê ăn Tết.",
+    "a": 13.34,
+    "b": 17.83
+   },
+   {
+    "han": "我们全家人一起包粽子。",
+    "py": "Wǒmen quánjiā rén yìqǐ bāo zòngzi.",
+    "vi": "Cả nhà mình cùng gói bánh chưng.",
+    "a": 18.53,
+    "b": 21.91
+   },
+   {
+    "han": "北方人喜欢在家里放桃花。",
+    "py": "Běifāng rén xǐhuan zài jiā li fàng táohuā.",
+    "vi": "Người miền Bắc thích chưng hoa đào trong nhà.",
+    "a": 22.61,
+    "b": 26.31
+   },
+   {
+    "han": "春节前一天晚上，全家人在一起吃饭。",
+    "py": "Chūnjié qián yì tiān wǎnshang, quánjiā rén zài yìqǐ chīfàn.",
+    "vi": "Tối hôm trước Tết, cả nhà quây quần ăn cơm.",
+    "a": 27.01,
+    "b": 32.19
+   },
+   {
+    "han": "大年初一，我们穿上新衣服去看望爷爷奶奶。",
+    "py": "Dànián chūyī, wǒmen chuānshang xīn yīfu qù kànwàng yéye nǎinai.",
+    "vi": "Mùng Một Tết, bọn mình mặc quần áo mới đi thăm ông bà nội.",
+    "a": 32.89,
+    "b": 38.91
+   },
+   {
+    "han": "大家见面的时候都说新年快乐。",
+    "py": "Dàjiā jiànmiàn de shíhou dōu shuō xīnnián kuàilè.",
+    "vi": "Khi gặp nhau, mọi người đều chúc năm mới vui vẻ.",
+    "a": 39.61,
+    "b": 44.03
+   },
+   {
+    "han": "大人会给孩子们红包，祝他们身体健康。",
+    "py": "Dàren huì gěi háizimen hóngbāo, zhù tāmen shēntǐ jiànkāng.",
+    "vi": "Người lớn lì xì cho trẻ con, chúc các em mạnh khỏe.",
+    "a": 44.73,
+    "b": 49.88
+   },
+   {
+    "han": "越南的春节非常热闹，我最喜欢过春节了。",
+    "py": "Yuènán de Chūnjié fēicháng rènao, wǒ zuì xǐhuan guò Chūnjié le.",
+    "vi": "Tết Việt Nam vô cùng náo nhiệt, mình thích nhất là đón Tết.",
+    "a": 50.58,
+    "b": 56.31
+   }
+  ]
+ },
+ {
+  "id": "cong-viec",
+  "nhom": "Đoạn văn theo chủ đề · HSK 1–4",
+  "zh": "我的工作",
+  "vi": "Công việc của mình",
+  "cap": "HSK 1–4",
+  "dang": "Đoạn văn",
+  "dai": 56.6,
+  "cau": [
+   {
+    "han": "我是一名导游，在河内工作。",
+    "py": "Wǒ shì yì míng dǎoyóu, zài Hénèi gōngzuò.",
+    "vi": "Mình là một hướng dẫn viên du lịch, làm việc ở Hà Nội.",
+    "a": 0.3,
+    "b": 5.24
+   },
+   {
+    "han": "我的工作是带游客去参观有名的地方。",
+    "py": "Wǒ de gōngzuò shì dài yóukè qù cānguān yǒumíng de dìfang.",
+    "vi": "Công việc của mình là đưa du khách đi tham quan những nơi nổi tiếng.",
+    "a": 5.94,
+    "b": 11.57
+   },
+   {
+    "han": "我的客人有越南人，也有外国人。",
+    "py": "Wǒ de kè·rén yǒu Yuènán rén, yě yǒu wàiguó rén.",
+    "vi": "Khách của mình có người Việt, cũng có người nước ngoài.",
+    "a": 12.27,
+    "b": 16.82
+   },
+   {
+    "han": "因为我会说汉语，所以常常带中国客人。",
+    "py": "Yīn·wèi wǒ huì shuō Hànyǔ, suǒyǐ chángcháng dài Zhōngguó kè·rén.",
+    "vi": "Vì mình biết nói tiếng Trung nên thường dẫn khách Trung Quốc.",
+    "a": 17.52,
+    "b": 22.74
+   },
+   {
+    "han": "我每天早上七点就要出门。",
+    "py": "Wǒ měi tiān zǎoshang qī diǎn jiù yào chūmén.",
+    "vi": "Ngày nào mình cũng phải ra khỏi nhà từ bảy giờ sáng.",
+    "a": 23.44,
+    "b": 26.89
+   },
+   {
+    "han": "有时候我们去下龙湾看海，有时候去山上看风景。",
+    "py": "Yǒu shíhou wǒmen qù Xiàlóng Wān kàn hǎi, yǒu shíhou qù shān shang kàn fēngjǐng.",
+    "vi": "Có lúc bọn mình đi vịnh Hạ Long ngắm biển, có lúc lên núi ngắm cảnh.",
+    "a": 27.59,
+    "b": 34.33
+   },
+   {
+    "han": "我一边走，一边给客人介绍越南的历史和文化。",
+    "py": "Wǒ yìbiān zǒu, yìbiān gěi kè·rén jièshào Yuènán de lìshǐ hé wénhuà.",
+    "vi": "Mình vừa đi vừa giới thiệu cho khách về lịch sử và văn hóa Việt Nam.",
+    "a": 35.03,
+    "b": 41.32
+   },
+   {
+    "han": "这份工作虽然很累，但是很有意思。",
+    "py": "Zhè fèn gōngzuò suīrán hěn lèi, dànshì hěn yǒu yìsi.",
+    "vi": "Công việc này tuy rất mệt nhưng rất thú vị.",
+    "a": 42.02,
+    "b": 46.58
+   },
+   {
+    "han": "客人们玩儿得高兴我就很开心。",
+    "py": "Kè·rénmen wánr de gāoxìng wǒ jiù hěn kāixīn.",
+    "vi": "Khách chơi vui thì mình rất vui.",
+    "a": 47.28,
+    "b": 50.96
+   },
+   {
+    "han": "我希望以后能带更多的客人来越南。",
+    "py": "Wǒ xīwàng yǐhòu néng dài gèng duō de kè·rén lái Yuènán.",
+    "vi": "Mình mong sau này có thể đưa nhiều khách hơn nữa đến Việt Nam.",
+    "a": 51.66,
+    "b": 55.94
+   }
+  ]
+ },
+ {
+  "id": "du-lich",
+  "nhom": "Bài nói mẫu HSKK · HSK 4–5",
+  "zh": "旅游只是为了欣赏风景吗？",
+  "vi": "Du lịch",
+  "cap": "HSKK 4–5",
+  "dang": "Bài nói mẫu",
+  "hoi": "Du lịch chỉ để ngắm cảnh thôi sao? Hãy nói quan điểm của bạn.",
+  "nguon": "Hán ngữ Tuệ Văn",
+  "dai": 123.9,
+  "cau": [
+   {
+    "han": "随着生活水平的提高，旅游已经成为许多人放松身心的重要方式。",
+    "py": "Suízhe shēnghuó shuǐpíng de tígāo, lǚyóu yǐjīng chéngwéi xǔduō rén fàngsōng shēnxīn de zhòngyào fāngshì.",
+    "vi": "Cùng với sự nâng cao mức sống, du lịch đã trở thành một phương thức quan trọng giúp nhiều người thư giãn cả thể chất lẫn tinh thần.",
+    "a": 0.3,
+    "b": 7.05
+   },
+   {
+    "han": "每到节假日，人们往往选择离开熟悉的生活环境，前往不同的城市或国家，欣赏自然风光，体验当地文化。",
+    "py": "Měi dào jiéjiàrì, rénmen wǎngwǎng xuǎnzé líkāi shúxī de shēnghuó huánjìng, qiánwǎng bùtóng de chéngshì huò guójiā, xīnshǎng zìrán fēngguāng, tǐyàn dāngdì wénhuà.",
+    "vi": "Mỗi dịp lễ, mọi người thường lựa chọn rời khỏi môi trường sống quen thuộc, đến những thành phố hoặc quốc gia khác nhau để thưởng ngoạn cảnh quan thiên nhiên và trải nghiệm văn hóa địa phương.",
+    "a": 7.75,
+    "b": 18.89
+   },
+   {
+    "han": "然而，旅游的意义并不仅仅在于欣赏美丽的风景，它还能够帮助人们开阔眼界，丰富人生经历。",
+    "py": "Rán'ér, lǚyóu de yìyì bìng bù jǐnjǐn zàiyú xīnshǎng měilì de fēngjǐng, tā hái nénggòu bāngzhù rénmen kāikuò yǎnjiè, fēngfù rénshēng jīnglì.",
+    "vi": "Tuy nhiên, ý nghĩa của du lịch không chỉ nằm ở việc ngắm nhìn phong cảnh đẹp mà còn giúp con người mở rộng tầm nhìn và làm phong phú trải nghiệm cuộc sống.",
+    "a": 19.59,
+    "b": 29.49
+   },
+   {
+    "han": "在旅行过程中，人们有机会接触不同的生活方式和文化习俗。",
+    "py": "Zài lǚxíng guòchéng zhōng, rénmen yǒu jī·huì jiēchù bùtóng de shēnghuó fāngshì hé wénhuà xísú.",
+    "vi": "Trong quá trình du lịch, con người có cơ hội tiếp xúc với những lối sống và phong tục văn hóa khác nhau.",
+    "a": 30.19,
+    "b": 35.79
+   },
+   {
+    "han": "例如，同样是一顿普通的晚餐，在不同地区可能具有完全不同的文化意义。",
+    "py": "Lìrú, tóngyàng shì yí dùn pǔtōng de wǎncān, zài bùtóng dìqū kěnéng jùyǒu wánquán bùtóng de wénhuà yìyì.",
+    "vi": "Chẳng hạn, cùng là một bữa tối bình thường nhưng tại những nơi khác nhau, nó có thể mang ý nghĩa văn hóa hoàn toàn khác biệt.",
+    "a": 36.49,
+    "b": 43.71
+   },
+   {
+    "han": "通过与当地居民交流，游客能够更加深入地了解当地的历史、文化和社会环境。",
+    "py": "Tōngguò yǔ dāngdì jūmín jiāoliú, yóukè nénggòu gèngjiā shēnrù de liǎojiě dāngdì de lìshǐ, wénhuà hé shèhuì huánjìng.",
+    "vi": "Thông qua việc giao lưu với cư dân địa phương, du khách có thể hiểu sâu hơn về lịch sử, văn hóa và môi trường xã hội tại đó.",
+    "a": 44.41,
+    "b": 52.05
+   },
+   {
+    "han": "这些亲身体验往往比从书本上获得的知识更加生动，也更容易给人留下深刻的印象。",
+    "py": "Zhèxiē qīnshēn tǐyàn wǎngwǎng bǐ cóng shūběn shang huòdé de zhīshi gèngjiā shēngdòng, yě gèng róngyì gěi rén liúxià shēnkè de yìnxiàng.",
+    "vi": "Những trải nghiệm trực tiếp này thường sinh động hơn kiến thức thu nhận từ sách vở và dễ để lại ấn tượng sâu sắc hơn.",
+    "a": 52.75,
+    "b": 60.98
+   },
+   {
+    "han": "此外，旅行也是一个培养独立能力的过程。",
+    "py": "Cǐwài, lǚxíng yě shì yí ge péiyǎng dúlì nénglì de guòchéng.",
+    "vi": "Ngoài ra, du lịch cũng là quá trình rèn luyện khả năng tự lập.",
+    "a": 61.68,
+    "b": 65.52
+   },
+   {
+    "han": "从制定旅行计划、安排住宿到处理旅途中遇到的各种问题，每一个环节都需要人们具备一定的判断能力和应变能力。",
+    "py": "Cóng zhìdìng lǚxíng jìhuà, ānpái zhùsù dào chǔlǐ lǚtú zhōng yùdào de gèzhǒng wèntí, měi yí ge huánjié dōu xūyào rénmen jùbèi yídìng de pànduàn nénglì hé yìngbiàn nénglì.",
+    "vi": "Từ việc lập kế hoạch, sắp xếp chỗ ở đến xử lý các vấn đề gặp phải trong chuyến đi, mỗi khâu đều đòi hỏi con người có khả năng phán đoán và ứng biến nhất định.",
+    "a": 66.22,
+    "b": 77.07
+   },
+   {
+    "han": "尤其是在陌生的环境中，旅行者可能会遇到语言障碍、交通不便等困难，而解决这些问题的过程也是个人成长的机会。",
+    "py": "Yóuqí shì zài mòshēng de huánjìng zhōng, lǚxíngzhě kěnéng huì yùdào yǔyán zhàng'ài, jiāotōng búbiàn děng kùnnan, ér jiějué zhèxiē wèntí de guòchéng yě shì gèrén chéngzhǎng de jī·huì.",
+    "vi": "Đặc biệt, trong môi trường xa lạ, du khách có thể gặp những khó khăn như rào cản ngôn ngữ hoặc giao thông bất tiện. Quá trình giải quyết những vấn đề này cũng là cơ hội để mỗi cá nhân trưởng thành.",
+    "a": 77.77,
+    "b": 88.57
+   },
+   {
+    "han": "不过，如今有些人过于重视拍照和分享旅行经历，反而忽略了旅行本身的乐趣。",
+    "py": "Búguò, rújīn yǒuxiē rén guòyú zhòngshì pāizhào hé fēnxiǎng lǚxíng jīnglì, fǎn'ér hūlüè le lǚxíng běnshēn de lèqù.",
+    "vi": "Tuy nhiên, ngày nay một số người quá chú trọng việc chụp ảnh và chia sẻ trải nghiệm du lịch mà bỏ qua niềm vui của chính chuyến đi.",
+    "a": 89.27,
+    "b": 96.82
+   },
+   {
+    "han": "如果只是为了在社交媒体上展示自己的生活，就可能失去感受当地文化的机会。",
+    "py": "Rúguǒ zhǐ shì wèile zài shèjiāo méitǐ shang zhǎnshì zìjǐ de shēnghuó, jiù kěnéng shīqù gǎnshòu dāngdì wénhuà de jī·huì.",
+    "vi": "Nếu chỉ nhằm thể hiện cuộc sống của mình trên mạng xã hội, họ có thể đánh mất cơ hội cảm nhận văn hóa địa phương.",
+    "a": 97.52,
+    "b": 104.79
+   },
+   {
+    "han": "真正有意义的旅行，不在于去了多少地方，而在于从中获得了什么。",
+    "py": "Zhēnzhèng yǒu yìyì de lǚxíng, bú zàiyú qùle duōshao dìfang, ér zàiyú cóngzhōng huòdéle shénme.",
+    "vi": "Một chuyến du lịch thực sự có ý nghĩa không nằm ở số lượng địa điểm đã đến mà ở những gì chúng ta thu nhận được.",
+    "a": 105.49,
+    "b": 111.24
+   },
+   {
+    "han": "通过观察、交流和思考，我们不仅能够认识更加广阔的世界，也能够重新审视自己的生活，发现更多值得珍惜的事物。",
+    "py": "Tōngguò guānchá, jiāoliú hé sīkǎo, wǒmen bùjǐn nénggòu rènshi gèngjiā guǎngkuò de shìjiè, yě nénggòu chóngxīn shěnshì zìjǐ de shēnghuó, fāxiàn gèng duō zhídé zhēnxī de shìwù.",
+    "vi": "Thông qua quan sát, giao lưu và suy ngẫm, chúng ta không chỉ có thể nhận thức về một thế giới rộng lớn hơn mà còn có thể nhìn nhận lại cuộc sống của mình và khám phá thêm những điều đáng trân trọng.",
+    "a": 111.94,
+    "b": 123.23
+   }
+  ]
+ },
+ {
+  "id": "thanh-thi-nong-thon",
+  "nhom": "Bài nói mẫu HSKK · HSK 4–5",
+  "zh": "城市和乡村，你更喜欢哪里？",
+  "vi": "Thành thị và nông thôn",
+  "cap": "HSKK 4–5",
+  "dang": "Bài nói mẫu",
+  "hoi": "Thành thị và nông thôn, bạn thích nơi nào hơn? Hãy nói quan điểm của bạn.",
+  "nguon": "Hán ngữ Tuệ Văn",
+  "dai": 145.5,
+  "cau": [
+   {
+    "han": "随着社会的发展，人们对于居住环境和生活质量的要求越来越高。",
+    "py": "Suízhe shèhuì de fāzhǎn, rénmen duìyú jūzhù huánjìng hé shēnghuó zhìliàng de yāoqiú yuè lái yuè gāo.",
+    "vi": "Cùng với sự phát triển của xã hội, yêu cầu của con người đối với môi trường sống và chất lượng cuộc sống ngày càng cao.",
+    "a": 0.3,
+    "b": 6.39
+   },
+   {
+    "han": "城市拥有丰富的社会资源和便利的生活条件，而乡村则具有优美的自然环境和相对缓慢的生活节奏。",
+    "py": "Chéngshì yōngyǒu fēngfù de shèhuì zīyuán hé biànlì de shēnghuó tiáojiàn, ér xiāngcūn zé jùyǒu yōuměi de zìrán huánjìng hé xiāngduì huǎnmàn de shēnghuó jiézòu.",
+    "vi": "Thành thị sở hữu nguồn lực xã hội phong phú và điều kiện sinh hoạt thuận tiện, trong khi nông thôn có môi trường thiên nhiên tươi đẹp và nhịp sống tương đối chậm rãi.",
+    "a": 7.09,
+    "b": 17.54
+   },
+   {
+    "han": "两种生活方式各有特色，也吸引着不同的人群。",
+    "py": "Liǎng zhǒng shēnghuó fāngshì gè yǒu tèsè, yě xīyǐnzhe bùtóng de rénqún.",
+    "vi": "Hai lối sống đều có những nét đặc trưng riêng và thu hút những nhóm người khác nhau.",
+    "a": 18.24,
+    "b": 23.07
+   },
+   {
+    "han": "城市生活最大的优势在于拥有较多的发展机会。",
+    "py": "Chéngshì shēnghuó zuì dà de yōushì zàiyú yōngyǒu jiào duō de fāzhǎn jī·huì.",
+    "vi": "Ưu điểm lớn nhất của cuộc sống thành thị là có nhiều cơ hội phát triển.",
+    "a": 23.77,
+    "b": 28.65
+   },
+   {
+    "han": "完善的交通网络、丰富的教育资源以及先进的医疗条件，为居民提供了许多便利。",
+    "py": "Wánshàn de jiāotōng wǎngluò, fēngfù de jiàoyù zīyuán yǐjí xiānjìn de yīliáo tiáojiàn, wèi jūmín tígōngle xǔduō biànlì.",
+    "vi": "Mạng lưới giao thông hoàn thiện, nguồn lực giáo dục phong phú và điều kiện y tế tiên tiến mang lại nhiều tiện ích cho cư dân.",
+    "a": 29.35,
+    "b": 37.24
+   },
+   {
+    "han": "对于希望发展事业的年轻人来说，城市通常意味着更多的就业机会和更广阔的发展空间。",
+    "py": "Duìyú xīwàng fāzhǎn shìyè de niánqīngrén lái shuō, chéngshì tōngcháng yìwèizhe gèng duō de jiùyè jī·huì hé gèng guǎngkuò de fāzhǎn kōngjiān.",
+    "vi": "Đối với những người trẻ mong muốn phát triển sự nghiệp, thành thị thường đồng nghĩa với nhiều cơ hội việc làm và không gian phát triển rộng lớn hơn.",
+    "a": 37.94,
+    "b": 46.69
+   },
+   {
+    "han": "此外，城市中的文化活动和娱乐设施也能够满足人们多样化的生活需求。",
+    "py": "Cǐwài, chéngshì zhōng de wénhuà huódòng hé yúlè shèshī yě nénggòu mǎnzú rénmen duōyànghuà de shēnghuó xūqiú.",
+    "vi": "Ngoài ra, các hoạt động văn hóa và cơ sở giải trí tại thành phố cũng có thể đáp ứng nhu cầu sinh hoạt đa dạng của con người.",
+    "a": 47.39,
+    "b": 54.35
+   },
+   {
+    "han": "然而，城市生活也伴随着一定的压力。",
+    "py": "Rán'ér, chéngshì shēnghuó yě bànsuízhe yídìng de yālì.",
+    "vi": "Tuy nhiên, cuộc sống thành thị cũng đi kèm với những áp lực nhất định.",
+    "a": 55.05,
+    "b": 58.94
+   },
+   {
+    "han": "较高的房价、拥挤的交通以及激烈的职场竞争，使一些人长期处于紧张的状态。",
+    "py": "Jiào gāo de fángjià, yōngjǐ de jiāotōng yǐjí jīliè de zhíchǎng jìngzhēng, shǐ yìxiē rén chángqī chǔyú jǐnzhāng de zhuàngtài.",
+    "vi": "Giá nhà tương đối cao, giao thông đông đúc và sự cạnh tranh gay gắt tại nơi làm việc khiến một số người thường xuyên ở trong trạng thái căng thẳng.",
+    "a": 59.64,
+    "b": 68.17
+   },
+   {
+    "han": "即使拥有便利的物质条件，他们也可能缺少休息时间，难以真正享受生活。",
+    "py": "Jíshǐ yōngyǒu biànlì de wùzhì tiáojiàn, tāmen yě kěnéng quēshǎo xiūxi shíjiān, nányǐ zhēnzhèng xiǎngshòu shēnghuó.",
+    "vi": "Dù có điều kiện vật chất thuận tiện, họ vẫn có thể thiếu thời gian nghỉ ngơi và khó có thể tận hưởng cuộc sống thực sự.",
+    "a": 68.87,
+    "b": 76.18
+   },
+   {
+    "han": "相比之下，乡村生活更加接近自然。",
+    "py": "Xiāngbǐ zhī xià, xiāngcūn shēnghuó gèngjiā jiējìn zìrán.",
+    "vi": "So với thành thị, cuộc sống nông thôn gần gũi với thiên nhiên hơn.",
+    "a": 76.88,
+    "b": 80.55
+   },
+   {
+    "han": "清新的空气、安静的环境以及相对简单的人际关系，能够让人们暂时远离城市的喧嚣。",
+    "py": "Qīngxīn de kōngqì, ānjìng de huánjìng yǐjí xiāngduì jiǎndān de rénjì guānxi, nénggòu ràng rénmen zànshí yuǎnlí chéngshì de xuānxiāo.",
+    "vi": "Không khí trong lành, môi trường yên tĩnh và các mối quan hệ tương đối đơn giản giúp con người tạm thời rời xa sự ồn ào, náo nhiệt của thành phố.",
+    "a": 81.25,
+    "b": 90.77
+   },
+   {
+    "han": "近年来，一些长期在城市工作的人开始选择回到乡村生活，希望通过改变居住环境来改善生活质量。",
+    "py": "Jìn nián lái, yìxiē chángqī zài chéngshì gōngzuò de rén kāishǐ xuǎnzé huídào xiāngcūn shēnghuó, xīwàng tōngguò gǎibiàn jūzhù huánjìng lái gǎishàn shēnghuó zhìliàng.",
+    "vi": "Những năm gần đây, một số người từng làm việc lâu năm tại thành phố bắt đầu lựa chọn trở về nông thôn sinh sống, hy vọng cải thiện chất lượng cuộc sống thông qua việc thay đổi môi trường cư trú.",
+    "a": 91.47,
+    "b": 102.09
+   },
+   {
+    "han": "不过，部分乡村地区仍然存在公共服务不足、就业机会有限等问题。",
+    "py": "Búguò, bùfen xiāngcūn dìqū réngrán cúnzài gōnggòng fúwù bùzú, jiùyè jī·huì yǒuxiàn děng wèntí.",
+    "vi": "Tuy nhiên, một số khu vực nông thôn vẫn tồn tại những vấn đề như dịch vụ công chưa đầy đủ và cơ hội việc làm còn hạn chế.",
+    "a": 102.79,
+    "b": 109.56
+   },
+   {
+    "han": "实际上，城市与乡村并不是完全对立的。",
+    "py": "Shíjì shang, chéngshì yǔ xiāngcūn bìng bú shì wánquán duìlì de.",
+    "vi": "Trên thực tế, thành thị và nông thôn không hoàn toàn đối lập nhau.",
+    "a": 110.26,
+    "b": 114.42
+   },
+   {
+    "han": "随着交通条件的改善和城乡交流的增加，两者之间的联系正在不断加强。",
+    "py": "Suízhe jiāotōng tiáojiàn de gǎishàn hé chéngxiāng jiāoliú de zēngjiā, liǎng zhě zhījiān de liánxì zhèngzài búduàn jiāqiáng.",
+    "vi": "Cùng với sự cải thiện điều kiện giao thông và gia tăng giao lưu giữa thành thị với nông thôn, mối liên hệ giữa hai khu vực ngày càng được tăng cường.",
+    "a": 115.12,
+    "b": 122.26
+   },
+   {
+    "han": "人们也拥有了更加灵活的生活选择。",
+    "py": "Rénmen yě yōngyǒule gèngjiā línghuó de shēnghuó xuǎnzé.",
+    "vi": "Con người cũng có nhiều lựa chọn linh hoạt hơn trong cuộc sống.",
+    "a": 122.96,
+    "b": 126.43
+   },
+   {
+    "han": "无论选择城市还是乡村，最重要的是找到符合自身需求的生活方式。",
+    "py": "Wúlùn xuǎnzé chéngshì háishi xiāngcūn, zuì zhòngyào de shì zhǎodào fúhé zìshēn xūqiú de shēnghuó fāngshì.",
+    "vi": "Dù lựa chọn thành thị hay nông thôn, điều quan trọng nhất là tìm được lối sống phù hợp với nhu cầu của bản thân.",
+    "a": 127.13,
+    "b": 134.09
+   },
+   {
+    "han": "理想的生活并不取决于居住地点，而在于能否在事业发展、身体健康和精神满足之间取得平衡。",
+    "py": "Lǐxiǎng de shēnghuó bìng bù qǔjué yú jūzhù dìdiǎn, ér zàiyú néng fǒu zài shìyè fāzhǎn, shēntǐ jiànkāng hé jīngshén mǎnzú zhījiān qǔdé pínghéng.",
+    "vi": "Cuộc sống lý tưởng không phụ thuộc vào nơi cư trú mà nằm ở khả năng đạt được sự cân bằng giữa phát triển sự nghiệp, sức khỏe thể chất và sự thỏa mãn về tinh thần.",
+    "a": 134.79,
+    "b": 144.84
+   }
+  ]
+ },
+ {
+  "id": "doc-sach",
+  "nhom": "Bài nói mẫu HSKK · HSK 4–5",
+  "zh": "阅读对我们的成长有什么帮助？",
+  "vi": "Đọc sách",
+  "cap": "HSKK 4–5",
+  "dang": "Bài nói mẫu",
+  "hoi": "Đọc sách giúp ích gì cho sự trưởng thành của chúng ta? Hãy nói quan điểm của bạn.",
+  "nguon": "Hán ngữ Tuệ Văn",
+  "dai": 140.3,
+  "cau": [
+   {
+    "han": "在信息丰富的现代社会中，人们每天都能够通过各种渠道获取大量信息。",
+    "py": "Zài xìnxī fēngfù de xiàndài shèhuì zhōng, rénmen měi tiān dōu nénggòu tōngguò gè zhǒng qúdào huòqǔ dàliàng xìnxī.",
+    "vi": "Trong xã hội hiện đại với nguồn thông tin phong phú, mỗi ngày con người đều có thể tiếp nhận một lượng lớn thông tin thông qua nhiều kênh khác nhau.",
+    "a": 0.3,
+    "b": 7.57
+   },
+   {
+    "han": "然而，随着生活节奏的加快，越来越多的人习惯利用零散的时间浏览新闻和短视频，却很少静下心来认真阅读一本书。",
+    "py": "Rán'ér, suízhe shēnghuó jiézòu de jiākuài, yuè lái yuè duō de rén xíguàn lìyòng língsǎn de shíjiān liúlǎn xīnwén hé duǎn shìpín, què hěn shǎo jìng xià xīn lái rènzhēn yuèdú yì běn shū.",
+    "vi": "Tuy nhiên, cùng với nhịp sống ngày càng nhanh, ngày càng có nhiều người quen tận dụng những khoảng thời gian rảnh rỗi ngắn để lướt tin tức và video ngắn, nhưng hiếm khi tĩnh tâm để nghiêm túc đọc một cuốn sách.",
+    "a": 8.27,
+    "b": 20.61
+   },
+   {
+    "han": "事实上，长期保持阅读习惯对于个人成长具有十分重要的意义。",
+    "py": "Shìshí shang, chángqī bǎochí yuèdú xíguàn duìyú gèrén chéngzhǎng jùyǒu shífēn zhòngyào de yìyì.",
+    "vi": "Trên thực tế, việc duy trì thói quen đọc sách lâu dài có ý nghĩa vô cùng quan trọng đối với sự trưởng thành của mỗi cá nhân.",
+    "a": 21.31,
+    "b": 27.64
+   },
+   {
+    "han": "首先，阅读能够帮助人们扩大知识范围。",
+    "py": "Shǒuxiān, yuèdú nénggòu bāngzhù rénmen kuòdà zhīshi fànwéi.",
+    "vi": "Trước hết, đọc sách có thể giúp con người mở rộng phạm vi kiến thức.",
+    "a": 28.34,
+    "b": 32.1
+   },
+   {
+    "han": "不同类型的书籍记录着不同领域的知识和经验。",
+    "py": "Bùtóng lèixíng de shūjí jìlùzhe bùtóng lǐngyù de zhīshi hé jīngyàn.",
+    "vi": "Những loại sách khác nhau ghi lại kiến thức và kinh nghiệm thuộc nhiều lĩnh vực.",
+    "a": 32.8,
+    "b": 37.07
+   },
+   {
+    "han": "通过阅读历史、文学、经济等方面的作品，我们可以了解自己不熟悉的事物，突破个人经历的限制，从更加全面的角度认识世界。",
+    "py": "Tōngguò yuèdú lìshǐ, wénxué, jīngjì děng fāngmiàn de zuòpǐn, wǒmen kěyǐ liǎojiě zìjǐ bù shúxi de shìwù, tūpò gèrén jīnglì de xiànzhì, cóng gèngjiā quánmiàn de jiǎodù rènshi shìjiè.",
+    "vi": "Thông qua việc đọc các tác phẩm về lịch sử, văn học, kinh tế và những lĩnh vực khác, chúng ta có thể tìm hiểu những điều chưa quen thuộc, vượt qua giới hạn của trải nghiệm cá nhân và nhận thức thế giới từ góc độ toàn diện hơn.",
+    "a": 37.77,
+    "b": 50.62
+   },
+   {
+    "han": "其次，阅读有助于培养独立思考的能力。",
+    "py": "Qícì, yuèdú yǒu zhù yú péiyǎng dúlì sīkǎo de nénglì.",
+    "vi": "Thứ hai, đọc sách góp phần bồi dưỡng khả năng tư duy độc lập.",
+    "a": 51.32,
+    "b": 55.42
+   },
+   {
+    "han": "与简单地接受网络信息不同，阅读一本书通常需要读者投入较多的时间和精力。",
+    "py": "Yǔ jiǎndān de jiēshòu wǎngluò xìnxī bùtóng, yuèdú yì běn shū tōngcháng xūyào dúzhě tóurù jiào duō de shíjiān hé jīnglì.",
+    "vi": "Khác với việc đơn thuần tiếp nhận thông tin trên mạng, đọc một cuốn sách thường đòi hỏi độc giả dành nhiều thời gian và công sức hơn.",
+    "a": 56.12,
+    "b": 63.71
+   },
+   {
+    "han": "在这个过程中，读者不仅需要理解作者的观点，还需要结合自己的经历进行分析和判断。",
+    "py": "Zài zhège guòchéng zhōng, dúzhě bùjǐn xūyào lǐjiě zuòzhě de guāndiǎn, hái xūyào jiéhé zìjǐ de jīnglì jìnxíng fēnxī hé pànduàn.",
+    "vi": "Trong quá trình này, độc giả không chỉ cần hiểu quan điểm của tác giả mà còn cần kết hợp với trải nghiệm của bản thân để phân tích và phán đoán.",
+    "a": 64.41,
+    "b": 72.41
+   },
+   {
+    "han": "长期坚持这样的思考方式，有助于提高逻辑思维能力和语言表达能力。",
+    "py": "Chángqī jiānchí zhèyàng de sīkǎo fāngshì, yǒu zhù yú tígāo luó·jí sīwéi nénglì hé yǔyán biǎodá nénglì.",
+    "vi": "Việc duy trì phương thức tư duy như vậy trong thời gian dài giúp nâng cao khả năng tư duy logic và năng lực biểu đạt ngôn ngữ.",
+    "a": 73.11,
+    "b": 79.71
+   },
+   {
+    "han": "此外，阅读也是丰富精神生活的一种方式。",
+    "py": "Cǐwài, yuèdú yě shì fēngfù jīngshén shēnghuó de yì zhǒng fāngshì.",
+    "vi": "Ngoài ra, đọc sách cũng là một phương thức làm phong phú đời sống tinh thần.",
+    "a": 80.41,
+    "b": 84.2
+   },
+   {
+    "han": "当人们面对工作压力或者生活中的烦恼时，一本好书可能带来新的启发，帮助他们调整情绪。",
+    "py": "Dāng rénmen miànduì gōngzuò yālì huòzhě shēnghuó zhōng de fánnǎo shí, yì běn hǎo shū kěnéng dài·lái xīn de qǐfā, bāngzhù tāmen tiáozhěng qíngxù.",
+    "vi": "Khi con người đối mặt với áp lực công việc hoặc những phiền muộn trong cuộc sống, một cuốn sách hay có thể mang lại những gợi mở mới và giúp họ điều chỉnh cảm xúc.",
+    "a": 84.9,
+    "b": 93.76
+   },
+   {
+    "han": "文学作品中的人物经历和情感变化，也能够让读者更加深入地理解他人，增强对不同生活方式的包容心。",
+    "py": "Wénxué zuòpǐn zhōng de rénwù jīnglì hé qínggǎn biànhuà, yě nénggòu ràng dúzhě gèngjiā shēnrù de lǐjiě tārén, zēngqiáng duì bùtóng shēnghuó fāngshì de bāoróngxīn.",
+    "vi": "Trải nghiệm và những thay đổi về tình cảm của các nhân vật trong tác phẩm văn học cũng giúp độc giả hiểu người khác sâu sắc hơn, đồng thời tăng cường sự bao dung đối với những lối sống khác nhau.",
+    "a": 94.46,
+    "b": 104.08
+   },
+   {
+    "han": "培养阅读习惯并不意味着每天必须阅读大量书籍。",
+    "py": "Péiyǎng yuèdú xíguàn bìng bú yìwèizhe měi tiān bìxū yuèdú dàliàng shūjí.",
+    "vi": "Hình thành thói quen đọc sách không có nghĩa là mỗi ngày đều phải đọc một lượng lớn sách.",
+    "a": 104.78,
+    "b": 109.59
+   },
+   {
+    "han": "对于工作繁忙的人来说，每天抽出二十分钟进行阅读，也是一种值得坚持的方式。",
+    "py": "Duìyú gōngzuò fánmáng de rén lái shuō, měi tiān chōuchū èrshí fēnzhōng jìnxíng yuèdú, yě shì yì zhǒng zhí·dé jiānchí de fāngshì.",
+    "vi": "Đối với những người bận rộn với công việc, dành ra hai mươi phút mỗi ngày để đọc sách cũng là một phương thức đáng duy trì.",
+    "a": 110.29,
+    "b": 117.44
+   },
+   {
+    "han": "选择自己感兴趣的书籍，逐渐增加阅读时间，比盲目追求阅读数量更加重要。",
+    "py": "Xuǎnzé zìjǐ gǎn xìngqù de shūjí, zhújiàn zēngjiā yuèdú shíjiān, bǐ mángmù zhuīqiú yuèdú shùliàng gèngjiā zhòngyào.",
+    "vi": "Lựa chọn những cuốn sách mình yêu thích và từng bước tăng thời gian đọc quan trọng hơn việc mù quáng theo đuổi số lượng sách đã đọc.",
+    "a": 118.14,
+    "b": 125.58
+   },
+   {
+    "han": "阅读的价值不在于读过多少本书，而在于能否将获得的知识和思考运用到实际生活中。",
+    "py": "Yuèdú de jiàzhí bú zàiyú dúguo duōshao běn shū, ér zàiyú néngfǒu jiāng huòdé de zhīshi hé sīkǎo yùnyòng dào shíjì shēnghuó zhōng.",
+    "vi": "Giá trị của việc đọc sách không nằm ở số lượng sách đã đọc mà ở khả năng vận dụng kiến thức và những suy ngẫm thu nhận được vào cuộc sống thực tế.",
+    "a": 126.28,
+    "b": 134.08
+   },
+   {
+    "han": "长期积累的阅读经验，最终会成为个人成长的重要财富。",
+    "py": "Chángqī jīlěi de yuèdú jīngyàn, zuìzhōng huì chéngwéi gèrén chéngzhǎng de zhòngyào cáifù.",
+    "vi": "Những kinh nghiệm tích lũy thông qua việc đọc sách lâu dài cuối cùng sẽ trở thành tài sản quý giá đối với sự trưởng thành của mỗi cá nhân.",
+    "a": 134.78,
+    "b": 139.55
+   }
+  ]
+ }
+]

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luyện nghe – Shadowing · Tiếng Trung Diệu Kỳ</title>
+<meta name="description" content="Luyện nghe tiếng Trung miễn phí theo đoạn văn và chủ đề: nghe cả bài, shadowing nói đuổi từng câu, lặp câu, chỉnh tốc độ, bật tắt pinyin và nghĩa tiếng Việt.">
+<link rel="icon" href="../../assets/img/logo.webp">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261126a">
+<style>
+.ln-nhom{color:var(--brand);font-size:20px;margin:26px 0 12px;font-weight:800}
+.ln-luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.ln-the{padding:18px 20px}
+.ln-the:hover{transform:translateY(-2px);border-color:var(--gold)}
+.ln-the-zh{font-family:var(--font-cn);font-size:22px;font-weight:700;color:var(--red);line-height:1.4}
+.ln-the-vi{color:var(--ink);margin:4px 0 10px;font-weight:600}
+.ln-the-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.ln-the-meta span{background:var(--surface-2);border:1px solid var(--line-soft);border-radius:var(--r-pill);padding:2px 10px;color:var(--muted)}
+.ln-the-meta .ln-da{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+.ln-ve a{color:var(--brand);font-weight:700;text-decoration:none}
+.ln-dau{text-align:center;margin:6px 0 16px}
+.ln-dau-zh{font-family:var(--font-cn);font-size:28px;font-weight:800;color:var(--red)}
+.ln-dau-vi{color:var(--ink);font-weight:600;margin-top:4px}
+.ln-dau-meta{color:var(--muted);font-size:14px;margin-top:4px}
+.ln-noi{position:sticky;top:8px;z-index:5;text-align:center;padding:18px 18px 14px;transition:box-shadow .2s}
+.ln-noi.ln-den-luot{box-shadow:0 0 0 3px var(--gold),var(--shadow)}
+.ln-noi.ln-den-luot .ln-goi-y::before{content:'🗣️ Đến lượt bạn nói! · '}
+.ln-dem{font-size:13px;color:var(--muted);font-weight:700}
+.ln-py{color:var(--brand);font-size:17px;margin-top:6px;min-height:1.4em}
+.ln-han{font-family:var(--font-kai);font-size:32px;line-height:1.45;color:var(--ink);margin:2px 0;min-height:1.45em}
+.ln-vi{color:var(--muted);font-style:italic;font-size:16px;min-height:1.4em}
+.ln-thanh{height:5px;border-radius:5px;background:var(--surface-2);margin:12px 0;overflow:hidden}
+.ln-thanh i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--gold))}
+.ln-nut{display:flex;justify-content:center;gap:14px}
+.ln-b{width:46px;height:46px;border-radius:50%;border:2px solid var(--brand);background:#fff;color:var(--brand);font-size:18px;cursor:pointer}
+.ln-b.ln-chinh{width:58px;height:58px;background:var(--brand);color:#fff;font-size:22px}
+.ln-chon{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+.ln-nhom-nut{display:inline-flex;border:1px solid var(--line-soft);border-radius:var(--r-pill);overflow:hidden;background:#fff}
+.ln-nhom-nut button{border:0;background:none;padding:7px 12px;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
+.ln-nhom-nut button.on{background:var(--brand);color:#fff}
+.ln-goi-y{font-size:13px;color:var(--muted);margin-top:8px}
+.ln-ds{margin-top:16px}
+.ln-dong{display:flex;gap:12px;padding:12px 14px;border-radius:var(--r-box);cursor:pointer;border:1px solid transparent}
+.ln-dong:hover{background:var(--surface-2)}
+.ln-dong.on{background:var(--brand-soft);border-color:var(--line-soft)}
+.ln-dong.on .ln-d-han{color:var(--brand)}
+.ln-tg{font-size:13px;color:var(--muted);padding-top:22px;min-width:34px;font-variant-numeric:tabular-nums}
+.ln-d-py{color:var(--brand);font-size:14px}
+.ln-d-han{font-family:var(--font-kai);font-size:22px;line-height:1.5;color:var(--ink)}
+.ln-d-vi{color:var(--muted);font-size:14px}
+.ln-an-py .ln-py,.ln-an-py .ln-d-py,.ln-an-vi .ln-vi,.ln-an-vi .ln-d-vi{visibility:hidden;height:0;min-height:0;margin:0}
+.ln-an-han .ln-py,.ln-an-han .ln-han,.ln-an-han .ln-vi,.ln-an-han .ln-d-py,.ln-an-han .ln-d-han,.ln-an-han .ln-d-vi{filter:blur(10px);user-select:none;-webkit-user-select:none;pointer-events:none}
+.ln-tiep{text-align:center;margin-top:20px}
+.ln-loi{text-align:center;color:var(--no)}
+@media (max-width:600px){.ln-noi{padding:12px 12px 10px}.ln-han{font-size:23px}.ln-py,.ln-vi{font-size:14px}.ln-d-han{font-size:20px}.ln-thanh{margin:8px 0}.ln-b{width:40px;height:40px;font-size:15px}.ln-b.ln-chinh{width:50px;height:50px;font-size:19px}.ln-chon{gap:6px;margin-top:8px}.ln-nhom-nut button{padding:5px 8px;font-size:12.5px}.ln-goi-y{display:none}.ln-noi.ln-den-luot .ln-goi-y{display:block}.ln-tg{display:none}}
+</style>
+</head>
+<body>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">听力练习</div>
+      <h1 class="sec-title">Luyện nghe – Shadowing</h1>
+      <p class="sec-sub">Nghe đoạn văn theo chủ đề, nói đuổi từng câu, chỉnh tốc độ, bật tắt pinyin, nghĩa hoặc ẩn hết nội dung để luyện nghe. Miễn phí cho tất cả mọi người.</p>
+      <div class="sec-orn"><i></i><b></b><i></i></div>
+    </div>
+    <div id="luyen-nghe"></div>
+  </div>
+</section>
+
+<script src="../../assets/js/header.js?v=20261126a"></script>
+<script src="../../assets/js/cham-phat-am.js?v=20261217a"></script>
+<script src="../../assets/js/luyen-nghe.js?v=20261217a"></script>
+</body>
+</html>
