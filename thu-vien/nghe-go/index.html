@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nghe – gõ 听写 · Tiếng Trung Diệu Kỳ</title>
+<meta name="description" content="Luyện nghe – gõ chữ Hán (听写) miễn phí theo cấp HSK 3.0: nghe từ, cụm từ, câu và cả đoạn văn rồi gõ lại bằng bộ gõ tiếng Trung, máy chấm từng chữ và đo tốc độ gõ.">
+<link rel="icon" href="../../assets/img/logo.webp">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261126a">
+<style>
+.ng-buoc{font-weight:800;color:var(--brand);margin:16px 0 8px}
+.ng-chon{padding:18px 20px}
+.ng-dang{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.ng-dang button,.ng-ds-doan button{display:flex;flex-direction:column;gap:3px;text-align:left;border:2px solid var(--line-soft);background:#fff;border-radius:var(--r-box);padding:12px 14px;cursor:pointer;font:inherit;color:var(--ink)}
+.ng-dang button b{font-size:17px}.ng-dang button small,.ng-ds-doan button small{color:var(--muted);font-size:13px}
+.ng-dang button.on{border-color:var(--brand);background:var(--brand-soft)}
+.ng-ds-doan{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.ng-ds-doan button b{font-size:19px;color:var(--red)}
+.ng-dang button:hover,.ng-ds-doan button:hover{border-color:var(--gold)}
+.ng-cap{display:flex;flex-wrap:wrap;gap:8px}
+.ng-cap button{border:2px solid var(--line-soft);background:#fff;border-radius:var(--r-pill);padding:6px 14px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
+.ng-cap button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.ng-dem{margin-top:14px;color:var(--muted);font-size:14px}.ng-bd{margin-top:10px}
+.ng-ime{margin-top:18px;font-size:14px;color:var(--muted)}.ng-ime summary{cursor:pointer;font-weight:700;color:var(--brand)}.ng-ime p{margin:6px 0}
+.ng-lam{padding:16px 18px;max-width:760px;margin:0 auto}
+.ng-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;color:var(--muted);font-size:14px}
+.ng-ve{border:0;background:none;color:var(--brand);font:inherit;font-weight:800;cursor:pointer;padding:0}
+.ng-thanh{height:6px;background:var(--surface-2);border-radius:6px;margin:10px 0 4px;overflow:hidden}.ng-thanh i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--gold))}
+.ng-loa{text-align:center;margin:18px 0 10px}.ng-loa small{display:block;color:var(--muted);margin-top:6px;font-size:13px}
+.ng-loa-b{width:78px;height:78px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:34px;cursor:pointer;box-shadow:0 6px 16px rgba(11,90,42,.25)}
+.ng-o input,.ng-vb{width:100%;box-sizing:border-box;border:2px solid var(--line-soft);border-radius:14px;padding:12px 14px;font-family:var(--font-kai,serif);font-size:28px;text-align:center;background:#fff;color:var(--ink)}
+.ng-vb{font-size:22px;text-align:left;line-height:1.6;resize:vertical}
+.ng-o input:focus,.ng-vb:focus{outline:none;border-color:var(--gold)}
+.ng-o input.dung{border-color:var(--ok);background:var(--ok-bg)}.ng-o input.sai{border-color:#f0b35a;background:#fff8ec}
+.ng-bao{text-align:center;margin:10px 0 4px;font-weight:700;min-height:1.4em}
+.ng-kq{text-align:center}
+.ng-dap{font-family:var(--font-kai,serif);font-size:30px;line-height:1.5;margin-top:4px}
+.ng-d{color:var(--ok)}.ng-s{color:var(--no);text-decoration:underline wavy;text-underline-offset:6px}
+.ng-a{color:#b35c00;background:#fff1dc;border-radius:4px;position:relative}.ng-a sub{font-size:.45em;color:#7a4a00;margin-left:1px}
+.ng-dc{color:#b8ae9c}
+.ng-py{color:var(--brand);font-size:16px}.ng-nghia{color:var(--muted);font-style:italic;font-size:15px}
+.ng-chu-thich{font-size:12.5px;color:var(--muted);margin-top:8px}
+.ng-nut{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ng-het{padding:22px 20px;max-width:760px;margin:0 auto;text-align:center}
+.ng-het-diem{font-size:34px;font-weight:800;color:var(--brand)}
+.ng-het-tk{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 18px;margin:10px 0;color:var(--ink)}
+.ng-het-h{margin:18px 0 8px;font-size:17px;color:var(--brand)}
+.ng-het-ds{list-style:none;padding:0;margin:0;text-align:left}
+.ng-het-ds li{padding:10px 4px;border-bottom:1px dashed var(--line-soft)}.ng-het-ds .hanzi{display:inline;font-size:20px;color:var(--ink)}
+.ng-go-cu{font-size:13.5px;color:var(--muted);margin-left:36px}.ng-go-cu .hanzi{font-size:15px;color:var(--no)}
+.ng-loa-nho{border:0;background:var(--brand-soft);border-radius:50%;width:30px;height:30px;cursor:pointer;margin-right:6px}
+.ng-huong{color:var(--muted);font-size:14px;margin:8px 0}
+.ng-doan-nut{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}.ng-doan-nut .btn{padding:7px 12px;font-size:14px;min-width:0;margin:0}
+.ng-dang-cau{font-size:13px;color:var(--muted);font-weight:700}
+.ng-doan-cau{display:flex;gap:8px;text-align:left;padding:10px 0;border-bottom:1px dashed var(--line-soft)}.ng-doan-cau .ng-dap{font-size:24px;margin:0}
+.ng-tai{color:var(--muted)}
+.ng-toc{justify-content:center;align-items:center;margin:6px 0 12px}.ng-toc button{padding:4px 11px;font-size:13.5px}.ng-toc-n{font-size:13px;color:var(--muted);font-weight:700;margin-right:2px}
+.ng-lam-doan .ng-toc{justify-content:flex-start}.ng-thieu-dau{background:var(--no-bg);border-radius:3px;padding:0 2px}
+@media (max-width:600px){.ng-o input{font-size:24px}.ng-dap{font-size:24px}.ng-loa-b{width:66px;height:66px;font-size:28px}}
+</style>
+</head>
+<body>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">听写</div>
+      <h1 class="sec-title">Nghe – gõ</h1>
+      <p class="sec-sub">Nghe từ, cụm từ, câu hoặc cả đoạn văn rồi gõ lại bằng chữ Hán. Vừa luyện nghe, vừa luyện nhận diện chữ và tốc độ gõ. Miễn phí cho tất cả mọi người.</p>
+      <div class="sec-orn"><i></i><b></b><i></i></div>
+    </div>
+    <div id="nghe-go"></div>
+  </div>
+</section>
+
+<script src="../../assets/js/header.js?v=20261126a"></script>
+<script src="../../assets/js/tu-vung-chung.js?v=20261208a"></script>
+<script src="../../assets/js/nghe-go.js?v=20261217c"></script>
+</body>
+</html>
