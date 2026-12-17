@@ -8,7 +8,7 @@
   function luu(k, v) { try { localStorage.setItem('qm-ln-' + k, JSON.stringify(v)); } catch (e) {} }
   function doc(k, md) { try { var v = JSON.parse(localStorage.getItem('qm-ln-' + k)); return v == null ? md : v; } catch (e) { return md; } }
 
-  fetch(GOC + 'data/luyen-nghe.json?v=20261217a').then(function (r) { return r.json(); }).then(function (ds) {
+  fetch(GOC + 'data/luyen-nghe.json?v=20261217b').then(function (r) { return r.json(); }).then(function (ds) {
     var b = q && ds.filter(function (x) { return x.id === q; })[0];
     if (b) moBai(b, ds); else danhSach(ds);
   }).catch(function () { KHUNG.innerHTML = '<p class="ln-loi">Không tải được danh sách bài. Bạn thử tải lại trang nhé.</p>'; });
@@ -89,7 +89,7 @@
       if (gan) { gan.huy(); gan = null; }
       KHUNG.querySelectorAll('.ln-cham').forEach(function (x) { x.innerHTML = ''; });
       if (che !== 'shadow' || !window.QM_CHAM || !QM_CHAM.coMic || k < 0) return;
-      gan = QM_CHAM.gan(dong[k].querySelector('.ln-cham'), { han: C[k].han, py: C[k].py, dai: C[k].b - C[k].a,
+      gan = QM_CHAM.gan(dong[k].querySelector('.ln-cham'), { han: C[k].han, py: C[k].py, dai: C[k].b - C[k].a, am: C[k].am, lech: 0.03,
         mau: function () { return catMau(k); }, phatMau: function () { return phatMau(k); },
         truocKhiNoi: function () { am.pause(); clearTimeout(cho); cho = null; $('.ln-noi').classList.remove('ln-den-luot'); } });
     }

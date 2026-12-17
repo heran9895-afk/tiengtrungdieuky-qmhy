@@ -196,7 +196,8 @@
     $('#knThe').querySelectorAll('[data-cham]').forEach(function (el) {
       var c = C[+el.getAttribute('data-cham')], kq = KQ[c.h];
       if (!kq) el.insertAdjacentHTML('beforebegin', '<div class="kn-da-mng">Em chưa ghi giọng câu này, bấm 🎤 để luyện thêm.</div>');
-      QM_CHAM.gan(el, { han: c.h, py: c.p, dai: (kq && kq.dai) || 3, kqSan: kq,
+      var mp = BAN_DO && BAN_DO[chuanAm(c.h)];
+      QM_CHAM.gan(el, { han: c.h, py: c.p, dai: (kq && kq.dai) || 3, kqSan: kq, am: mp && AM_RANH && AM_RANH[mp], lech: 0,
         mau: function () { return layMau(c.h); }, phatMau: function () { dungAm(); return phat1(c.h).catch(function () {}); } });
     });
     $('#knLai').onclick = function () { if (laTongHop()) C = taoTongHop(); i = 0; KQ = {}; veCau(); };
@@ -313,6 +314,7 @@
 
   /* ---------- nạp ---------- */
   GOC_EL.querySelector('#knChia').innerHTML = '<p class="kn-hd" style="text-align:center">Đang nạp…</p>';
+  var AM_RANH = null; try { fetch(ROOT + 'data/am-ranh.json?v=20261217a').then(function (r) { return r.ok ? r.json() : null; }).then(function (m) { AM_RANH = m; }).catch(function () {}); } catch (e) {}
   try { fetch(ROOT + 'assets/am/ban-do.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (m) { BAN_DO = m; }).catch(function () {}); } catch (e) {}
   fetch(window.QM_KN_TEP || (ROOT + 'data/bai/khau-ngu-1-5.json')).then(function (r) { return r.json(); }).then(function (d) {
     DL = d; chonDs(); veChia();

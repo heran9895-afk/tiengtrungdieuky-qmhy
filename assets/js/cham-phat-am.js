@@ -110,7 +110,12 @@
     '.cp-chu{font-family:var(--font-kai,serif);font-size:26px;letter-spacing:1px;margin:4px 0}.cp-chu .d{color:var(--brand,#0b5a2a)}.cp-chu .s{color:var(--red,#b31916);text-decoration:underline wavy;text-underline-offset:5px}' +
     '.cp-nghe{font-size:13px;color:var(--muted,#7c7264)}.cp-cv{width:100%;max-width:520px;height:110px;background:#fffdf7;border:1px solid rgba(11,90,42,.18);border-radius:10px;margin-top:8px}' +
     '.cp-chu-thich{font-size:12.5px;color:var(--muted,#7c7264);margin-top:2px}.cp-chu-thich i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin:0 4px 0 10px}' +
-    '.cp-loi{font-size:13px;color:var(--red,#b31916);margin-top:6px}';
+    '.cp-loi{font-size:13px;color:var(--red,#b31916);margin-top:6px}' +
+    '.cp-td{margin-top:8px}.cp-td-t{font-size:15px}.cp-td-ds{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:6px 0}' +
+    '.cp-td-o{display:inline-flex;flex-direction:column;align-items:center;min-width:34px;padding:3px 5px;border-radius:8px;font-family:var(--font-kai,serif);font-size:20px;line-height:1.1;border:1px solid transparent}' +
+    '.cp-td-o i{font-style:normal;font-family:inherit;font-size:11px;font-family:Quicksand,system-ui,sans-serif;color:#7c7264}' +
+    '.cp-td-o.d{background:#eaf8ef;color:#0b5a2a}.cp-td-o.s{background:#fff1dc;color:#b35c00;border-color:#f0b35a}.cp-td-o.b{color:#a59a8a}' +
+    '.cp-td-loi{text-align:left;display:inline-block;margin:2px 0 4px;padding-left:18px;font-size:13.5px;color:#7a4a00}.cp-td-n{font-size:12px;color:#7c7264}';
   function napCss() { if (document.getElementById('cpCss')) return; var s = document.createElement('style'); s.id = 'cpCss'; s.textContent = CSS; document.head.appendChild(s); }
 
   var dangGhi = null;                           // chỉ ghi một chỗ một lúc
@@ -120,7 +125,7 @@
     khung.innerHTML = '<div class="cp"><div class="cp-nut"><button class="cp-b" type="button" data-c="noi">🎤 Nói thử</button></div>' +
       '<div class="cp-kq"><div class="cp-diem"></div><div class="cp-chu"></div><div class="cp-nghe"></div>' +
       '<div class="cp-nut" style="margin-top:8px"><button class="cp-b phu" type="button" data-c="mau">🔊 Giọng mẫu</button><button class="cp-b phu" type="button" data-c="em">🎙️ Giọng em</button><button class="cp-b phu" type="button" data-c="xen">🔁 Mẫu → Em → Mẫu</button></div>' +
-      '<canvas class="cp-cv" width="1040" height="220"></canvas><div class="cp-chu-thich"><i style="background:#0b5a2a"></i>Giọng mẫu<i style="background:#e2ad28"></i>Giọng em · Đường lên xuống là thanh điệu, so xem hai đường có cùng dáng không.</div></div>' +
+      '<div class="cp-td"></div><canvas class="cp-cv" width="1040" height="220"></canvas><div class="cp-chu-thich"><i style="background:#0b5a2a"></i>Giọng mẫu<i style="background:#e2ad28"></i>Giọng em · Đường lên xuống là thanh điệu, so xem hai đường có cùng dáng không.</div></div>' +
       '<div class="cp-loi"></div></div>';
     var $ = function (s) { return khung.querySelector(s); }, nut = $('[data-c=noi]'), blobEm = null, bufEm = null, f0Mau = null, huy = false;
     var goc = chuan(o.han);
@@ -138,9 +143,27 @@
       $('.cp-chu').innerHTML = html; $('.cp-nghe').textContent = 'Máy nghe được: ' + (nghe || '(không nghe rõ)');
     }
     function tinhDiem(nghe) { if (!nghe || !chuan(nghe)) return null; var k = soKhop(goc, chuan(nghe)); return goc.length ? Math.round(100 * k.reduce(function (x, v) { return x + v; }, 0) / goc.length) : 0; }
+    var bufMau = null;
+    function layBufMau() { return bufMau ? Promise.resolve(bufMau) : (o.mau ? o.mau().then(function (b) { return (bufMau = b || null); }) : Promise.resolve(null)); }
     function veThanh() {
-      var cv = $('.cp-cv'); var p = f0Mau ? Promise.resolve(f0Mau) : (o.mau ? o.mau().then(function (b) { return (f0Mau = b ? f0(b) : null); }) : Promise.resolve(null));
-      p.then(function (m) { veDuong(cv, m, bufEm ? f0(bufEm) : null); }).catch(function () {});
+      var cv = $('.cp-cv');
+      layBufMau().then(function (b) { if (b && !f0Mau) f0Mau = f0(b); veDuong(cv, f0Mau, bufEm ? f0(bufEm) : null); veThanhDieu(b); }).catch(function () {});
+    }
+    /* Tự chấm thanh điệu từng âm tiết (thanh-dieu.js): so với giọng mẫu, chạy trên máy, không tốn phí */
+    var LOI = { xuong: 'giọng mẫu đi xuống, em chưa hạ giọng', len: 'giọng mẫu đi lên, em chưa lên giọng', cao: 'em đọc thấp hơn mẫu', thap: 'em đọc cao hơn mẫu', deu: 'mẫu giữ đều, em lên xuống nhiều' };
+    function veThanhDieu(b) {
+      var el = $('.cp-td'); if (!el) return; el.innerHTML = '';
+      if (!b || !bufEm || !o.am || !window.QM_THANH || !window.QM_SOSANH || !o.py) return;
+      var ds = QM_THANH.tachAmTiet(o.py, o.han); if (!ds || ds.length + 1 !== o.am.length) return;
+      var kq; try { kq = QM_SOSANH.soSanh({ x: b.getChannelData(0), sr: b.sampleRate }, { x: bufEm.getChannelData(0), sr: bufEm.sampleRate }, o.am, o.lech || 0, ds); } catch (e) { kq = null; }
+      if (!kq) { el.innerHTML = '<div class="cp-td-t">🎵 Thanh điệu: chưa đo được, em nói to và rõ hơn rồi thử lại nhé.</div>'; return; }
+      var xd = kq.ds.filter(function (x) { return x.ket === 'dung' || x.ket === 'sai'; }), dg = xd.filter(function (x) { return x.ket === 'dung'; }).length;
+      var sai = kq.ds.filter(function (x) { return x.ket === 'sai'; });
+      el.innerHTML = '<div class="cp-td-t">🎵 Thanh điệu: <b>' + dg + '/' + xd.length + '</b> âm tiết giống mẫu</div><div class="cp-td-ds">' +
+        kq.ds.map(function (x) { var c = x.ket === 'dung' ? 'd' : x.ket === 'sai' ? 's' : 'b';
+          return '<span class="cp-td-o ' + c + '" title="' + (x.ket === 'sai' ? esc(LOI[x.loi] || '') : x.ket === 'bo' ? 'thanh nhẹ, không chấm' : x.ket === '?' ? 'chưa đo được' : 'giống mẫu') + '"><i>' + esc(x.py) + '</i>' + esc(x.c) + '</span>'; }).join('') + '</div>' +
+        (sai.length ? '<ul class="cp-td-loi">' + sai.slice(0, 4).map(function (x) { return '<li><b>' + esc(x.c) + ' ' + esc(x.py) + '</b>: ' + esc(LOI[x.loi] || 'chưa giống mẫu') + '</li>'; }).join('') + '</ul>' : '') +
+        '<div class="cp-td-n">Máy tự so với giọng mẫu, có thể nhầm ở vài chữ. Em nghe lại mẫu ở những chữ màu cam nhé.</div>';
     }
     function batDau() {
       if (dangGhi) dangGhi();
