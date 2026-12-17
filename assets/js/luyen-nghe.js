@@ -31,7 +31,7 @@
     document.title = b.zh + ' · Luyện nghe · Tiếng Trung Diệu Kỳ';
     var hd = document.querySelector('.sec-head'); if (hd) hd.style.display = 'none';
     var am = new Audio(GOC + 'assets/am/luyen-nghe/' + b.id + '.mp3?v=20261217a'); am.preload = 'auto';
-    var C = b.cau, cur = -1, che = doc('che', 'thuong'), toc = doc('toc', 1), hienPy = doc('py', true), hienVi = doc('vi', true), anHan = false;
+    var C = b.cau, cur = -1, che = doc('che', 'thuong'), toc = doc('toc', 1), hienPy = doc('py', true), hienVi = doc('vi', true), anHan = false, trenChu = doc('tren', false);
     var dungDen = null, cho = null;
     var i = ds.indexOf(b), sau = ds[i + 1];
     KHUNG.innerHTML =
@@ -50,14 +50,39 @@
         '<div class="ln-nhom-nut" data-k="che">' +
           '<button data-v="thuong">🎧 Nghe cả bài</button><button data-v="shadow">🗣️ Shadowing</button><button data-v="lap">🔁 Lặp 1 câu</button></div>' +
         '<div class="ln-nhom-nut" data-k="toc"><button data-v="0.75">0.75×</button><button data-v="1">1×</button><button data-v="1.5">1.5×</button><button data-v="2">2×</button></div>' +
-        '<div class="ln-nhom-nut ln-bat"><button data-t="py">Pinyin</button><button data-t="vi">Nghĩa</button><button data-t="han">🙈 Ẩn nội dung</button></div>' +
+        '<div class="ln-nhom-nut ln-bat"><button data-t="py">Pinyin</button><button data-t="tren">拼 Trên chữ</button><button data-t="vi">Nghĩa</button><button data-t="han">🙈 Ẩn nội dung</button></div>' +
       '</div><div class="ln-goi-y"></div></div>' +
       '<div class="ln-ds">' + C.map(function (c, k) {
         return '<div class="ln-dong" data-i="' + k + '"><span class="ln-tg">' + mmss(c.a) + '</span><div class="ln-nd">' +
-          '<div class="ln-d-py">' + esc(c.py) + '</div><div class="ln-d-han">' + esc(c.han) + '</div><div class="ln-d-vi">' + esc(c.vi) + '</div><div class="ln-cham"></div></div></div>';
+          '<div class="ln-d-py">' + esc(c.py) + '</div><div class="ln-d-han" data-i="' + k + '">' + hanHtml(c) + '</div><div class="ln-d-vi">' + esc(c.vi) + '</div><div class="ln-cham"></div></div></div>';
       }).join('') + '</div>' +
       (sau ? '<p class="ln-tiep"><a class="btn" href="?bai=' + sau.id + '">Bài tiếp: ' + esc(sau.zh) + ' ›</a></p>' : '');
 
+    /* Pinyin trên từng chữ (cô chốt 17/12): tách âm tiết bằng QM_THANH.tachAmTiet (thanh-dieu.js); tách không được thì giữ dòng pinyin như cũ */
+    var RUBY;
+    function rubyCua(c) {
+      RUBY = RUBY || {}; if (c.han in RUBY) return RUBY[c.han];
+      var ds = window.QM_THANH ? QM_THANH.tachAmTiet(c.py, c.han) : null, out = null;
+      if (ds) {
+        var i = 0, chu = [].slice.call(c.han); out = '';
+        for (var k = 0; k < chu.length; k++) {
+          var ch = chu[k];
+          if (!/[\u3400-\u9fff\u3007]/.test(ch)) { out += '<span class="ln-dc">' + esc(ch) + '</span>'; continue; }
+          var d = ds[i];
+          if (!d || d.c !== ch) { out = null; break; }
+          var py = d.py, er = /r$/.test(py) && chu[k + 1] === '儿' && d.t !== undefined && !/^er$/i.test(py);
+          out += '<ruby>' + esc(ch) + '<rt>' + esc(er ? py.slice(0, -1) : py) + '</rt></ruby>';
+          if (er) { out += '<ruby>儿<rt>r</rt></ruby>'; k++; }
+          i++;
+        }
+      }
+      return (RUBY[c.han] = out);
+    }
+    function hanHtml(c) { var r = trenChu ? rubyCua(c) : null; return r || esc(c.han); }
+    function veLaiHan() {
+      KHUNG.querySelectorAll('.ln-d-han[data-i]').forEach(function (el) { el.innerHTML = hanHtml(C[+el.dataset.i]); });
+      var c = C[Math.max(0, cur)]; if (c) $('.ln-han').innerHTML = hanHtml(c);
+    }
     var $ = function (s) { return KHUNG.querySelector(s); }, dong = KHUNG.querySelectorAll('.ln-dong');
     var GOIY = { thuong: 'Nghe liền mạch cả bài. Bấm vào câu bất kỳ để nghe từ câu đó.',
       shadow: 'Sau mỗi câu, bài tự dừng để bạn nói đuổi theo, rồi tự sang câu tiếp. Bấm 🎤 Nói thử dưới câu đang học để máy chấm.',
@@ -69,6 +94,7 @@
       KHUNG.querySelector('[data-t=py]').classList.toggle('on', hienPy);
       KHUNG.querySelector('[data-t=vi]').classList.toggle('on', hienVi);
       KHUNG.querySelector('[data-t=han]').classList.toggle('on', anHan);
+      KHUNG.querySelector('[data-t=tren]').classList.toggle('on', trenChu); KHUNG.classList.toggle('ln-tren-chu', trenChu);
       KHUNG.classList.toggle('ln-an-py', !hienPy); KHUNG.classList.toggle('ln-an-vi', !hienVi); KHUNG.classList.toggle('ln-an-han', anHan);
       $('.ln-goi-y').textContent = GOIY[che];
       am.playbackRate = toc;
@@ -99,7 +125,7 @@
       ganCham(k);
       var c = C[Math.max(0, k)];
       $('.ln-dem').textContent = 'Câu ' + (Math.max(0, k) + 1) + '/' + C.length;
-      $('.ln-py').textContent = c.py; $('.ln-han').textContent = c.han; $('.ln-vi').textContent = c.vi;
+      $('.ln-py').textContent = c.py; $('.ln-han').innerHTML = hanHtml(c); $('.ln-vi').textContent = c.vi;
       if (k >= 0) { var d = dong[k], r = d.getBoundingClientRect(), noi = $('.ln-noi').getBoundingClientRect();
         if (r.top < noi.bottom + 8 || r.bottom > innerHeight - 70) window.scrollBy({ top: r.top - noi.bottom - 24, behavior: 'smooth' }); }
     }
@@ -146,6 +172,7 @@
       if (g === 'che') { che = x.dataset.v; luu('che', che); dungDen = che === 'thuong' ? null : Math.max(cur, 0); ganCham(Math.max(cur, 0)); }
       if (g === 'toc') { toc = +x.dataset.v; luu('toc', toc); }
       if (x.dataset.t === 'py') { hienPy = !hienPy; luu('py', hienPy); }
+      if (x.dataset.t === 'tren') { trenChu = !trenChu; luu('tren', trenChu); if (trenChu && !hienPy) { hienPy = true; luu('py', true); } veLaiHan(); }
       if (x.dataset.t === 'vi') { hienVi = !hienVi; luu('vi', hienVi); }
       if (x.dataset.t === 'han') anHan = !anHan;
       veNut();
