@@ -1,0 +1,1232 @@
+{
+ "bai": 11,
+ "ten": "我读大学呢",
+ "tenViet": "Em đang học đại học",
+ "phienBan": "2026-11-25a",
+ "phan": [
+  {
+   "ten": "Nghe, chọn tranh đúng",
+   "zh": "听力 · 第一部分：听短语，选择图片",
+   "hd": "Bấm loa nghe cụm từ, chọn tranh đúng trong ba tranh.",
+   "loai": "nghe",
+   "vd": {
+    "loi": [
+     {
+      "ai": "",
+      "han": "三个苹果",
+      "py": "sān ge píngguǒ"
+     }
+    ],
+    "anh": [
+     {
+      "k": "A",
+      "src": "assets/img/sach-bai-tap/vd-sach.webp",
+      "alt": "Chồng sách"
+     },
+     {
+      "k": "B",
+      "src": "assets/img/sach-bai-tap/b5-may-tinh.webp",
+      "alt": "Máy tính xách tay"
+     },
+     {
+      "k": "C",
+      "src": "assets/img/sach-bai-tap/vd-tao.webp",
+      "alt": "Ba quả táo"
+     }
+    ],
+    "dap": "C",
+    "vi": "ba quả táo",
+    "ma": "vd",
+    "am": [
+     "assets/am/cau/e908d3f25b.mp3"
+    ]
+   },
+   "cau": [
+    {
+     "ma": "n1-1",
+     "loi": [
+      {
+       "ai": "",
+       "han": "开车",
+       "py": "kāichē"
+      }
+     ],
+     "anh": [
+      {
+       "k": "A",
+       "src": "assets/img/sach-bai-tap/b11-lai-xe.webp",
+       "alt": "Một cô gái đang lái xe"
+      },
+      {
+       "k": "B",
+       "src": "assets/img/sach-bai-tap/b11-ngu.webp",
+       "alt": "Một bé trai đang ngủ"
+      },
+      {
+       "k": "C",
+       "src": "assets/img/sach-bai-tap/b11-nha-hang.webp",
+       "alt": "Một nhà hàng"
+      }
+     ],
+     "dap": "A",
+     "vi": "lái xe",
+     "am": [
+      "assets/am/tu/220e7cbf23.mp3"
+     ]
+    },
+    {
+     "ma": "n1-2",
+     "loi": [
+      {
+       "ai": "",
+       "han": "睡觉",
+       "py": "shuìjiào"
+      }
+     ],
+     "anh": [
+      {
+       "k": "A",
+       "src": "assets/img/sach-bai-tap/b11-danh-rang.webp",
+       "alt": "Một cô gái đang đánh răng"
+      },
+      {
+       "k": "B",
+       "src": "assets/img/sach-bai-tap/b11-ngu.webp",
+       "alt": "Một bé trai đang ngủ"
+      },
+      {
+       "k": "C",
+       "src": "assets/img/sach-bai-tap/b11-sinh-vien.webp",
+       "alt": "Hai sinh viên đang học bài"
+      }
+     ],
+     "dap": "B",
+     "vi": "ngủ",
+     "am": [
+      "assets/am/tu/60cffce1f6.mp3"
+     ]
+    },
+    {
+     "ma": "n1-3",
+     "loi": [
+      {
+       "ai": "",
+       "han": "饭店",
+       "py": "fàndiàn"
+      }
+     ],
+     "anh": [
+      {
+       "k": "A",
+       "src": "assets/img/sach-bai-tap/b11-mau-giao.webp",
+       "alt": "Trường mẫu giáo"
+      },
+      {
+       "k": "B",
+       "src": "assets/img/sach-bai-tap/b11-lai-xe.webp",
+       "alt": "Một cô gái đang lái xe"
+      },
+      {
+       "k": "C",
+       "src": "assets/img/sach-bai-tap/b11-nha-hang.webp",
+       "alt": "Một nhà hàng"
+      }
+     ],
+     "dap": "C",
+     "vi": "nhà hàng",
+     "am": [
+      "assets/am/tu/860a6ded2d.mp3"
+     ]
+    },
+    {
+     "ma": "n1-4",
+     "loi": [
+      {
+       "ai": "",
+       "han": "和小朋友玩",
+       "py": "hé xiǎopéngyǒu wán"
+      }
+     ],
+     "anh": [
+      {
+       "k": "A",
+       "src": "assets/img/sach-bai-tap/b11-ngu.webp",
+       "alt": "Một bé trai đang ngủ"
+      },
+      {
+       "k": "B",
+       "src": "assets/img/sach-bai-tap/b11-tre-choi.webp",
+       "alt": "Các bạn nhỏ đang chơi"
+      },
+      {
+       "k": "C",
+       "src": "assets/img/sach-bai-tap/b11-nha-hang.webp",
+       "alt": "Một nhà hàng"
+      }
+     ],
+     "dap": "B",
+     "vi": "chơi với các bạn nhỏ",
+     "am": [
+      "assets/am/cau/42a0ab0a64.mp3"
+     ]
+    },
+    {
+     "ma": "n1-5",
+     "loi": [
+      {
+       "ai": "",
+       "han": "读大学",
+       "py": "dú dàxué"
+      }
+     ],
+     "anh": [
+      {
+       "k": "A",
+       "src": "assets/img/sach-bai-tap/b11-truong-dai-hoc.webp",
+       "alt": "Sinh viên trước trường đại học"
+      },
+      {
+       "k": "B",
+       "src": "assets/img/sach-bai-tap/b11-mau-giao.webp",
+       "alt": "Trường mẫu giáo"
+      },
+      {
+       "k": "C",
+       "src": "assets/img/sach-bai-tap/b11-lai-xe.webp",
+       "alt": "Một cô gái đang lái xe"
+      }
+     ],
+     "dap": "A",
+     "vi": "học đại học",
+     "am": [
+      "assets/am/cau/7c37810c03.mp3"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Nghe câu hỏi, chọn câu trả lời",
+   "zh": "听力 · 第二部分：听问题，选择正确回答",
+   "hd": "Bấm loa nghe câu hỏi, chọn câu trả lời đúng.",
+   "loai": "nghe",
+   "vd": {
+    "loi": [
+     {
+      "ai": "",
+      "han": "今天天气怎么样？",
+      "py": "Jīntiān tiānqì zěnmeyàng?"
+     }
+    ],
+    "pa": [
+     {
+      "k": "A",
+      "han": "非常热",
+      "py": "fēicháng rè"
+     },
+     {
+      "k": "B",
+      "han": "很好听",
+      "py": "hěn hǎotīng"
+     },
+     {
+      "k": "C",
+      "han": "在喝水",
+      "py": "zài hē shuǐ"
+     }
+    ],
+    "dap": "A",
+    "vi": "Hôm nay thời tiết thế nào? — rất nóng",
+    "ma": "vd",
+    "am": [
+     "assets/am/cau/f334af875b.mp3"
+    ]
+   },
+   "cau": [
+    {
+     "ma": "n2-1",
+     "loi": [
+      {
+       "ai": "",
+       "han": "你找什么？",
+       "py": "Nǐ zhǎo shénme?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "我找我的手机。",
+       "py": "Wǒ zhǎo wǒ de shǒujī."
+      },
+      {
+       "k": "B",
+       "han": "我在饭店。",
+       "py": "Wǒ zài fàndiàn."
+      },
+      {
+       "k": "C",
+       "han": "我很忙。",
+       "py": "Wǒ hěn máng."
+      }
+     ],
+     "dap": "A",
+     "vi": "Bạn tìm gì? — Tôi tìm điện thoại.",
+     "am": [
+      "assets/am/cau/e2f164f872.mp3"
+     ]
+    },
+    {
+     "ma": "n2-2",
+     "loi": [
+      {
+       "ai": "",
+       "han": "你早上几点起床？",
+       "py": "Nǐ zǎoshang jǐ diǎn qǐchuáng?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "我在睡觉。",
+       "py": "Wǒ zài shuìjiào."
+      },
+      {
+       "k": "B",
+       "han": "六点半。",
+       "py": "Liù diǎn bàn."
+      },
+      {
+       "k": "C",
+       "han": "我不起床。",
+       "py": "Wǒ bù qǐchuáng."
+      }
+     ],
+     "dap": "B",
+     "vi": "Buổi sáng bạn dậy lúc mấy giờ? — Sáu rưỡi.",
+     "am": [
+      "assets/am/cau/b7065d2768.mp3"
+     ]
+    },
+    {
+     "ma": "n2-3",
+     "loi": [
+      {
+       "ai": "",
+       "han": "你是不是大学生？",
+       "py": "Nǐ shì bu shì dàxuéshēng?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "我在读书。",
+       "py": "Wǒ zài dúshū."
+      },
+      {
+       "k": "B",
+       "han": "大学很大。",
+       "py": "Dàxué hěn dà."
+      },
+      {
+       "k": "C",
+       "han": "不是，我是中学生。",
+       "py": "Bú shì, wǒ shì zhōngxuéshēng."
+      }
+     ],
+     "dap": "C",
+     "vi": "Bạn có phải là sinh viên không? — Không phải, tôi là học sinh trung học.",
+     "am": [
+      "assets/am/cau/ce5f690ef6.mp3"
+     ]
+    },
+    {
+     "ma": "n2-4",
+     "loi": [
+      {
+       "ai": "",
+       "han": "你在大学学什么？",
+       "py": "Nǐ zài dàxué xué shénme?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "我学医。",
+       "py": "Wǒ xué yī."
+      },
+      {
+       "k": "B",
+       "han": "我在大学。",
+       "py": "Wǒ zài dàxué."
+      },
+      {
+       "k": "C",
+       "han": "大学很大。",
+       "py": "Dàxué hěn dà."
+      }
+     ],
+     "dap": "A",
+     "vi": "Bạn học ngành gì ở đại học?",
+     "am": [
+      "assets/am/cau/530c5ecc89.mp3"
+     ]
+    },
+    {
+     "ma": "n2-5",
+     "loi": [
+      {
+       "ai": "",
+       "han": "他们对你怎么样？",
+       "py": "Tāmen duì nǐ zěnmeyàng?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "他们在学校。",
+       "py": "Tāmen zài xuéxiào."
+      },
+      {
+       "k": "B",
+       "han": "他们是我的同学。",
+       "py": "Tāmen shì wǒ de tóngxué."
+      },
+      {
+       "k": "C",
+       "han": "他们对我很好。",
+       "py": "Tāmen duì wǒ hěn hǎo."
+      }
+     ],
+     "dap": "C",
+     "vi": "Họ đối xử với bạn thế nào?",
+     "am": [
+      "assets/am/cau/6a7cfdbfbc.mp3"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Nghe hội thoại, chọn tranh",
+   "zh": "听力 · 第三部分：听对话，选择最匹配的图片",
+   "hd": "Bấm loa nghe hội thoại, chọn tranh phù hợp.",
+   "loai": "tranh",
+   "anh": [
+    {
+     "k": "A",
+     "src": "assets/img/sach-bai-tap/b2-bat-tay.webp",
+     "alt": "Hai người bắt tay"
+    },
+    {
+     "k": "B",
+     "src": "assets/img/sach-bai-tap/b11-sinh-vien.webp",
+     "alt": "Hai sinh viên đang học bài"
+    },
+    {
+     "k": "C",
+     "src": "assets/img/sach-bai-tap/b11-mau-giao.webp",
+     "alt": "Hai em nhỏ ở trường mẫu giáo"
+    },
+    {
+     "k": "D",
+     "src": "assets/img/sach-bai-tap/b11-danh-rang.webp",
+     "alt": "Một cô gái đang đánh răng"
+    },
+    {
+     "k": "E",
+     "src": "assets/img/sach-bai-tap/b11-tre-choi.webp",
+     "alt": "Các bạn nhỏ đang chơi"
+    },
+    {
+     "k": "F",
+     "src": "assets/img/sach-bai-tap/b11-nha-hang.webp",
+     "alt": "Một nhà hàng"
+    }
+   ],
+   "vd": {
+    "loi": [
+     {
+      "ai": "女",
+      "han": "你好！",
+      "py": "Nǐ hǎo!"
+     },
+     {
+      "ai": "男",
+      "han": "你好！很高兴认识你。",
+      "py": "Nǐ hǎo! Hěn gāoxìng rènshi nǐ."
+     }
+    ],
+    "dap": "A",
+    "vi": "Nữ: Xin chào! — Nam: Xin chào! Rất vui được gặp bạn.",
+    "ma": "vd",
+    "am": [
+     "assets/am/bai-1/cau/c23.mp3",
+     "assets/am/nam1/af0a2d6718.mp3"
+    ]
+   },
+   "cau": [
+    {
+     "ma": "n3-1",
+     "loi": [
+      {
+       "ai": "A",
+       "han": "你在做什么呢？",
+       "py": "Nǐ zài zuò shénme ne?"
+      },
+      {
+       "ai": "B",
+       "han": "我在洗漱呢。",
+       "py": "Wǒ zài xǐshù ne."
+      }
+     ],
+     "dap": "D",
+     "vi": "Nam: Bạn đang làm gì đấy? — Nữ: Mình đang đánh răng rửa mặt.",
+     "am": [
+      "assets/am/nam1/7f3dc18722.mp3",
+      "assets/am/cau/d1a583e75f.mp3"
+     ]
+    },
+    {
+     "ma": "n3-2",
+     "loi": [
+      {
+       "ai": "A",
+       "han": "你们在学习吗？",
+       "py": "Nǐmen zài xuéxí ma?"
+      },
+      {
+       "ai": "B",
+       "han": "对，我们正在学习呢。",
+       "py": "Duì, wǒmen zhèngzài xuéxí ne."
+      }
+     ],
+     "dap": "B",
+     "vi": "Nam: Các bạn đang học à? — Nữ: Đúng, chúng mình đang học.",
+     "am": [
+      "assets/am/nam1/0801815f71.mp3",
+      "assets/am/cau/329c8df7a5.mp3"
+     ]
+    },
+    {
+     "ma": "n3-3",
+     "loi": [
+      {
+       "ai": "A",
+       "han": "你弟弟在哪儿？",
+       "py": "Nǐ dìdi zài nǎr?"
+      },
+      {
+       "ai": "B",
+       "han": "他在幼儿园呢。",
+       "py": "Tā zài yòu’éryuán ne."
+      }
+     ],
+     "dap": "C",
+     "vi": "Nam: Em trai bạn đâu? — Nữ: Em ấy đang ở nhà trẻ.",
+     "am": [
+      "assets/am/nam1/2be1c6ad8c.mp3",
+      "assets/am/cau/655ef27909.mp3"
+     ]
+    },
+    {
+     "ma": "n3-4",
+     "loi": [
+      {
+       "ai": "男",
+       "han": "你弟弟今天要做什么？",
+       "py": "Nǐ dìdi jīntiān yào zuò shénme?"
+      },
+      {
+       "ai": "女",
+       "han": "他要和小朋友玩。",
+       "py": "Tā yào hé xiǎopéngyǒu wán."
+      }
+     ],
+     "dap": "E",
+     "vi": "Nam: Hôm nay em trai bạn muốn làm gì? — Nữ: Em ấy muốn chơi với các bạn nhỏ.",
+     "am": [
+      "assets/am/nam1/18c5e17a2b.mp3",
+      "assets/am/cau/515612e22d.mp3"
+     ]
+    },
+    {
+     "ma": "n3-5",
+     "loi": [
+      {
+       "ai": "男",
+       "han": "我们去哪里吃饭？",
+       "py": "Wǒmen qù nǎlǐ chī fàn?"
+      },
+      {
+       "ai": "女",
+       "han": "去学校后边的饭店吧。",
+       "py": "Qù xuéxiào hòubian de fàndiàn ba."
+      }
+     ],
+     "dap": "F",
+     "vi": "Nam: Chúng ta đi đâu ăn cơm? — Nữ: Đến nhà hàng phía sau trường đi.",
+     "am": [
+      "assets/am/nam1/67e146ba85.mp3",
+      "assets/am/cau/2c463c4e0d.mp3"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Nghe câu và câu hỏi, chọn đáp án",
+   "zh": "听力 · 第四部分：听句子和问题，选择正确答案",
+   "hd": "Bấm loa nghe một câu và câu hỏi, chọn đáp án đúng.",
+   "loai": "nghe",
+   "vd": {
+    "loi": [
+     {
+      "ai": "",
+      "han": "下午我去超市，我想买一些水果。",
+      "py": "Xiàwǔ wǒ qù chāoshì, wǒ xiǎng mǎi yìxiē shuǐguǒ."
+     },
+     {
+      "ai": "问",
+      "han": "说话人下午去哪里？",
+      "py": "Shuōhuàrén xiàwǔ qù nǎlǐ?"
+     }
+    ],
+    "pa": [
+     {
+      "k": "A",
+      "han": "超市",
+      "py": "chāoshì"
+     },
+     {
+      "k": "B",
+      "han": "医院",
+      "py": "yīyuàn"
+     },
+     {
+      "k": "C",
+      "han": "学校",
+      "py": "xuéxiào"
+     }
+    ],
+    "dap": "A",
+    "vi": "Buổi chiều tôi đi siêu thị, tôi muốn mua một ít trái cây. — Hỏi: Buổi chiều người nói đi đâu? — siêu thị",
+    "ma": "vd",
+    "am": [
+     "assets/am/nam1/bc4175663c.mp3",
+     "assets/am/cau/be61d5db09.mp3"
+    ]
+   },
+   "cau": [
+    {
+     "ma": "n4-1",
+     "loi": [
+      {
+       "ai": "",
+       "han": "爸爸开车上班，我骑车去学校。",
+       "py": "Bàba kāichē shàngbān, wǒ qí chē qù xuéxiào."
+      },
+      {
+       "ai": "问",
+       "han": "说话人怎么去学校？",
+       "py": "Shuōhuàrén zěnme qù xuéxiào?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "开车",
+       "py": "kāichē"
+      },
+      {
+       "k": "B",
+       "han": "骑车",
+       "py": "qí chē"
+      },
+      {
+       "k": "C",
+       "han": "坐车",
+       "py": "zuò chē"
+      }
+     ],
+     "dap": "B",
+     "vi": "Bố lái xe đi làm, tôi đạp xe đến trường. — Hỏi: Người nói đến trường bằng gì? — đạp xe",
+     "am": [
+      "assets/am/nam1/0b139f7382.mp3",
+      "assets/am/cau/3089db27ce.mp3"
+     ]
+    },
+    {
+     "ma": "n4-2",
+     "loi": [
+      {
+       "ai": "",
+       "han": "我姐姐是医生，大学的时候她学医。",
+       "py": "Wǒ jiějie shì yīshēng, dàxué de shíhou tā xué yī."
+      },
+      {
+       "ai": "问",
+       "han": "姐姐做什么工作？",
+       "py": "Jiějie zuò shénme gōngzuò?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "老师",
+       "py": "lǎoshī"
+      },
+      {
+       "k": "B",
+       "han": "大学生",
+       "py": "dàxuéshēng"
+      },
+      {
+       "k": "C",
+       "han": "医生",
+       "py": "yīshēng"
+      }
+     ],
+     "dap": "C",
+     "vi": "Chị tôi là bác sĩ, hồi đại học chị ấy học y. — Hỏi: Chị gái làm nghề gì? — bác sĩ",
+     "am": [
+      "assets/am/nam1/2af105047d.mp3",
+      "assets/am/cau/315c31aaa7.mp3"
+     ]
+    },
+    {
+     "ma": "n4-3",
+     "loi": [
+      {
+       "ai": "",
+       "han": "昨天晚上我十二点睡觉，今天早上七点起床。",
+       "py": "Zuótiān wǎnshang wǒ shí’èr diǎn shuìjiào, jīntiān zǎoshang qī diǎn qǐchuáng."
+      },
+      {
+       "ai": "问",
+       "han": "他今天几点起床？",
+       "py": "Tā jīntiān jǐ diǎn qǐchuáng?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "七点",
+       "py": "qī diǎn"
+      },
+      {
+       "k": "B",
+       "han": "十二点",
+       "py": "shí’èr diǎn"
+      },
+      {
+       "k": "C",
+       "han": "六点",
+       "py": "liù diǎn"
+      }
+     ],
+     "dap": "A",
+     "vi": "Tối qua tôi ngủ lúc mười hai giờ, sáng nay bảy giờ dậy. — Hỏi: Hôm nay anh ấy dậy lúc mấy giờ? — bảy giờ",
+     "am": [
+      "assets/am/nam1/5d0465fcad.mp3",
+      "assets/am/cau/2f32384b26.mp3"
+     ]
+    },
+    {
+     "ma": "n4-4",
+     "loi": [
+      {
+       "ai": "",
+       "han": "学医的学生很忙，课很多。",
+       "py": "Xué yī de xuésheng hěn máng, kè hěn duō."
+      },
+      {
+       "ai": "问",
+       "han": "学医的学生怎么样？",
+       "py": "Xué yī de xuésheng zěnmeyàng?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "很忙",
+       "py": "hěn máng"
+      },
+      {
+       "k": "B",
+       "han": "不忙",
+       "py": "bù máng"
+      },
+      {
+       "k": "C",
+       "han": "课很少",
+       "py": "kè hěn shǎo"
+      }
+     ],
+     "dap": "A",
+     "vi": "Sinh viên học y rất bận, có nhiều tiết. — Hỏi: Sinh viên học y thế nào? — rất bận",
+     "am": [
+      "assets/am/nam1/ab129cde41.mp3",
+      "assets/am/cau/22836e0f6d.mp3"
+     ]
+    },
+    {
+     "ma": "n4-5",
+     "loi": [
+      {
+       "ai": "",
+       "han": "我没开车，坐车呢，还不知道饭店在哪里。",
+       "py": "Wǒ méi kāichē, zuò chē ne, hái bù zhīdào fàndiàn zài nǎlǐ."
+      },
+      {
+       "ai": "问",
+       "han": "说话人开车了吗？",
+       "py": "Shuōhuàrén kāichē le ma?"
+      }
+     ],
+     "pa": [
+      {
+       "k": "A",
+       "han": "开车了",
+       "py": "kāichē le"
+      },
+      {
+       "k": "B",
+       "han": "没开车",
+       "py": "méi kāichē"
+      },
+      {
+       "k": "C",
+       "han": "不知道",
+       "py": "bù zhīdào"
+      }
+     ],
+     "dap": "B",
+     "vi": "Tôi không lái xe, tôi đang đi xe, vẫn chưa biết nhà hàng ở đâu. — Hỏi: Người nói có lái xe không? — không lái xe",
+     "am": [
+      "assets/am/nam1/c298761643.mp3",
+      "assets/am/cau/a5d5147b47.mp3"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Đọc câu, chọn tranh",
+   "zh": "阅读 · 第一部分：选择与句子最匹配的图片",
+   "hd": "Đọc câu, chọn tranh phù hợp nhất.",
+   "loai": "doc-tranh",
+   "anh": [
+    {
+     "k": "A",
+     "src": "assets/img/sach-bai-tap/vd-doc-sach.webp",
+     "alt": "Một cô gái đang đọc sách"
+    },
+    {
+     "k": "B",
+     "src": "assets/img/sach-bai-tap/b11-nha-hang.webp",
+     "alt": "Một nhà hàng đông khách"
+    },
+    {
+     "k": "C",
+     "src": "assets/img/sach-bai-tap/b11-lai-xe.webp",
+     "alt": "Một cô gái đang lái xe"
+    },
+    {
+     "k": "D",
+     "src": "assets/img/sach-bai-tap/b11-ngu.webp",
+     "alt": "Một bé trai đang ngủ trên giường"
+    },
+    {
+     "k": "E",
+     "src": "assets/img/sach-bai-tap/b11-danh-rang.webp",
+     "alt": "Một cô gái đang đánh răng"
+    },
+    {
+     "k": "F",
+     "src": "assets/img/sach-bai-tap/b11-sinh-vien.webp",
+     "alt": "Hai sinh viên đang học bài"
+    }
+   ],
+   "vd": {
+    "han": "我很喜欢这本书。",
+    "py": "Wǒ hěn xǐhuan zhè běn shū.",
+    "dap": "A",
+    "vi": "Tôi rất thích cuốn sách này.",
+    "ma": "vd"
+   },
+   "cau": [
+    {
+     "ma": "d1-1",
+     "han": "这家饭店的菜很好吃。",
+     "py": "Zhè jiā fàndiàn de cài hěn hǎochī.",
+     "dap": "B",
+     "vi": ""
+    },
+    {
+     "ma": "d1-2",
+     "han": "她正在开车呢。",
+     "py": "Tā zhèngzài kāichē ne.",
+     "dap": "C",
+     "vi": ""
+    },
+    {
+     "ma": "d1-3",
+     "han": "弟弟还在睡觉，没起床。",
+     "py": "Dìdi hái zài shuìjiào, méi qǐchuáng.",
+     "dap": "D",
+     "vi": ""
+    },
+    {
+     "ma": "d1-4",
+     "han": "起床后，我洗漱，吃早饭。",
+     "py": "Qǐchuáng hòu, wǒ xǐshù, chī zǎofàn.",
+     "dap": "E",
+     "vi": ""
+    },
+    {
+     "ma": "d1-5",
+     "han": "他们是大学生，在学习呢。",
+     "py": "Tāmen shì dàxuéshēng, zài xuéxí ne.",
+     "dap": "F",
+     "vi": ""
+    }
+   ]
+  },
+  {
+   "ten": "Nối câu hỏi với câu trả lời",
+   "zh": "阅读 · 第二部分：匹配句子",
+   "hd": "Đọc câu hỏi, chọn câu trả lời phù hợp trong khung.",
+   "loai": "doc-ghep",
+   "luaChon": [
+    {
+     "k": "A",
+     "han": "好的，谢谢！",
+     "py": "Hǎo de, xièxie!"
+    },
+    {
+     "k": "B",
+     "han": "晚上六点。",
+     "py": "Wǎnshang liù diǎn."
+    },
+    {
+     "k": "C",
+     "han": "没有，我在学习呢。",
+     "py": "Méiyǒu, wǒ zài xuéxí ne."
+    },
+    {
+     "k": "D",
+     "han": "还没起床呢。",
+     "py": "Hái méi qǐchuáng ne."
+    },
+    {
+     "k": "E",
+     "han": "我学医。",
+     "py": "Wǒ xué yī."
+    },
+    {
+     "k": "F",
+     "han": "不知道，你问老师吧。",
+     "py": "Bù zhīdào, nǐ wèn lǎoshī ba."
+    }
+   ],
+   "vd": {
+    "han": "你喝水吗？",
+    "py": "Nǐ hē shuǐ ma?",
+    "dap": "A",
+    "vi": "Bạn có uống nước không? — Vâng, cảm ơn!",
+    "ma": "vd"
+   },
+   "cau": [
+    {
+     "ma": "d2-1",
+     "han": "你什么时候下班？",
+     "py": "Nǐ shénme shíhou xiàbān?",
+     "dap": "B",
+     "vi": ""
+    },
+    {
+     "ma": "d2-2",
+     "han": "你在看电视吗？",
+     "py": "Nǐ zài kàn diànshì ma?",
+     "dap": "C",
+     "vi": ""
+    },
+    {
+     "ma": "d2-3",
+     "han": "弟弟起床没起床？",
+     "py": "Dìdi qǐchuáng méi qǐchuáng?",
+     "dap": "D",
+     "vi": ""
+    },
+    {
+     "ma": "d2-4",
+     "han": "你在大学学什么？",
+     "py": "Nǐ zài dàxué xué shénme?",
+     "dap": "E",
+     "vi": ""
+    },
+    {
+     "ma": "d2-5",
+     "han": "你知道他的名字吗？",
+     "py": "Nǐ zhīdào tā de míngzi ma?",
+     "dap": "F",
+     "vi": ""
+    }
+   ]
+  },
+  {
+   "ten": "Chọn từ điền vào chỗ trống",
+   "zh": "阅读 · 第三部分：选词填空",
+   "hd": "Chọn từ trong khung điền vào chỗ trống. Mỗi từ dùng một lần.",
+   "loai": "doc-dien",
+   "luaChon": [
+    {
+     "k": "A",
+     "han": "名字",
+     "py": "míngzi"
+    },
+    {
+     "k": "B",
+     "han": "时候",
+     "py": "shíhou"
+    },
+    {
+     "k": "C",
+     "han": "找",
+     "py": "zhǎo"
+    },
+    {
+     "k": "D",
+     "han": "对",
+     "py": "duì"
+    },
+    {
+     "k": "E",
+     "han": "要",
+     "py": "yào"
+    },
+    {
+     "k": "F",
+     "han": "那里",
+     "py": "nàlǐ"
+    }
+   ],
+   "vd": {
+    "han": "你叫什么（　）？",
+    "py": "Nǐ jiào shénme (　)?",
+    "dap": "A",
+    "vi": "Bạn tên là gì?",
+    "ma": "vd"
+   },
+   "cau": [
+    {
+     "ma": "d3-1",
+     "han": "吃饭的（　），我喜欢看电视。",
+     "py": "Chī fàn de (　), wǒ xǐhuan kàn diànshì.",
+     "dap": "B",
+     "vi": ""
+    },
+    {
+     "ma": "d3-2",
+     "han": "你（　）什么？我找我的手机。",
+     "py": "Nǐ (　) shénme? Wǒ zhǎo wǒ de shǒujī.",
+     "dap": "C",
+     "vi": ""
+    },
+    {
+     "ma": "d3-3",
+     "han": "妈妈（　）弟弟说：“起床吧！”",
+     "py": "Māma (　) dìdi shuō: “Qǐchuáng ba!”",
+     "dap": "D",
+     "vi": ""
+    },
+    {
+     "ma": "d3-4",
+     "han": "这件衣服太贵了，不（　）买！",
+     "py": "Zhè jiàn yīfu tài guì le, bú (　) mǎi!",
+     "dap": "E",
+     "vi": ""
+    },
+    {
+     "ma": "d3-5",
+     "han": "学校后边有一家饭店，我们去（　）吃饭吧。",
+     "py": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chī fàn ba.",
+     "dap": "F",
+     "vi": ""
+    }
+   ]
+  },
+  {
+   "ten": "Đọc câu, chọn đáp án đúng",
+   "zh": "阅读 · 第四部分：选择正确答案",
+   "hd": "Đọc câu và câu hỏi ★, chọn đáp án đúng.",
+   "loai": "doc-hoi",
+   "vd": {
+    "han": "请问现在几点了？",
+    "py": "Qǐngwèn xiànzài jǐ diǎn le?",
+    "hoi": {
+     "han": "说话人想知道什么？",
+     "py": "Shuōhuàrén xiǎng zhīdào shénme?"
+    },
+    "pa": [
+     {
+      "k": "A",
+      "han": "时间",
+      "py": "shíjiān"
+     },
+     {
+      "k": "B",
+      "han": "名字",
+      "py": "míngzi"
+     },
+     {
+      "k": "C",
+      "han": "房间号",
+      "py": "fángjiānhào"
+     }
+    ],
+    "dap": "A",
+    "vi": "Xin hỏi bây giờ là mấy giờ rồi? — Hỏi: Người nói muốn biết điều gì? — thời gian",
+    "ma": "vd"
+   },
+   "cau": [
+    {
+     "ma": "d4-1",
+     "han": "早上八点，弟弟还在睡觉呢。妈妈问他：“你今天去不去超市？”",
+     "py": "Zǎoshang bā diǎn, dìdi hái zài shuìjiào ne. Māma wèn tā: “Nǐ jīntiān qù bu qù chāoshì?”",
+     "dap": "B",
+     "vi": "",
+     "hoi": {
+      "han": "早上八点弟弟在做什么？",
+      "py": "Zǎoshang bā diǎn dìdi zài zuò shénme?"
+     },
+     "pa": [
+      {
+       "k": "A",
+       "han": "起床",
+       "py": "qǐchuáng"
+      },
+      {
+       "k": "B",
+       "han": "睡觉",
+       "py": "shuìjiào"
+      },
+      {
+       "k": "C",
+       "han": "去超市",
+       "py": "qù chāoshì"
+      }
+     ]
+    },
+    {
+     "ma": "d4-2",
+     "han": "我哥哥在西安读大学，他学医，他们的课非常多。",
+     "py": "Wǒ gēge zài Xī’ān dú dàxué, tā xué yī, tāmen de kè fēicháng duō.",
+     "dap": "A",
+     "vi": "",
+     "hoi": {
+      "han": "哥哥在大学学什么？",
+      "py": "Gēge zài dàxué xué shénme?"
+     },
+     "pa": [
+      {
+       "k": "A",
+       "han": "医",
+       "py": "yī"
+      },
+      {
+       "k": "B",
+       "han": "中文",
+       "py": "Zhōngwén"
+      },
+      {
+       "k": "C",
+       "han": "开车",
+       "py": "kāichē"
+      }
+     ]
+    },
+    {
+     "ma": "d4-3",
+     "han": "李文没开车，他坐车呢，他正在找饭店。",
+     "py": "Lǐ Wén méi kāichē, tā zuò chē ne, tā zhèngzài zhǎo fàndiàn.",
+     "dap": "C",
+     "vi": "",
+     "hoi": {
+      "han": "李文正在做什么？",
+      "py": "Lǐ Wén zhèngzài zuò shénme?"
+     },
+     "pa": [
+      {
+       "k": "A",
+       "han": "开车",
+       "py": "kāichē"
+      },
+      {
+       "k": "B",
+       "han": "吃饭",
+       "py": "chī fàn"
+      },
+      {
+       "k": "C",
+       "han": "找饭店",
+       "py": "zhǎo fàndiàn"
+      }
+     ]
+    },
+    {
+     "ma": "d4-4",
+     "han": "弟弟今天不去超市，他要和小朋友玩。",
+     "py": "Dìdi jīntiān bú qù chāoshì, tā yào hé xiǎopéngyǒu wán.",
+     "dap": "A",
+     "vi": "",
+     "hoi": {
+      "han": "弟弟今天要做什么？",
+      "py": "Dìdi jīntiān yào zuò shénme?"
+     },
+     "pa": [
+      {
+       "k": "A",
+       "han": "和小朋友玩",
+       "py": "hé xiǎopéngyǒu wán"
+      },
+      {
+       "k": "B",
+       "han": "去超市",
+       "py": "qù chāoshì"
+      },
+      {
+       "k": "C",
+       "han": "睡觉",
+       "py": "shuìjiào"
+      }
+     ]
+    },
+    {
+     "ma": "d4-5",
+     "han": "现在晚上九点，爸爸在看电视，妈妈在做饭，我正在读书呢。",
+     "py": "Xiànzài wǎnshang jiǔ diǎn, bàba zài kàn diànshì, māma zài zuò fàn, wǒ zhèngzài dúshū ne.",
+     "hoi": {
+      "han": "妈妈在做什么？",
+      "py": "Māma zài zuò shénme?"
+     },
+     "pa": [
+      {
+       "k": "A",
+       "han": "看电视",
+       "py": "kàn diànshì"
+      },
+      {
+       "k": "B",
+       "han": "做饭",
+       "py": "zuò fàn"
+      },
+      {
+       "k": "C",
+       "han": "读书",
+       "py": "dúshū"
+      }
+     ],
+     "dap": "B",
+     "vi": "Bây giờ là chín giờ tối, bố đang xem ti vi, mẹ đang nấu cơm, tôi đang học bài. — Hỏi: Mẹ đang làm gì? — nấu cơm"
+    }
+   ]
+  }
+ ]
+}

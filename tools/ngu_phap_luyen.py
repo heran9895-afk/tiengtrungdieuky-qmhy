@@ -24,7 +24,8 @@ CHU = {1: "一三不个五们你八再吃同喝大天好学客家小师很您明
        7: "点半现在分吧影院医钟后杯时间刻差前节交校书部件病习课",
        8: "房桌漂亮能到张所",
        9: "椅把读唱歌视玩左右首",
-       10: "售货员钱块果斤苹便宜衣服元贵穿瓜香蕉葡萄角毛衬衫恤睡雨裤裙帽套顶戴换鞋双拖跟底皮运脱等平"}
+       10: "售货员钱块果斤苹便宜衣服元贵穿瓜香蕉葡萄角毛衬衫恤睡雨裤裙帽套顶戴换鞋双拖跟底皮运脱等平",
+       11: "候知正找床觉要幼园级洗漱"}
 NGUON = {'luuY': 'lưu ý thẻ', 'quyChuan': 'quy chuẩn 05', 'deXuat': 'cô duyệt 29/10/2026'}
 
 
@@ -32,7 +33,7 @@ def nap(tep):
     sp = importlib.util.spec_from_file_location('kho', os.path.join(GOC, 'tools', 'np_luyen', tep))
     m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 
-KHO = [nap('kho_bai2_4.py'), nap('kho_bai5.py'), nap('kho_bai6.py'), nap('kho_bai7.py'), nap('kho_bai8.py'), nap('kho_bai9.py'), nap('kho_bai10.py')]
+KHO = [nap('kho_bai2_4.py'), nap('kho_bai5.py'), nap('kho_bai6.py'), nap('kho_bai7.py'), nap('kho_bai8.py'), nap('kho_bai9.py'), nap('kho_bai10.py'), nap('kho_bai11.py')]
 
 
 def strip(p):
@@ -56,7 +57,7 @@ def kiem():
                 ng = [c for c in han(s) if c not in von]
                 if ng: loi.append(f'B{n} {nhan}: chữ ngoài vốn {ng} :: {s}')
                 if py is not None:
-                    ds = {strip(''.join('ling' if c == '〇' else 'yao' if (y and c == '一') else 'r' if (e and c == '儿') else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜')))) for y in (0, 1) for e in (0, 1)}   # 面条儿 miàntiáor · số 1 trong số điện thoại đọc yāo
+                    ds = {strip(''.join('ling' if c == '〇' else 'yao' if (y and c == '一') else 'r' if (e and c == '儿') else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜').replace('睡觉', '睡叫')))) for y in (0, 1) for e in (0, 1)}   # 面条儿 miàntiáor · số 1 trong số điện thoại đọc yāo
                     if strip(py) not in ds: loi.append(f'B{n} {nhan}: pinyin lệch :: {s} | {py}')
             for it in cau:
                 if it['dd'] not in dds: loi.append(f'B{n}: đặc điểm lạ {it["dd"]}'); continue

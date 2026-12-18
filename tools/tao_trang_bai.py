@@ -8,8 +8,8 @@ import json, os, re, sys
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAU = os.path.join(GOC, 'chuong-trinh-hsk', 'hsk1', 'bai-5')
-SO = {1: '一', 2: '二', 3: '三', 4: '四', 5: '五', 6: '六', 7: '七', 8: '八', 9: '九', 10: '十'}
-V = '20261202a'                                           # đổi khi sửa data để trình duyệt nạp lại
+SO = {1: '一', 2: '二', 3: '三', 4: '四', 5: '五', 6: '六', 7: '七', 8: '八', 9: '九', 10: '十', 11: '十一'}
+V = '20261219a'                                           # đổi khi sửa data để trình duyệt nạp lại
 TRANG = ['index', 'tu-vung', 'ngu-phap', 'on-tap-1', 'on-tap-2', 'on-tap-3', 'bai-tap', 'test-dau-gio']
 # Mô tả ngắn từng điểm ngữ pháp trên thẻ ở trang bài (sửa cho khớp bài)
 NP_MOTA = {
@@ -23,6 +23,8 @@ NP_MOTA = {
      '……边, câu tồn hiện, lượng từ 家 / 本 / 把 / 首, 这 / 那 / 哪 + lượng từ, 第 + số, thời gian + 在 + nơi chốn, 和'),
  10: ('Đại từ chỉ thị <span class="hanzi">这 · 那 · 哪</span> (<span class="hanzi">这些 · 这儿 · 这边</span>…) · định ngữ <span class="hanzi">的</span> · cách nói số tiền <span class="hanzi">元 / 块 · 角 / 毛 · 分</span> · hỏi giá <span class="hanzi">多少钱一斤</span> · câu vị ngữ tính từ · <span class="hanzi">怎么样</span> · lượng từ <span class="hanzi">件 · 斤 · 双 · 条 · 套 · 顶</span>',
      'đại từ chỉ thị 这 / 那 / 哪, định ngữ 的, cách nói số tiền, hỏi giá, câu vị ngữ tính từ, 怎么样, lượng từ 件 / 斤 / 双 / 条 / 套 / 顶'),
+ 11: ('<span class="hanzi">……的时候 / ……时</span> · hành động đang diễn ra <span class="hanzi">(正)在……呢</span> · câu hỏi chính phản <span class="hanzi">X不X · X没X</span> · giới từ <span class="hanzi">对</span> · <span class="hanzi">要 · 不想 · 不要</span>',
+     '……的时候, (正)在……呢, câu hỏi chính phản, giới từ 对, 要 / 不想 / 不要'),
 }
 
 

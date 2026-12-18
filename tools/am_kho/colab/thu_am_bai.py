@@ -23,6 +23,10 @@ VAI = {
     (10, 'Bài khóa · Mua táo'): ['Gacrux', 'Leda', 'Gacrux', 'Leda', 'Gacrux'],
     (10, 'Bài khóa · Mua quần áo'): ['Charon', 'Gacrux', 'Charon', 'Gacrux', 'Charon', 'Gacrux'],   # 刘明 · 王一雪
     (10, 'Mua chuối ở cửa hàng'): ['Sulafat', 'Achird', 'Sulafat', 'Achird'],   # người bán nữ · khách nam
+    (9, 'Bài đọc thêm · Nhà của Tiểu Nguyệt'): ['Sulafat'] * 4,   # HSK 2.0 Bài 9: bài đọc một người kể
+    (11, 'Bài khóa · Đi tìm nhà hàng'): ['Leda', 'Achird', 'Leda', 'Achird'],          # 王一飞 · 李文
+    (11, 'Bài khóa · Chuyện học đại học'): ['Leda', 'Achird', 'Leda', 'Achird'],       # 王一飞 · 李文
+    (11, 'Bài khóa · Em trai vẫn đang ngủ'): ['Charon', 'Leda', 'Charon', 'Leda', 'Charon'],   # 刘明 · 刘小雪
 }
 
 
@@ -50,7 +54,7 @@ def gom_thi(T):
     """CAP = 'baithisbt': mọi lời nghe của đề "Thi thử trên máy" HSK 3.0 Bài 4–10 chưa có file giọng.
     Đường dẫn file lấy đúng như đề đang trỏ tới (data/bai/sach-bai-tap/thi-N.json, ô 'am')."""
     R = T.CFG['repo']; out, by = [], {}
-    for n in range(4, 11):
+    for n in range(4, 12):
         if not os.path.isfile(R + 'data/bai/sach-bai-tap/thi-%d.json' % n): continue
         d = json.load(open(R + 'data/bai/sach-bai-tap/thi-%d.json' % n))
         for p in d['phan'][:4]:

@@ -107,8 +107,17 @@ def kiem(N, d, loi):
         if ng: loi.append(f'{nhan}: chữ ngoài vốn {ng} :: {s}')
         if py is None: return
         def doc_(yao, er):
-            return strip(''.join('ling' if c == '〇' else 'yao' if (yao and c == '一') else 'r' if (er and c == '儿') else c.lower() if c.isascii() else lazy_pinyin(c)[0] for c in s2.replace('便宜', '偏宜') if c in han(s2.replace('便宜', '偏宜')) or (c.isascii() and c.isalpha())))   # T恤: chữ Latin giữ nguyên; 便宜 đọc piányi
-        if strip(py2) not in {doc_(a, b) for a in (False, True) for b in (False, True)}: loi.append(f'{nhan}: pinyin lệch :: {s} | {py}')
+            return strip(''.join('ling' if c == '〇' else 'yao' if (yao and c == '一') else 'r' if (er and c == '儿') else c.lower() if c.isascii() else lazy_pinyin(c)[0] for c in s2.replace('便宜', '偏宜').replace('睡觉', '睡叫') if c in han(s2.replace('便宜', '偏宜').replace('睡觉', '睡叫')) or (c.isascii() and c.isalpha())))   # T恤: chữ Latin giữ nguyên; 便宜 đọc piányi
+        if strip(py2) not in {doc_(a, b) for a in (False, True) for b in (False, True)}:
+            # 儿 trong cùng câu có thể vừa là er (幼儿园) vừa là r (哪儿): thử từng chữ 儿 riêng
+            import itertools
+            s3 = s2.replace('便宜', '偏宜').replace('睡觉', '睡叫'); cs = [c for c in s3 if c in han(s3) or (c.isascii() and c.isalpha())]
+            vt = [i for i, c in enumerate(cs) if c == '儿']; ok = False
+            for chon in itertools.product(('er', 'r'), repeat=min(len(vt), 6)):
+                for yao in (False, True):
+                    m = dict(zip(vt, chon))
+                    if strip(''.join('ling' if c == '〇' else 'yao' if (yao and c == '一') else m[i] if i in m else c.lower() if c.isascii() else lazy_pinyin(c)[0] for i, c in enumerate(cs))) == strip(py2): ok = True
+            if not ok: loi.append(f'{nhan}: pinyin lệch :: {s} | {py}')
     for w in d['tu']:
         ck(w['Chữ Hán'], w['Pinyin'].replace('·', ''), 'từ')
         for dong in w['Cụm từ'].split('\n'):

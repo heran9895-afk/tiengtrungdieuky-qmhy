@@ -19,10 +19,12 @@ CHU2 = {'1-2': "你好谢们您再见不客气没关系对起很我也小他她�
         '5': "女儿今年岁有口几了多男位乡河内奶爷爸妈哥姐弟妹姥少班去纪两高寿出属只狗这张还子",
         '6': "会说菜吃做写怎读喝",
         '7': "请问号星期昨校看书",
-        '8': "想茶米饭下午商店买杯钱块水上东西"}
+        '8': "想茶米饭下午商店买杯钱块水上东西",
+        '9': "猫在椅桌面工作孩医院和把里外前后左右边"}   # Bài 9: 和 · 把 (slide 7), phương vị từ 里外前后左右边 (slide 8)
 TEN_RIENG2 = '李月小明大卫姚明乔丹阮何然乔布斯史蒂夫李老师张老师'
 TRUOC = {6: ['bai-1-2', 'bai-3', 'bai-4', 'bai-5'], 7: ['bai-1-2', 'bai-3', 'bai-4', 'bai-5', 'bai-6'],
-         8: ['bai-1-2', 'bai-3', 'bai-4', 'bai-5', 'bai-6', 'bai-7']}      # các bài đã có trước bài N (slug trong data/hsk2/)
+         8: ['bai-1-2', 'bai-3', 'bai-4', 'bai-5', 'bai-6', 'bai-7'],
+         9: ['bai-1-2', 'bai-3', 'bai-4', 'bai-5', 'bai-6', 'bai-7', 'bai-8']}      # các bài đã có trước bài N (slug trong data/hsk2/)
 TEN_CHANG = {1: 'Ôn tập từ vựng 1', 2: 'Ôn tập từ vựng 2', 3: 'Ôn tập từ vựng 3'}
 
 
@@ -130,7 +132,16 @@ def kiem(N, d, loi):
         if py is None: return
         def doc_(yao, er):
             return strip(''.join('ling' if c == '〇' else 'yao' if (yao and c == '一') else 'r' if (er and c == '儿') else lazy_pinyin(c)[0] for c in han(s2)))
-        if strip(py2) not in {doc_(a, b) for a in (False, True) for b in (False, True)}: loi.append(f'{nhan}: pinyin lệch :: {s} | {py}')
+        if strip(py2) not in {doc_(a, b) for a in (False, True) for b in (False, True)}:
+            # 儿 trong cùng câu có thể vừa là er (儿子) vừa là r (哪儿): thử từng chữ 儿 riêng
+            import itertools
+            cs = han(s2); vt = [i for i, c in enumerate(cs) if c == '儿']
+            ok = False
+            for chon in itertools.product(('er', 'r'), repeat=min(len(vt), 6)):
+                for yao in (False, True):
+                    m = dict(zip(vt, chon))
+                    if strip(''.join('ling' if c == '〇' else 'yao' if (yao and c == '一') else m[i] if i in m else lazy_pinyin(c)[0] for i, c in enumerate(cs))) == strip(py2): ok = True
+            if not ok: loi.append(f'{nhan}: pinyin lệch :: {s} | {py}')
     for w in d['tu']:
         ck(w['Chữ Hán'], w['Pinyin'].replace('·', ''), 'từ')
         for dong in w['Cụm từ'].split('\n'):

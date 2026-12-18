@@ -151,6 +151,24 @@ CAU = {
  ['王一雪在小店买杯子。', 'Wáng Yīxuě zài xiǎo diàn mǎi bēizi.', 'Vương Nhất Tuyết mua cốc ở cửa hàng nhỏ.', ''],
  ['王一雪想买两斤苹果。', 'Wáng Yīxuě xiǎng mǎi liǎng jīn píngguǒ.', 'Vương Nhất Tuyết muốn mua hai cân táo.', 'liangci3'],
 ],
+11: [
+ ['喂，李文，你什么时候能到饭店？', 'Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?', 'Alô, Lý Văn, khi nào cậu đến được nhà hàng?', 'shihou'],
+ ['还不知道，正在找呢。', 'Hái bù zhīdào, zhèngzài zhǎo ne.', 'Vẫn chưa biết, mình đang tìm đây.', 'zhengzai'],
+ ['它是不是在超市后边？', 'Tā shì bu shì zài chāoshì hòubian?', 'Có phải nó ở phía sau siêu thị không?', 'zhengfan'],
+ ['是的。你开车没开车？', 'Shì de. Nǐ kāichē méi kāichē?', 'Đúng rồi. Cậu có lái xe không?', 'zhengfan'],
+ ['我没开车，坐车呢。', 'Wǒ méi kāichē, zuò chē ne.', 'Mình không lái xe, mình đang đi xe.', 'zhengzai'],
+ ['你还在读大学吗？', 'Nǐ hái zài dú dàxué ma?', 'Cậu vẫn đang học đại học à?', ''],
+ ['对，我读大学呢，还是大学生。', 'Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.', 'Đúng, mình đang học đại học, vẫn là sinh viên.', 'zhengzai'],
+ ['你们学习忙不忙？', 'Nǐmen xuéxí máng bu máng?', 'Các cậu học có bận không?', 'zhengfan'],
+ ['非常忙，我学医，我们的课很多。', 'Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.', 'Rất bận, mình học y, tiết học của bọn mình rất nhiều.', ''],
+ ['弟弟起床没起床呢？', 'Dìdi qǐchuáng méi qǐchuáng ne?', 'Em trai đã dậy chưa?', 'zhengfan'],
+ ['没起床呢，还在睡觉。', 'Méi qǐchuáng ne, hái zài shuìjiào.', 'Chưa dậy đâu, vẫn đang ngủ.', 'zhengzai'],
+ ['还睡呢？他今天去不去那里？', 'Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?', 'Vẫn ngủ à? Hôm nay em ấy có đến đó không?', 'zhengfan'],
+ ['我昨天问他，他对我说，他不去。', 'Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù.', 'Hôm qua mình hỏi em ấy, em ấy nói với mình là không đi.', 'dui'],
+ ['他今天要和小朋友玩。', 'Tā jīntiān yào hé xiǎopéngyǒu wán.', 'Hôm nay em ấy muốn chơi với các bạn nhỏ.', 'yao'],
+ ['李文正在找饭店。', 'Lǐ Wén zhèngzài zhǎo fàndiàn.', 'Lý Văn đang tìm nhà hàng.', 'zhengzai'],
+ ['李文在大学学医。', 'Lǐ Wén zài dàxué xué yī.', 'Lý Văn học y ở đại học.', ''],
+],
 }
 # Câu cũ đề xuất bỏ khỏi kho câu luyện (không tự nhiên / thiếu ngữ cảnh), thay bằng câu bài khóa ở trên
 BO_CAU = {1: ['小学生很好。'], 4: ['这个学生有两千个朋友。']}
@@ -287,6 +305,20 @@ HD = {
       nhieu=[L('男孩子的衣服很多。', 'Nán háizi de yīfu hěn duō.'), L('小明不能穿。', 'Xiǎomíng bù néng chuān.'), L('衣服很贵。', 'Yīfu hěn guì.')]),
  dict(hoi=L('这件衣服怎么样？', 'Zhè jiàn yīfu zěnmeyàng?', 'Chiếc áo này thế nào?'), dap=L('好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.'),
       nhieu=[L('这件一百元。', 'Zhè jiàn yìbǎi yuán.'), L('小雪能穿。', 'Xiǎoxuě néng chuān.'), L('男孩子的衣服在那儿。', 'Nán háizi de yīfu zài nàr.')]),
+],
+11: [
+ dict(hoi=L('李文正在做什么？', 'Lǐ Wén zhèngzài zuò shénme?', 'Lý Văn đang làm gì?'), dap=L('他正在找饭店。', 'Tā zhèngzài zhǎo fàndiàn.', 'Anh ấy đang tìm nhà hàng.'),
+      nhieu=[L('他在饭店工作。', 'Tā zài fàndiàn gōngzuò.'), L('饭店在超市后边。', 'Fàndiàn zài chāoshì hòubian.'), L('他不知道。', 'Tā bù zhīdào.')]),
+ dict(hoi=L('李文开车没开车？', 'Lǐ Wén kāichē méi kāichē?', 'Lý Văn có lái xe không?'), dap=L('他没开车，他坐车呢。', 'Tā méi kāichē, tā zuò chē ne.', 'Anh ấy không lái xe, anh ấy đang đi xe.'),
+      nhieu=[L('他会开车。', 'Tā huì kāichē.'), L('他的车很新。', 'Tā de chē hěn xīn.'), L('他在找饭店。', 'Tā zài zhǎo fàndiàn.')]),
+ dict(hoi=L('李文还在读大学吗？', 'Lǐ Wén hái zài dú dàxué ma?', 'Lý Văn vẫn đang học đại học à?'), dap=L('对，他还在读大学。', 'Duì, tā hái zài dú dàxué.', 'Đúng, anh ấy vẫn đang học đại học.'),
+      nhieu=[L('他学习很忙。', 'Tā xuéxí hěn máng.'), L('他想去饭店。', 'Tā xiǎng qù fàndiàn.'), L('他的课很多。', 'Tā de kè hěn duō.')]),
+ dict(hoi=L('李文学什么？', 'Lǐ Wén xué shénme?', 'Lý Văn học ngành gì?'), dap=L('他学医。', 'Tā xué yī.', 'Anh ấy học y.'),
+      nhieu=[L('他是大学生。', 'Tā shì dàxuéshēng.'), L('他非常忙。', 'Tā fēicháng máng.'), L('他在医院。', 'Tā zài yīyuàn.')]),
+ dict(hoi=L('弟弟正在做什么？', 'Dìdi zhèngzài zuò shénme?', 'Em trai đang làm gì?'), dap=L('他正在睡觉。', 'Tā zhèngzài shuìjiào.', 'Em ấy đang ngủ.'),
+      nhieu=[L('他今天不去超市。', 'Tā jīntiān bú qù chāoshì.'), L('他喜欢和小朋友玩。', 'Tā xǐhuan hé xiǎopéngyǒu wán.'), L('他在家。', 'Tā zài jiā.')]),
+ dict(hoi=L('弟弟今天要做什么？', 'Dìdi jīntiān yào zuò shénme?', 'Hôm nay em trai muốn làm gì?'), dap=L('他要和小朋友玩。', 'Tā yào hé xiǎopéngyǒu wán.', 'Em ấy muốn chơi với các bạn nhỏ.'),
+      nhieu=[L('他还在睡觉。', 'Tā hái zài shuìjiào.'), L('他昨天问我了。', 'Tā zuótiān wèn wǒ le.'), L('超市在那里。', 'Chāoshì zài nàlǐ.')]),
 ],
 }
 
@@ -438,6 +470,27 @@ HT = {
       nhieu={2: [L('我想买衣服。', 'Wǒ xiǎng mǎi yīfu.'), L('衣服在那儿。', 'Yīfu zài nàr.'), L('我有一百元。', 'Wǒ yǒu yìbǎi yuán.')],
              5: [L('小明喜欢穿新衣服。', 'Xiǎomíng xǐhuan chuān xīn yīfu.'), L('这件衣服很贵。', 'Zhè jiàn yīfu hěn guì.'), L('我们买两件吧。', 'Wǒmen mǎi liǎng jiàn ba.')]}),
 ],
+11: [
+ dict(ten='Bài khóa · Đi tìm nhà hàng', luot=[L('喂，李文，你什么时候能到饭店？', 'Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?', 'Alô, Lý Văn, khi nào cậu đến được nhà hàng?'),
+      L('还不知道，正在找呢。它是不是在超市后边？', 'Hái bù zhīdào, zhèngzài zhǎo ne. Tā shì bu shì zài chāoshì hòubian?', 'Vẫn chưa biết, mình đang tìm đây. Có phải nó ở phía sau siêu thị không?'),
+      L('是的。你开车没开车？', 'Shì de. Nǐ kāichē méi kāichē?', 'Đúng rồi. Cậu có lái xe không?'),
+      L('我没开车，坐车呢。', 'Wǒ méi kāichē, zuò chē ne.', 'Mình không lái xe, mình đang đi xe.')],
+      nhieu={1: [L('我在饭店工作。', 'Wǒ zài fàndiàn gōngzuò.'), L('饭店的菜很好吃。', 'Fàndiàn de cài hěn hǎochī.'), L('我喜欢这家饭店。', 'Wǒ xǐhuan zhè jiā fàndiàn.')],
+             3: [L('我会开车。', 'Wǒ huì kāichē.'), L('我不知道饭店。', 'Wǒ bù zhīdào fàndiàn.'), L('超市在那里。', 'Chāoshì zài nàlǐ.')]}),
+ dict(ten='Bài khóa · Chuyện học đại học', luot=[L('你还在读大学吗？', 'Nǐ hái zài dú dàxué ma?', 'Cậu vẫn đang học đại học à?'),
+      L('对，我读大学呢，还是大学生。', 'Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.', 'Đúng, mình đang học đại học, vẫn là sinh viên.'),
+      L('你们学习忙不忙？', 'Nǐmen xuéxí máng bu máng?', 'Các cậu học có bận không?'),
+      L('非常忙，我学医，我们的课很多。', 'Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.', 'Rất bận, mình học y, tiết học của bọn mình rất nhiều.')],
+      nhieu={1: [L('我在学校工作。', 'Wǒ zài xuéxiào gōngzuò.'), L('我不知道。', 'Wǒ bù zhīdào.'), L('我想去中国。', 'Wǒ xiǎng qù Zhōngguó.')],
+             3: [L('我是老师。', 'Wǒ shì lǎoshī.'), L('我们去饭店吧。', 'Wǒmen qù fàndiàn ba.'), L('我在睡觉。', 'Wǒ zài shuìjiào.')]}),
+ dict(ten='Bài khóa · Em trai vẫn đang ngủ', luot=[L('去哪里？', 'Qù nǎlǐ?', 'Đi đâu thế?'),
+      L('去超市。弟弟起床没起床呢？', 'Qù chāoshì. Dìdi qǐchuáng méi qǐchuáng ne?', 'Đi siêu thị. Em trai đã dậy chưa?'),
+      L('没起床呢，还在睡觉。', 'Méi qǐchuáng ne, hái zài shuìjiào.', 'Chưa dậy đâu, vẫn đang ngủ.'),
+      L('还睡呢？他今天去不去那里？', 'Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?', 'Vẫn ngủ à? Hôm nay em ấy có đến đó không?'),
+      L('我昨天问他，他对我说，他不去，他今天要和小朋友玩。', 'Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù, tā jīntiān yào hé xiǎopéngyǒu wán.', 'Hôm qua bố hỏi em ấy, em ấy nói với bố là không đi, hôm nay em ấy muốn chơi với các bạn nhỏ.')],
+      nhieu={2: [L('弟弟六岁。', 'Dìdi liù suì.'), L('弟弟去超市。', 'Dìdi qù chāoshì.'), L('弟弟在学校。', 'Dìdi zài xuéxiào.')],
+             4: [L('他起床了。', 'Tā qǐchuáng le.'), L('他今天很忙。', 'Tā jīntiān hěn máng.'), L('超市在学校后边。', 'Chāoshì zài xuéxiào hòubian.')]}),
+],
 }
 
 
@@ -451,8 +504,8 @@ def kiem():
         ng = [c for c in han(s) if c not in von(n)]
         if ng: loi.append(f'B{n} {nhan}: chữ ngoài vốn {ng} :: {s}')
         if py is not None:
-            a = strip(''.join('ling' if c == '〇' else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜'))))
-            r = strip(''.join('ling' if c == '〇' else 'r' if c == '儿' else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜'))))
+            a = strip(''.join('ling' if c == '〇' else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜').replace('睡觉', '睡叫'))))
+            r = strip(''.join('ling' if c == '〇' else 'r' if c == '儿' else lazy_pinyin(c)[0] for c in han(s.replace('便宜', '偏宜').replace('睡觉', '睡叫'))))
             if strip(py) not in (a, r): loi.append(f'B{n} {nhan}: pinyin lệch :: {s} | {py}')
     for n, ds in CAU.items():
         for c in ds: ck(n, c[0], c[1], 'câu')
@@ -479,7 +532,7 @@ def gop(chi=None):
     # chi = danh sách bài cần ghi (python3 tools/bai_khoa.py gop 6 7); bỏ trống = mọi bài. Bài đã có giọng đọc (doc) thì CHỈ ghi lại khi cần,
     # vì ghi lại xoá trường doc đã ánh xạ giọng.
     if kiem(): sys.exit('Còn lỗi, chưa ghi.')
-    for n in (chi or (1, 2, 3, 4, 5, 6, 7, 8, 9, 10)):
+    for n in (chi or (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11)):
         tep = os.path.join(GOC, 'data', 'bai', f'bai-{n}.json')
         d = json.load(open(tep, encoding='utf-8'))
         tuBai = [w['Chữ Hán'] for w in d['tu']]

@@ -12,7 +12,9 @@ ALT = {'vd-doc-sach': 'Một cô gái đang đọc sách', 'b4-ong-ba': 'Hai ôn
  'b7-xem-phim': 'Rạp chiếu phim', 'b7-sach': 'Nhiều quyển sách', 'b7-truong': 'Một ngôi trường', 'b7-ly-tra': 'Một tách trà',
  'b8-ban': 'Cái bàn', 'b8-meo': 'Con mèo', 'b8-hieu-sach': 'Hiệu sách', 'b6-com': 'Một bát cơm', 'b9-ghe': 'Cái ghế', 'b9-tv': 'Cái ti vi',
  'b9-hat': 'Micro để hát', 'b10-coc': 'Một cái cốc', 'b10-ao': 'Quần áo treo trên giá', 'b10-giay': 'Một đôi giày',
- 'b10-cua-hang': 'Một cửa hàng nhỏ', 'b10-chuoi': 'Một nải chuối', 'b10-mu': 'Một chiếc mũ', 'vd-tao': 'Những quả táo'}
+ 'b10-cua-hang': 'Một cửa hàng nhỏ', 'b10-chuoi': 'Một nải chuối', 'b10-mu': 'Một chiếc mũ', 'vd-tao': 'Những quả táo',
+ 'b11-nha-hang': 'Một nhà hàng', 'b11-lai-xe': 'Một cô gái đang lái xe', 'b11-ngu': 'Một bé trai đang ngủ', 'b11-danh-rang': 'Một cô gái đang đánh răng',
+ 'b11-mau-giao': 'Trường mẫu giáo', 'b11-tre-choi': 'Các bạn nhỏ đang chơi', 'b11-sinh-vien': 'Hai sinh viên đang học bài', 'b11-truong-dai-hoc': 'Sinh viên trước trường đại học'}
 
 def an(ten, k): return {'k': k, 'src': A + ten + '.webp', 'alt': ALT[ten]}
 def L(k, han, py): return {'k': k, 'han': han, 'py': py}
@@ -108,4 +110,15 @@ THEM = {
  'n4': [N4('n4-4', ('这些杯子五块钱一个，那些十块钱一个。', 'Zhèxiē bēizi wǔ kuài qián yí ge, nàxiē shí kuài qián yí ge.'), ('那些杯子多少钱一个？', 'Nàxiē bēizi duōshao qián yí ge?'), [('五块', 'wǔ kuài'), ('十块', 'shí kuài'), ('十五块', 'shíwǔ kuài')], 'B', 'Những cái cốc này năm đồng một cái, những cái kia mười đồng một cái. — Hỏi: Những cái cốc kia bao nhiêu tiền một cái? — mười đồng'),
         N4('n4-5', ('我想买一双运动鞋，不想买皮鞋。', 'Wǒ xiǎng mǎi yì shuāng yùndòngxié, bù xiǎng mǎi píxié.'), ('他想买什么？', 'Tā xiǎng mǎi shénme?'), [('皮鞋', 'píxié'), ('运动鞋', 'yùndòngxié'), ('帽子', 'màozi')], 'B', 'Tôi muốn mua một đôi giày thể thao, không muốn mua giày da. — Hỏi: Anh ấy muốn mua gì? — giày thể thao')],
  'd4': [D4('d4-5', ('我有三条裙子，两条是新的，一条是妈妈给我买的。', 'Wǒ yǒu sān tiáo qúnzi, liǎng tiáo shì xīn de, yì tiáo shì māma gěi wǒ mǎi de.'), ('她有几条新裙子？', 'Tā yǒu jǐ tiáo xīn qúnzi?'), [('一条', 'yì tiáo'), ('两条', 'liǎng tiáo'), ('三条', 'sān tiáo')], 'B', 'Tôi có ba chiếc váy, hai chiếc mới, một chiếc mẹ mua cho. — Hỏi: Cô ấy có mấy chiếc váy mới? — hai chiếc')]},
+11: {
+ 'n1': [N1('n1-4', '和小朋友玩', 'hé xiǎopéngyǒu wán', ['b11-ngu', 'b11-tre-choi', 'b11-nha-hang'], 'B', 'chơi với các bạn nhỏ'),
+        N1('n1-5', '读大学', 'dú dàxué', ['b11-truong-dai-hoc', 'b11-mau-giao', 'b11-lai-xe'], 'A', 'học đại học')],
+ 'n2': [N2('n2-4', '你在大学学什么？', 'Nǐ zài dàxué xué shénme?', [('我学医。', 'Wǒ xué yī.'), ('我在大学。', 'Wǒ zài dàxué.'), ('大学很大。', 'Dàxué hěn dà.')], 'A', 'Bạn học ngành gì ở đại học?'),
+        N2('n2-5', '他们对你怎么样？', 'Tāmen duì nǐ zěnmeyàng?', [('他们在学校。', 'Tāmen zài xuéxiào.'), ('他们是我的同学。', 'Tāmen shì wǒ de tóngxué.'), ('他们对我很好。', 'Tāmen duì wǒ hěn hǎo.')], 'C', 'Họ đối xử với bạn thế nào?')],
+ 'anh3': ['b11-tre-choi', 'b11-nha-hang'],
+ 'n3': [N3('n3-4', ('你弟弟今天要做什么？', 'Nǐ dìdi jīntiān yào zuò shénme?'), ('他要和小朋友玩。', 'Tā yào hé xiǎopéngyǒu wán.'), 'E', 'Nam: Hôm nay em trai bạn muốn làm gì? — Nữ: Em ấy muốn chơi với các bạn nhỏ.'),
+        N3('n3-5', ('我们去哪里吃饭？', 'Wǒmen qù nǎlǐ chī fàn?'), ('去学校后边的饭店吧。', 'Qù xuéxiào hòubian de fàndiàn ba.'), 'F', 'Nam: Chúng ta đi đâu ăn cơm? — Nữ: Đến nhà hàng phía sau trường đi.')],
+ 'n4': [N4('n4-4', ('学医的学生很忙，课很多。', 'Xué yī de xuésheng hěn máng, kè hěn duō.'), ('学医的学生怎么样？', 'Xué yī de xuésheng zěnmeyàng?'), [('很忙', 'hěn máng'), ('不忙', 'bù máng'), ('课很少', 'kè hěn shǎo')], 'A', 'Sinh viên học y rất bận, có nhiều tiết. — Hỏi: Sinh viên học y thế nào? — rất bận'),
+        N4('n4-5', ('我没开车，坐车呢，还不知道饭店在哪里。', 'Wǒ méi kāichē, zuò chē ne, hái bù zhīdào fàndiàn zài nǎlǐ.'), ('说话人开车了吗？', 'Shuōhuàrén kāichē le ma?'), [('开车了', 'kāichē le'), ('没开车', 'méi kāichē'), ('不知道', 'bù zhīdào')], 'B', 'Tôi không lái xe, tôi đang đi xe, vẫn chưa biết nhà hàng ở đâu. — Hỏi: Người nói có lái xe không? — không lái xe')],
+ 'd4': [D4('d4-5', ('现在晚上九点，爸爸在看电视，妈妈在做饭，我正在读书呢。', 'Xiànzài wǎnshang jiǔ diǎn, bàba zài kàn diànshì, māma zài zuò fàn, wǒ zhèngzài dúshū ne.'), ('妈妈在做什么？', 'Māma zài zuò shénme?'), [('看电视', 'kàn diànshì'), ('做饭', 'zuò fàn'), ('读书', 'dúshū')], 'B', 'Bây giờ là chín giờ tối, bố đang xem ti vi, mẹ đang nấu cơm, tôi đang học bài. — Hỏi: Mẹ đang làm gì? — nấu cơm')]},
 }

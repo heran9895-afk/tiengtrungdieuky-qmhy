@@ -1,0 +1,4640 @@
+{
+ "bai": 11,
+ "ten": "第十一课：我读大学呢",
+ "tenViet": "Bài 11: Em đang học đại học",
+ "pinyinTen": "Dì shíyī kè: Wǒ dú dàxué ne",
+ "tenRieng": [
+  "刘小雪"
+ ],
+ "maBaiTap": "bai11-bai-tap",
+ "tu": [
+  {
+   "Mã": "1-0100",
+   "Chữ Hán": "饭店",
+   "Pinyin": "fàndiàn",
+   "Âm Hán Việt": "PHẠN ĐIẾM",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "nhà hàng; khách sạn",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一家饭店 | yì jiā fàndiàn\n去饭店 | qù fàndiàn\n学校后边的饭店 | xuéxiào hòubian de fàndiàn",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这家饭店的菜很好吃。",
+   "Pinyin câu 1": "Zhè jiā fàndiàn de cài hěn hǎochī.",
+   "Nghĩa câu 1": "Món ăn của nhà hàng này rất ngon.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：我们去哪儿吃饭？\nB：去学校后边的饭店吧。",
+   "Pinyin câu 2": "A: Wǒmen qù nǎr chī fàn?\nB: Qù xuéxiào hòubian de fàndiàn ba.",
+   "Nghĩa câu 2": "A: Chúng ta đi đâu ăn cơm?\nB: Đến nhà hàng phía sau trường đi.",
+   "Đọc câu 2": "我们去哪儿吃饭？去学校后边的饭店吧。"
+  },
+  {
+   "Mã": "1-0462",
+   "Chữ Hán": "找",
+   "Pinyin": "zhǎo",
+   "Âm Hán Việt": "TRẢO",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "tìm, kiếm",
+   "Cấp HSK": "1",
+   "Thuận bút": "找",
+   "Cụm từ": "找东西 | zhǎo dōngxi\n找朋友 | zhǎo péngyou\n找饭店 | zhǎo fàndiàn\n找钱 | zhǎo qián",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你找什么？\nB：我找我的手机。",
+   "Pinyin câu 1": "A: Nǐ zhǎo shénme?\nB: Wǒ zhǎo wǒ de shǒujī.",
+   "Nghĩa câu 1": "A: Bạn tìm gì?\nB: Mình tìm điện thoại của mình.",
+   "Đọc câu 1": "你找什么？我找我的手机。",
+   "Câu 2": "他去学校找老师。",
+   "Pinyin câu 2": "Tā qù xuéxiào zhǎo lǎoshī.",
+   "Nghĩa câu 2": "Anh ấy đến trường tìm thầy giáo.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0463",
+   "Chữ Hán": "找到",
+   "Pinyin": "zhǎodào",
+   "Âm Hán Việt": "TRẢO ĐÁO",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "tìm thấy, tìm được",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "找到了 | zhǎodào le\n没找到 | méi zhǎodào\n找到饭店 | zhǎodào fàndiàn",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我没找到我的杯子。",
+   "Pinyin câu 1": "Wǒ méi zhǎodào wǒ de bēizi.",
+   "Nghĩa câu 1": "Tôi không tìm thấy cái cốc của mình.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你找到那家饭店了吗？\nB：找到了，在超市后边。",
+   "Pinyin câu 2": "A: Nǐ zhǎodào nà jiā fàndiàn le ma?\nB: Zhǎodào le, zài chāoshì hòubian.",
+   "Nghĩa câu 2": "A: Bạn tìm thấy nhà hàng đó chưa?\nB: Tìm thấy rồi, ở phía sau siêu thị.",
+   "Đọc câu 2": "你找到那家饭店了吗？找到了，在超市后边。"
+  },
+  {
+   "Mã": "1-0333",
+   "Chữ Hán": "时候",
+   "Pinyin": "shíhou",
+   "Âm Hán Việt": "THỜI HẬU",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "lúc, khi",
+   "Cấp HSK": "1",
+   "Thuận bút": "候",
+   "Cụm từ": "什么时候 | shénme shíhou\n那个时候 | nàge shíhou\n吃饭的时候 | chī fàn de shíhou",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你什么时候下班？\nB：晚上六点。",
+   "Pinyin câu 1": "A: Nǐ shénme shíhou xiàbān?\nB: Wǎnshang liù diǎn.",
+   "Nghĩa câu 1": "A: Bạn tan làm lúc nào?\nB: Sáu giờ tối.",
+   "Đọc câu 1": "你什么时候下班？晚上六点。",
+   "Câu 2": "吃饭的时候，我喜欢看电视。",
+   "Pinyin câu 2": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+   "Nghĩa câu 2": "Lúc ăn cơm, tôi thích xem ti vi.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0474",
+   "Chữ Hán": "知道",
+   "Pinyin": "zhī·dào",
+   "Âm Hán Việt": "TRI ĐẠO",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "biết",
+   "Cấp HSK": "1",
+   "Thuận bút": "知",
+   "Cụm từ": "不知道 | bù zhīdào\n还不知道 | hái bù zhīdào\n知道他的名字 | zhīdào tā de míngzi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你知道他的手机号码吗？\nB：不知道。",
+   "Pinyin câu 1": "A: Nǐ zhīdào tā de shǒujī hàomǎ ma?\nB: Bù zhīdào.",
+   "Nghĩa câu 1": "A: Bạn có biết số điện thoại của anh ấy không?\nB: Không biết.",
+   "Đọc câu 1": "你知道他的手机号码吗？不知道。",
+   "Câu 2": "我还不知道他叫什么名字。",
+   "Pinyin câu 2": "Wǒ hái bù zhīdào tā jiào shénme míngzi.",
+   "Nghĩa câu 2": "Tôi vẫn chưa biết anh ấy tên là gì.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0042",
+   "Chữ Hán": "车",
+   "Pinyin": "chē",
+   "Âm Hán Việt": "XA",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "xe",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一辆车 | yí liàng chē\n坐车 | zuò chē\n骑车 | qí chē",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "爸爸给她买一辆新车。",
+   "Pinyin câu 1": "Bàba gěi tā mǎi yí liàng xīn chē.",
+   "Nghĩa câu 1": "Bố mua cho cô ấy một chiếc xe mới.",
+   "Đọc câu 1": "",
+   "Câu 2": "我没开车，坐车呢。",
+   "Pinyin câu 2": "Wǒ méi kāichē, zuò chē ne.",
+   "Nghĩa câu 2": "Tôi không lái xe, tôi đang đi xe (bus, taxi).",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0189",
+   "Chữ Hán": "开车",
+   "Pinyin": "kāi∥chē",
+   "Âm Hán Việt": "KHAI XA",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "lái xe",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "开车去 | kāichē qù\n学开车 | xué kāichē\n开车上班 | kāichē shàngbān",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你怎么去医院？\nB：我开车去。",
+   "Pinyin câu 1": "A: Nǐ zěnme qù yīyuàn?\nB: Wǒ kāichē qù.",
+   "Nghĩa câu 1": "A: Bạn đến bệnh viện bằng gì?\nB: Mình lái xe đi.",
+   "Đọc câu 1": "你怎么去医院？我开车去。",
+   "Câu 2": "爸爸开车上班，我骑车去学校。",
+   "Pinyin câu 2": "Bàba kāichē shàngbān, wǒ qí chē qù xuéxiào.",
+   "Nghĩa câu 2": "Bố lái xe đi làm, tôi đạp xe đến trường.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0473",
+   "Chữ Hán": "正在",
+   "Pinyin": "zhèngzài",
+   "Âm Hán Việt": "CHÍNH TẠI",
+   "Từ loại": "phó từ",
+   "Nghĩa tiếng Việt": "đang",
+   "Cấp HSK": "1",
+   "Thuận bút": "正",
+   "Cụm từ": "正在开车 | zhèngzài kāichē\n正在上课 | zhèngzài shàngkè\n正在找 | zhèngzài zhǎo",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "他正在看电视呢。",
+   "Pinyin câu 1": "Tā zhèngzài kàn diànshì ne.",
+   "Nghĩa câu 1": "Anh ấy đang xem ti vi.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你正在做什么呢？\nB：我正在找饭店呢。",
+   "Pinyin câu 2": "A: Nǐ zhèngzài zuò shénme ne?\nB: Wǒ zhèngzài zhǎo fàndiàn ne.",
+   "Nghĩa câu 2": "A: Bạn đang làm gì đấy?\nB: Mình đang tìm nhà hàng.",
+   "Đọc câu 2": "你正在做什么呢？我正在找饭店呢。"
+  },
+  {
+   "Mã": "1-0455",
+   "Chữ Hán": "在",
+   "Pinyin": "zài",
+   "Âm Hán Việt": "TẠI",
+   "Từ loại": "phó từ",
+   "Nghĩa tiếng Việt": "đang (đang làm gì)",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "在吃饭 | zài chī fàn\n在工作呢 | zài gōngzuò ne\n在找 | zài zhǎo",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "学生们在上课。",
+   "Pinyin câu 1": "Xuéshengmen zài shàngkè.",
+   "Nghĩa câu 1": "Các bạn học sinh đang học.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你在看电视吗？\nB：没有，我在学习呢。",
+   "Pinyin câu 2": "A: Nǐ zài kàn diànshì ma?\nB: Méiyǒu, wǒ zài xuéxí ne.",
+   "Nghĩa câu 2": "A: Bạn đang xem ti vi à?\nB: Không, mình đang học bài.",
+   "Đọc câu 2": "你在看电视吗？没有，我在学习呢。"
+  },
+  {
+   "Mã": "1-0251",
+   "Chữ Hán": "哪里",
+   "Pinyin": "nǎ·lǐ",
+   "Âm Hán Việt": "NA LÝ",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "đâu, chỗ nào",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "去哪里 | qù nǎlǐ\n在哪里 | zài nǎlǐ\n哪里的人 | nǎlǐ de rén",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你去哪里？\nB：我去超市。",
+   "Pinyin câu 1": "A: Nǐ qù nǎlǐ?\nB: Wǒ qù chāoshì.",
+   "Nghĩa câu 1": "A: Bạn đi đâu?\nB: Mình đi siêu thị.",
+   "Đọc câu 1": "你去哪里？我去超市。",
+   "Câu 2": "小朋友，请问这里是哪里？",
+   "Pinyin câu 2": "Xiǎopéngyǒu, qǐngwèn zhèlǐ shì nǎlǐ?",
+   "Nghĩa câu 2": "Bạn nhỏ ơi, cho hỏi đây là chỗ nào?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0256",
+   "Chữ Hán": "那里",
+   "Pinyin": "nà·lǐ",
+   "Âm Hán Việt": "NA LÝ",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "ở kia, chỗ đó",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "去那里 | qù nàlǐ\n在那里 | zài nàlǐ\n那里的菜 | nàlǐ de cài",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "学校后边有一家饭店，我们去那里吃饭吧。",
+   "Pinyin câu 1": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù nàlǐ chī fàn ba.",
+   "Nghĩa câu 1": "Phía sau trường có một nhà hàng, chúng ta đến đó ăn cơm nhé.",
+   "Đọc câu 1": "",
+   "Câu 2": "他们家那里有幼儿园、小学，也有中学。",
+   "Pinyin câu 2": "Tāmen jiā nàlǐ yǒu yòu’éryuán, xiǎoxué, yě yǒu zhōngxué.",
+   "Nghĩa câu 2": "Chỗ nhà họ có nhà trẻ, trường tiểu học, cũng có trường trung học.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0466",
+   "Chữ Hán": "这里",
+   "Pinyin": "zhè·lǐ",
+   "Âm Hán Việt": "GIÁ LÝ",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "ở đây, chỗ này",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "在这里 | zài zhèlǐ\n到这里 | dào zhèlǐ\n这里的东西 | zhèlǐ de dōngxi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "A：他在哪里？\nB：他在这里睡觉呢。",
+   "Pinyin câu 1": "A: Tā zài nǎlǐ?\nB: Tā zài zhèlǐ shuìjiào ne.",
+   "Nghĩa câu 1": "A: Anh ấy ở đâu?\nB: Anh ấy đang ngủ ở đây.",
+   "Đọc câu 1": "他在哪里？他在这里睡觉呢。",
+   "Câu 2": "这里的东西不太贵。",
+   "Pinyin câu 2": "Zhèlǐ de dōngxi bú tài guì.",
+   "Nghĩa câu 2": "Đồ ở đây không đắt lắm.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0090",
+   "Chữ Hán": "读",
+   "Pinyin": "dú",
+   "Âm Hán Việt": "ĐỘC",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "học (ở trường, cấp học); đọc",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "读书 | dúshū\n读大学 | dú dàxué\n读十一年级 | dú shíyī niánjí",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "哥哥在西安读大学呢。",
+   "Pinyin câu 1": "Gēge zài Xī’ān dú dàxué ne.",
+   "Nghĩa câu 1": "Anh trai đang học đại học ở Tây An.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你还在读大学吗？\nB：对，我读大学呢。",
+   "Pinyin câu 2": "A: Nǐ hái zài dú dàxué ma?\nB: Duì, wǒ dú dàxué ne.",
+   "Nghĩa câu 2": "A: Bạn vẫn đang học đại học à?\nB: Đúng, mình đang học đại học.",
+   "Đọc câu 2": "你还在读大学吗？对，我读大学呢。"
+  },
+  {
+   "Mã": "1-0418",
+   "Chữ Hán": "学",
+   "Pinyin": "xué",
+   "Âm Hán Việt": "HỌC",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "học",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "学中文 | xué Zhōngwén\n学开车 | xué kāichē\n学包饺子 | xué bāo jiǎozi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你想学开车吗？\nB：想，我想开车去上班。",
+   "Pinyin câu 1": "A: Nǐ xiǎng xué kāichē ma?\nB: Xiǎng, wǒ xiǎng kāichē qù shàngbān.",
+   "Nghĩa câu 1": "A: Bạn có muốn học lái xe không?\nB: Muốn, mình muốn lái xe đi làm.",
+   "Đọc câu 1": "你想学开车吗？想，我想开车去上班。",
+   "Câu 2": "妈妈在家学包饺子。",
+   "Pinyin câu 2": "Māma zài jiā xué bāo jiǎozi.",
+   "Nghĩa câu 2": "Mẹ học gói sủi cảo ở nhà.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0062",
+   "Chữ Hán": "大学",
+   "Pinyin": "dàxué",
+   "Âm Hán Việt": "ĐẠI HỌC",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "trường đại học",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "读大学 | dú dàxué\n这所大学 | zhè suǒ dàxué\n大学老师 | dàxué lǎoshī",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这所大学只有中国学生，没有泰国学生。",
+   "Pinyin câu 1": "Zhè suǒ dàxué zhǐ yǒu Zhōngguó xuésheng, méiyǒu Tàiguó xuésheng.",
+   "Nghĩa câu 1": "Trường đại học này chỉ có sinh viên Trung Quốc, không có sinh viên Thái Lan.",
+   "Đọc câu 1": "",
+   "Câu 2": "我姐姐是大学老师。",
+   "Pinyin câu 2": "Wǒ jiějie shì dàxué lǎoshī.",
+   "Nghĩa câu 2": "Chị gái tôi là giảng viên đại học.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0063",
+   "Chữ Hán": "大学生",
+   "Pinyin": "dàxuéshēng",
+   "Âm Hán Việt": "ĐẠI HỌC SINH",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "sinh viên",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一个大学生 | yí ge dàxuéshēng\n还是大学生 | hái shì dàxuéshēng\n大学生们 | dàxuéshēngmen",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你是不是大学生？\nB：不是，我是中学生。",
+   "Pinyin câu 1": "A: Nǐ shì bu shì dàxuéshēng?\nB: Bú shì, wǒ shì zhōngxuéshēng.",
+   "Nghĩa câu 1": "A: Bạn có phải là sinh viên không?\nB: Không phải, mình là học sinh trung học.",
+   "Đọc câu 1": "你是不是大学生？不是，我是中学生。",
+   "Câu 2": "他还是大学生，不工作。",
+   "Pinyin câu 2": "Tā hái shì dàxuéshēng, bù gōngzuò.",
+   "Nghĩa câu 2": "Anh ấy vẫn là sinh viên, chưa đi làm.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0482",
+   "Chữ Hán": "中学生",
+   "Pinyin": "zhōngxuéshēng",
+   "Âm Hán Việt": "TRUNG HỌC SINH",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "học sinh trung học",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "中学生们 | zhōngxuéshēngmen\n一个中学生 | yí ge zhōngxuéshēng",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "他弟弟是中学生。",
+   "Pinyin câu 1": "Tā dìdi shì zhōngxuéshēng.",
+   "Nghĩa câu 1": "Em trai anh ấy là học sinh trung học.",
+   "Đọc câu 1": "",
+   "Câu 2": "这些中学生正在学校学习。",
+   "Pinyin câu 2": "Zhèxiē zhōngxuéshēng zhèngzài xuéxiào xuéxí.",
+   "Nghĩa câu 2": "Những học sinh trung học này đang học ở trường.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0407",
+   "Chữ Hán": "小学生",
+   "Pinyin": "xiǎoxuéshēng",
+   "Âm Hán Việt": "TIỂU HỌC SINH",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "học sinh tiểu học",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "小学生们 | xiǎoxuéshēngmen\n一个小学生 | yí ge xiǎoxuéshēng",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我妹妹是小学生，她今年八岁。",
+   "Pinyin câu 1": "Wǒ mèimei shì xiǎoxuéshēng, tā jīnnián bā suì.",
+   "Nghĩa câu 1": "Em gái tôi là học sinh tiểu học, năm nay tám tuổi.",
+   "Đọc câu 1": "",
+   "Câu 2": "小学生们正在上课。",
+   "Pinyin câu 2": "Xiǎoxuéshēngmen zhèngzài shàngkè.",
+   "Nghĩa câu 2": "Các em học sinh tiểu học đang học.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "4-0900",
+   "Chữ Hán": "幼儿园",
+   "Pinyin": "yòu’éryuán",
+   "Âm Hán Việt": "ẤU NHI VIÊN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "nhà trẻ, trường mẫu giáo",
+   "Cấp HSK": "4",
+   "Thuận bút": "幼园",
+   "Cụm từ": "去幼儿园 | qù yòu’éryuán\n一所幼儿园 | yì suǒ yòu’éryuán",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我家前边有一所幼儿园。",
+   "Pinyin câu 1": "Wǒ jiā qiánbian yǒu yì suǒ yòu’éryuán.",
+   "Nghĩa câu 1": "Phía trước nhà tôi có một trường mẫu giáo.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你弟弟在哪儿？\nB：他在幼儿园呢。",
+   "Pinyin câu 2": "A: Nǐ dìdi zài nǎr?\nB: Tā zài yòu’éryuán ne.",
+   "Nghĩa câu 2": "A: Em trai bạn đâu?\nB: Em ấy đang ở nhà trẻ.",
+   "Đọc câu 2": "你弟弟在哪儿？他在幼儿园呢。"
+  },
+  {
+   "Mã": "2-0399",
+   "Chữ Hán": "年级",
+   "Pinyin": "niánjí",
+   "Âm Hán Việt": "NIÊN CẤP",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "lớp (khối lớp), năm thứ",
+   "Cấp HSK": "2",
+   "Thuận bút": "级",
+   "Cụm từ": "十一年级 | shíyī niánjí\n大学一年级 | dàxué yī niánjí\n几年级 | jǐ niánjí",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "A：你读几年级？\nB：我读十一年级。",
+   "Pinyin câu 1": "A: Nǐ dú jǐ niánjí?\nB: Wǒ dú shíyī niánjí.",
+   "Nghĩa câu 1": "A: Bạn học lớp mấy?\nB: Mình học lớp 11.",
+   "Đọc câu 1": "你读几年级？我读十一年级。",
+   "Câu 2": "我哥哥是大学三年级的学生。",
+   "Pinyin câu 2": "Wǒ gēge shì dàxué sān niánjí de xuésheng.",
+   "Nghĩa câu 2": "Anh trai tôi là sinh viên năm thứ ba.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "bai11-医",
+   "Chữ Hán": "医",
+   "Pinyin": "yī",
+   "Âm Hán Việt": "Y",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "y, y học",
+   "Cấp HSK": "NK",
+   "Thuận bút": "",
+   "Cụm từ": "学医 | xué yī\n学医的学生 | xué yī de xuésheng",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你在大学学什么？\nB：我学医。",
+   "Pinyin câu 1": "A: Nǐ zài dàxué xué shénme?\nB: Wǒ xué yī.",
+   "Nghĩa câu 1": "A: Bạn học ngành gì ở đại học?\nB: Mình học y.",
+   "Đọc câu 1": "你在大学学什么？我学医。",
+   "Câu 2": "学医的学生很忙，课很多。",
+   "Pinyin câu 2": "Xué yī de xuésheng hěn máng, kè hěn duō.",
+   "Nghĩa câu 2": "Sinh viên học y rất bận, có rất nhiều tiết học.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0739",
+   "Chữ Hán": "中医",
+   "Pinyin": "zhōngyī",
+   "Âm Hán Việt": "TRUNG Y",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "Đông y; thầy thuốc Đông y",
+   "Cấp HSK": "2",
+   "Thuận bút": "",
+   "Cụm từ": "看中医 | kàn zhōngyī\n学中医 | xué zhōngyī",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我爷爷是中医。",
+   "Pinyin câu 1": "Wǒ yéye shì zhōngyī.",
+   "Nghĩa câu 1": "Ông nội tôi là thầy thuốc Đông y.",
+   "Đọc câu 1": "",
+   "Câu 2": "他在中国学中医。",
+   "Pinyin câu 2": "Tā zài Zhōngguó xué zhōngyī.",
+   "Nghĩa câu 2": "Anh ấy học Đông y ở Trung Quốc.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0585",
+   "Chữ Hán": "西医",
+   "Pinyin": "xīyī",
+   "Âm Hán Việt": "TÂY Y",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "Tây y; bác sĩ Tây y",
+   "Cấp HSK": "2",
+   "Thuận bút": "",
+   "Cụm từ": "看西医 | kàn xīyī\n学西医 | xué xīyī",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "我姐姐学西医，她想在医院工作。",
+   "Pinyin câu 1": "Wǒ jiějie xué xīyī, tā xiǎng zài yīyuàn gōngzuò.",
+   "Nghĩa câu 1": "Chị tôi học Tây y, chị ấy muốn làm việc ở bệnh viện.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你看中医还是看西医？\nB：我看西医。",
+   "Pinyin câu 2": "A: Nǐ kàn zhōngyī háishi kàn xīyī?\nB: Wǒ kàn xīyī.",
+   "Nghĩa câu 2": "A: Bạn khám Đông y hay khám Tây y?\nB: Mình khám Tây y.",
+   "Đọc câu 2": "你看中医还是看西医？我看西医。"
+  },
+  {
+   "Mã": "1-0074",
+   "Chữ Hán": "弟弟",
+   "Pinyin": "dìdi",
+   "Âm Hán Việt": "ĐỆ ĐỆ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "em trai",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "我弟弟 | wǒ dìdi\n两个弟弟 | liǎng ge dìdi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "弟弟喜欢和小朋友玩。",
+   "Pinyin câu 1": "Dìdi xǐhuan hé xiǎopéngyǒu wán.",
+   "Nghĩa câu 1": "Em trai thích chơi với các bạn nhỏ.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：弟弟起床没起床？\nB：还没起床呢。",
+   "Pinyin câu 2": "A: Dìdi qǐchuáng méi qǐchuáng?\nB: Hái méi qǐchuáng ne.",
+   "Nghĩa câu 2": "A: Em trai đã dậy chưa?\nB: Vẫn chưa dậy.",
+   "Đọc câu 2": "弟弟起床没起床？还没起床呢。"
+  },
+  {
+   "Mã": "1-0288",
+   "Chữ Hán": "起床",
+   "Pinyin": "qǐ∥chuáng",
+   "Âm Hán Việt": "KHỞI SÀNG",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "thức dậy, ngủ dậy",
+   "Cấp HSK": "1",
+   "Thuận bút": "床",
+   "Cụm từ": "几点起床 | jǐ diǎn qǐchuáng\n起床后 | qǐchuáng hòu\n起床的时候 | qǐchuáng de shíhou",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你早上几点起床？\nB：六点半。",
+   "Pinyin câu 1": "A: Nǐ zǎoshang jǐ diǎn qǐchuáng?\nB: Liù diǎn bàn.",
+   "Nghĩa câu 1": "A: Buổi sáng bạn dậy lúc mấy giờ?\nB: Sáu rưỡi.",
+   "Đọc câu 1": "你早上几点起床？六点半。",
+   "Câu 2": "妈妈对弟弟说：“起床吧！”",
+   "Pinyin câu 2": "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+   "Nghĩa câu 2": "Mẹ nói với em trai: \"Dậy đi con!\"",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "bai11-洗漱",
+   "Chữ Hán": "洗漱",
+   "Pinyin": "xǐshù",
+   "Âm Hán Việt": "TẨY THẤU",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "rửa mặt, đánh răng",
+   "Cấp HSK": "NK",
+   "Thuận bút": "洗漱",
+   "Cụm từ": "起床后洗漱 | qǐchuáng hòu xǐshù\n在洗漱 | zài xǐshù",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "起床后，我洗漱，吃早饭。",
+   "Pinyin câu 1": "Qǐchuáng hòu, wǒ xǐshù, chī zǎofàn.",
+   "Nghĩa câu 1": "Ngủ dậy, tôi đánh răng rửa mặt rồi ăn sáng.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：哥哥呢？\nB：他正在洗漱呢。",
+   "Pinyin câu 2": "A: Gēge ne?\nB: Tā zhèngzài xǐshù ne.",
+   "Nghĩa câu 2": "A: Anh trai đâu?\nB: Anh ấy đang đánh răng rửa mặt.",
+   "Đọc câu 2": "哥哥呢？他正在洗漱呢。"
+  },
+  {
+   "Mã": "1-0348",
+   "Chữ Hán": "睡觉",
+   "Pinyin": "shuì∥jiào",
+   "Âm Hán Việt": "THỤY GIÁC",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "ngủ, đi ngủ",
+   "Cấp HSK": "1",
+   "Thuận bút": "觉",
+   "Cụm từ": "几点睡觉 | jǐ diǎn shuìjiào\n睡觉前 | shuìjiào qián\n在睡觉 | zài shuìjiào",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "昨天晚上我十二点睡觉。",
+   "Pinyin câu 1": "Zuótiān wǎnshang wǒ shí’èr diǎn shuìjiào.",
+   "Nghĩa câu 1": "Tối qua tôi ngủ lúc mười hai giờ.",
+   "Đọc câu 1": "",
+   "Câu 2": "睡觉前你们喜欢做什么？",
+   "Pinyin câu 2": "Shuìjiào qián nǐmen xǐhuan zuò shénme?",
+   "Nghĩa câu 2": "Trước khi ngủ các bạn thích làm gì?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0347",
+   "Chữ Hán": "睡",
+   "Pinyin": "shuì",
+   "Âm Hán Việt": "THỤY",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "ngủ",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "还在睡 | hái zài shuì\n睡七个小时 | shuì qī ge xiǎoshí",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：哥哥起床没起床？\nB：还没起，他在睡呢。",
+   "Pinyin câu 1": "A: Gēge qǐchuáng méi qǐchuáng?\nB: Hái méi qǐ, tā zài shuì ne.",
+   "Nghĩa câu 1": "A: Anh trai đã dậy chưa?\nB: Chưa dậy, anh ấy đang ngủ.",
+   "Đọc câu 1": "哥哥起床没起床？还没起，他在睡呢。",
+   "Câu 2": "他晚上睡七个小时。",
+   "Pinyin câu 2": "Tā wǎnshang shuì qī ge xiǎoshí.",
+   "Nghĩa câu 2": "Buổi tối anh ấy ngủ bảy tiếng.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0495",
+   "Chữ Hán": "昨天",
+   "Pinyin": "zuótiān",
+   "Âm Hán Việt": "TẠC THIÊN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "hôm qua",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "昨天上午 | zuótiān shàngwǔ\n昨天晚上 | zuótiān wǎnshang",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "昨天是星期六，今天是星期日。",
+   "Pinyin câu 1": "Zuótiān shì Xīngqīliù, jīntiān shì Xīngqīrì.",
+   "Nghĩa câu 1": "Hôm qua là thứ bảy, hôm nay là chủ nhật.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你昨天去没去超市？\nB：没去，我在家学习。",
+   "Pinyin câu 2": "A: Nǐ zuótiān qù méi qù chāoshì?\nB: Méi qù, wǒ zài jiā xuéxí.",
+   "Nghĩa câu 2": "A: Hôm qua bạn có đi siêu thị không?\nB: Không đi, mình ở nhà học bài.",
+   "Đọc câu 2": "你昨天去没去超市？没去，我在家学习。"
+  },
+  {
+   "Mã": "1-0293",
+   "Chữ Hán": "前天",
+   "Pinyin": "qiántiān",
+   "Âm Hán Việt": "TIỀN THIÊN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "hôm kia",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "前天下午 | qiántiān xiàwǔ\n前天晚上 | qiántiān wǎnshang",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "前天星期几？",
+   "Pinyin câu 1": "Qiántiān xīngqī jǐ?",
+   "Nghĩa câu 1": "Hôm kia là thứ mấy?",
+   "Đọc câu 1": "",
+   "Câu 2": "前天下午我和朋友去看电影。",
+   "Pinyin câu 2": "Qiántiān xiàwǔ wǒ hé péngyou qù kàn diànyǐng.",
+   "Nghĩa câu 2": "Chiều hôm kia tôi đi xem phim với bạn.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0149",
+   "Chữ Hán": "后天",
+   "Pinyin": "hòutiān",
+   "Âm Hán Việt": "HẬU THIÊN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "ngày kia",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "后天早上 | hòutiān zǎoshang\n后天见 | hòutiān jiàn",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "后天是我的生日。",
+   "Pinyin câu 1": "Hòutiān shì wǒ de shēngrì.",
+   "Nghĩa câu 1": "Ngày kia là sinh nhật tôi.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：我们什么时候去饭店？\nB：后天晚上去吧。",
+   "Pinyin câu 2": "A: Wǒmen shénme shíhou qù fàndiàn?\nB: Hòutiān wǎnshang qù ba.",
+   "Nghĩa câu 2": "A: Khi nào chúng ta đến nhà hàng?\nB: Tối ngày kia đi nhé.",
+   "Đọc câu 2": "我们什么时候去饭店？后天晚上去吧。"
+  },
+  {
+   "Mã": "1-0379",
+   "Chữ Hán": "问",
+   "Pinyin": "wèn",
+   "Âm Hán Việt": "VẤN",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "hỏi",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "问老师 | wèn lǎoshī\n问他一件事 | wèn tā yí jiàn shì\n请问 | qǐngwèn",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "他在哪里？我想问他一件事。",
+   "Pinyin câu 1": "Tā zài nǎlǐ? Wǒ xiǎng wèn tā yí jiàn shì.",
+   "Nghĩa câu 1": "Anh ấy ở đâu? Tôi muốn hỏi anh ấy một việc.",
+   "Đọc câu 1": "",
+   "Câu 2": "我不知道，你问老师吧。",
+   "Pinyin câu 2": "Wǒ bù zhīdào, nǐ wèn lǎoshī ba.",
+   "Nghĩa câu 2": "Mình không biết, bạn hỏi cô giáo nhé.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0349",
+   "Chữ Hán": "说",
+   "Pinyin": "shuō",
+   "Âm Hán Việt": "THUYẾT",
+   "Từ loại": "động từ",
+   "Nghĩa tiếng Việt": "nói",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "说中文 | shuō Zhōngwén\n说什么 | shuō shénme\n对他说 | duì tā shuō",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你会说中文吗？\nB：会，我会说中文和英文。",
+   "Pinyin câu 1": "A: Nǐ huì shuō Zhōngwén ma?\nB: Huì, wǒ huì shuō Zhōngwén hé Yīngwén.",
+   "Nghĩa câu 1": "A: Bạn biết nói tiếng Trung không?\nB: Biết, mình biết nói tiếng Trung và tiếng Anh.",
+   "Đọc câu 1": "你会说中文吗？会，我会说中文和英文。",
+   "Câu 2": "妈妈问我什么时候起床，我说七点。",
+   "Pinyin câu 2": "Māma wèn wǒ shénme shíhou qǐchuáng, wǒ shuō qī diǎn.",
+   "Nghĩa câu 2": "Mẹ hỏi tôi mấy giờ dậy, tôi nói bảy giờ.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0092",
+   "Chữ Hán": "对",
+   "Pinyin": "duì",
+   "Âm Hán Việt": "ĐỐI",
+   "Từ loại": "giới từ",
+   "Nghĩa tiếng Việt": "với, đối với",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "对他们说 | duì tāmen shuō\n对孩子很好 | duì háizi hěn hǎo\n对你不好 | duì nǐ bù hǎo",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我问他，他对我说爸妈对孩子很好。",
+   "Pinyin câu 1": "Wǒ wèn tā, tā duì wǒ shuō bàmā duì háizi hěn hǎo.",
+   "Nghĩa câu 1": "Tôi hỏi anh ấy, anh ấy nói với tôi bố mẹ đối xử với con cái rất tốt.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：他们对你怎么样？\nB：他们对我不是很好。",
+   "Pinyin câu 2": "A: Tāmen duì nǐ zěnmeyàng?\nB: Tāmen duì wǒ bú shì hěn hǎo.",
+   "Nghĩa câu 2": "A: Họ đối xử với bạn thế nào?\nB: Họ đối xử với mình không tốt lắm.",
+   "Đọc câu 2": "他们对你怎么样？他们对我不是很好。"
+  },
+  {
+   "Mã": "1-0404",
+   "Chữ Hán": "小朋友",
+   "Pinyin": "xiǎopéngyǒu",
+   "Âm Hán Việt": "TIỂU BẰNG HỮU",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "bạn nhỏ, các bé",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "小朋友们 | xiǎopéngyǒumen\n三个小朋友 | sān ge xiǎopéngyǒu\n和小朋友玩 | hé xiǎopéngyǒu wán",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：这个小朋友叫什么名字？\nB：他叫小明。",
+   "Pinyin câu 1": "A: Zhège xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎomíng.",
+   "Nghĩa câu 1": "A: Bạn nhỏ này tên là gì?\nB: Bạn ấy tên là Tiểu Minh.",
+   "Đọc câu 1": "这个小朋友叫什么名字？他叫小明。",
+   "Câu 2": "他今天要和小朋友玩。",
+   "Pinyin câu 2": "Tā jīntiān yào hé xiǎopéngyǒu wán.",
+   "Nghĩa câu 2": "Hôm nay em ấy muốn chơi với các bạn nhỏ.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0423",
+   "Chữ Hán": "要",
+   "Pinyin": "yào",
+   "Âm Hán Việt": "YẾU",
+   "Từ loại": "động từ năng nguyện",
+   "Nghĩa tiếng Việt": "muốn; cần, phải",
+   "Cấp HSK": "1",
+   "Thuận bút": "要",
+   "Cụm từ": "要买手机 | yào mǎi shǒujī\n要对你说 | yào duì nǐ shuō\n不要买 | bú yào mǎi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我不想吃米饭，我要吃包子。",
+   "Pinyin câu 1": "Wǒ bù xiǎng chī mǐfàn, wǒ yào chī bāozi.",
+   "Nghĩa câu 1": "Tôi không muốn ăn cơm, tôi muốn ăn bánh bao.",
+   "Đọc câu 1": "",
+   "Câu 2": "这件衣服太贵了，不要买！",
+   "Pinyin câu 2": "Zhè jiàn yīfu tài guì le, bú yào mǎi!",
+   "Nghĩa câu 2": "Chiếc áo này đắt quá, đừng mua!",
+   "Đọc câu 2": ""
+  }
+ ],
+ "boThu": [],
+ "thanhPhan": {},
+ "ghepChu": [],
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Ôn tập từ vựng 1",
+   "tu": [
+    "饭店",
+    "找",
+    "找到",
+    "时候",
+    "知道",
+    "车",
+    "开车",
+    "正在",
+    "在",
+    "哪里",
+    "那里",
+    "这里"
+   ],
+   "ghepChu": []
+  },
+  {
+   "so": 2,
+   "ten": "Ôn tập từ vựng 2",
+   "tu": [
+    "读",
+    "学",
+    "大学",
+    "大学生",
+    "中学生",
+    "小学生",
+    "幼儿园",
+    "年级",
+    "医",
+    "中医",
+    "西医"
+   ],
+   "ghepChu": []
+  },
+  {
+   "so": 3,
+   "ten": "Ôn tập từ vựng 3",
+   "tu": [
+    "弟弟",
+    "起床",
+    "洗漱",
+    "睡觉",
+    "睡",
+    "昨天",
+    "前天",
+    "后天",
+    "问",
+    "说",
+    "对",
+    "小朋友",
+    "要"
+   ],
+   "ghepChu": []
+  }
+ ],
+ "nguPhap": [
+  {
+   "id": "shihou",
+   "ten": "……的时候 / ……时: khi…, lúc…",
+   "congThuc": [
+    [
+     [
+      "ĐT / cụm từ",
+      "dgt"
+     ],
+     [
+      "的时候",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "ĐT / cụm từ",
+      "dgt"
+     ],
+     [
+      "时",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "什么时候",
+      "codinh"
+     ],
+     [
+      "+ ĐT",
+      "dgt"
+     ],
+     [
+      "？",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "**时候** là danh từ chỉ **lúc, khi**. Đặt sau động từ hoặc cụm từ, nối bằng **的**: **吃饭的时候** (lúc ăn cơm). Văn viết gọn hơn dùng **……时**: 妈妈做饭时. Hỏi thời gian dùng **什么时候 + ĐT？** (khi nào, lúc nào).",
+   "y": [
+    {
+     "noiDung": "ĐT / cụm từ + 的时候 (= ……时): khi…",
+     "cum": [
+      [
+       "吃饭的时候",
+       "chī fàn de shíhou",
+       "",
+       [
+        [
+         "吃饭",
+         null
+        ],
+        [
+         "的时候",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "上课的时候",
+       "shàngkè de shíhou",
+       "",
+       [
+        [
+         "上课",
+         null
+        ],
+        [
+         "的时候",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "大家工作时",
+       "dàjiā gōngzuò shí",
+       "",
+       [
+        [
+         "大家工作",
+         null
+        ],
+        [
+         "时",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "吃饭的时候，我喜欢看电视。",
+       "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+       "Lúc ăn cơm, tôi thích xem ti vi.",
+       [
+        [
+         "吃饭",
+         null
+        ],
+        [
+         "的时候",
+         "codinh"
+        ],
+        [
+         "，我喜欢看电视。",
+         null
+        ]
+       ]
+      ],
+      [
+       "妈妈做饭时我去商店买东西。",
+       "Māma zuò fàn shí wǒ qù shāngdiàn mǎi dōngxi.",
+       "Lúc mẹ nấu cơm, tôi đi cửa hàng mua đồ.",
+       [
+        [
+         "妈妈做饭",
+         null
+        ],
+        [
+         "时",
+         "codinh"
+        ],
+        [
+         "我去商店买东西。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "什么时候 + ĐT？: khi nào, lúc nào?",
+     "cum": [
+      [
+       "什么时候下班",
+       "shénme shíhou xiàbān",
+       "",
+       [
+        [
+         "什么时候",
+         "codinh"
+        ],
+        [
+         "下班",
+         null
+        ]
+       ]
+      ],
+      [
+       "什么时候去",
+       "shénme shíhou qù",
+       "",
+       [
+        [
+         "什么时候",
+         "codinh"
+        ],
+        [
+         "去",
+         null
+        ]
+       ]
+      ],
+      [
+       "那个时候",
+       "nàge shíhou",
+       "",
+       [
+        [
+         "那个时候",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你什么时候下班？",
+       "Nǐ shénme shíhou xiàbān?",
+       "Bạn tan làm lúc nào?",
+       [
+        [
+         "你",
+         null
+        ],
+        [
+         "什么时候",
+         "codinh"
+        ],
+        [
+         "下班？",
+         null
+        ]
+       ]
+      ],
+      [
+       "那个时候他们不在家。",
+       "Nàge shíhou tāmen bú zài jiā.",
+       "Lúc đó họ không có ở nhà.",
+       [
+        [
+         "那个时候",
+         "codinh"
+        ],
+        [
+         "他们不在家。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Thứ tự ngược tiếng Việt: **吃饭的时候** = lúc ăn cơm (không nói 的时候吃饭).",
+    "**……的时候** thường đứng **đầu câu**, sau đó có dấu phẩy: 上课的时候，我们不说越南语。",
+    "Trả lời **什么时候** bằng thời gian cụ thể: 晚上六点, 明天下午…"
+   ]
+  },
+  {
+   "id": "zhengzai",
+   "ten": "Hành động đang diễn ra: (正)在 + ĐT (+ 呢)",
+   "congThuc": [
+    [
+     [
+      "在 / 正在",
+      "codinh"
+     ],
+     [
+      "ĐT (+ O)",
+      "dgt"
+     ]
+    ],
+    [
+     [
+      "在 / 正在",
+      "codinh"
+     ],
+     [
+      "ĐT (+ O)",
+      "dgt"
+     ],
+     [
+      "呢",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "ĐT (+ O)",
+      "dgt"
+     ],
+     [
+      "呢",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "S",
+      "dt"
+     ],
+     [
+      "正",
+      "codinh"
+     ],
+     [
+      "在 + nơi chốn",
+      "dt"
+     ],
+     [
+      "ĐT (+ O)",
+      "dgt"
+     ]
+    ]
+   ],
+   "giaiThich": "Diễn tả hành động **đang diễn ra**: đặt **在** hoặc **正在** (nhấn mạnh \"đúng lúc này\") trước động từ; cuối câu thường thêm **呢**, cũng có thể chỉ dùng **ĐT + 呢**. Phủ định dùng **没(有) + ĐT**. Muốn nói **đang làm gì ở đâu**: **S + 正 + 在 + nơi chốn + ĐT** hoặc **S + 在 + nơi chốn + ĐT + 呢**.",
+   "y": [
+    {
+     "noiDung": "在 / 正在 + ĐT (+ O): đang…",
+     "cum": [
+      [
+       "在找",
+       "zài zhǎo",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "找",
+         null
+        ]
+       ]
+      ],
+      [
+       "正在开车",
+       "zhèngzài kāichē",
+       "",
+       [
+        [
+         "正在",
+         "codinh"
+        ],
+        [
+         "开车",
+         null
+        ]
+       ]
+      ],
+      [
+       "正在上课",
+       "zhèngzài shàngkè",
+       "",
+       [
+        [
+         "正在",
+         "codinh"
+        ],
+        [
+         "上课",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "学生们在上课。",
+       "Xuéshengmen zài shàngkè.",
+       "Các bạn học sinh đang học.",
+       [
+        [
+         "学生们",
+         null
+        ],
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "上课。",
+         null
+        ]
+       ]
+      ],
+      [
+       "爸爸正在开车。",
+       "Bàba zhèngzài kāichē.",
+       "Bố đang lái xe.",
+       [
+        [
+         "爸爸",
+         null
+        ],
+        [
+         "正在",
+         "codinh"
+        ],
+        [
+         "开车。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "(正)在 + ĐT (+ O) + 呢 · ĐT (+ O) + 呢",
+     "cum": [
+      [
+       "在工作呢",
+       "zài gōngzuò ne",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "工作",
+         null
+        ],
+        [
+         "呢",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "正在学习呢",
+       "zhèngzài xuéxí ne",
+       "",
+       [
+        [
+         "正在",
+         "codinh"
+        ],
+        [
+         "学习",
+         null
+        ],
+        [
+         "呢",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "读书呢",
+       "dúshū ne",
+       "",
+       [
+        [
+         "读书",
+         null
+        ],
+        [
+         "呢",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "他正在看电视呢。",
+       "Tā zhèngzài kàn diànshì ne.",
+       "Anh ấy đang xem ti vi.",
+       [
+        [
+         "他",
+         null
+        ],
+        [
+         "正在",
+         "codinh"
+        ],
+        [
+         "看电视",
+         null
+        ],
+        [
+         "呢",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ],
+      [
+       "我们读书呢。",
+       "Wǒmen dúshū ne.",
+       "Chúng tôi đang học bài.",
+       [
+        [
+         "我们读书",
+         null
+        ],
+        [
+         "呢",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Phủ định: 没(有) + ĐT (+ O)",
+     "cum": [
+      [
+       "没开车",
+       "méi kāichē",
+       "",
+       [
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "开车",
+         null
+        ]
+       ]
+      ],
+      [
+       "没有上课",
+       "méiyǒu shàngkè",
+       "",
+       [
+        [
+         "没有",
+         "codinh"
+        ],
+        [
+         "上课",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我没买菜，买水果呢。",
+       "Wǒ méi mǎi cài, mǎi shuǐguǒ ne.",
+       "Tôi không mua rau, tôi đang mua hoa quả.",
+       [
+        [
+         "我",
+         null
+        ],
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "买菜，买水果呢。",
+         null
+        ]
+       ]
+      ],
+      [
+       "她没在看电视，她在看书呢。",
+       "Tā méi zài kàn diànshì, tā zài kàn shū ne.",
+       "Cô ấy không xem ti vi, cô ấy đang đọc sách.",
+       [
+        [
+         "她",
+         null
+        ],
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "在看电视，她在看书呢。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Đang… ở…: S + 正 + 在 + nơi chốn + ĐT · S + 在 + nơi chốn + ĐT + 呢",
+     "cum": [
+      [
+       "正在饭店吃饭",
+       "zhèng zài fàndiàn chī fàn",
+       "",
+       [
+        [
+         "正在",
+         "codinh"
+        ],
+        [
+         "饭店吃饭",
+         null
+        ]
+       ]
+      ],
+      [
+       "在家看电影呢",
+       "zài jiā kàn diànyǐng ne",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "家看电影",
+         null
+        ],
+        [
+         "呢",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "他们正在饭店吃饭。",
+       "Tāmen zhèng zài fàndiàn chī fàn.",
+       "Họ đang ăn cơm ở nhà hàng.",
+       [
+        [
+         "他们",
+         null
+        ],
+        [
+         "正在",
+         "codinh"
+        ],
+        [
+         "饭店吃饭。",
+         null
+        ]
+       ]
+      ],
+      [
+       "姐姐在房间里唱歌呢。",
+       "Jiějie zài fángjiān li chàng gē ne.",
+       "Chị gái đang hát trong phòng.",
+       [
+        [
+         "姐姐",
+         null
+        ],
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "房间里唱歌",
+         null
+        ],
+        [
+         "呢",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Không dùng với động từ **không mang tính động tác**: 是, 有, 知道, 认识 — không nói 我正在知道 (sai).",
+    "Câu hỏi: **你在做什么（呢）？** · **你在看电视吗？** Trả lời phủ định: **没有，我在学习呢。**",
+    "Đang ở đâu làm gì: **在** vừa là \"đang\" vừa là \"ở\" — 他们正在饭店吃饭 = 他们在饭店吃饭呢."
+   ]
+  },
+  {
+   "id": "zhengfan",
+   "ten": "Câu hỏi chính phản: X 不 X？ · X 没 X？",
+   "congThuc": [
+    [
+     [
+      "X",
+      "dgt"
+     ],
+     [
+      "不",
+      "codinh"
+     ],
+     [
+      "X",
+      "dgt"
+     ],
+     [
+      "？",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "ĐT",
+      "dgt"
+     ],
+     [
+      "没",
+      "codinh"
+     ],
+     [
+      "ĐT",
+      "dgt"
+     ],
+     [
+      "？",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "Ghép **dạng khẳng định + dạng phủ định** của động từ hoặc tính từ để hỏi: **忙不忙？ 是不是？** (có… không?). Hỏi việc **đã xảy ra chưa** dùng **ĐT + 没 + ĐT？** (= ĐT + 了没有 / 了吗): **你去没去学校？** Tính từ chỉ dùng **不**. Từ hai âm tiết AB thường nói **A 不 AB**: 喜不喜欢, 知不知道.",
+   "y": [
+    {
+     "noiDung": "ĐT / TT + 不 + ĐT / TT: có… không?",
+     "cum": [
+      [
+       "忙不忙",
+       "máng bu máng",
+       "",
+       [
+        [
+         "忙",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "忙",
+         null
+        ]
+       ]
+      ],
+      [
+       "是不是",
+       "shì bu shì",
+       "",
+       [
+        [
+         "是",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "是",
+         null
+        ]
+       ]
+      ],
+      [
+       "贵不贵",
+       "guì bu guì",
+       "",
+       [
+        [
+         "贵",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "贵",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你是不是学生？",
+       "Nǐ shì bu shì xuésheng?",
+       "Bạn có phải là học sinh không?",
+       [
+        [
+         "你是",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "是学生？",
+         null
+        ]
+       ]
+      ],
+      [
+       "你们学习忙不忙？",
+       "Nǐmen xuéxí máng bu máng?",
+       "Các bạn học có bận không?",
+       [
+        [
+         "你们学习忙",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "忙？",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "A 不 AB: 喜不喜欢 · 知不知道 · 好不好看",
+     "cum": [
+      [
+       "喜不喜欢",
+       "xǐ bu xǐhuan",
+       "",
+       [
+        [
+         "喜",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "喜欢",
+         null
+        ]
+       ]
+      ],
+      [
+       "知不知道",
+       "zhī bu zhīdào",
+       "",
+       [
+        [
+         "知",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "知道",
+         null
+        ]
+       ]
+      ],
+      [
+       "好不好看",
+       "hǎo bu hǎokàn",
+       "",
+       [
+        [
+         "好",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "好看",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你喜不喜欢吃苹果？",
+       "Nǐ xǐ bu xǐhuan chī píngguǒ?",
+       "Bạn có thích ăn táo không?",
+       [
+        [
+         "你喜",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "喜欢吃苹果？",
+         null
+        ]
+       ]
+      ],
+      [
+       "这件衣服好不好看？",
+       "Zhè jiàn yīfu hǎo bu hǎokàn?",
+       "Chiếc áo này có đẹp không?",
+       [
+        [
+         "这件衣服好",
+         null
+        ],
+        [
+         "不",
+         "codinh"
+        ],
+        [
+         "好看？",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "ĐT + 没 + ĐT: đã… chưa? (有没有)",
+     "cum": [
+      [
+       "去没去",
+       "qù méi qù",
+       "",
+       [
+        [
+         "去",
+         null
+        ],
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "去",
+         null
+        ]
+       ]
+      ],
+      [
+       "开车没开车",
+       "kāichē méi kāichē",
+       "",
+       [
+        [
+         "开车",
+         null
+        ],
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "开车",
+         null
+        ]
+       ]
+      ],
+      [
+       "有没有",
+       "yǒu méiyǒu",
+       "",
+       [
+        [
+         "有",
+         null
+        ],
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "有",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你昨天去没去超市？",
+       "Nǐ zuótiān qù méi qù chāoshì?",
+       "Hôm qua bạn có đi siêu thị không?",
+       [
+        [
+         "你昨天去",
+         null
+        ],
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "去超市？",
+         null
+        ]
+       ]
+      ],
+      [
+       "弟弟起床没起床？",
+       "Dìdi qǐchuáng méi qǐchuáng?",
+       "Em trai đã dậy chưa?",
+       [
+        [
+         "弟弟起床",
+         null
+        ],
+        [
+         "没",
+         "codinh"
+        ],
+        [
+         "起床？",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Câu hỏi chính phản **không thêm 吗** ở cuối: 你是不是学生吗？ (sai)",
+    "**有** chỉ ghép với **没**: **有没有**; tính từ chỉ ghép với **不**: 贵不贵, 大不大.",
+    "不 ở giữa đọc nhẹ: máng bu máng, shì bu shì."
+   ]
+  },
+  {
+   "id": "dui",
+   "ten": "Giới từ 对: A 对 B + ĐT / TT",
+   "congThuc": [
+    [
+     [
+      "A",
+      "dt"
+     ],
+     [
+      "对",
+      "codinh"
+     ],
+     [
+      "B",
+      "dt"
+     ],
+     [
+      "说",
+      "dgt"
+     ]
+    ],
+    [
+     [
+      "A",
+      "dt"
+     ],
+     [
+      "对",
+      "codinh"
+     ],
+     [
+      "B",
+      "dt"
+     ],
+     [
+      "(很) 好 / 不好",
+      "tt"
+     ]
+    ]
+   ],
+   "giaiThich": "**对** là giới từ, nghĩa **với, đối với**, đặt trước người nghe hoặc người được đối xử: **对他说** (nói với anh ấy), **对孩子很好** (đối xử với con rất tốt). Cụm **对 + B** đứng **trước** động từ / tính từ.",
+   "y": [
+    {
+     "noiDung": "A 对 B 说: A nói với B",
+     "cum": [
+      [
+       "对他们说",
+       "duì tāmen shuō",
+       "",
+       [
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "他们说",
+         null
+        ]
+       ]
+      ],
+      [
+       "对我说",
+       "duì wǒ shuō",
+       "",
+       [
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "我说",
+         null
+        ]
+       ]
+      ],
+      [
+       "要对你说",
+       "yào duì nǐ shuō",
+       "",
+       [
+        [
+         "要",
+         null
+        ],
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "你说",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "妈妈对弟弟说：“起床吧！”",
+       "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+       "Mẹ nói với em trai: \"Dậy đi con!\"",
+       [
+        [
+         "妈妈",
+         null
+        ],
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "弟弟说：“起床吧！”",
+         null
+        ]
+       ]
+      ],
+      [
+       "我昨天问他，他对我说他不去。",
+       "Wǒ zuótiān wèn tā, tā duì wǒ shuō tā bú qù.",
+       "Hôm qua tôi hỏi em ấy, em ấy nói với tôi là không đi.",
+       [
+        [
+         "我昨天问他，他",
+         null
+        ],
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "我说他不去。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "A 对 B + (很) 好 / 不好: A đối xử với B…",
+     "cum": [
+      [
+       "对孩子很好",
+       "duì háizi hěn hǎo",
+       "",
+       [
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "孩子很好",
+         null
+        ]
+       ]
+      ],
+      [
+       "对你不好",
+       "duì nǐ bù hǎo",
+       "",
+       [
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "你不好",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "爸妈对孩子很好。",
+       "Bàmā duì háizi hěn hǎo.",
+       "Bố mẹ đối xử với con cái rất tốt.",
+       [
+        [
+         "爸妈",
+         null
+        ],
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "孩子很好。",
+         null
+        ]
+       ]
+      ],
+      [
+       "他们对你怎么样？",
+       "Tāmen duì nǐ zěnmeyàng?",
+       "Họ đối xử với bạn thế nào?",
+       [
+        [
+         "他们",
+         null
+        ],
+        [
+         "对",
+         "codinh"
+        ],
+        [
+         "你怎么样？",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Không đặt **对 + B** ở cuối câu như tiếng Việt: 他对我说 (không nói 他说对我).",
+    "**对** còn là tính từ **\"đúng\"** (Bài 2): 对，我读大学呢。 — nhìn vị trí trong câu để phân biệt.",
+    "**和 B 说** cũng dùng được: 他和我说……"
+   ]
+  },
+  {
+   "id": "yao",
+   "ten": "要 + ĐT · 不想 · 不要",
+   "congThuc": [
+    [
+     [
+      "要",
+      "codinh"
+     ],
+     [
+      "ĐT (+ O)",
+      "dgt"
+     ]
+    ],
+    [
+     [
+      "不想",
+      "codinh"
+     ],
+     [
+      "ĐT (+ O)",
+      "dgt"
+     ]
+    ],
+    [
+     [
+      "不要",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "不要",
+      "codinh"
+     ],
+     [
+      "ĐT",
+      "dgt"
+     ]
+    ]
+   ],
+   "giaiThich": "**要** là động từ năng nguyện, đặt trước động từ: **muốn, cần, phải** làm gì (ý muốn mạnh, dứt khoát hơn 想). Phủ định của \"muốn\" dùng **不想 + ĐT**. **不要 + DT**: không cần, không lấy cái gì. **不要 + ĐT**: **đừng** làm gì (khuyên, ngăn).",
+   "y": [
+    {
+     "noiDung": "要 + ĐT (+ O): muốn, cần, phải…",
+     "cum": [
+      [
+       "要买手机",
+       "yào mǎi shǒujī",
+       "",
+       [
+        [
+         "要",
+         "codinh"
+        ],
+        [
+         "买手机",
+         null
+        ]
+       ]
+      ],
+      [
+       "要对你说",
+       "yào duì nǐ shuō",
+       "",
+       [
+        [
+         "要",
+         "codinh"
+        ],
+        [
+         "对你说",
+         null
+        ]
+       ]
+      ],
+      [
+       "要对孩子好",
+       "yào duì háizi hǎo",
+       "",
+       [
+        [
+         "要",
+         "codinh"
+        ],
+        [
+         "对孩子好",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "他今天要和小朋友玩。",
+       "Tā jīntiān yào hé xiǎopéngyǒu wán.",
+       "Hôm nay em ấy muốn chơi với các bạn nhỏ.",
+       [
+        [
+         "他今天",
+         null
+        ],
+        [
+         "要",
+         "codinh"
+        ],
+        [
+         "和小朋友玩。",
+         null
+        ]
+       ]
+      ],
+      [
+       "这个小朋友说要买新手机。",
+       "Zhège xiǎopéngyǒu shuō yào mǎi xīn shǒujī.",
+       "Bạn nhỏ này nói muốn mua điện thoại mới.",
+       [
+        [
+         "这个小朋友说",
+         null
+        ],
+        [
+         "要",
+         "codinh"
+        ],
+        [
+         "买新手机。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "Phủ định: 不想 + ĐT (không muốn)",
+     "cum": [
+      [
+       "不想吃",
+       "bù xiǎng chī",
+       "",
+       [
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "吃",
+         null
+        ]
+       ]
+      ],
+      [
+       "不想起床",
+       "bù xiǎng qǐchuáng",
+       "",
+       [
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "起床",
+         null
+        ]
+       ]
+      ],
+      [
+       "不想上班",
+       "bù xiǎng shàngbān",
+       "",
+       [
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "上班",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我不想吃米饭，我要吃包子。",
+       "Wǒ bù xiǎng chī mǐfàn, wǒ yào chī bāozi.",
+       "Tôi không muốn ăn cơm, tôi muốn ăn bánh bao.",
+       [
+        [
+         "我",
+         null
+        ],
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "吃米饭，我要吃包子。",
+         null
+        ]
+       ]
+      ],
+      [
+       "今天星期天，我不想起床。",
+       "Jīntiān xīngqītiān, wǒ bù xiǎng qǐchuáng.",
+       "Hôm nay chủ nhật, tôi không muốn dậy.",
+       [
+        [
+         "今天星期天，我",
+         null
+        ],
+        [
+         "不想",
+         "codinh"
+        ],
+        [
+         "起床。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "不要 + DT: không cần · 不要 + ĐT: đừng…",
+     "cum": [
+      [
+       "不要你的钱",
+       "bú yào nǐ de qián",
+       "",
+       [
+        [
+         "不要",
+         "codinh"
+        ],
+        [
+         "你的钱",
+         null
+        ]
+       ]
+      ],
+      [
+       "不要买",
+       "bú yào mǎi",
+       "",
+       [
+        [
+         "不要",
+         "codinh"
+        ],
+        [
+         "买",
+         null
+        ]
+       ]
+      ],
+      [
+       "不要和他玩",
+       "bú yào hé tā wán",
+       "",
+       [
+        [
+         "不要",
+         "codinh"
+        ],
+        [
+         "和他玩",
+         null
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "他们不要你的钱。",
+       "Tāmen bú yào nǐ de qián.",
+       "Họ không cần tiền của bạn.",
+       [
+        [
+         "他们",
+         null
+        ],
+        [
+         "不要",
+         "codinh"
+        ],
+        [
+         "你的钱。",
+         null
+        ]
+       ]
+      ],
+      [
+       "这件衣服太贵了，不要买！",
+       "Zhè jiàn yīfu tài guì le, bú yào mǎi!",
+       "Chiếc áo này đắt quá, đừng mua!",
+       [
+        [
+         "这件衣服太贵了，",
+         null
+        ],
+        [
+         "不要",
+         "codinh"
+        ],
+        [
+         "买！",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "\"Không muốn\" nói **不想**, không nói 不要 + ĐT (不要 + ĐT = **đừng**).",
+    "不 trước 要 (thanh 4) đọc **bú**: bú yào.",
+    "**要** mạnh, dứt khoát hơn **想**: 我想去 (tôi muốn đi — mong muốn) · 我要去 (tôi sẽ / phải đi)."
+   ]
+  }
+ ],
+ "hoiDap": [
+  {
+   "hoi": [
+    "你找什么？",
+    "Nǐ zhǎo shénme?",
+    "Bạn tìm gì?"
+   ],
+   "dap": [
+    "我找我的手机。",
+    "Wǒ zhǎo wǒ de shǒujī.",
+    "Mình tìm điện thoại của mình."
+   ],
+   "nhieu": [
+    [
+     "我去饭店。",
+     "Wǒ qù fàndiàn.",
+     ""
+    ],
+    [
+     "我不知道。",
+     "Wǒ bù zhīdào.",
+     ""
+    ],
+    [
+     "我在学习呢。",
+     "Wǒ zài xuéxí ne.",
+     ""
+    ]
+   ],
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "你什么时候下班？",
+    "Nǐ shénme shíhou xiàbān?",
+    "Bạn tan làm lúc nào?"
+   ],
+   "dap": [
+    "晚上六点。",
+    "Wǎnshang liù diǎn.",
+    "Sáu giờ tối."
+   ],
+   "nhieu": [
+    [
+     "我在医院上班。",
+     "Wǒ zài yīyuàn shàngbān.",
+     ""
+    ],
+    [
+     "我开车去。",
+     "Wǒ kāichē qù.",
+     ""
+    ],
+    [
+     "我很忙。",
+     "Wǒ hěn máng.",
+     ""
+    ]
+   ],
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "你怎么去医院？",
+    "Nǐ zěnme qù yīyuàn?",
+    "Bạn đến bệnh viện bằng gì?"
+   ],
+   "dap": [
+    "我开车去。",
+    "Wǒ kāichē qù.",
+    "Mình lái xe đi."
+   ],
+   "nhieu": [
+    [
+     "我是医生。",
+     "Wǒ shì yīshēng.",
+     ""
+    ],
+    [
+     "医院在那里。",
+     "Yīyuàn zài nàlǐ.",
+     ""
+    ],
+    [
+     "我明天去。",
+     "Wǒ míngtiān qù.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你在看电视吗？",
+    "Nǐ zài kàn diànshì ma?",
+    "Bạn đang xem ti vi à?"
+   ],
+   "dap": [
+    "没有，我在学习呢。",
+    "Méiyǒu, wǒ zài xuéxí ne.",
+    "Không, mình đang học bài."
+   ],
+   "nhieu": [
+    [
+     "我喜欢看电视。",
+     "Wǒ xǐhuan kàn diànshì.",
+     ""
+    ],
+    [
+     "电视在房间里。",
+     "Diànshì zài fángjiān li.",
+     ""
+    ],
+    [
+     "我不知道。",
+     "Wǒ bù zhīdào.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你早上几点起床？",
+    "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+    "Buổi sáng bạn dậy lúc mấy giờ?"
+   ],
+   "dap": [
+    "六点半。",
+    "Liù diǎn bàn.",
+    "Sáu rưỡi."
+   ],
+   "nhieu": [
+    [
+     "我还在睡觉。",
+     "Wǒ hái zài shuìjiào.",
+     ""
+    ],
+    [
+     "我起床后吃早饭。",
+     "Wǒ qǐchuáng hòu chī zǎofàn.",
+     ""
+    ],
+    [
+     "我在家。",
+     "Wǒ zài jiā.",
+     ""
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "你在大学学什么？",
+    "Nǐ zài dàxué xué shénme?",
+    "Bạn học ngành gì ở đại học?"
+   ],
+   "dap": [
+    "我学医。",
+    "Wǒ xué yī.",
+    "Mình học y."
+   ],
+   "nhieu": [
+    [
+     "我在西安读大学。",
+     "Wǒ zài Xī’ān dú dàxué.",
+     ""
+    ],
+    [
+     "我是大学生。",
+     "Wǒ shì dàxuéshēng.",
+     ""
+    ],
+    [
+     "我们的课很多。",
+     "Wǒmen de kè hěn duō.",
+     ""
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "这个小朋友叫什么名字？",
+    "Zhège xiǎopéngyǒu jiào shénme míngzi?",
+    "Bạn nhỏ này tên là gì?"
+   ],
+   "dap": [
+    "他叫小明。",
+    "Tā jiào Xiǎomíng.",
+    "Bạn ấy tên là Tiểu Minh."
+   ],
+   "nhieu": [
+    [
+     "他今年五岁。",
+     "Tā jīnnián wǔ suì.",
+     ""
+    ],
+    [
+     "他在和小朋友玩。",
+     "Tā zài hé xiǎopéngyǒu wán.",
+     ""
+    ],
+    [
+     "他是我弟弟。",
+     "Tā shì wǒ dìdi.",
+     ""
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "他们对你怎么样？",
+    "Tāmen duì nǐ zěnmeyàng?",
+    "Họ đối xử với bạn thế nào?"
+   ],
+   "dap": [
+    "他们对我很好。",
+    "Tāmen duì wǒ hěn hǎo.",
+    "Họ đối xử với mình rất tốt."
+   ],
+   "nhieu": [
+    [
+     "他们是我的同学。",
+     "Tāmen shì wǒ de tóngxué.",
+     ""
+    ],
+    [
+     "他们在学校。",
+     "Tāmen zài xuéxiào.",
+     ""
+    ],
+    [
+     "我和他们说。",
+     "Wǒ hé tāmen shuō.",
+     ""
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "李文正在做什么？",
+    "Lǐ Wén zhèngzài zuò shénme?",
+    "Lý Văn đang làm gì?"
+   ],
+   "dap": [
+    "他正在找饭店。",
+    "Tā zhèngzài zhǎo fàndiàn.",
+    "Anh ấy đang tìm nhà hàng."
+   ],
+   "nhieu": [
+    [
+     "他在饭店工作。",
+     "Tā zài fàndiàn gōngzuò.",
+     ""
+    ],
+    [
+     "饭店在超市后边。",
+     "Fàndiàn zài chāoshì hòubian.",
+     ""
+    ],
+    [
+     "他不知道。",
+     "Tā bù zhīdào.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "李文开车没开车？",
+    "Lǐ Wén kāichē méi kāichē?",
+    "Lý Văn có lái xe không?"
+   ],
+   "dap": [
+    "他没开车，他坐车呢。",
+    "Tā méi kāichē, tā zuò chē ne.",
+    "Anh ấy không lái xe, anh ấy đang đi xe."
+   ],
+   "nhieu": [
+    [
+     "他会开车。",
+     "Tā huì kāichē.",
+     ""
+    ],
+    [
+     "他的车很新。",
+     "Tā de chē hěn xīn.",
+     ""
+    ],
+    [
+     "他在找饭店。",
+     "Tā zài zhǎo fàndiàn.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "1"
+  },
+  {
+   "hoi": [
+    "李文还在读大学吗？",
+    "Lǐ Wén hái zài dú dàxué ma?",
+    "Lý Văn vẫn đang học đại học à?"
+   ],
+   "dap": [
+    "对，他还在读大学。",
+    "Duì, tā hái zài dú dàxué.",
+    "Đúng, anh ấy vẫn đang học đại học."
+   ],
+   "nhieu": [
+    [
+     "他学习很忙。",
+     "Tā xuéxí hěn máng.",
+     ""
+    ],
+    [
+     "他想去饭店。",
+     "Tā xiǎng qù fàndiàn.",
+     ""
+    ],
+    [
+     "他的课很多。",
+     "Tā de kè hěn duō.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "李文学什么？",
+    "Lǐ Wén xué shénme?",
+    "Lý Văn học ngành gì?"
+   ],
+   "dap": [
+    "他学医。",
+    "Tā xué yī.",
+    "Anh ấy học y."
+   ],
+   "nhieu": [
+    [
+     "他是大学生。",
+     "Tā shì dàxuéshēng.",
+     ""
+    ],
+    [
+     "他非常忙。",
+     "Tā fēicháng máng.",
+     ""
+    ],
+    [
+     "他在医院。",
+     "Tā zài yīyuàn.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "弟弟正在做什么？",
+    "Dìdi zhèngzài zuò shénme?",
+    "Em trai đang làm gì?"
+   ],
+   "dap": [
+    "他正在睡觉。",
+    "Tā zhèngzài shuìjiào.",
+    "Em ấy đang ngủ."
+   ],
+   "nhieu": [
+    [
+     "他今天不去超市。",
+     "Tā jīntiān bú qù chāoshì.",
+     ""
+    ],
+    [
+     "他喜欢和小朋友玩。",
+     "Tā xǐhuan hé xiǎopéngyǒu wán.",
+     ""
+    ],
+    [
+     "他在家。",
+     "Tā zài jiā.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "弟弟今天要做什么？",
+    "Dìdi jīntiān yào zuò shénme?",
+    "Hôm nay em trai muốn làm gì?"
+   ],
+   "dap": [
+    "他要和小朋友玩。",
+    "Tā yào hé xiǎopéngyǒu wán.",
+    "Em ấy muốn chơi với các bạn nhỏ."
+   ],
+   "nhieu": [
+    [
+     "他还在睡觉。",
+     "Tā hái zài shuìjiào.",
+     ""
+    ],
+    [
+     "他昨天问我了。",
+     "Tā zuótiān wèn wǒ le.",
+     ""
+    ],
+    [
+     "超市在那里。",
+     "Chāoshì zài nàlǐ.",
+     ""
+    ]
+   ],
+   "nguon": "baiKhoa",
+   "chang": "3"
+  }
+ ],
+ "cauLuyen": [
+  {
+   "han": "这家饭店的菜很好吃。",
+   "py": "Zhè jiā fàndiàn de cài hěn hǎochī.",
+   "viet": "Món ăn của nhà hàng này rất ngon.",
+   "tu": [
+    "饭店"
+   ]
+  },
+  {
+   "han": "我的朋友在西安饭店工作。",
+   "py": "Wǒ de péngyou zài Xī’ān Fàndiàn gōngzuò.",
+   "viet": "Bạn tôi làm việc ở khách sạn Tây An.",
+   "tu": [
+    "饭店",
+    "在"
+   ]
+  },
+  {
+   "han": "我找我的手机。",
+   "py": "Wǒ zhǎo wǒ de shǒujī.",
+   "viet": "Tôi tìm điện thoại của tôi.",
+   "tu": [
+    "找"
+   ]
+  },
+  {
+   "han": "他去学校找老师。",
+   "py": "Tā qù xuéxiào zhǎo lǎoshī.",
+   "viet": "Anh ấy đến trường tìm thầy giáo.",
+   "tu": [
+    "找",
+    "学"
+   ]
+  },
+  {
+   "han": "我没找到我的杯子。",
+   "py": "Wǒ méi zhǎodào wǒ de bēizi.",
+   "viet": "Tôi không tìm thấy cái cốc của mình.",
+   "tu": [
+    "找到"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "你什么时候下班？",
+   "py": "Nǐ shénme shíhou xiàbān?",
+   "viet": "Bạn tan làm lúc nào?",
+   "tu": [
+    "时候"
+   ],
+   "np": "shihou"
+  },
+  {
+   "han": "那个时候他们不在家。",
+   "py": "Nàge shíhou tāmen bú zài jiā.",
+   "viet": "Lúc đó họ không có ở nhà.",
+   "tu": [
+    "时候",
+    "在"
+   ],
+   "np": "shihou"
+  },
+  {
+   "han": "上课的时候，我们不说越南语。",
+   "py": "Shàngkè de shíhou, wǒmen bù shuō Yuènányǔ.",
+   "viet": "Lúc học, chúng tôi không nói tiếng Việt.",
+   "tu": [
+    "时候",
+    "说"
+   ],
+   "np": "shihou"
+  },
+  {
+   "han": "你知道他的手机号码吗？",
+   "py": "Nǐ zhīdào tā de shǒujī hàomǎ ma?",
+   "viet": "Bạn có biết số điện thoại của anh ấy không?",
+   "tu": [
+    "知道"
+   ]
+  },
+  {
+   "han": "他们也知道我会说中文。",
+   "py": "Tāmen yě zhīdào wǒ huì shuō Zhōngwén.",
+   "viet": "Họ cũng biết tôi biết nói tiếng Trung.",
+   "tu": [
+    "知道",
+    "说"
+   ]
+  },
+  {
+   "han": "爸爸开车上班，我骑车去学校。",
+   "py": "Bàba kāichē shàngbān, wǒ qí chē qù xuéxiào.",
+   "viet": "Bố lái xe đi làm, tôi đạp xe đến trường.",
+   "tu": [
+    "车",
+    "开车",
+    "学"
+   ]
+  },
+  {
+   "han": "你们怎么去上课？",
+   "py": "Nǐmen zěnme qù shàngkè?",
+   "viet": "Các bạn đi học bằng gì?",
+   "tu": []
+  },
+  {
+   "han": "学生们在上课。",
+   "py": "Xuéshengmen zài shàngkè.",
+   "viet": "Các bạn học sinh đang học.",
+   "tu": [
+    "在",
+    "学"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "他正在看电视呢。",
+   "py": "Tā zhèngzài kàn diànshì ne.",
+   "viet": "Anh ấy đang xem ti vi.",
+   "tu": [
+    "正在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "我正在找饭店呢。",
+   "py": "Wǒ zhèngzài zhǎo fàndiàn ne.",
+   "viet": "Tôi đang tìm nhà hàng.",
+   "tu": [
+    "饭店",
+    "找",
+    "正在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "他们正在饭店吃饭。",
+   "py": "Tāmen zhèng zài fàndiàn chī fàn.",
+   "viet": "Họ đang ăn cơm ở nhà hàng.",
+   "tu": [
+    "饭店",
+    "正在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "现在是晚上八点，爸爸正在看电视呢。",
+   "py": "Xiànzài shì wǎnshang bā diǎn, bàba zhèngzài kàn diànshì ne.",
+   "viet": "Bây giờ là tám giờ tối, bố đang xem ti vi.",
+   "tu": [
+    "正在",
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "我在商店，我买衣服呢。",
+   "py": "Wǒ zài shāngdiàn, wǒ mǎi yīfu ne.",
+   "viet": "Mình đang ở cửa hàng, mình đang mua quần áo.",
+   "tu": [
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "我们没上课，在休息呢。",
+   "py": "Wǒmen méi shàngkè, zài xiūxi ne.",
+   "viet": "Chúng mình không học, đang nghỉ.",
+   "tu": [
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "王老师正在做饭。",
+   "py": "Wáng lǎoshī zhèngzài zuò fàn.",
+   "viet": "Cô Vương đang nấu cơm.",
+   "tu": [
+    "正在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "他在饭店吃饭呢。",
+   "py": "Tā zài fàndiàn chī fàn ne.",
+   "viet": "Anh ấy đang ăn cơm ở nhà hàng.",
+   "tu": [
+    "饭店",
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "姐姐在房间里唱歌呢。",
+   "py": "Jiějie zài fángjiān li chàng gē ne.",
+   "viet": "Chị gái đang hát trong phòng.",
+   "tu": [
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "你们正在吃什么？",
+   "py": "Nǐmen zhèngzài chī shénme?",
+   "viet": "Các bạn đang ăn gì?",
+   "tu": [
+    "正在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "王医生正在看病人。",
+   "py": "Wáng yīshēng zhèngzài kàn bìngrén.",
+   "viet": "Bác sĩ Vương đang khám cho bệnh nhân.",
+   "tu": [
+    "正在",
+    "医"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "小语正在超市买牛奶呢。",
+   "py": "Xiǎoyǔ zhèngzài chāoshì mǎi niúnǎi ne.",
+   "viet": "Tiểu Ngữ đang mua sữa ở siêu thị.",
+   "tu": [
+    "正在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "他们没上班，休息呢。",
+   "py": "Tāmen méi shàngbān, xiūxi ne.",
+   "viet": "Họ không đi làm, đang nghỉ.",
+   "tu": [],
+   "np": "zhengzai"
+  },
+  {
+   "han": "王老师在开车吗？",
+   "py": "Wáng lǎoshī zài kāichē ma?",
+   "viet": "Cô Vương đang lái xe à?",
+   "tu": [
+    "开车",
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "她在找东西。",
+   "py": "Tā zài zhǎo dōngxi.",
+   "viet": "Cô ấy đang tìm đồ.",
+   "tu": [
+    "找",
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "他正在坐车呢。",
+   "py": "Tā zhèngzài zuò chē ne.",
+   "viet": "Anh ấy đang đi xe.",
+   "tu": [
+    "车",
+    "正在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "弟弟没睡觉，在学习呢。",
+   "py": "Dìdi méi shuìjiào, zài xuéxí ne.",
+   "viet": "Em trai không ngủ, đang học bài.",
+   "tu": [
+    "在",
+    "学",
+    "弟弟",
+    "睡觉"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "你是不是学生？",
+   "py": "Nǐ shì bu shì xuésheng?",
+   "viet": "Bạn có phải là học sinh không?",
+   "tu": [
+    "学"
+   ],
+   "np": "zhengfan"
+  },
+  {
+   "han": "这件衣服贵不贵？",
+   "py": "Zhè jiàn yīfu guì bu guì?",
+   "viet": "Chiếc áo này có đắt không?",
+   "tu": [],
+   "np": "zhengfan"
+  },
+  {
+   "han": "你有没有哥哥？",
+   "py": "Nǐ yǒu méiyǒu gēge?",
+   "viet": "Bạn có anh trai không?",
+   "tu": [],
+   "np": "zhengfan"
+  },
+  {
+   "han": "你喜不喜欢吃苹果？",
+   "py": "Nǐ xǐ bu xǐhuan chī píngguǒ?",
+   "viet": "Bạn có thích ăn táo không?",
+   "tu": [],
+   "np": "zhengfan"
+  },
+  {
+   "han": "你知不知道她做什么工作？",
+   "py": "Nǐ zhī bu zhīdào tā zuò shénme gōngzuò?",
+   "viet": "Bạn có biết cô ấy làm nghề gì không?",
+   "tu": [
+    "知道"
+   ],
+   "np": "zhengfan"
+  },
+  {
+   "han": "你的房间大不大？",
+   "py": "Nǐ de fángjiān dà bu dà?",
+   "viet": "Phòng của bạn có to không?",
+   "tu": [],
+   "np": "zhengfan"
+  },
+  {
+   "han": "桌子上有没有书？",
+   "py": "Zhuōzi shang yǒu méiyǒu shū?",
+   "viet": "Trên bàn có sách không?",
+   "tu": [],
+   "np": "zhengfan"
+  },
+  {
+   "han": "你昨天去没去超市？",
+   "py": "Nǐ zuótiān qù méi qù chāoshì?",
+   "viet": "Hôm qua bạn có đi siêu thị không?",
+   "tu": [
+    "昨天"
+   ],
+   "np": "zhengfan"
+  },
+  {
+   "han": "你会不会开车？",
+   "py": "Nǐ huì bu huì kāichē?",
+   "viet": "Bạn có biết lái xe không?",
+   "tu": [
+    "开车"
+   ],
+   "np": "zhengfan"
+  },
+  {
+   "han": "你在大学学什么？",
+   "py": "Nǐ zài dàxué xué shénme?",
+   "viet": "Bạn học ngành gì ở đại học?",
+   "tu": [
+    "在",
+    "学",
+    "大学"
+   ]
+  },
+  {
+   "han": "学医的学生很忙，课很多。",
+   "py": "Xué yī de xuésheng hěn máng, kè hěn duō.",
+   "viet": "Sinh viên học y rất bận, có rất nhiều tiết học.",
+   "tu": [
+    "学",
+    "医"
+   ]
+  },
+  {
+   "han": "我同事的儿子是中学生。",
+   "py": "Wǒ tóngshì de érzi shì zhōngxuéshēng.",
+   "viet": "Con trai đồng nghiệp tôi là học sinh trung học.",
+   "tu": [
+    "中学生"
+   ]
+  },
+  {
+   "han": "你早上几点起床？",
+   "py": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+   "viet": "Buổi sáng bạn dậy lúc mấy giờ?",
+   "tu": [
+    "起床"
+   ]
+  },
+  {
+   "han": "你晚上几点睡觉？",
+   "py": "Nǐ wǎnshang jǐ diǎn shuìjiào?",
+   "viet": "Buổi tối bạn đi ngủ lúc mấy giờ?",
+   "tu": [
+    "睡觉"
+   ]
+  },
+  {
+   "han": "睡觉前你们喜欢做什么？",
+   "py": "Shuìjiào qián nǐmen xǐhuan zuò shénme?",
+   "viet": "Trước khi ngủ các bạn thích làm gì?",
+   "tu": [
+    "睡觉"
+   ]
+  },
+  {
+   "han": "昨天晚上我十二点睡觉。",
+   "py": "Zuótiān wǎnshang wǒ shí’èr diǎn shuìjiào.",
+   "viet": "Tối qua tôi ngủ lúc mười hai giờ.",
+   "tu": [
+    "睡觉",
+    "昨天"
+   ]
+  },
+  {
+   "han": "我不知道，你问老师吧。",
+   "py": "Wǒ bù zhīdào, nǐ wèn lǎoshī ba.",
+   "viet": "Mình không biết, bạn hỏi cô giáo nhé.",
+   "tu": [
+    "知道",
+    "问"
+   ]
+  },
+  {
+   "han": "妈妈对弟弟说：“起床吧！”",
+   "py": "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+   "viet": "Mẹ nói với em trai: \"Dậy đi con!\"",
+   "tu": [
+    "弟弟",
+    "起床",
+    "说",
+    "对"
+   ],
+   "np": "dui"
+  },
+  {
+   "han": "爸妈对孩子很好。",
+   "py": "Bàmā duì háizi hěn hǎo.",
+   "viet": "Bố mẹ đối xử với con cái rất tốt.",
+   "tu": [
+    "对"
+   ],
+   "np": "dui"
+  },
+  {
+   "han": "他们对我不是很好。",
+   "py": "Tāmen duì wǒ bú shì hěn hǎo.",
+   "viet": "Họ đối xử với mình không tốt lắm.",
+   "tu": [
+    "对"
+   ],
+   "np": "dui"
+  },
+  {
+   "han": "弟弟喜欢和小朋友玩。",
+   "py": "Dìdi xǐhuan hé xiǎopéngyǒu wán.",
+   "viet": "Em trai thích chơi với các bạn nhỏ.",
+   "tu": [
+    "弟弟",
+    "小朋友"
+   ]
+  },
+  {
+   "han": "他们不要你的钱。",
+   "py": "Tāmen bú yào nǐ de qián.",
+   "viet": "Họ không cần tiền của bạn.",
+   "tu": [
+    "要"
+   ],
+   "np": "yao"
+  },
+  {
+   "han": "我不想吃米饭，我要吃包子。",
+   "py": "Wǒ bù xiǎng chī mǐfàn, wǒ yào chī bāozi.",
+   "viet": "Tôi không muốn ăn cơm, tôi muốn ăn bánh bao.",
+   "tu": [
+    "要"
+   ],
+   "np": "yao"
+  },
+  {
+   "han": "他明天要上课。",
+   "py": "Tā míngtiān yào shàngkè.",
+   "viet": "Ngày mai anh ấy phải đi học.",
+   "tu": [
+    "要"
+   ],
+   "np": "yao"
+  },
+  {
+   "han": "我不去，我要读书。",
+   "py": "Wǒ bú qù, wǒ yào dúshū.",
+   "viet": "Mình không đi, mình phải học bài.",
+   "tu": [
+    "读",
+    "要"
+   ],
+   "np": "yao"
+  },
+  {
+   "han": "明天你要做什么？",
+   "py": "Míngtiān nǐ yào zuò shénme?",
+   "viet": "Ngày mai bạn định làm gì?",
+   "tu": [
+    "要"
+   ],
+   "np": "yao"
+  },
+  {
+   "han": "我们在超市买东西。",
+   "py": "Wǒmen zài chāoshì mǎi dōngxi.",
+   "viet": "Chúng tôi đang mua đồ ở siêu thị.",
+   "tu": [
+    "在"
+   ],
+   "np": "zhengzai"
+  },
+  {
+   "han": "喂，李文，你什么时候能到饭店？",
+   "py": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?",
+   "viet": "Alô, Lý Văn, khi nào cậu đến được nhà hàng?",
+   "tu": [
+    "饭店",
+    "时候"
+   ],
+   "nguon": "baiKhoa",
+   "np": "shihou"
+  },
+  {
+   "han": "还不知道，正在找呢。",
+   "py": "Hái bù zhīdào, zhèngzài zhǎo ne.",
+   "viet": "Vẫn chưa biết, mình đang tìm đây.",
+   "tu": [
+    "找",
+    "知道",
+    "正在"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengzai"
+  },
+  {
+   "han": "它是不是在超市后边？",
+   "py": "Tā shì bu shì zài chāoshì hòubian?",
+   "viet": "Có phải nó ở phía sau siêu thị không?",
+   "tu": [
+    "在"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengfan"
+  },
+  {
+   "han": "是的。你开车没开车？",
+   "py": "Shì de. Nǐ kāichē méi kāichē?",
+   "viet": "Đúng rồi. Cậu có lái xe không?",
+   "tu": [
+    "开车"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengfan"
+  },
+  {
+   "han": "对，我读大学呢，还是大学生。",
+   "py": "Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.",
+   "viet": "Đúng, mình đang học đại học, vẫn là sinh viên.",
+   "tu": [
+    "读",
+    "大学",
+    "大学生",
+    "对"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengzai"
+  },
+  {
+   "han": "非常忙，我学医，我们的课很多。",
+   "py": "Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.",
+   "viet": "Rất bận, mình học y, tiết học của bọn mình rất nhiều.",
+   "tu": [
+    "学",
+    "医"
+   ],
+   "nguon": "baiKhoa"
+  },
+  {
+   "han": "弟弟起床没起床呢？",
+   "py": "Dìdi qǐchuáng méi qǐchuáng ne?",
+   "viet": "Em trai đã dậy chưa?",
+   "tu": [
+    "弟弟",
+    "起床"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengfan"
+  },
+  {
+   "han": "没起床呢，还在睡觉。",
+   "py": "Méi qǐchuáng ne, hái zài shuìjiào.",
+   "viet": "Chưa dậy đâu, vẫn đang ngủ.",
+   "tu": [
+    "在",
+    "起床",
+    "睡觉"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengzai"
+  },
+  {
+   "han": "还睡呢？他今天去不去那里？",
+   "py": "Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?",
+   "viet": "Vẫn ngủ à? Hôm nay em ấy có đến đó không?",
+   "tu": [
+    "那里",
+    "睡"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengfan"
+  },
+  {
+   "han": "李文正在找饭店。",
+   "py": "Lǐ Wén zhèngzài zhǎo fàndiàn.",
+   "viet": "Lý Văn đang tìm nhà hàng.",
+   "tu": [
+    "饭店",
+    "找",
+    "正在"
+   ],
+   "nguon": "baiKhoa",
+   "np": "zhengzai"
+  },
+  {
+   "han": "李文在大学学医。",
+   "py": "Lǐ Wén zài dàxué xué yī.",
+   "viet": "Lý Văn học y ở đại học.",
+   "tu": [
+    "在",
+    "学",
+    "大学",
+    "医"
+   ],
+   "nguon": "baiKhoa"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "ten": "Hỏi bạn đang làm gì",
+   "luot": [
+    {
+     "han": "喂，你在做什么呢？",
+     "py": "Wèi, nǐ zài zuò shénme ne?",
+     "viet": "Alô, bạn đang làm gì đấy?"
+    },
+    {
+     "han": "我在超市买东西呢。",
+     "py": "Wǒ zài chāoshì mǎi dōngxi ne.",
+     "viet": "Mình đang mua đồ ở siêu thị."
+    },
+    {
+     "han": "你什么时候到家？",
+     "py": "Nǐ shénme shíhou dào jiā?",
+     "viet": "Khi nào bạn về đến nhà?"
+    },
+    {
+     "han": "晚上七点。",
+     "py": "Wǎnshang qī diǎn.",
+     "viet": "Bảy giờ tối."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我喜欢这个超市。",
+      "py": "Wǒ xǐhuan zhège chāoshì."
+     },
+     {
+      "han": "超市在那里。",
+      "py": "Chāoshì zài nàlǐ."
+     },
+     {
+      "han": "我不知道。",
+      "py": "Wǒ bù zhīdào."
+     }
+    ],
+    "3": [
+     {
+      "han": "我在家。",
+      "py": "Wǒ zài jiā."
+     },
+     {
+      "han": "我开车去。",
+      "py": "Wǒ kāichē qù."
+     },
+     {
+      "han": "我家很大。",
+      "py": "Wǒ jiā hěn dà."
+     }
+    ]
+   },
+   "chang": "1"
+  },
+  {
+   "ten": "Buổi sáng ở nhà",
+   "luot": [
+    {
+     "han": "哥哥起床没起床？",
+     "py": "Gēge qǐchuáng méi qǐchuáng?",
+     "viet": "Anh trai dậy chưa?"
+    },
+    {
+     "han": "起床了，他正在洗漱呢。",
+     "py": "Qǐchuáng le, tā zhèngzài xǐshù ne.",
+     "viet": "Dậy rồi, anh ấy đang đánh răng rửa mặt."
+    },
+    {
+     "han": "他今天要上课吗？",
+     "py": "Tā jīntiān yào shàngkè ma?",
+     "viet": "Hôm nay anh ấy có phải đi học không?"
+    },
+    {
+     "han": "要，他上午有课。",
+     "py": "Yào, tā shàngwǔ yǒu kè.",
+     "viet": "Có, buổi sáng anh ấy có tiết."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "他六点睡觉。",
+      "py": "Tā liù diǎn shuìjiào."
+     },
+     {
+      "han": "他是大学生。",
+      "py": "Tā shì dàxuéshēng."
+     },
+     {
+      "han": "他喜欢唱歌。",
+      "py": "Tā xǐhuan chàng gē."
+     }
+    ],
+    "3": [
+     {
+      "han": "他在学校。",
+      "py": "Tā zài xuéxiào."
+     },
+     {
+      "han": "他不知道。",
+      "py": "Tā bù zhīdào."
+     },
+     {
+      "han": "他很好。",
+      "py": "Tā hěn hǎo."
+     }
+    ]
+   },
+   "chang": "3"
+  },
+  {
+   "ten": "Hỏi chuyện học",
+   "luot": [
+    {
+     "han": "你妹妹读几年级？",
+     "py": "Nǐ mèimei dú jǐ niánjí?",
+     "viet": "Em gái bạn học lớp mấy?"
+    },
+    {
+     "han": "她读十一年级。",
+     "py": "Tā dú shíyī niánjí.",
+     "viet": "Em ấy học lớp 11."
+    },
+    {
+     "han": "她想不想学医？",
+     "py": "Tā xiǎng bu xiǎng xué yī?",
+     "viet": "Em ấy có muốn học y không?"
+    },
+    {
+     "han": "不想，她要学中文。",
+     "py": "Bù xiǎng, tā yào xué Zhōngwén.",
+     "viet": "Không, em ấy muốn học tiếng Trung."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "她今年十六岁。",
+      "py": "Tā jīnnián shíliù suì."
+     },
+     {
+      "han": "她在学校。",
+      "py": "Tā zài xuéxiào."
+     },
+     {
+      "han": "她很忙。",
+      "py": "Tā hěn máng."
+     }
+    ],
+    "3": [
+     {
+      "han": "她是医生。",
+      "py": "Tā shì yīshēng."
+     },
+     {
+      "han": "她在医院。",
+      "py": "Tā zài yīyuàn."
+     },
+     {
+      "han": "她不知道。",
+      "py": "Tā bù zhīdào."
+     }
+    ]
+   },
+   "chang": "3"
+  },
+  {
+   "ten": "Bài khóa · Đi tìm nhà hàng",
+   "luot": [
+    {
+     "han": "喂，李文，你什么时候能到饭店？",
+     "py": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?",
+     "viet": "Alô, Lý Văn, khi nào cậu đến được nhà hàng?"
+    },
+    {
+     "han": "还不知道，正在找呢。它是不是在超市后边？",
+     "py": "Hái bù zhīdào, zhèngzài zhǎo ne. Tā shì bu shì zài chāoshì hòubian?",
+     "viet": "Vẫn chưa biết, mình đang tìm đây. Có phải nó ở phía sau siêu thị không?"
+    },
+    {
+     "han": "是的。你开车没开车？",
+     "py": "Shì de. Nǐ kāichē méi kāichē?",
+     "viet": "Đúng rồi. Cậu có lái xe không?"
+    },
+    {
+     "han": "我没开车，坐车呢。",
+     "py": "Wǒ méi kāichē, zuò chē ne.",
+     "viet": "Mình không lái xe, mình đang đi xe."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我在饭店工作。",
+      "py": "Wǒ zài fàndiàn gōngzuò."
+     },
+     {
+      "han": "饭店的菜很好吃。",
+      "py": "Fàndiàn de cài hěn hǎochī."
+     },
+     {
+      "han": "我喜欢这家饭店。",
+      "py": "Wǒ xǐhuan zhè jiā fàndiàn."
+     }
+    ],
+    "3": [
+     {
+      "han": "我会开车。",
+      "py": "Wǒ huì kāichē."
+     },
+     {
+      "han": "我不知道饭店。",
+      "py": "Wǒ bù zhīdào fàndiàn."
+     },
+     {
+      "han": "超市在那里。",
+      "py": "Chāoshì zài nàlǐ."
+     }
+    ]
+   },
+   "nguon": "baiKhoa",
+   "chang": "1"
+  },
+  {
+   "ten": "Bài khóa · Chuyện học đại học",
+   "luot": [
+    {
+     "han": "你还在读大学吗？",
+     "py": "Nǐ hái zài dú dàxué ma?",
+     "viet": "Cậu vẫn đang học đại học à?"
+    },
+    {
+     "han": "对，我读大学呢，还是大学生。",
+     "py": "Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.",
+     "viet": "Đúng, mình đang học đại học, vẫn là sinh viên."
+    },
+    {
+     "han": "你们学习忙不忙？",
+     "py": "Nǐmen xuéxí máng bu máng?",
+     "viet": "Các cậu học có bận không?"
+    },
+    {
+     "han": "非常忙，我学医，我们的课很多。",
+     "py": "Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.",
+     "viet": "Rất bận, mình học y, tiết học của bọn mình rất nhiều."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我在学校工作。",
+      "py": "Wǒ zài xuéxiào gōngzuò."
+     },
+     {
+      "han": "我不知道。",
+      "py": "Wǒ bù zhīdào."
+     },
+     {
+      "han": "我想去中国。",
+      "py": "Wǒ xiǎng qù Zhōngguó."
+     }
+    ],
+    "3": [
+     {
+      "han": "我是老师。",
+      "py": "Wǒ shì lǎoshī."
+     },
+     {
+      "han": "我们去饭店吧。",
+      "py": "Wǒmen qù fàndiàn ba."
+     },
+     {
+      "han": "我在睡觉。",
+      "py": "Wǒ zài shuìjiào."
+     }
+    ]
+   },
+   "nguon": "baiKhoa",
+   "chang": "3"
+  },
+  {
+   "ten": "Bài khóa · Em trai vẫn đang ngủ",
+   "luot": [
+    {
+     "han": "去哪里？",
+     "py": "Qù nǎlǐ?",
+     "viet": "Đi đâu thế?"
+    },
+    {
+     "han": "去超市。弟弟起床没起床呢？",
+     "py": "Qù chāoshì. Dìdi qǐchuáng méi qǐchuáng ne?",
+     "viet": "Đi siêu thị. Em trai đã dậy chưa?"
+    },
+    {
+     "han": "没起床呢，还在睡觉。",
+     "py": "Méi qǐchuáng ne, hái zài shuìjiào.",
+     "viet": "Chưa dậy đâu, vẫn đang ngủ."
+    },
+    {
+     "han": "还睡呢？他今天去不去那里？",
+     "py": "Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?",
+     "viet": "Vẫn ngủ à? Hôm nay em ấy có đến đó không?"
+    },
+    {
+     "han": "我昨天问他，他对我说，他不去，他今天要和小朋友玩。",
+     "py": "Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù, tā jīntiān yào hé xiǎopéngyǒu wán.",
+     "viet": "Hôm qua bố hỏi em ấy, em ấy nói với bố là không đi, hôm nay em ấy muốn chơi với các bạn nhỏ."
+    }
+   ],
+   "nhieu": {
+    "2": [
+     {
+      "han": "弟弟六岁。",
+      "py": "Dìdi liù suì."
+     },
+     {
+      "han": "弟弟去超市。",
+      "py": "Dìdi qù chāoshì."
+     },
+     {
+      "han": "弟弟在学校。",
+      "py": "Dìdi zài xuéxiào."
+     }
+    ],
+    "4": [
+     {
+      "han": "他起床了。",
+      "py": "Tā qǐchuáng le."
+     },
+     {
+      "han": "他今天很忙。",
+      "py": "Tā jīntiān hěn máng."
+     },
+     {
+      "han": "超市在学校后边。",
+      "py": "Chāoshì zài xuéxiào hòubian."
+     }
+    ]
+   },
+   "nguon": "baiKhoa",
+   "chang": "3"
+  }
+ ],
+ "ctTruoc": {
+  "时": {
+   "ma": "1-0405",
+   "han": "小时",
+   "bai": "Bài 7",
+   "url": "chuong-trinh-hsk/hsk1/bai-7/tu-vung.html"
+  },
+  "哪": {
+   "ma": "1-0250",
+   "han": "哪",
+   "bai": "Bài 3",
+   "url": "chuong-trinh-hsk/hsk1/bai-3/tu-vung.html"
+  },
+  "这": {
+   "ma": "1-0464",
+   "han": "这",
+   "bai": "Bài 3",
+   "url": "chuong-trinh-hsk/hsk1/bai-3/tu-vung.html"
+  },
+  "读": {
+   "ma": "1-0091",
+   "han": "读书",
+   "bai": "Bài 9",
+   "url": "chuong-trinh-hsk/hsk1/bai-9/tu-vung.html"
+  },
+  "天": {
+   "ma": "1-0181",
+   "han": "今天",
+   "bai": "Bài 5",
+   "url": "chuong-trinh-hsk/hsk1/bai-5/tu-vung.html"
+  },
+  "问": {
+   "ma": "1-0299",
+   "han": "请问",
+   "bai": "Bài 2",
+   "url": "chuong-trinh-hsk/hsk1/bai-2/tu-vung.html"
+  },
+  "对": {
+   "ma": "1-0093",
+   "han": "对不起",
+   "bai": "Bài 2",
+   "url": "chuong-trinh-hsk/hsk1/bai-2/tu-vung.html"
+  },
+  "朋": {
+   "ma": "1-0279",
+   "han": "女朋友",
+   "bai": "Bài 3",
+   "url": "chuong-trinh-hsk/hsk1/bai-3/tu-vung.html"
+  }
+ },
+ "nguPhapLuyen": {
+  "phienBan": "2026-10-29a",
+  "dacDiem": [
+   {
+    "ma": "sh-de",
+    "np": "shihou",
+    "ten": "ĐT / cụm từ + 的时候 (= ……时): khi…",
+    "nguon": "y1-L1"
+   },
+   {
+    "ma": "sh-dau",
+    "np": "shihou",
+    "ten": "……的时候 thường đứng đầu câu",
+    "nguon": "L2"
+   },
+   {
+    "ma": "sh-hoi",
+    "np": "shihou",
+    "ten": "什么时候 + ĐT？ · 那个时候",
+    "nguon": "y2-L3"
+   },
+   {
+    "ma": "zz-dt",
+    "np": "zhengzai",
+    "ten": "在 / 正在 + ĐT (+ O): đang…",
+    "nguon": "y1"
+   },
+   {
+    "ma": "zz-ne",
+    "np": "zhengzai",
+    "ten": "(正)在 + ĐT + 呢 · ĐT + 呢",
+    "nguon": "y2"
+   },
+   {
+    "ma": "zz-mei",
+    "np": "zhengzai",
+    "ten": "Phủ định: 没(有) + ĐT",
+    "nguon": "y3-L2"
+   },
+   {
+    "ma": "zz-noi",
+    "np": "zhengzai",
+    "ten": "Đang… ở…: S + 正在 + nơi chốn + ĐT",
+    "nguon": "y4-L3"
+   },
+   {
+    "ma": "zz-khong",
+    "np": "zhengzai",
+    "ten": "Không dùng với 是 · 有 · 知道 · 认识",
+    "nguon": "L1"
+   },
+   {
+    "ma": "zf-bu",
+    "np": "zhengfan",
+    "ten": "ĐT / TT + 不 + ĐT / TT",
+    "nguon": "y1"
+   },
+   {
+    "ma": "zf-ab",
+    "np": "zhengfan",
+    "ten": "A 不 AB: 喜不喜欢 · 知不知道",
+    "nguon": "y2"
+   },
+   {
+    "ma": "zf-mei",
+    "np": "zhengfan",
+    "ten": "ĐT + 没 + ĐT · 有没有",
+    "nguon": "y3-L2"
+   },
+   {
+    "ma": "zf-ma",
+    "np": "zhengfan",
+    "ten": "Câu hỏi chính phản không thêm 吗",
+    "nguon": "L1"
+   },
+   {
+    "ma": "du-shuo",
+    "np": "dui",
+    "ten": "A 对 B 说",
+    "nguon": "y1-L1"
+   },
+   {
+    "ma": "du-hao",
+    "np": "dui",
+    "ten": "A 对 B + (很) 好 / 不好 · 怎么样",
+    "nguon": "y2"
+   },
+   {
+    "ma": "ya-dt",
+    "np": "yao",
+    "ten": "要 + ĐT: muốn, cần, phải",
+    "nguon": "y1-L3"
+   },
+   {
+    "ma": "ya-buxiang",
+    "np": "yao",
+    "ten": "Phủ định \"muốn\": 不想 + ĐT",
+    "nguon": "y2-L1"
+   },
+   {
+    "ma": "ya-buyao",
+    "np": "yao",
+    "ten": "不要 + DT: không cần · 不要 + ĐT: đừng",
+    "nguon": "y3-L2"
+   }
+  ],
+  "cau": [
+   {
+    "ma": "b11-sh-de-1",
+    "np": "shihou",
+    "dang": "chon",
+    "dd": "sh-de",
+    "cau": "吃饭的＿，我喜欢看电视。",
+    "py": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+    "nghia": "Lúc ăn cơm, tôi thích xem ti vi.",
+    "dap": "时候",
+    "nhieu": [
+     "时间",
+     "小时"
+    ],
+    "gt": "**ĐT + 的时候**: lúc…"
+   },
+   {
+    "ma": "b11-sh-de-2",
+    "np": "shihou",
+    "dang": "xep",
+    "dd": "sh-de",
+    "cau": "上课的时候我们不说越南语。",
+    "py": "Shàngkè de shíhou wǒmen bù shuō Yuènányǔ.",
+    "nghia": "Lúc học chúng tôi không nói tiếng Việt.",
+    "khoi": [
+     "上课",
+     "的时候",
+     "我们",
+     "不说",
+     "越南语"
+    ],
+    "khac": [
+     "上课的时候，我们不说越南语。"
+    ],
+    "npPhu": [
+     "shihou"
+    ]
+   },
+   {
+    "ma": "b11-sh-de-3",
+    "np": "shihou",
+    "dang": "chon",
+    "dd": "sh-de",
+    "cau": "妈妈做饭＿我去商店买东西。",
+    "py": "Māma zuò fàn shí wǒ qù shāngdiàn mǎi dōngxi.",
+    "nghia": "Lúc mẹ nấu cơm, tôi đi cửa hàng mua đồ.",
+    "dap": "时",
+    "nhieu": [
+     "后",
+     "前"
+    ],
+    "gt": "**……时** = ……的时候."
+   },
+   {
+    "ma": "b11-sh-dau-1",
+    "np": "shihou",
+    "dang": "dungSai",
+    "dd": "sh-dau",
+    "cau": "的时候吃饭，我喜欢看电视。",
+    "py": "De shíhou chī fàn, wǒ xǐhuan kàn diànshì.",
+    "dung": false,
+    "gt": "**的时候** đứng **sau** động từ: 吃饭的时候.",
+    "sua": "吃饭的时候，我喜欢看电视。",
+    "pySua": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-sh-dau-2",
+    "np": "shihou",
+    "dang": "dungSai",
+    "dd": "sh-dau",
+    "cau": "睡觉的时候，我不看手机。",
+    "py": "Shuìjiào de shíhou, wǒ bú kàn shǒujī.",
+    "dung": true,
+    "gt": "**ĐT + 的时候** đứng đầu câu, sau đó là việc làm lúc ấy."
+   },
+   {
+    "ma": "b11-sh-hoi-1",
+    "np": "shihou",
+    "dang": "hoi",
+    "dd": "sh-hoi",
+    "dap": "晚上六点。",
+    "pyDap": "Wǎnshang liù diǎn.",
+    "hoi": "你什么时候下班？",
+    "pyHoi": "Nǐ shénme shíhou xiàbān?",
+    "nhieu": [
+     "你在哪儿上班？",
+     "你怎么去上班？"
+    ],
+    "gt": "Trả lời bằng thời gian → hỏi **什么时候**."
+   },
+   {
+    "ma": "b11-sh-hoi-2",
+    "np": "shihou",
+    "dang": "chon",
+    "dd": "sh-hoi",
+    "cau": "你＿去饭店？",
+    "py": "Nǐ shénme shíhou qù fàndiàn?",
+    "nghia": "Khi nào bạn đến nhà hàng?",
+    "dap": "什么时候",
+    "nhieu": [
+     "什么",
+     "几个"
+    ],
+    "gt": "Hỏi khi nào: **什么时候 + ĐT**."
+   },
+   {
+    "ma": "b11-sh-hoi-3",
+    "np": "shihou",
+    "dang": "chon",
+    "dd": "sh-hoi",
+    "cau": "那个＿他们不在家。",
+    "py": "Nàge shíhou tāmen bú zài jiā.",
+    "nghia": "Lúc đó họ không có ở nhà.",
+    "dap": "时候",
+    "nhieu": [
+     "小时",
+     "时间"
+    ],
+    "gt": "**那个时候**: lúc đó."
+   },
+   {
+    "ma": "b11-zz-dt-1",
+    "np": "zhengzai",
+    "dang": "chon",
+    "dd": "zz-dt",
+    "cau": "学生们＿上课。",
+    "py": "Xuéshengmen zài shàngkè.",
+    "nghia": "Các bạn học sinh đang học.",
+    "dap": "在",
+    "nhieu": [
+     "是",
+     "有"
+    ],
+    "gt": "Đang làm gì: **在 + ĐT**."
+   },
+   {
+    "ma": "b11-zz-dt-2",
+    "np": "zhengzai",
+    "dang": "chon",
+    "dd": "zz-dt",
+    "cau": "爸爸＿开车。",
+    "py": "Bàba zhèngzài kāichē.",
+    "nghia": "Bố đang lái xe.",
+    "dap": "正在",
+    "nhieu": [
+     "还是",
+     "没有"
+    ],
+    "gt": "**正在 + ĐT**: đang… (nhấn mạnh đúng lúc này)."
+   },
+   {
+    "ma": "b11-zz-dt-3",
+    "np": "zhengzai",
+    "dang": "xep",
+    "dd": "zz-dt",
+    "cau": "她在找东西。",
+    "py": "Tā zài zhǎo dōngxi.",
+    "nghia": "Cô ấy đang tìm đồ.",
+    "khoi": [
+     "她",
+     "在",
+     "找",
+     "东西"
+    ],
+    "npPhu": [
+     "zhengzai"
+    ]
+   },
+   {
+    "ma": "b11-zz-ne-1",
+    "np": "zhengzai",
+    "dang": "chon",
+    "dd": "zz-ne",
+    "cau": "他正在看电视＿。",
+    "py": "Tā zhèngzài kàn diànshì ne.",
+    "nghia": "Anh ấy đang xem ti vi.",
+    "dap": "呢",
+    "nhieu": [
+     "吗",
+     "吧"
+    ],
+    "gt": "Cuối câu đang làm gì thêm **呢**."
+   },
+   {
+    "ma": "b11-zz-ne-2",
+    "np": "zhengzai",
+    "dang": "chon",
+    "dd": "zz-ne",
+    "cau": "我在商店，我买衣服＿。",
+    "py": "Wǒ zài shāngdiàn, wǒ mǎi yīfu ne.",
+    "nghia": "Mình đang ở cửa hàng, mình đang mua quần áo.",
+    "dap": "呢",
+    "nhieu": [
+     "吗",
+     "吧"
+    ],
+    "gt": "**ĐT (+ O) + 呢**: đang…"
+   },
+   {
+    "ma": "b11-zz-ne-3",
+    "np": "zhengzai",
+    "dang": "hoi",
+    "dd": "zz-ne",
+    "dap": "我正在找饭店呢。",
+    "pyDap": "Wǒ zhèngzài zhǎo fàndiàn ne.",
+    "hoi": "你正在做什么呢？",
+    "pyHoi": "Nǐ zhèngzài zuò shénme ne?",
+    "nhieu": [
+     "你去哪里？",
+     "饭店在哪里？"
+    ],
+    "gt": "Hỏi đang làm gì: **在 / 正在 + 做什么（呢）？**"
+   },
+   {
+    "ma": "b11-zz-mei-1",
+    "np": "zhengzai",
+    "dang": "chon",
+    "dd": "zz-mei",
+    "cau": "我们＿上课，在休息呢。",
+    "py": "Wǒmen méi shàngkè, zài xiūxi ne.",
+    "nghia": "Chúng mình không học, đang nghỉ.",
+    "dap": "没",
+    "nhieu": [
+     "不",
+     "在"
+    ],
+    "gt": "Phủ định việc đang làm: **没 + ĐT**."
+   },
+   {
+    "ma": "b11-zz-mei-2",
+    "np": "zhengzai",
+    "dang": "hoi",
+    "dd": "zz-mei",
+    "dap": "没有，我在学习呢。",
+    "pyDap": "Méiyǒu, wǒ zài xuéxí ne.",
+    "hoi": "你在看电视吗？",
+    "pyHoi": "Nǐ zài kàn diànshì ma?",
+    "nhieu": [
+     "你喜欢看电视吗？",
+     "电视在哪儿？"
+    ],
+    "gt": "Trả lời phủ định: **没有，我在……呢。**"
+   },
+   {
+    "ma": "b11-zz-mei-3",
+    "np": "zhengzai",
+    "dang": "dungSai",
+    "dd": "zz-mei",
+    "cau": "我不开车，坐车呢。",
+    "py": "Wǒ bù kāichē, zuò chē ne.",
+    "dung": false,
+    "gt": "Phủ định việc **đang** làm dùng **没**, không dùng 不.",
+    "sua": "我没开车，坐车呢。",
+    "pySua": "Wǒ méi kāichē, zuò chē ne.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-zz-noi-1",
+    "np": "zhengzai",
+    "dang": "chon",
+    "dd": "zz-noi",
+    "cau": "他们正＿饭店吃饭。",
+    "py": "Tāmen zhèng zài fàndiàn chī fàn.",
+    "nghia": "Họ đang ăn cơm ở nhà hàng.",
+    "dap": "在",
+    "nhieu": [
+     "是",
+     "去"
+    ],
+    "gt": "**正 + 在 + nơi chốn + ĐT**: đang… ở…"
+   },
+   {
+    "ma": "b11-zz-noi-2",
+    "np": "zhengzai",
+    "dang": "xep",
+    "dd": "zz-noi",
+    "cau": "姐姐在房间里唱歌呢。",
+    "py": "Jiějie zài fángjiān li chàng gē ne.",
+    "nghia": "Chị gái đang hát trong phòng.",
+    "khoi": [
+     "姐姐",
+     "在",
+     "房间里",
+     "唱歌",
+     "呢"
+    ],
+    "npPhu": [
+     "zhengzai"
+    ]
+   },
+   {
+    "ma": "b11-zz-noi-3",
+    "np": "zhengzai",
+    "dang": "xep",
+    "dd": "zz-noi",
+    "cau": "小语正在超市买牛奶呢。",
+    "py": "Xiǎoyǔ zhèngzài chāoshì mǎi niúnǎi ne.",
+    "nghia": "Tiểu Ngữ đang mua sữa ở siêu thị.",
+    "khoi": [
+     "小语",
+     "正在",
+     "超市",
+     "买牛奶",
+     "呢"
+    ],
+    "npPhu": [
+     "zhengzai"
+    ]
+   },
+   {
+    "ma": "b11-zz-khong-1",
+    "np": "zhengzai",
+    "dang": "dungSai",
+    "dd": "zz-khong",
+    "cau": "我正在知道他的名字。",
+    "py": "Wǒ zhèngzài zhīdào tā de míngzi.",
+    "dung": false,
+    "gt": "**知道** không mang tính động tác, không dùng với 正在.",
+    "sua": "我知道他的名字。",
+    "pySua": "Wǒ zhīdào tā de míngzi.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-zz-khong-2",
+    "np": "zhengzai",
+    "dang": "dungSai",
+    "dd": "zz-khong",
+    "cau": "他正在是医生。",
+    "py": "Tā zhèngzài shì yīshēng.",
+    "dung": false,
+    "gt": "**是** không dùng với 正在.",
+    "sua": "他是医生。",
+    "pySua": "Tā shì yīshēng.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-zf-bu-1",
+    "np": "zhengfan",
+    "dang": "chon",
+    "dd": "zf-bu",
+    "cau": "你们学习忙＿忙？",
+    "py": "Nǐmen xuéxí máng bu máng?",
+    "nghia": "Các bạn học có bận không?",
+    "dap": "不",
+    "nhieu": [
+     "没",
+     "很"
+    ],
+    "gt": "Tính từ: **TT + 不 + TT**."
+   },
+   {
+    "ma": "b11-zf-bu-2",
+    "np": "zhengfan",
+    "dang": "chon",
+    "dd": "zf-bu",
+    "cau": "你是＿是学生？",
+    "py": "Nǐ shì bu shì xuésheng?",
+    "nghia": "Bạn có phải là học sinh không?",
+    "dap": "不",
+    "nhieu": [
+     "没",
+     "也"
+    ],
+    "gt": "**是不是**: có phải… không?"
+   },
+   {
+    "ma": "b11-zf-bu-3",
+    "np": "zhengfan",
+    "dang": "hoi",
+    "dd": "zf-bu",
+    "dap": "不是，我是中学生。",
+    "pyDap": "Bú shì, wǒ shì zhōngxuéshēng.",
+    "hoi": "你是不是大学生？",
+    "pyHoi": "Nǐ shì bu shì dàxuéshēng?",
+    "nhieu": [
+     "你读几年级？",
+     "你在哪儿读书？"
+    ],
+    "gt": "Đáp 不是 → hỏi **是不是**."
+   },
+   {
+    "ma": "b11-zf-ab-1",
+    "np": "zhengfan",
+    "dang": "chon",
+    "dd": "zf-ab",
+    "cau": "你喜＿喜欢吃苹果？",
+    "py": "Nǐ xǐ bu xǐhuan chī píngguǒ?",
+    "nghia": "Bạn có thích ăn táo không?",
+    "dap": "不",
+    "nhieu": [
+     "没",
+     "很"
+    ],
+    "gt": "Từ hai âm tiết: **A 不 AB** — 喜不喜欢."
+   },
+   {
+    "ma": "b11-zf-ab-2",
+    "np": "zhengfan",
+    "dang": "xep",
+    "dd": "zf-ab",
+    "cau": "你知不知道她做什么工作？",
+    "py": "Nǐ zhī bu zhīdào tā zuò shénme gōngzuò?",
+    "nghia": "Bạn có biết cô ấy làm nghề gì không?",
+    "khoi": [
+     "你",
+     "知不知道",
+     "她",
+     "做",
+     "什么工作"
+    ],
+    "npPhu": [
+     "zhengfan"
+    ]
+   },
+   {
+    "ma": "b11-zf-ab-3",
+    "np": "zhengfan",
+    "dang": "chon",
+    "dd": "zf-ab",
+    "cau": "这件衣服好不好＿？",
+    "py": "Zhè jiàn yīfu hǎo bu hǎokàn?",
+    "nghia": "Chiếc áo này có đẹp không?",
+    "dap": "看",
+    "nhieu": [
+     "吃",
+     "喝"
+    ],
+    "gt": "**好不好看**: có đẹp không?"
+   },
+   {
+    "ma": "b11-zf-mei-1",
+    "np": "zhengfan",
+    "dang": "chon",
+    "dd": "zf-mei",
+    "cau": "你昨天去＿去超市？",
+    "py": "Nǐ zuótiān qù méi qù chāoshì?",
+    "nghia": "Hôm qua bạn có đi siêu thị không?",
+    "dap": "没",
+    "nhieu": [
+     "不",
+     "在"
+    ],
+    "gt": "Việc đã xảy ra: **ĐT + 没 + ĐT**."
+   },
+   {
+    "ma": "b11-zf-mei-2",
+    "np": "zhengfan",
+    "dang": "chon",
+    "dd": "zf-mei",
+    "cau": "你有＿有哥哥？",
+    "py": "Nǐ yǒu méiyǒu gēge?",
+    "nghia": "Bạn có anh trai không?",
+    "dap": "没",
+    "nhieu": [
+     "不",
+     "在"
+    ],
+    "gt": "**有** chỉ ghép với **没**: 有没有."
+   },
+   {
+    "ma": "b11-zf-mei-3",
+    "np": "zhengfan",
+    "dang": "hoi",
+    "dd": "zf-mei",
+    "dap": "还没起床呢。",
+    "pyDap": "Hái méi qǐchuáng ne.",
+    "hoi": "弟弟起床没起床？",
+    "pyHoi": "Dìdi qǐchuáng méi qǐchuáng?",
+    "nhieu": [
+     "弟弟几点睡觉？",
+     "弟弟在哪儿？"
+    ],
+    "gt": "**起床没起床？** = đã dậy chưa?"
+   },
+   {
+    "ma": "b11-zf-ma-1",
+    "np": "zhengfan",
+    "dang": "dungSai",
+    "dd": "zf-ma",
+    "cau": "你是不是学生吗？",
+    "py": "Nǐ shì bu shì xuésheng ma?",
+    "dung": false,
+    "gt": "Câu hỏi chính phản **không thêm 吗**.",
+    "sua": "你是不是学生？",
+    "pySua": "Nǐ shì bu shì xuésheng?",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-zf-ma-2",
+    "np": "zhengfan",
+    "dang": "dungSai",
+    "dd": "zf-ma",
+    "cau": "这件衣服贵不贵吗？",
+    "py": "Zhè jiàn yīfu guì bu guì ma?",
+    "dung": false,
+    "gt": "Đã dùng **贵不贵** thì bỏ 吗.",
+    "sua": "这件衣服贵不贵？",
+    "pySua": "Zhè jiàn yīfu guì bu guì?",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-du-shuo-1",
+    "np": "dui",
+    "dang": "chon",
+    "dd": "du-shuo",
+    "cau": "妈妈＿弟弟说：“起床吧！”",
+    "py": "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+    "nghia": "Mẹ nói với em trai: \"Dậy đi con!\"",
+    "dap": "对",
+    "nhieu": [
+     "在",
+     "是"
+    ],
+    "gt": "Nói với ai: **对 + người + 说**."
+   },
+   {
+    "ma": "b11-du-shuo-2",
+    "np": "dui",
+    "dang": "dungSai",
+    "dd": "du-shuo",
+    "cau": "他说对我，他今天不去。",
+    "py": "Tā shuō duì wǒ, tā jīntiān bú qù.",
+    "dung": false,
+    "gt": "**对 + người** đứng trước động từ 说.",
+    "sua": "他对我说，他今天不去。",
+    "pySua": "Tā duì wǒ shuō, tā jīntiān bú qù.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-du-shuo-3",
+    "np": "dui",
+    "dang": "xep",
+    "dd": "du-shuo",
+    "cau": "我有一件事要对你说。",
+    "py": "Wǒ yǒu yí jiàn shì yào duì nǐ shuō.",
+    "nghia": "Tôi có một việc muốn nói với bạn.",
+    "khoi": [
+     "我",
+     "有一件事",
+     "要",
+     "对你",
+     "说"
+    ],
+    "npPhu": [
+     "dui"
+    ]
+   },
+   {
+    "ma": "b11-du-hao-1",
+    "np": "dui",
+    "dang": "chon",
+    "dd": "du-hao",
+    "cau": "爸妈＿孩子很好。",
+    "py": "Bàmā duì háizi hěn hǎo.",
+    "nghia": "Bố mẹ đối xử với con cái rất tốt.",
+    "dap": "对",
+    "nhieu": [
+     "在",
+     "有"
+    ],
+    "gt": "Đối xử với ai: **对 + người + 好**."
+   },
+   {
+    "ma": "b11-du-hao-2",
+    "np": "dui",
+    "dang": "hoi",
+    "dd": "du-hao",
+    "dap": "他们对我很好。",
+    "pyDap": "Tāmen duì wǒ hěn hǎo.",
+    "hoi": "他们对你怎么样？",
+    "pyHoi": "Tāmen duì nǐ zěnmeyàng?",
+    "nhieu": [
+     "他们是谁？",
+     "他们在哪儿？"
+    ],
+    "gt": "Hỏi cách đối xử: **对 + người + 怎么样？**"
+   },
+   {
+    "ma": "b11-ya-dt-1",
+    "np": "yao",
+    "dang": "chon",
+    "dd": "ya-dt",
+    "cau": "他今天＿和小朋友玩。",
+    "py": "Tā jīntiān yào hé xiǎopéngyǒu wán.",
+    "nghia": "Hôm nay em ấy muốn chơi với các bạn nhỏ.",
+    "dap": "要",
+    "nhieu": [
+     "在",
+     "对"
+    ],
+    "gt": "Muốn làm gì (dứt khoát): **要 + ĐT**."
+   },
+   {
+    "ma": "b11-ya-dt-2",
+    "np": "yao",
+    "dang": "chon",
+    "dd": "ya-dt",
+    "cau": "他明天＿上课。",
+    "py": "Tā míngtiān yào shàngkè.",
+    "nghia": "Ngày mai anh ấy phải đi học.",
+    "dap": "要",
+    "nhieu": [
+     "在",
+     "没"
+    ],
+    "gt": "**要 + ĐT**: cần, phải."
+   },
+   {
+    "ma": "b11-ya-dt-3",
+    "np": "yao",
+    "dang": "xep",
+    "dd": "ya-dt",
+    "cau": "这个小朋友说要买新手机。",
+    "py": "Zhège xiǎopéngyǒu shuō yào mǎi xīn shǒujī.",
+    "nghia": "Bạn nhỏ này nói muốn mua điện thoại mới.",
+    "khoi": [
+     "这个小朋友",
+     "说",
+     "要",
+     "买",
+     "新手机"
+    ],
+    "npPhu": [
+     "yao"
+    ]
+   },
+   {
+    "ma": "b11-ya-buxiang-1",
+    "np": "yao",
+    "dang": "chon",
+    "dd": "ya-buxiang",
+    "cau": "我＿吃米饭，我要吃包子。",
+    "py": "Wǒ bù xiǎng chī mǐfàn, wǒ yào chī bāozi.",
+    "nghia": "Tôi không muốn ăn cơm, tôi muốn ăn bánh bao.",
+    "dap": "不想",
+    "nhieu": [
+     "不要",
+     "没要"
+    ],
+    "gt": "\"Không muốn\" nói **不想**."
+   },
+   {
+    "ma": "b11-ya-buxiang-2",
+    "np": "yao",
+    "dang": "dungSai",
+    "dd": "ya-buxiang",
+    "cau": "今天星期天，我不要起床。",
+    "py": "Jīntiān xīngqītiān, wǒ bú yào qǐchuáng.",
+    "dung": false,
+    "gt": "\"Không muốn dậy\" dùng **不想**; 不要 + ĐT là \"đừng\".",
+    "sua": "今天星期天，我不想起床。",
+    "pySua": "Jīntiān xīngqītiān, wǒ bù xiǎng qǐchuáng.",
+    "nguon": "lưu ý thẻ"
+   },
+   {
+    "ma": "b11-ya-buyao-1",
+    "np": "yao",
+    "dang": "chon",
+    "dd": "ya-buyao",
+    "cau": "这件衣服太贵了，＿买！",
+    "py": "Zhè jiàn yīfu tài guì le, bú yào mǎi!",
+    "nghia": "Chiếc áo này đắt quá, đừng mua!",
+    "dap": "不要",
+    "nhieu": [
+     "不想",
+     "没有"
+    ],
+    "gt": "Khuyên ngăn: **不要 + ĐT** = đừng."
+   },
+   {
+    "ma": "b11-ya-buyao-2",
+    "np": "yao",
+    "dang": "chon",
+    "dd": "ya-buyao",
+    "cau": "他们＿你的钱。",
+    "py": "Tāmen bú yào nǐ de qián.",
+    "nghia": "Họ không cần tiền của bạn.",
+    "dap": "不要",
+    "nhieu": [
+     "不想",
+     "没在"
+    ],
+    "gt": "**不要 + DT**: không cần, không lấy."
+   },
+   {
+    "ma": "b11-ya-buyao-3",
+    "np": "yao",
+    "dang": "dungSai",
+    "dd": "ya-buyao",
+    "cau": "这个小朋友对你不好，你不要和他玩。",
+    "py": "Zhège xiǎopéngyǒu duì nǐ bù hǎo, nǐ bú yào hé tā wán.",
+    "dung": true,
+    "gt": "**不要 + ĐT**: đừng làm gì."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2136 @@
+{
+ "bai": "9",
+ "chuongTrinh": "HSK 2.0",
+ "ten": "第九课：你儿子在哪儿工作？",
+ "tenViet": "Bài 9: Con trai anh làm việc ở đâu?",
+ "pinyinTen": "Dì jiǔ kè: Nǐ érzi zài nǎr gōngzuò?",
+ "tenRieng": [
+  "小月"
+ ],
+ "maBaiTap": "h2-bai9-bai-tap",
+ "tu": [
+  {
+   "Mã": "1-0401",
+   "Chữ Hán": "小",
+   "Pinyin": "xiǎo",
+   "Âm Hán Việt": "TIỂU",
+   "Từ loại": "tính từ",
+   "Nghĩa tiếng Việt": "nhỏ, bé",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "小猫 | xiǎomāo\n小狗 | xiǎogǒu\n小杯子 | xiǎo bēizi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我家的杯子很小。",
+   "Pinyin câu 1": "Wǒ jiā de bēizi hěn xiǎo.",
+   "Nghĩa câu 1": "Cốc nhà tôi rất nhỏ.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你想买大杯子吗？\nB：不，我想买小杯子。",
+   "Pinyin câu 2": "A: Nǐ xiǎng mǎi dà bēizi ma?\nB: Bù, wǒ xiǎng mǎi xiǎo bēizi.",
+   "Nghĩa câu 2": "A: Bạn muốn mua cốc to à?\nB: Không, mình muốn mua cốc nhỏ.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0375",
+   "Chữ Hán": "猫",
+   "Pinyin": "māo",
+   "Âm Hán Việt": "MIÊU",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "mèo",
+   "Cấp HSK": "2",
+   "Thuận bút": "猫",
+   "Cụm từ": "一只猫 | yì zhī māo\n小猫 | xiǎomāo\n好看的小猫 | hǎokàn de xiǎomāo",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "老师家有好看的小猫。",
+   "Pinyin câu 1": "Lǎoshī jiā yǒu hǎokàn de xiǎomāo.",
+   "Nghĩa câu 1": "Nhà cô giáo có con mèo rất xinh.",
+   "Đọc câu 1": "",
+   "Câu 2": "我家有两只猫。",
+   "Pinyin câu 2": "Wǒ jiā yǒu liǎng zhī māo.",
+   "Nghĩa câu 2": "Nhà tôi có hai con mèo.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0196",
+   "Chữ Hán": "狗",
+   "Pinyin": "gǒu",
+   "Âm Hán Việt": "CẨU",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "chó",
+   "Cấp HSK": "2",
+   "Thuận bút": "狗",
+   "Cụm từ": "两只狗 | liǎng zhī gǒu\n小狗 | xiǎogǒu\n我家的狗 | wǒ jiā de gǒu",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你家有狗吗？\nB：没有，我家有猫。",
+   "Pinyin câu 1": "A: Nǐ jiā yǒu gǒu ma?\nB: Méiyǒu, wǒ jiā yǒu māo.",
+   "Nghĩa câu 1": "A: Nhà bạn có chó không?\nB: Không có, nhà mình có mèo.",
+   "Đọc câu 1": "",
+   "Câu 2": "他们家有一只很好看的狗。",
+   "Pinyin câu 2": "Tāmen jiā yǒu yì zhī hěn hǎokàn de gǒu.",
+   "Nghĩa câu 2": "Nhà họ có một con chó rất đẹp.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0252",
+   "Chữ Hán": "哪儿",
+   "Pinyin": "nǎr",
+   "Âm Hán Việt": "NA NHI",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "đâu, chỗ nào",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "去哪儿 | qù nǎr\n在哪儿 | zài nǎr\n哪儿的人 | nǎr de rén",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你去哪儿？\nB：我去学校。",
+   "Pinyin câu 1": "A: Nǐ qù nǎr?\nB: Wǒ qù xuéxiào.",
+   "Nghĩa câu 1": "A: Bạn đi đâu?\nB: Mình đến trường.",
+   "Đọc câu 1": "",
+   "Câu 2": "小狗在这儿，小猫在哪儿？",
+   "Pinyin câu 2": "Xiǎogǒu zài zhèr, xiǎomāo zài nǎr?",
+   "Nghĩa câu 2": "Con chó ở đây, con mèo ở đâu?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0257",
+   "Chữ Hán": "那儿",
+   "Pinyin": "nàr",
+   "Âm Hán Việt": "NA NHI",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "chỗ đó, ở đó",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "去那儿 | qù nàr\n在那儿 | zài nàr\n那儿的商店 | nàr de shāngdiàn",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我们去那儿吃饭。",
+   "Pinyin câu 1": "Wǒmen qù nàr chī fàn.",
+   "Nghĩa câu 1": "Chúng tôi đến đó ăn cơm.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：小猫在哪儿？\nB：小猫在那儿。",
+   "Pinyin câu 2": "A: Xiǎomāo zài nǎr?\nB: Xiǎomāo zài nàr.",
+   "Nghĩa câu 2": "A: Con mèo ở đâu?\nB: Con mèo ở đó.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0467",
+   "Chữ Hán": "这儿",
+   "Pinyin": "zhèr",
+   "Âm Hán Việt": "GIÁ NHI",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "chỗ này, ở đây",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "去这儿 | qù zhèr\n在这儿 | zài zhèr\n这儿的茶 | zhèr de chá",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "A：我的杯子呢？\nB：杯子在这儿。",
+   "Pinyin câu 1": "A: Wǒ de bēizi ne?\nB: Bēizi zài zhèr.",
+   "Nghĩa câu 1": "A: Cốc của mình đâu?\nB: Cốc ở đây.",
+   "Đọc câu 1": "",
+   "Câu 2": "这儿的米饭很好吃。",
+   "Pinyin câu 2": "Zhèr de mǐfàn hěn hǎochī.",
+   "Nghĩa câu 2": "Cơm ở đây rất ngon.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0455",
+   "Chữ Hán": "在",
+   "Pinyin": "zài",
+   "Âm Hán Việt": "TẠI",
+   "Từ loại": "động từ, giới từ",
+   "Nghĩa tiếng Việt": "(động từ) ở; (giới từ) ở, tại — làm gì ở đâu",
+   "Cấp HSK": "1",
+   "Thuận bút": "在",
+   "Cụm từ": "在家 | zài jiā\n在学校 | zài xuéxiào\n在商店 | zài shāngdiàn\n在家看书 | zài jiā kàn shū",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：李老师在学校吗？\nB：她不在学校，她在家。",
+   "Pinyin câu 1": "A: Lǐ lǎoshī zài xuéxiào ma?\nB: Tā bú zài xuéxiào, tā zài jiā.",
+   "Nghĩa câu 1": "A: Cô Lý có ở trường không?\nB: Cô ấy không ở trường, cô ấy ở nhà.",
+   "Đọc câu 1": "",
+   "Câu 2": "他们在家学中文。",
+   "Pinyin câu 2": "Tāmen zài jiā xué Zhōngwén.",
+   "Nghĩa câu 2": "Họ học tiếng Trung ở nhà.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "2-0659",
+   "Chữ Hán": "椅子",
+   "Pinyin": "yǐzi",
+   "Âm Hán Việt": "Ỷ TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cái ghế",
+   "Cấp HSK": "2",
+   "Thuận bút": "椅",
+   "Cụm từ": "买椅子 | mǎi yǐzi\n两把椅子 | liǎng bǎ yǐzi\n小椅子 | xiǎo yǐzi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你想买椅子吗？\nB：不，我想买杯子。",
+   "Pinyin câu 1": "A: Nǐ xiǎng mǎi yǐzi ma?\nB: Bù, wǒ xiǎng mǎi bēizi.",
+   "Nghĩa câu 1": "A: Bạn có muốn mua ghế không?\nB: Không, mình muốn mua cốc.",
+   "Đọc câu 1": "",
+   "Câu 2": "这个椅子是我爸爸的。",
+   "Pinyin câu 2": "Zhè ge yǐzi shì wǒ bàba de.",
+   "Nghĩa câu 2": "Cái ghế này là của bố tôi.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0487",
+   "Chữ Hán": "桌子",
+   "Pinyin": "zhuōzi",
+   "Âm Hán Việt": "TRÁC TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "cái bàn",
+   "Cấp HSK": "1",
+   "Thuận bút": "桌",
+   "Cụm từ": "一张桌子 | yì zhāng zhuōzi\n同学的桌子 | tóngxué de zhuōzi\n桌子上 | zhuōzi shang",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "爸爸想买一张桌子和几把椅子。",
+   "Pinyin câu 1": "Bàba xiǎng mǎi yì zhāng zhuōzi hé jǐ bǎ yǐzi.",
+   "Nghĩa câu 1": "Bố muốn mua một cái bàn và mấy cái ghế.",
+   "Đọc câu 1": "",
+   "Câu 2": "我的汉语书在桌子上。",
+   "Pinyin câu 2": "Wǒ de Hànyǔ shū zài zhuōzi shang.",
+   "Nghĩa câu 2": "Sách tiếng Trung của tôi ở trên bàn.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "3-0773",
+   "Chữ Hán": "下面",
+   "Pinyin": "xiàmiàn",
+   "Âm Hán Việt": "HẠ DIỆN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "phía dưới, bên dưới",
+   "Cấp HSK": "3",
+   "Thuận bút": "面",
+   "Cụm từ": "椅子下面 | yǐzi xiàmiàn\n桌子下面 | zhuōzi xiàmiàn\n下面的书 | xiàmiàn de shū",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：小狗在哪儿？\nB：小狗在椅子下面。",
+   "Pinyin câu 1": "A: Xiǎogǒu zài nǎr?\nB: Xiǎogǒu zài yǐzi xiàmiàn.",
+   "Nghĩa câu 1": "A: Con chó ở đâu?\nB: Con chó ở dưới ghế.",
+   "Đọc câu 1": "",
+   "Câu 2": "桌子下面有什么？",
+   "Pinyin câu 2": "Zhuōzi xiàmiàn yǒu shénme?",
+   "Nghĩa câu 2": "Dưới bàn có gì?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0124",
+   "Chữ Hán": "工作",
+   "Pinyin": "gōngzuò",
+   "Âm Hán Việt": "CÔNG TÁC",
+   "Từ loại": "danh từ, động từ",
+   "Nghĩa tiếng Việt": "công việc; làm việc",
+   "Cấp HSK": "1",
+   "Thuận bút": "工作",
+   "Cụm từ": "不工作 | bù gōngzuò\n不想工作 | bù xiǎng gōngzuò\n什么工作 | shénme gōngzuò\n在哪儿工作 | zài nǎr gōngzuò",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "我是学生，不工作。",
+   "Pinyin câu 1": "Wǒ shì xué·shēng, bù gōngzuò.",
+   "Nghĩa câu 1": "Tôi là học sinh, không đi làm.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你们做什么工作？\nB：我是中文老师。",
+   "Pinyin câu 2": "A: Nǐmen zuò shénme gōngzuò?\nB: Wǒ shì Zhōngwén lǎoshī.",
+   "Nghĩa câu 2": "A: Các bạn làm nghề gì?\nB: Tôi là giáo viên tiếng Trung.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0004",
+   "Chữ Hán": "爸爸",
+   "Pinyin": "bàba",
+   "Âm Hán Việt": "BA BA",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "bố, ba",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "我爸爸 | wǒ bàba\n爸爸妈妈 | bàba māma\n他爸爸 | tā bàba",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你爸爸在家吗？\nB：不在家。",
+   "Pinyin câu 1": "A: Nǐ bàba zài jiā ma?\nB: Bú zài jiā.",
+   "Nghĩa câu 1": "A: Bố bạn có ở nhà không?\nB: Không ở nhà.",
+   "Đọc câu 1": "",
+   "Câu 2": "我爸爸是汉语老师。",
+   "Pinyin câu 2": "Wǒ bàba shì Hànyǔ lǎoshī.",
+   "Nghĩa câu 2": "Bố tôi là giáo viên tiếng Trung.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0097",
+   "Chữ Hán": "儿子",
+   "Pinyin": "érzi",
+   "Âm Hán Việt": "NHI TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "con trai",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "我儿子 | wǒ érzi\n两个儿子 | liǎng ge érzi\n李老师的儿子 | Lǐ lǎoshī de érzi",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "A：你儿子在哪儿工作？\nB：我儿子在医院工作。",
+   "Pinyin câu 1": "A: Nǐ érzi zài nǎr gōngzuò?\nB: Wǒ érzi zài yīyuàn gōngzuò.",
+   "Nghĩa câu 1": "A: Con trai anh làm việc ở đâu?\nB: Con trai tôi làm việc ở bệnh viện.",
+   "Đọc câu 1": "",
+   "Câu 2": "你爸爸妈妈有几个儿子？",
+   "Pinyin câu 2": "Nǐ bàba māma yǒu jǐ ge érzi?",
+   "Nghĩa câu 2": "Bố mẹ bạn có mấy người con trai?",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0135",
+   "Chữ Hán": "孩子",
+   "Pinyin": "háizi",
+   "Âm Hán Việt": "HÀI TỬ",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "trẻ con; con cái",
+   "Cấp HSK": "1",
+   "Thuận bút": "孩",
+   "Cụm từ": "男孩子 | nán háizi\n女孩子 | nǚ háizi\n两个孩子 | liǎng ge háizi",
+   "Đọc từ": "",
+   "_nhom": "moRong",
+   "Câu 1": "他们有两个孩子，一个儿子、一个女儿。",
+   "Pinyin câu 1": "Tāmen yǒu liǎng ge háizi, yí ge érzi, yí ge nǚ’ér.",
+   "Nghĩa câu 1": "Họ có hai đứa con, một con trai, một con gái.",
+   "Đọc câu 1": "",
+   "Câu 2": "这两个孩子是我的学生。",
+   "Pinyin câu 2": "Zhè liǎng ge háizi shì wǒ de xué·shēng.",
+   "Nghĩa câu 2": "Hai đứa trẻ này là học sinh của tôi.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0430",
+   "Chữ Hán": "医院",
+   "Pinyin": "yīyuàn",
+   "Âm Hán Việt": "Y VIỆN",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "bệnh viện",
+   "Cấp HSK": "1",
+   "Thuận bút": "医院",
+   "Cụm từ": "去医院 | qù yīyuàn\n这家医院 | zhè jiā yīyuàn\n在医院工作 | zài yīyuàn gōngzuò",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "明天我想去医院看奶奶。",
+   "Pinyin câu 1": "Míngtiān wǒ xiǎng qù yīyuàn kàn nǎinai.",
+   "Nghĩa câu 1": "Ngày mai tôi muốn đến bệnh viện thăm bà.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你爸爸是医生吗？\nB：是，他在医院工作。",
+   "Pinyin câu 2": "A: Nǐ bàba shì yīshēng ma?\nB: Shì, tā zài yīyuàn gōngzuò.",
+   "Nghĩa câu 2": "A: Bố bạn là bác sĩ à?\nB: Đúng vậy, bố mình làm việc ở bệnh viện.",
+   "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0429",
+   "Chữ Hán": "医生",
+   "Pinyin": "yīshēng",
+   "Âm Hán Việt": "Y SINH",
+   "Từ loại": "danh từ",
+   "Nghĩa tiếng Việt": "bác sĩ",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "一位医生 | yí wèi yīshēng\n看医生 | kàn yīshēng\n中国医生 | Zhōngguó yīshēng",
+   "Đọc từ": "",
+   "_nhom": "tuVung",
+   "Câu 1": "这家医院的医生很好。",
+   "Pinyin câu 1": "Zhè jiā yīyuàn de yīshēng hěn hǎo.",
+   "Nghĩa câu 1": "Bác sĩ của bệnh viện này rất tốt.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你去哪儿？\nB：我去医院看医生。",
+   "Pinyin câu 2": "A: Nǐ qù nǎr?\nB: Wǒ qù yīyuàn kàn yīshēng.",
+   "Nghĩa câu 2": "A: Bạn đi đâu?\nB: Mình đến bệnh viện khám bệnh.",
+   "Đọc câu 2": ""
+  }
+ ],
+ "boThu": [
+  {
+   "boThu": "犭",
+   "ten": "Bộ khuyển",
+   "pinyin": "quǎn",
+   "nghia": "con chó",
+   "docAm": "犬",
+   "chuChua": [
+    {
+     "hanzi": "猫",
+     "pinyin": "māo",
+     "nghia": "mèo"
+    },
+    {
+     "hanzi": "狗",
+     "pinyin": "gǒu",
+     "nghia": "chó"
+    }
+   ],
+   "tenGoi": "反犬旁",
+   "tenGoiPinyin": "fǎnquǎnpáng"
+  },
+  {
+   "boThu": "匚",
+   "ten": "Bộ phương",
+   "pinyin": "fāng",
+   "nghia": "đồ đựng hình vuông",
+   "docAm": "方",
+   "chuChua": [
+    {
+     "hanzi": "医",
+     "pinyin": "yī",
+     "nghia": "chữa bệnh; y"
+    }
+   ]
+  },
+  {
+   "boThu": "阝",
+   "ten": "Bộ phụ",
+   "pinyin": "fù",
+   "nghia": "gò đất (đứng bên trái chữ)",
+   "docAm": "阜",
+   "chuChua": [
+    {
+     "hanzi": "院",
+     "pinyin": "yuàn",
+     "nghia": "viện, sân"
+    }
+   ],
+   "ghiChu": "阝 bên trái chữ là bộ phụ (阜); ở Bài 8, 阝 bên phải chữ 那 là bộ ấp (邑)."
+  }
+ ],
+ "ghepChu": [
+  {
+   "chu": "猫",
+   "phan": [
+    "犭",
+    "苗"
+   ]
+  },
+  {
+   "chu": "狗",
+   "phan": [
+    "犭",
+    "句"
+   ]
+  },
+  {
+   "chu": "椅",
+   "phan": [
+    "木",
+    "奇"
+   ]
+  },
+  {
+   "chu": "作",
+   "phan": [
+    "亻",
+    "乍"
+   ]
+  },
+  {
+   "chu": "孩",
+   "phan": [
+    "子",
+    "亥"
+   ]
+  },
+  {
+   "chu": "院",
+   "phan": [
+    "阝",
+    "完"
+   ]
+  }
+ ],
+ "thanhPhan": {
+  "苗": {
+   "pinyin": "miáo",
+   "ten": "Chữ 苗",
+   "nghia": "mạ, mầm cây"
+  },
+  "奇": {
+   "pinyin": "qí",
+   "ten": "Chữ 奇",
+   "nghia": "lạ, kỳ lạ"
+  },
+  "乍": {
+   "pinyin": "zhà",
+   "ten": "Chữ 乍",
+   "nghia": "chợt, bỗng"
+  },
+  "亥": {
+   "pinyin": "hài",
+   "ten": "Chữ 亥",
+   "nghia": "chi Hợi (địa chi thứ 12)"
+  },
+  "完": {
+   "pinyin": "wán",
+   "ten": "Chữ 完",
+   "nghia": "xong, hết"
+  },
+  "句": {
+   "pinyin": "jù",
+   "ten": "Chữ 句",
+   "nghia": "(lượng từ) câu"
+  },
+  "木": {
+   "pinyin": "mù",
+   "ten": "Bộ mộc",
+   "nghia": "cây cối"
+  },
+  "亻": {
+   "pinyin": "rén",
+   "ten": "Bộ nhân đứng",
+   "nghia": "chỉ con người"
+  },
+  "子": {
+   "pinyin": "zǐ",
+   "ten": "Bộ tử",
+   "nghia": "chỉ con cái"
+  }
+ },
+ "chang": [
+  {
+   "so": "1",
+   "ten": "Ôn tập từ vựng 1 · Ở đâu?",
+   "tu": [
+    "小",
+    "猫",
+    "狗",
+    "哪儿",
+    "那儿",
+    "这儿"
+   ],
+   "ghepChu": [
+    "猫",
+    "狗"
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Ôn tập từ vựng 2 · Đồ vật, vị trí",
+   "tu": [
+    "在",
+    "椅子",
+    "桌子",
+    "下面"
+   ],
+   "ghepChu": [
+    "椅"
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Ôn tập từ vựng 3 · Gia đình, công việc",
+   "tu": [
+    "工作",
+    "爸爸",
+    "儿子",
+    "孩子",
+    "医院",
+    "医生"
+   ],
+   "ghepChu": [
+    "作",
+    "孩",
+    "院"
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "id": "dinh-ngu-tt",
+   "ten": "Tính từ làm định ngữ: 小猫 · 好看的小猫",
+   "congThuc": [
+    [
+     [
+      "TT đơn âm tiết",
+      "tt"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "(很)",
+      "pho"
+     ],
+     [
+      "TT",
+      "tt"
+     ],
+     [
+      "的",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ]
+   ],
+   "giaiThich": "Tính từ đứng **trước danh từ** để miêu tả. Tính từ **một âm tiết** (小, 大, 好) thường ghép thẳng với danh từ, **không cần 的**: 小猫, 好人. Tính từ **hai âm tiết** (好看, 好吃) hoặc tính từ có **phó từ** đứng trước (很好, 不好) thì phải thêm **的**: 好看的小猫, 很好的人.",
+   "y": [
+    {
+     "noiDung": "TT đơn âm tiết + DT",
+     "cum": [
+      [
+       "小猫",
+       "xiǎomāo",
+       "",
+       [
+        [
+         "小",
+         "tt"
+        ],
+        [
+         "猫",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "好人",
+       "hǎo rén",
+       "",
+       [
+        [
+         "好",
+         "tt"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "大杯子",
+       "dà bēizi",
+       "",
+       [
+        [
+         "大",
+         "tt"
+        ],
+        [
+         "杯子",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "小明是好学生。",
+       "Xiǎomíng shì hǎo xué·shēng.",
+       "Tiểu Minh là học sinh ngoan.",
+       [
+        [
+         "小明是",
+         null
+        ],
+        [
+         "好",
+         "tt"
+        ],
+        [
+         "学生",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "(Phó từ +) TT + 的 + DT",
+     "cum": [
+      [
+       "好看的小猫",
+       "hǎokàn de xiǎomāo",
+       "",
+       [
+        [
+         "好看",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "小猫",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "不好的人",
+       "bù hǎo de rén",
+       "",
+       [
+        [
+         "不",
+         "pho"
+        ],
+        [
+         "好",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "很好看的人",
+       "hěn hǎokàn de rén",
+       "",
+       [
+        [
+         "很",
+         "pho"
+        ],
+        [
+         "好看",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我们只吃好吃的菜。",
+       "Wǒmen zhǐ chī hǎochī de cài.",
+       "Chúng tôi chỉ ăn món ngon.",
+       [
+        [
+         "我们只吃",
+         null
+        ],
+        [
+         "好吃",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "菜",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Có 很 / 不 đứng trước tính từ thì **bắt buộc có 的**: 很好的人 (không nói 很好人).",
+    "Định ngữ chỉ người sở hữu cũng dùng 的: **我家的狗** (con chó nhà tôi).",
+    "Thứ tự tiếng Trung ngược tiếng Việt: **好看的小猫** = con mèo xinh."
+   ]
+  },
+  {
+   "id": "zai",
+   "ten": "Hai cách dùng 在",
+   "congThuc": [
+    [
+     [
+      "S",
+      "dt"
+     ],
+     [
+      "在",
+      "codinh"
+     ],
+     [
+      "DT nơi chốn",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "S",
+      "dt"
+     ],
+     [
+      "在",
+      "codinh"
+     ],
+     [
+      "DT nơi chốn",
+      "dt"
+     ],
+     [
+      "ĐT",
+      "dgt"
+     ]
+    ]
+   ],
+   "giaiThich": "**在** là **động từ** khi đứng trước danh từ nơi chốn và là động từ chính của câu: **S + 在 + nơi chốn** = \"ai / cái gì **ở** đâu\". **在** là **giới từ** khi cụm 在 + nơi chốn đứng **trước động từ chính**: **S + 在 + nơi chốn + ĐT** = \"**làm gì ở** đâu\". Phủ định cả hai dùng **不在**.",
+   "y": [
+    {
+     "noiDung": "S + 在 + nơi chốn: ở…",
+     "cum": [
+      [
+       "在家",
+       "zài jiā",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "家",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "在学校",
+       "zài xuéxiào",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "学校",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "在那儿",
+       "zài nàr",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "那儿",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我爸爸在医院。",
+       "Wǒ bàba zài yīyuàn.",
+       "Bố tôi ở bệnh viện.",
+       [
+        [
+         "我爸爸",
+         "dt"
+        ],
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "医院",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "S + 在 + nơi chốn + ĐT: làm… ở…",
+     "cum": [
+      [
+       "在学校看书",
+       "zài xuéxiào kàn shū",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "学校",
+         "dt"
+        ],
+        [
+         "看书",
+         "dgt"
+        ]
+       ]
+      ],
+      [
+       "在家学中文",
+       "zài jiā xué Zhōngwén",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "家",
+         "dt"
+        ],
+        [
+         "学中文",
+         "dgt"
+        ]
+       ]
+      ],
+      [
+       "在朋友家吃饭",
+       "zài péngyou jiā chī fàn",
+       "",
+       [
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "朋友家",
+         "dt"
+        ],
+        [
+         "吃饭",
+         "dgt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我爸爸在医院工作。",
+       "Wǒ bàba zài yīyuàn gōngzuò.",
+       "Bố tôi làm việc ở bệnh viện.",
+       [
+        [
+         "我爸爸",
+         "dt"
+        ],
+        [
+         "在",
+         "codinh"
+        ],
+        [
+         "医院",
+         "dt"
+        ],
+        [
+         "工作",
+         "dgt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Cụm **在 + nơi chốn** đứng **trước** động từ, không đặt cuối câu như tiếng Việt: 我在家看书 (không nói 我看书在家).",
+    "Phủ định: **不在**: 她不在学校。 Hỏi: **在哪儿？** / **在…吗？**",
+    "Thời gian đứng trước hoặc sau chủ ngữ, trước 在: **中午我们在家做饭。**"
+   ]
+  },
+  {
+   "id": "phuong-vi",
+   "ten": "Phương vị từ: DT (+的) + 上/下/里/外/前/后 (+边/面)",
+   "congThuc": [
+    [
+     [
+      "DT",
+      "dt"
+     ],
+     [
+      "上 / 下 / 里 / 外 / 前 / 后",
+      "codinh"
+     ]
+    ],
+    [
+     [
+      "DT",
+      "dt"
+     ],
+     [
+      "(的)",
+      "codinh"
+     ],
+     [
+      "上 / 下 / 里 / 外 / 前 / 后 / 左 / 右",
+      "codinh"
+     ],
+     [
+      "边 / 面",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "Phương vị từ chỉ **phía, vị trí**: 上 (trên), 下 (dưới), 里 (trong), 外 (ngoài), 前 (trước), 后 (sau), 左 (trái), 右 (phải). Đặt **sau danh từ**: **A (的) + phương vị từ** = \"phía … **của** A\". Thêm **边** hoặc **面** sau phương vị từ: 上边 / 上面, 前边 / 前面… (左, 右 chỉ ghép với **边**: 左边, 右边).",
+   "y": [
+    {
+     "noiDung": "DT + 上 / 下 / 里: trên / dưới / trong…",
+     "cum": [
+      [
+       "桌子上",
+       "zhuōzi shang",
+       "",
+       [
+        [
+         "桌子",
+         "dt"
+        ],
+        [
+         "上",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "杯子里",
+       "bēizi li",
+       "",
+       [
+        [
+         "杯子",
+         "dt"
+        ],
+        [
+         "里",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "家里",
+       "jiā li",
+       "",
+       [
+        [
+         "家",
+         "dt"
+        ],
+        [
+         "里",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "杯子里有水。",
+       "Bēizi li yǒu shuǐ.",
+       "Trong cốc có nước.",
+       [
+        [
+         "杯子",
+         "dt"
+        ],
+        [
+         "里",
+         "codinh"
+        ],
+        [
+         "有水。",
+         null
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "noiDung": "DT (+ 的) + phương vị từ + 边 / 面",
+     "cum": [
+      [
+       "椅子下面",
+       "yǐzi xiàmiàn",
+       "",
+       [
+        [
+         "椅子",
+         "dt"
+        ],
+        [
+         "下面",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "桌子的上面",
+       "zhuōzi de shàngmiàn",
+       "",
+       [
+        [
+         "桌子",
+         "dt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "上面",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "医院前边",
+       "yīyuàn qiánbian",
+       "",
+       [
+        [
+         "医院",
+         "dt"
+        ],
+        [
+         "前边",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "商店的左边",
+       "shāngdiàn de zuǒbian",
+       "",
+       [
+        [
+         "商店",
+         "dt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "左边",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "小狗在椅子下面。",
+       "Xiǎogǒu zài yǐzi xiàmiàn.",
+       "Con chó ở dưới ghế.",
+       [
+        [
+         "小狗在",
+         null
+        ],
+        [
+         "椅子",
+         "dt"
+        ],
+        [
+         "下面",
+         "codinh"
+        ],
+        [
+         "。",
+         null
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Thứ tự ngược tiếng Việt: **桌子上面** = trên bàn, **医院前边** = phía trước bệnh viện.",
+    "上, 下, 里 đứng ngay sau danh từ thường đọc nhẹ: **桌子上** zhuōzi shang, **杯子里** bēizi li.",
+    "Hỏi vị trí: **…在哪儿？** Trả lời: **…在 + DT + phương vị từ。** Hỏi có gì: **DT + phương vị từ + 有什么？**"
+   ]
+  },
+  {
+   "id": "ne-vi-tri",
+   "ten": "呢 hỏi vị trí: DT + 呢？",
+   "congThuc": [
+    [
+     [
+      "DT",
+      "dt"
+     ],
+     [
+      "呢",
+      "codinh"
+     ],
+     [
+      "？",
+      "codinh"
+     ]
+    ]
+   ],
+   "giaiThich": "Trợ từ nghi vấn **呢** đặt sau danh từ (không có từ hỏi khác) để hỏi **người, vật ở đâu**: **我的杯子呢？** = 我的杯子在哪儿？ (Cốc của tôi đâu?).",
+   "y": [
+    {
+     "noiDung": "DT + 呢？: … đâu?",
+     "cum": [
+      [
+       "你的猫呢",
+       "nǐ de māo ne",
+       "",
+       [
+        [
+         "你的猫",
+         "dt"
+        ],
+        [
+         "呢",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "爸爸呢",
+       "bàba ne",
+       "",
+       [
+        [
+         "爸爸",
+         "dt"
+        ],
+        [
+         "呢",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "我的书呢",
+       "wǒ de shū ne",
+       "",
+       [
+        [
+         "我的书",
+         "dt"
+        ],
+        [
+         "呢",
+         "codinh"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "你们家的小狗呢？",
+       "Nǐmen jiā de xiǎogǒu ne?",
+       "Con chó nhà các bạn đâu?",
+       [
+        [
+         "你们家的小狗",
+         "dt"
+        ],
+        [
+         "呢",
+         "codinh"
+        ],
+        [
+         "？",
+         "codinh"
+        ]
+       ]
+      ],
+      [
+       "我的汉语书呢？",
+       "Wǒ de Hànyǔ shū ne?",
+       "Sách tiếng Trung của tôi đâu?",
+       [
+        [
+         "我的汉语书",
+         "dt"
+        ],
+        [
+         "呢",
+         "codinh"
+        ],
+        [
+         "？",
+         "codinh"
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "**DT + 呢？** thường dùng khi tìm người, vật không thấy ở chỗ quen thuộc; nghĩa giống **DT + 在哪儿？**",
+    "Phân biệt với **呢** hỏi lại \"còn… thì sao?\" (Bài 4): **我是越南人，你呢？** — đứng sau câu nói trước, hỏi cùng một việc."
+   ]
+  }
+ ],
+ "hoiDap": [
+  {
+   "hoi": [
+    "你在哪儿工作？",
+    "Nǐ zài nǎr gōngzuò?",
+    "Bạn làm việc ở đâu?"
+   ],
+   "dap": [
+    "我是学生，我不工作。",
+    "Wǒ shì xué·shēng, wǒ bù gōngzuò.",
+    "Mình là học sinh, mình không đi làm."
+   ],
+   "nhieu": [
+    [
+     "杯子在这儿。",
+     "Bēizi zài zhèr.",
+     "Cốc ở đây."
+    ],
+    [
+     "我有两个儿子。",
+     "Wǒ yǒu liǎng ge érzi.",
+     "Mình có hai con trai."
+    ],
+    [
+     "我去商店。",
+     "Wǒ qù shāngdiàn.",
+     "Mình đi cửa hàng."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "我的杯子呢？",
+    "Wǒ de bēizi ne?",
+    "Cốc của mình đâu?"
+   ],
+   "dap": [
+    "在那儿，椅子下面。",
+    "Zài nàr, yǐzi xiàmiàn.",
+    "Ở đó, dưới ghế."
+   ],
+   "nhieu": [
+    [
+     "她是老师。",
+     "Tā shì lǎoshī.",
+     "Cô ấy là giáo viên."
+    ],
+    [
+     "我想买杯子。",
+     "Wǒ xiǎng mǎi bēizi.",
+     "Mình muốn mua cốc."
+    ],
+    [
+     "二十八块。",
+     "Èrshíbā kuài.",
+     "28 đồng."
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你女儿在哪儿工作？",
+    "Nǐ nǚ’ér zài nǎr gōngzuò?",
+    "Con gái bạn làm việc ở đâu?"
+   ],
+   "dap": [
+    "她是老师，在学校工作。",
+    "Tā shì lǎoshī, zài xuéxiào gōngzuò.",
+    "Con bé là giáo viên, làm việc ở trường."
+   ],
+   "nhieu": [
+    [
+     "她今年二十岁。",
+     "Tā jīnnián èrshí suì.",
+     "Con bé năm nay 20 tuổi."
+    ],
+    [
+     "小狗在那儿。",
+     "Xiǎogǒu zài nàr.",
+     "Con chó ở đó."
+    ],
+    [
+     "我不想去。",
+     "Wǒ bù xiǎng qù.",
+     "Mình không muốn đi."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "请问，李老师在吗？",
+    "Qǐngwèn, Lǐ lǎoshī zài ma?",
+    "Xin hỏi, cô Lý có ở đây không?"
+   ],
+   "dap": [
+    "不在，李老师在医院。",
+    "Bú zài, Lǐ lǎoshī zài yīyuàn.",
+    "Không có, cô Lý ở bệnh viện."
+   ],
+   "nhieu": [
+    [
+     "李老师是中国人。",
+     "Lǐ lǎoshī shì Zhōngguó rén.",
+     "Cô Lý là người Trung Quốc."
+    ],
+    [
+     "我是李老师的学生。",
+     "Wǒ shì Lǐ lǎoshī de xué·shēng.",
+     "Mình là học sinh của cô Lý."
+    ],
+    [
+     "不客气。",
+     "Bú kèqi.",
+     "Đừng khách sáo."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "你爸爸做什么工作？",
+    "Nǐ bàba zuò shénme gōngzuò?",
+    "Bố bạn làm nghề gì?"
+   ],
+   "dap": [
+    "我爸爸是医生。",
+    "Wǒ bàba shì yīshēng.",
+    "Bố mình là bác sĩ."
+   ],
+   "nhieu": [
+    [
+     "我爸爸在家。",
+     "Wǒ bàba zài jiā.",
+     "Bố mình ở nhà."
+    ],
+    [
+     "我爸爸五十岁。",
+     "Wǒ bàba wǔshí suì.",
+     "Bố mình 50 tuổi."
+    ],
+    [
+     "我爸爸想喝茶。",
+     "Wǒ bàba xiǎng hē chá.",
+     "Bố mình muốn uống trà."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "小狗在哪儿？",
+    "Xiǎogǒu zài nǎr?",
+    "Con chó ở đâu?"
+   ],
+   "dap": [
+    "小狗在椅子下面。",
+    "Xiǎogǒu zài yǐzi xiàmiàn.",
+    "Con chó ở dưới ghế."
+   ],
+   "nhieu": [
+    [
+     "我家有小狗。",
+     "Wǒ jiā yǒu xiǎogǒu.",
+     "Nhà mình có chó."
+    ],
+    [
+     "那是我的小狗。",
+     "Nà shì wǒ de xiǎogǒu.",
+     "Đó là con chó của mình."
+    ],
+    [
+     "小狗很好看。",
+     "Xiǎogǒu hěn hǎokàn.",
+     "Con chó rất xinh."
+    ]
+   ],
+   "chang": "2"
+  },
+  {
+   "hoi": [
+    "你去哪儿？",
+    "Nǐ qù nǎr?",
+    "Bạn đi đâu?"
+   ],
+   "dap": [
+    "我去医院看医生。",
+    "Wǒ qù yīyuàn kàn yīshēng.",
+    "Mình đến bệnh viện khám bệnh."
+   ],
+   "nhieu": [
+    [
+     "我在医院工作。",
+     "Wǒ zài yīyuàn gōngzuò.",
+     "Mình làm việc ở bệnh viện."
+    ],
+    [
+     "我是医生。",
+     "Wǒ shì yīshēng.",
+     "Mình là bác sĩ."
+    ],
+    [
+     "医院很大。",
+     "Yīyuàn hěn dà.",
+     "Bệnh viện rất lớn."
+    ]
+   ],
+   "chang": "3"
+  },
+  {
+   "hoi": [
+    "你家有几口人？",
+    "Nǐ jiā yǒu jǐ kǒu rén?",
+    "Nhà bạn có mấy người?"
+   ],
+   "dap": [
+    "我家有四口人。",
+    "Wǒ jiā yǒu sì kǒu rén.",
+    "Nhà mình có bốn người."
+   ],
+   "nhieu": [
+    [
+     "我家在河内。",
+     "Wǒ jiā zài Hénèi.",
+     "Nhà mình ở Hà Nội."
+    ],
+    [
+     "我有两只猫。",
+     "Wǒ yǒu liǎng zhī māo.",
+     "Mình có hai con mèo."
+    ],
+    [
+     "我家很大。",
+     "Wǒ jiā hěn dà.",
+     "Nhà mình rất to."
+    ]
+   ],
+   "chang": "1"
+  }
+ ],
+ "cauLuyen": [
+  {
+   "han": "小猫在哪儿？",
+   "py": "Xiǎomāo zài nǎr?",
+   "viet": "Con mèo ở đâu?",
+   "tu": [
+    "小",
+    "猫",
+    "哪儿",
+    "在"
+   ]
+  },
+  {
+   "han": "小猫在那儿。",
+   "py": "Xiǎomāo zài nàr.",
+   "viet": "Con mèo ở đó.",
+   "tu": [
+    "小",
+    "猫",
+    "那儿",
+    "在"
+   ]
+  },
+  {
+   "han": "小狗在椅子下面。",
+   "py": "Xiǎogǒu zài yǐzi xiàmiàn.",
+   "viet": "Con chó ở dưới ghế.",
+   "tu": [
+    "小",
+    "狗",
+    "在",
+    "椅子",
+    "下面"
+   ]
+  },
+  {
+   "han": "你在哪儿工作？",
+   "py": "Nǐ zài nǎr gōngzuò?",
+   "viet": "Bạn làm việc ở đâu?",
+   "tu": [
+    "哪儿",
+    "在",
+    "工作"
+   ]
+  },
+  {
+   "han": "我在学校工作。",
+   "py": "Wǒ zài xuéxiào gōngzuò.",
+   "viet": "Tôi làm việc ở trường học.",
+   "tu": [
+    "在",
+    "工作"
+   ]
+  },
+  {
+   "han": "你儿子在哪儿工作？",
+   "py": "Nǐ érzi zài nǎr gōngzuò?",
+   "viet": "Con trai anh làm việc ở đâu?",
+   "tu": [
+    "哪儿",
+    "在",
+    "工作",
+    "儿子"
+   ]
+  },
+  {
+   "han": "他是医生。",
+   "py": "Tā shì yīshēng.",
+   "viet": "Anh ấy là bác sĩ.",
+   "tu": [
+    "医生"
+   ]
+  },
+  {
+   "han": "你爸爸在家吗？",
+   "py": "Nǐ bàba zài jiā ma?",
+   "viet": "Bố bạn có ở nhà không?",
+   "tu": [
+    "在",
+    "爸爸"
+   ]
+  },
+  {
+   "han": "他在哪儿呢？",
+   "py": "Tā zài nǎr ne?",
+   "viet": "Bố bạn ở đâu vậy?",
+   "tu": [
+    "哪儿",
+    "在"
+   ]
+  },
+  {
+   "han": "他在医院。",
+   "py": "Tā zài yīyuàn.",
+   "viet": "Bố mình ở bệnh viện.",
+   "tu": [
+    "在",
+    "医院"
+   ]
+  },
+  {
+   "han": "我家有一只小猫。",
+   "py": "Wǒ jiā yǒu yì zhī xiǎomāo.",
+   "viet": "Nhà tôi có một con mèo.",
+   "tu": [
+    "小",
+    "猫"
+   ]
+  },
+  {
+   "han": "她家有两只狗。",
+   "py": "Tā jiā yǒu liǎng zhī gǒu.",
+   "viet": "Nhà cô ấy có hai con chó.",
+   "tu": [
+    "狗"
+   ]
+  },
+  {
+   "han": "你们是好人，他们也是。",
+   "py": "Nǐmen shì hǎo rén, tāmen yě shì.",
+   "viet": "Các bạn là người tốt, họ cũng vậy.",
+   "tu": []
+  },
+  {
+   "han": "中国是一个很大的国家。",
+   "py": "Zhōngguó shì yí ge hěn dà de guójiā.",
+   "viet": "Trung Quốc là một đất nước rất rộng lớn.",
+   "tu": []
+  },
+  {
+   "han": "他们有一个好看的女儿。",
+   "py": "Tāmen yǒu yí ge hǎokàn de nǚ’ér.",
+   "viet": "Họ có một cô con gái xinh đẹp.",
+   "tu": []
+  },
+  {
+   "han": "他是不好的人。",
+   "py": "Tā shì bù hǎo de rén.",
+   "viet": "Anh ta là người không tốt.",
+   "tu": []
+  },
+  {
+   "han": "我们去那儿吃饭。",
+   "py": "Wǒmen qù nàr chī fàn.",
+   "viet": "Chúng tôi đến đó ăn cơm.",
+   "tu": [
+    "那儿"
+   ]
+  },
+  {
+   "han": "你妈妈在哪儿？",
+   "py": "Nǐ māma zài nǎr?",
+   "viet": "Mẹ bạn ở đâu?",
+   "tu": [
+    "哪儿",
+    "在"
+   ]
+  },
+  {
+   "han": "她在商店。",
+   "py": "Tā zài shāngdiàn.",
+   "viet": "Mẹ mình ở cửa hàng.",
+   "tu": [
+    "在"
+   ]
+  },
+  {
+   "han": "我在学校看书。",
+   "py": "Wǒ zài xuéxiào kàn shū.",
+   "viet": "Tôi đọc sách ở trường.",
+   "tu": [
+    "在"
+   ]
+  },
+  {
+   "han": "中午我们在家做饭。",
+   "py": "Zhōngwǔ wǒmen zài jiā zuò fàn.",
+   "viet": "Buổi trưa chúng tôi nấu cơm ở nhà.",
+   "tu": [
+    "在"
+   ]
+  },
+  {
+   "han": "今天下午我在朋友家吃饭。",
+   "py": "Jīntiān xiàwǔ wǒ zài péngyou jiā chī fàn.",
+   "viet": "Chiều nay tôi ăn cơm ở nhà bạn.",
+   "tu": [
+    "在"
+   ]
+  },
+  {
+   "han": "我想买一张桌子。",
+   "py": "Wǒ xiǎng mǎi yì zhāng zhuōzi.",
+   "viet": "Tôi muốn mua một cái bàn.",
+   "tu": [
+    "桌子"
+   ]
+  },
+  {
+   "han": "这个椅子多少钱？",
+   "py": "Zhè ge yǐzi duōshao qián?",
+   "viet": "Cái ghế này bao nhiêu tiền?",
+   "tu": [
+    "椅子"
+   ]
+  },
+  {
+   "han": "杯子在桌子上。",
+   "py": "Bēizi zài zhuōzi shang.",
+   "viet": "Cái cốc ở trên bàn.",
+   "tu": [
+    "在",
+    "桌子"
+   ]
+  },
+  {
+   "han": "桌子上面有什么？",
+   "py": "Zhuōzi shàngmiàn yǒu shénme?",
+   "viet": "Trên bàn có gì?",
+   "tu": [
+    "桌子"
+   ]
+  },
+  {
+   "han": "杯子里面有水吗？",
+   "py": "Bēizi lǐmiàn yǒu shuǐ ma?",
+   "viet": "Trong cốc có nước không?",
+   "tu": []
+  },
+  {
+   "han": "小猫在桌子下面。",
+   "py": "Xiǎomāo zài zhuōzi xiàmiàn.",
+   "viet": "Con mèo ở dưới bàn.",
+   "tu": [
+    "小",
+    "猫",
+    "在",
+    "桌子",
+    "下面"
+   ]
+  },
+  {
+   "han": "医院的前边有一个商店。",
+   "py": "Yīyuàn de qiánbian yǒu yí ge shāngdiàn.",
+   "viet": "Phía trước bệnh viện có một cửa hàng.",
+   "tu": [
+    "医院"
+   ]
+  },
+  {
+   "han": "我的书在椅子上。",
+   "py": "Wǒ de shū zài yǐzi shang.",
+   "viet": "Sách của tôi ở trên ghế.",
+   "tu": [
+    "在",
+    "椅子"
+   ]
+  },
+  {
+   "han": "你爸爸做什么工作？",
+   "py": "Nǐ bàba zuò shénme gōngzuò?",
+   "viet": "Bố bạn làm nghề gì?",
+   "tu": [
+    "工作",
+    "爸爸"
+   ]
+  },
+  {
+   "han": "我妈妈是老师，她在学校工作。",
+   "py": "Wǒ māma shì lǎoshī, tā zài xuéxiào gōngzuò.",
+   "viet": "Mẹ tôi là giáo viên, mẹ làm việc ở trường.",
+   "tu": [
+    "在",
+    "工作"
+   ]
+  },
+  {
+   "han": "我是学生，我不工作。",
+   "py": "Wǒ shì xué·shēng, wǒ bù gōngzuò.",
+   "viet": "Tôi là học sinh, tôi không đi làm.",
+   "tu": [
+    "工作"
+   ]
+  },
+  {
+   "han": "李老师有两个孩子。",
+   "py": "Lǐ lǎoshī yǒu liǎng ge háizi.",
+   "viet": "Cô Lý có hai đứa con.",
+   "tu": [
+    "孩子"
+   ]
+  },
+  {
+   "han": "那个女孩子是我妹妹。",
+   "py": "Nà ge nǚ háizi shì wǒ mèimei.",
+   "viet": "Bé gái kia là em gái tôi.",
+   "tu": [
+    "孩子"
+   ]
+  },
+  {
+   "han": "他有一个儿子、一个女儿。",
+   "py": "Tā yǒu yí ge érzi, yí ge nǚ’ér.",
+   "viet": "Anh ấy có một con trai, một con gái.",
+   "tu": [
+    "儿子"
+   ]
+  },
+  {
+   "han": "我儿子在医院工作。",
+   "py": "Wǒ érzi zài yīyuàn gōngzuò.",
+   "viet": "Con trai tôi làm việc ở bệnh viện.",
+   "tu": [
+    "在",
+    "工作",
+    "儿子",
+    "医院"
+   ]
+  },
+  {
+   "han": "我去医院看医生。",
+   "py": "Wǒ qù yīyuàn kàn yīshēng.",
+   "viet": "Tôi đến bệnh viện khám bệnh.",
+   "tu": [
+    "医院",
+    "医生"
+   ]
+  },
+  {
+   "han": "她女儿是医生。",
+   "py": "Tā nǚ’ér shì yīshēng.",
+   "viet": "Con gái cô ấy là bác sĩ.",
+   "tu": [
+    "医生"
+   ]
+  },
+  {
+   "han": "这家医院很大。",
+   "py": "Zhè jiā yīyuàn hěn dà.",
+   "viet": "Bệnh viện này rất lớn.",
+   "tu": [
+    "医院"
+   ]
+  },
+  {
+   "han": "请问，李老师在吗？",
+   "py": "Qǐngwèn, Lǐ lǎoshī zài ma?",
+   "viet": "Xin hỏi, cô Lý có ở đây không?",
+   "tu": [
+    "在"
+   ]
+  },
+  {
+   "han": "你的猫呢？",
+   "py": "Nǐ de māo ne?",
+   "viet": "Con mèo của bạn đâu?",
+   "tu": [
+    "猫"
+   ]
+  },
+  {
+   "han": "我的汉语书在这儿。",
+   "py": "Wǒ de Hànyǔ shū zài zhèr.",
+   "viet": "Sách tiếng Trung của tôi ở đây.",
+   "tu": [
+    "这儿",
+    "在"
+   ]
+  },
+  {
+   "han": "你家在哪儿？",
+   "py": "Nǐ jiā zài nǎr?",
+   "viet": "Nhà bạn ở đâu?",
+   "tu": [
+    "哪儿",
+    "在"
+   ]
+  }
+ ],
+ "hoiThoai": [
+  {
+   "ten": "Bài khóa 1 · Ở nhà",
+   "luot": [
+    {
+     "han": "小猫在哪儿？",
+     "py": "Xiǎomāo zài nǎr?",
+     "viet": "Con mèo ở đâu?"
+    },
+    {
+     "han": "小猫在那儿。",
+     "py": "Xiǎomāo zài nàr.",
+     "viet": "Con mèo ở đó."
+    },
+    {
+     "han": "小狗在哪儿？",
+     "py": "Xiǎogǒu zài nǎr?",
+     "viet": "Con chó ở đâu?"
+    },
+    {
+     "han": "小狗在椅子下面。",
+     "py": "Xiǎogǒu zài yǐzi xiàmiàn.",
+     "viet": "Con chó ở dưới ghế."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "小猫很小。",
+      "py": "Xiǎomāo hěn xiǎo."
+     },
+     {
+      "han": "我家有小猫。",
+      "py": "Wǒ jiā yǒu xiǎomāo."
+     },
+     {
+      "han": "我去那儿。",
+      "py": "Wǒ qù nàr."
+     }
+    ],
+    "3": [
+     {
+      "han": "小狗很好看。",
+      "py": "Xiǎogǒu hěn hǎokàn."
+     },
+     {
+      "han": "我想买椅子。",
+      "py": "Wǒ xiǎng mǎi yǐzi."
+     },
+     {
+      "han": "椅子在那儿。",
+      "py": "Yǐzi zài nàr."
+     }
+    ]
+   },
+   "chang": "2"
+  },
+  {
+   "ten": "Bài khóa 2 · Nói chuyện công việc",
+   "luot": [
+    {
+     "han": "你在哪儿工作？",
+     "py": "Nǐ zài nǎr gōngzuò?",
+     "viet": "Anh làm việc ở đâu?"
+    },
+    {
+     "han": "我在学校工作。",
+     "py": "Wǒ zài xuéxiào gōngzuò.",
+     "viet": "Tôi làm việc ở trường học."
+    },
+    {
+     "han": "你儿子在哪儿工作？",
+     "py": "Nǐ érzi zài nǎr gōngzuò?",
+     "viet": "Con trai anh làm việc ở đâu?"
+    },
+    {
+     "han": "我儿子在医院工作，他是医生。",
+     "py": "Wǒ érzi zài yīyuàn gōngzuò, tā shì yīshēng.",
+     "viet": "Con trai tôi làm việc ở bệnh viện, nó là bác sĩ."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我是学校的老师。",
+      "py": "Wǒ shì xuéxiào de lǎoshī."
+     },
+     {
+      "han": "我去学校。",
+      "py": "Wǒ qù xuéxiào."
+     },
+     {
+      "han": "我有一个儿子。",
+      "py": "Wǒ yǒu yí ge érzi."
+     }
+    ],
+    "3": [
+     {
+      "han": "我儿子二十岁。",
+      "py": "Wǒ érzi èrshí suì."
+     },
+     {
+      "han": "我儿子在家。",
+      "py": "Wǒ érzi zài jiā."
+     },
+     {
+      "han": "我儿子会说汉语。",
+      "py": "Wǒ érzi huì shuō Hànyǔ."
+     }
+    ]
+   },
+   "chang": "3"
+  },
+  {
+   "ten": "Bài khóa 3 · Gọi điện đến nhà bạn",
+   "luot": [
+    {
+     "han": "你爸爸在家吗？",
+     "py": "Nǐ bàba zài jiā ma?",
+     "viet": "Bố bạn có ở nhà không?"
+    },
+    {
+     "han": "不在家。",
+     "py": "Bú zài jiā.",
+     "viet": "Không ở nhà."
+    },
+    {
+     "han": "他在哪儿呢？",
+     "py": "Tā zài nǎr ne?",
+     "viet": "Bố bạn ở đâu vậy?"
+    },
+    {
+     "han": "他在医院。",
+     "py": "Tā zài yīyuàn.",
+     "viet": "Bố mình ở bệnh viện."
+    }
+   ],
+   "nhieu": {
+    "1": [
+     {
+      "han": "我爸爸是医生。",
+      "py": "Wǒ bàba shì yīshēng."
+     },
+     {
+      "han": "他想去医院。",
+      "py": "Tā xiǎng qù yīyuàn."
+     },
+     {
+      "han": "我在家。",
+      "py": "Wǒ zài jiā."
+     }
+    ],
+    "3": [
+     {
+      "han": "他是医生。",
+      "py": "Tā shì yīshēng."
+     },
+     {
+      "han": "我不在医院。",
+      "py": "Wǒ bú zài yīyuàn."
+     },
+     {
+      "han": "医院很大。",
+      "py": "Yīyuàn hěn dà."
+     }
+    ]
+   },
+   "chang": "3"
+  },
+  {
+   "ten": "Bài đọc thêm · Nhà của Tiểu Nguyệt",
+   "luot": [
+    {
+     "han": "我叫小月。我爸爸是医生，他在医院工作。",
+     "py": "Wǒ jiào Xiǎo Yuè. Wǒ bàba shì yīshēng, tā zài yīyuàn gōngzuò.",
+     "viet": "Tôi tên là Tiểu Nguyệt. Bố tôi là bác sĩ, bố làm việc ở bệnh viện."
+    },
+    {
+     "han": "我妈妈是老师，她在学校工作。",
+     "py": "Wǒ māma shì lǎoshī, tā zài xuéxiào gōngzuò.",
+     "viet": "Mẹ tôi là giáo viên, mẹ làm việc ở trường học."
+    },
+    {
+     "han": "今天星期六，我在家看书。我家有小狗。",
+     "py": "Jīntiān xīngqīliù, wǒ zài jiā kàn shū. Wǒ jiā yǒu xiǎogǒu.",
+     "viet": "Hôm nay thứ Bảy, tôi ở nhà đọc sách. Nhà tôi có một con chó."
+    },
+    {
+     "han": "小狗在哪儿？小狗在椅子下面。",
+     "py": "Xiǎogǒu zài nǎr? Xiǎogǒu zài yǐzi xiàmiàn.",
+     "viet": "Con chó ở đâu? Con chó ở dưới ghế."
+    }
+   ],
+   "nhieu": {},
+   "chang": "3"
+  }
+ ],
+ "ctTruoc": {
+  "哪": {
+   "ma": "1-0250",
+   "han": "哪",
+   "bai": "Bài 4",
+   "url": "chuong-trinh-hsk-2/hsk1/bai-4/tu-vung.html"
+  },
+  "这": {
+   "ma": "1-0464",
+   "han": "这",
+   "bai": "Bài 8",
+   "url": "chuong-trinh-hsk-2/hsk1/bai-8/tu-vung.html"
+  },
+  "爸": {
+   "ma": "1-0004",
+   "han": "爸爸",
+   "bai": "Bài 5",
+   "url": "chuong-trinh-hsk-2/hsk1/bai-5/tu-vung.html"
+  }
+ }
+}

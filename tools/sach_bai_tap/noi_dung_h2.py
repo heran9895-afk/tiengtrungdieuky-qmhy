@@ -301,6 +301,38 @@ BAI.append({'bai': 8, 'ten': '我想喝茶。', 'tenViet': 'Tôi muốn uống t
  D3x(' (2)', hang('d3b', [('（　）是 我 的 杯子。', 'A'), ('今天（　）我 想 去 学校。', 'B'), ('我 想 去（　）买 一 个 杯子。', 'C'), ('你 想（　）什么？', 'D')], d3), ['这', '下午', '商店', '买', '钱']),
 ]})
 
+# ================================================================== BÀI 9 (soạn 19/12/2026; ảnh thật Pexels 720×480)
+MG = ('h2b9-meo-duoi-ghe', 'Con mèo nằm dưới ghế gỗ'); ME = ('h2b9-meo', 'Con mèo xám'); CG = ('h2b9-cho-duoi-ghe', 'Chú chó nằm dưới ghế')
+GH = ('h2b9-ghe', 'Hai cái ghế gỗ'); BG = ('h2b9-ban', 'Cái bàn và cái ghế gỗ'); BS = ('h2b9-bac-si', 'Bác sĩ đang khám cho bệnh nhân')
+BV = ('b7-benh-vien', 'Một bệnh viện'); BC = ('b4-bo-hai-con', 'Một người bố với hai con trai')
+BAI.append({'bai': 9, 'ten': '你儿子在哪儿工作？', 'tenViet': 'Con trai anh làm việc ở đâu?', 'phan': [
+ phan(P_AT, 'at', [('mao1', ['mao2', 'miao1', 'nao1']), ('gou3', ['gou4', 'kou3', 'guo3']), ('zai4', ['zai3', 'cai4', 'zhai4']), ('yi3', ['yi4', 'ji3', 'ye3']),
+                   ('mian4', ['mian2', 'nian4', 'man4']), ('gong1', ['gong3', 'kong1', 'geng1']), ('zuo4', ['zuo3', 'cuo4', 'zou4']), ('er2', ['er4', 'e2', 'ai2']),
+                   ('yuan4', ['yuan2', 'juan4', 'yun4']), ('sheng1', ['shen1', 'seng1', 'sheng4'])]),
+ phan(P_N1, 'nghe', [
+   n1('n1-1', '小猫', [ME, CG, GH], 'A', 'con mèo'),
+   n1('n1-2', '椅子', [BG, GH, ME], 'B', 'cái ghế'),
+   n1('n1-3', '医生', [BV, GH, BS], 'C', 'bác sĩ'),
+   n1('n1-4', '医院', [BV, BS, TR], 'A', 'bệnh viện')]),
+ phan(P_N3, 'tranh', [
+   n3('n3-1', '小猫 在 哪儿？', '小猫 在 椅子 下面。', 'A', 'A: Con mèo ở đâu? — B: Con mèo ở dưới ghế.'),
+   n3('n3-2', '你 爸爸 做 什么 工作？', '我 爸爸 是 医生。', 'B', 'A: Bố bạn làm nghề gì? — B: Bố mình là bác sĩ.'),
+   n3('n3-3', '你 儿子 在 哪儿 工作？', '他 在 学校 工作。', 'C', 'A: Con trai anh làm việc ở đâu? — B: Nó làm việc ở trường học.'),
+   n3('n3-4', '你 家 有 狗 吗？', '有，小狗 在 椅子 下面。', 'D', 'A: Nhà bạn có chó không? — B: Có, con chó ở dưới ghế.')],
+   anh=anh([MG, BS, TR, CG])),
+ phan(P_N4, 'nghe', [
+   n4('n4-1', '我 爸爸 是 医生，他 在 医院 工作。', '他 爸爸 在 哪儿 工作？', ['学校', '医院', '商店'], 'B', 'Bố tôi là bác sĩ, bố làm việc ở bệnh viện. — Hỏi: Bố anh ấy làm việc ở đâu? — Bệnh viện'),
+   n4('n4-2', '我 家 有 一 只 小猫，它 在 桌子 下面。', '小猫 在 哪儿？', ['桌子 下面', '椅子 下面', '桌子 上面'], 'A', 'Nhà tôi có một con mèo, nó ở dưới bàn. — Hỏi: Con mèo ở đâu? — Dưới bàn'),
+   n4('n4-3', '今天 星期六，我 在 家 看 书。', '他 今天 在 哪儿？', ['学校', '朋友 家', '家'], 'C', 'Hôm nay thứ Bảy, tôi ở nhà đọc sách. — Hỏi: Hôm nay anh ấy ở đâu? — Ở nhà'),
+   n4('n4-4', '李 老师 有 两 个 孩子，一 个 儿子、一 个 女儿。', '李 老师 有 几 个 儿子？', ['一 个', '两 个', '三 个'], 'A', 'Cô Lý có hai đứa con, một con trai, một con gái. — Hỏi: Cô Lý có mấy con trai? — Một')]),
+ phan(P_D1, 'doc-tranh', hang('d1', [('小猫 在 椅子 下面。', 'A'), ('我 爸爸 是 医生。', 'B'), ('我 去 医院 看 医生。', 'C'), ('爸爸 想 买 一 张 桌子。', 'D'), ('我 家 的 小狗 很 好看。', 'E')], d1),
+   anh=anh([MG, BS, BV, BG, CG, BC])),
+ phan(P_D2, 'doc-ghep', hang('d2', [('你 在 哪儿 工作？', 'A'), ('我 的 杯子 呢？', 'B'), ('你 爸爸 在 家 吗？', 'C'), ('你 家 有 狗 吗？', 'D'), ('你 儿子 做 什么 工作？', 'E')], d2),
+   luaChon=lc(cap=True, items=['我 在 学校 工作。', '在 那儿，椅子 下面。', '不 在，他 在 医院。', '没有，我 家 有 猫。', '他 是 医生。', '我 想 喝 茶。'])),
+ D3x(' (1)', hang('d3a', [('你 妈妈 在（　）？', 'A'), ('小狗 在 椅子（　）。', 'B'), ('我 爸爸 在 医院（　）。', 'C'), ('他们 有 两 个（　），一 个 儿子、一 个 女儿。', 'D')], d3), ['哪儿', '下面', '工作', '孩子', '医生']),
+ D3x(' (2)', hang('d3b', [('我 的 书（　）？', 'A'), ('明天 我 想 去（　）看 奶奶。', 'B'), ('我们 去（　）吃 饭。', 'C'), ('他 是 学生，他（　）家 学 中文。', 'D')], d3), ['呢', '医院', '那儿', '在', '椅子']),
+]})
+
 # ------------------------------------------------------------------ gắn câu ví dụ (例如) như khuôn HSK 3.0 (cùng ví dụ của sách; file giọng, ảnh đã có)
 for _b in BAI:
     _b['phienBan'] = '2026-11-24a'

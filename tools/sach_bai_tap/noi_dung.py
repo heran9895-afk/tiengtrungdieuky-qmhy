@@ -501,6 +501,69 @@ NGHE[10] = [
        [L('A', '男孩子', 'nán háizi'), L('B', '女孩子', 'nǚ háizi'), L('C', '老师', 'lǎoshī')], 'B', 'Đây là quần áo con gái mặc, quần áo con trai ở chỗ kia. — Hỏi: Những quần áo này ai mặc? — con gái')])]
 
 
+# ---------------- Bài 11 (soạn 19/12/2026; ảnh thật Pexels 720×480) ----------------
+BAI += [
+ {'bai': 11, 'ten': '我读大学呢', 'tenViet': 'Em đang học đại học', 'phienBan': '2026-12-19a', 'phan': [
+  phan(P_AT, 'at', [('zhao3', ['zhao4', 'jiao3', 'zhou3']), ('hou4', ['hou2', 'huo4', 'gou4']), ('zhi1', ['zhi2', 'ji1', 'chi1']), ('zheng4', ['zhen4', 'zheng3', 'cheng4']),
+                    ('che1', ['che4', 'ce1', 'zhe1']), ('chuang2', ['chuan2', 'chuang1', 'zhuang2']), ('shui4', ['shui3', 'sui4', 'shuo4']), ('jiao4', ['jiao3', 'qiao4', 'jiu4']),
+                    ('yao4', ['yao3', 'you4', 'yue4']), ('wen4', ['wen2', 'wan4', 'weng4'])]),
+  phan(P_D1, 'doc-tranh', [
+    C('d1-1', '这家饭店的菜很好吃。', 'Zhè jiā fàndiàn de cài hěn hǎochī.', 'A', ''),
+    C('d1-2', '她正在开车呢。', 'Tā zhèngzài kāichē ne.', 'B', ''),
+    C('d1-3', '弟弟还在睡觉，没起床。', 'Dìdi hái zài shuìjiào, méi qǐchuáng.', 'C', ''),
+    C('d1-4', '起床后，我洗漱，吃早饭。', 'Qǐchuáng hòu, wǒ xǐshù, chī zǎofàn.', 'D', ''),
+    C('d1-5', '他们是大学生，在学习呢。', 'Tāmen shì dàxuéshēng, zài xuéxí ne.', 'E', '')],
+    anh=[{'k': 'A', 'src': A + 'b11-nha-hang.webp', 'alt': 'Một nhà hàng đông khách'}, {'k': 'B', 'src': A + 'b11-lai-xe.webp', 'alt': 'Một cô gái đang lái xe'},
+         {'k': 'C', 'src': A + 'b11-ngu.webp', 'alt': 'Một bé trai đang ngủ trên giường'}, {'k': 'D', 'src': A + 'b11-danh-rang.webp', 'alt': 'Một cô gái đang đánh răng'},
+         {'k': 'E', 'src': A + 'b11-sinh-vien.webp', 'alt': 'Hai sinh viên đang học bài'}, {'k': 'F', 'src': A + 'b11-mau-giao.webp', 'alt': 'Hai em nhỏ chơi đồ chơi ở trường mẫu giáo'}]),
+  phan(P_D2, 'doc-ghep', [
+    C('d2-1', '你什么时候下班？', 'Nǐ shénme shíhou xiàbān?', 'A', ''),
+    C('d2-2', '你在看电视吗？', 'Nǐ zài kàn diànshì ma?', 'B', ''),
+    C('d2-3', '弟弟起床没起床？', 'Dìdi qǐchuáng méi qǐchuáng?', 'C', ''),
+    C('d2-4', '你在大学学什么？', 'Nǐ zài dàxué xué shénme?', 'D', ''),
+    C('d2-5', '你知道他的名字吗？', 'Nǐ zhīdào tā de míngzi ma?', 'E', '')],
+    luaChon=[L('A', '晚上六点。', 'Wǎnshang liù diǎn.'), L('B', '没有，我在学习呢。', 'Méiyǒu, wǒ zài xuéxí ne.'), L('C', '还没起床呢。', 'Hái méi qǐchuáng ne.'),
+             L('D', '我学医。', 'Wǒ xué yī.'), L('E', '不知道，你问老师吧。', 'Bù zhīdào, nǐ wèn lǎoshī ba.'), L('F', '我开车去。', 'Wǒ kāichē qù.')]),
+  phan(P_D3, 'doc-dien', [
+    C('d3-1', '吃饭的（　），我喜欢看电视。', 'Chī fàn de (　), wǒ xǐhuan kàn diànshì.', 'A', ''),
+    C('d3-2', '你（　）什么？我找我的手机。', 'Nǐ (　) shénme? Wǒ zhǎo wǒ de shǒujī.', 'B', ''),
+    C('d3-3', '妈妈（　）弟弟说：“起床吧！”', 'Māma (　) dìdi shuō: “Qǐchuáng ba!”', 'C', ''),
+    C('d3-4', '这件衣服太贵了，不（　）买！', 'Zhè jiàn yīfu tài guì le, bú (　) mǎi!', 'D', ''),
+    C('d3-5', '学校后边有一家饭店，我们去（　）吃饭吧。', 'Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chī fàn ba.', 'E', '')],
+    luaChon=[L('A', '时候', 'shíhou'), L('B', '找', 'zhǎo'), L('C', '对', 'duì'), L('D', '要', 'yào'), L('E', '那里', 'nàlǐ'), L('F', '正在', 'zhèngzài')]),
+  phan(P_D4, 'doc-hoi', [
+    C('d4-1', '早上八点，弟弟还在睡觉呢。妈妈问他：“你今天去不去超市？”', 'Zǎoshang bā diǎn, dìdi hái zài shuìjiào ne. Māma wèn tā: “Nǐ jīntiān qù bu qù chāoshì?”', 'B', '',
+      hoi={'han': '早上八点弟弟在做什么？', 'py': 'Zǎoshang bā diǎn dìdi zài zuò shénme?'}, pa=[L('A', '起床', 'qǐchuáng'), L('B', '睡觉', 'shuìjiào'), L('C', '去超市', 'qù chāoshì')]),
+    C('d4-2', '我哥哥在西安读大学，他学医，他们的课非常多。', 'Wǒ gēge zài Xī’ān dú dàxué, tā xué yī, tāmen de kè fēicháng duō.', 'A', '',
+      hoi={'han': '哥哥在大学学什么？', 'py': 'Gēge zài dàxué xué shénme?'}, pa=[L('A', '医', 'yī'), L('B', '中文', 'Zhōngwén'), L('C', '开车', 'kāichē')]),
+    C('d4-3', '李文没开车，他坐车呢，他正在找饭店。', 'Lǐ Wén méi kāichē, tā zuò chē ne, tā zhèngzài zhǎo fàndiàn.', 'C', '',
+      hoi={'han': '李文正在做什么？', 'py': 'Lǐ Wén zhèngzài zuò shénme?'}, pa=[L('A', '开车', 'kāichē'), L('B', '吃饭', 'chī fàn'), L('C', '找饭店', 'zhǎo fàndiàn')]),
+    C('d4-4', '弟弟今天不去超市，他要和小朋友玩。', 'Dìdi jīntiān bú qù chāoshì, tā yào hé xiǎopéngyǒu wán.', 'A', '',
+      hoi={'han': '弟弟今天要做什么？', 'py': 'Dìdi jīntiān yào zuò shénme?'}, pa=[L('A', '和小朋友玩', 'hé xiǎopéngyǒu wán'), L('B', '去超市', 'qù chāoshì'), L('C', '睡觉', 'shuìjiào')])])]},
+]
+NGHE[11] = [
+  phan(P_N1, 'nghe', [
+    N1('n1-1', '开车', 'kāichē', [T('A', 'b11-lai-xe', 'Một cô gái đang lái xe'), T('B', 'b11-ngu', 'Một bé trai đang ngủ'), T('C', 'b11-nha-hang', 'Một nhà hàng')], 'A', 'lái xe'),
+    N1('n1-2', '睡觉', 'shuìjiào', [T('A', 'b11-danh-rang', 'Một cô gái đang đánh răng'), T('B', 'b11-ngu', 'Một bé trai đang ngủ'), T('C', 'b11-sinh-vien', 'Hai sinh viên đang học bài')], 'B', 'ngủ'),
+    N1('n1-3', '饭店', 'fàndiàn', [T('A', 'b11-mau-giao', 'Trường mẫu giáo'), T('B', 'b11-lai-xe', 'Một cô gái đang lái xe'), T('C', 'b11-nha-hang', 'Một nhà hàng')], 'C', 'nhà hàng')]),
+  phan(P_N2, 'nghe', [
+    N2('n2-1', '你找什么？', 'Nǐ zhǎo shénme?', [L('A', '我找我的手机。', 'Wǒ zhǎo wǒ de shǒujī.'), L('B', '我在饭店。', 'Wǒ zài fàndiàn.'), L('C', '我很忙。', 'Wǒ hěn máng.')], 'A', 'Bạn tìm gì? — Tôi tìm điện thoại.'),
+    N2('n2-2', '你早上几点起床？', 'Nǐ zǎoshang jǐ diǎn qǐchuáng?', [L('A', '我在睡觉。', 'Wǒ zài shuìjiào.'), L('B', '六点半。', 'Liù diǎn bàn.'), L('C', '我不起床。', 'Wǒ bù qǐchuáng.')], 'B', 'Buổi sáng bạn dậy lúc mấy giờ? — Sáu rưỡi.'),
+    N2('n2-3', '你是不是大学生？', 'Nǐ shì bu shì dàxuéshēng?', [L('A', '我在读书。', 'Wǒ zài dúshū.'), L('B', '大学很大。', 'Dàxué hěn dà.'), L('C', '不是，我是中学生。', 'Bú shì, wǒ shì zhōngxuéshēng.')], 'C', 'Bạn có phải là sinh viên không? — Không phải, tôi là học sinh trung học.')]),
+  phan(P_N3, 'tranh', [
+    N3('n3-1', ('你在做什么呢？', 'Nǐ zài zuò shénme ne?'), ('我在洗漱呢。', 'Wǒ zài xǐshù ne.'), 'C', 'Nam: Bạn đang làm gì đấy? — Nữ: Mình đang đánh răng rửa mặt.'),
+    N3('n3-2', ('你们在学习吗？', 'Nǐmen zài xuéxí ma?'), ('对，我们正在学习呢。', 'Duì, wǒmen zhèngzài xuéxí ne.'), 'A', 'Nam: Các bạn đang học à? — Nữ: Đúng, chúng mình đang học.'),
+    N3('n3-3', ('你弟弟在哪儿？', 'Nǐ dìdi zài nǎr?'), ('他在幼儿园呢。', 'Tā zài yòu’éryuán ne.'), 'B', 'Nam: Em trai bạn đâu? — Nữ: Em ấy đang ở nhà trẻ.')],
+    anh=[T('A', 'b11-sinh-vien', 'Hai sinh viên đang học bài'), T('B', 'b11-mau-giao', 'Hai em nhỏ ở trường mẫu giáo'), T('C', 'b11-danh-rang', 'Một cô gái đang đánh răng'), T('D', 'b11-lai-xe', 'Một cô gái đang lái xe')]),
+  phan(P_N4, 'nghe', [
+    N4('n4-1', ('爸爸开车上班，我骑车去学校。', 'Bàba kāichē shàngbān, wǒ qí chē qù xuéxiào.'), ('说话人怎么去学校？', 'Shuōhuàrén zěnme qù xuéxiào?'),
+       [L('A', '开车', 'kāichē'), L('B', '骑车', 'qí chē'), L('C', '坐车', 'zuò chē')], 'B', 'Bố lái xe đi làm, tôi đạp xe đến trường. — Hỏi: Người nói đến trường bằng gì? — đạp xe'),
+    N4('n4-2', ('我姐姐是医生，大学的时候她学医。', 'Wǒ jiějie shì yīshēng, dàxué de shíhou tā xué yī.'), ('姐姐做什么工作？', 'Jiějie zuò shénme gōngzuò?'),
+       [L('A', '老师', 'lǎoshī'), L('B', '大学生', 'dàxuéshēng'), L('C', '医生', 'yīshēng')], 'C', 'Chị tôi là bác sĩ, hồi đại học chị ấy học y. — Hỏi: Chị gái làm nghề gì? — bác sĩ'),
+    N4('n4-3', ('昨天晚上我十二点睡觉，今天早上七点起床。', 'Zuótiān wǎnshang wǒ shí’èr diǎn shuìjiào, jīntiān zǎoshang qī diǎn qǐchuáng.'), ('他今天几点起床？', 'Tā jīntiān jǐ diǎn qǐchuáng?'),
+       [L('A', '七点', 'qī diǎn'), L('B', '十二点', 'shí’èr diǎn'), L('C', '六点', 'liù diǎn')], 'A', 'Tối qua tôi ngủ lúc mười hai giờ, sáng nay bảy giờ dậy. — Hỏi: Hôm nay anh ấy dậy lúc mấy giờ? — bảy giờ')])]
+
+
 for b in BAI:
     if b['bai'] in NGHE:
         b['phan'] = [b['phan'][0]] + NGHE[b['bai']] + b['phan'][1:]
