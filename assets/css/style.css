@@ -944,3 +944,12 @@ body::after{content:"";position:fixed;left:50%;top:56%;width:min(72vw,560px);asp
 .tv-cau-tim-nd .tv-cau-py{color:var(--muted);font-size:14px}.tv-cau-tim-nd .tv-cau-viet{font-size:14px}
 .tv-cau-tu{margin-top:4px;font-size:12px;color:var(--muted)}
 .tv-trong-nho{padding:16px 10px}
+/* Thẻ Trò chơi nổi bật đầu trang cấp HSK (20/12/2026) */
+a.card.tc-noi-bat{display:flex;align-items:center;gap:18px;margin:0 0 22px;background:linear-gradient(135deg,#fff8e1,#fff);border:2px solid var(--gold)}
+.tc-noi-bat .tc-ico{font-size:52px;line-height:1;flex:0 0 auto}
+.tc-noi-bat .tc-chu{flex:1 1 auto;min-width:0}
+.tc-noi-bat h3{margin:4px 0 6px}
+.tc-noi-bat p{margin:0}
+.tc-noi-bat .go{flex:0 0 auto;white-space:nowrap}
+@media (max-width:600px){a.card.tc-noi-bat{flex-wrap:wrap;gap:10px}.tc-noi-bat .tc-ico{font-size:40px}.tc-noi-bat .go{width:100%}}
+.tc-noi-bat .tk-khoa-nhan{position:absolute;top:12px;right:14px;margin:0}
