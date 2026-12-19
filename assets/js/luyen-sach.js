@@ -188,6 +188,7 @@
       '<div class="sbt-luu"></div><div class="lt-nut-kq"><button type="button" class="btn solid sbt-lai">Làm lượt mới</button></div>';
     var tln = el.querySelector('.sbt-tlnghe'); if (tln) tln.innerHTML = veTaiLieuNghe();
     amThanh(tl >= 80 ? 'xong' : 'xongVua');
+    if (window.QM_PHAN) QM_PHAN.danhDau('xong');              // làm trọn một lượt: phần Luyện theo dạng sách bài tập đã xong (dấu ✓ trên trang bài, cô giao bài theo dõi)
     if (window.QM_NK && L.nk) QM_NK.xongLuot(L.ma, L.giay);
     if (G) G.gui({ maLuot: L.ma, phan: D.maPhan || ('sbt-bai' + D.bai), hoTen: L.hoTen, lop: L.lop, batDau: L.batDau, giay: L.giay, soCau: L.tong, soDung: dung, cau: L.kq },
       k.querySelector('.sbt-luu'), 'Luyện theo dạng sách bài tập ' + (D.nhan || 'Bài ' + D.bai));

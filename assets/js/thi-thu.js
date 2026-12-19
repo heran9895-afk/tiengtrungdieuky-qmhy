@@ -387,6 +387,7 @@
     S.pha = 'xem'; S.hetGio = hetGio; S.giay = Math.round((Date.now() - S.luc) / 1000); S.dang = 0;
     window.removeEventListener('beforeunload', canThoat);
     veMan(); veKetQua();
+    if (window.QM_PHAN) QM_PHAN.danhDau('xong');              // nộp bài thi thử cũng tính là đã làm xong trang này
     if (G) G.gui({ maLuot: S.ma, phan: 'thi-sbt-bai' + D.bai, hoTen: S.hoTen, lop: S.lop, batDau: S.batDau, giay: S.giay, soCau: 40,
       soDung: S.tat.filter(function (y) { return y.chon === y.c.dap; }).length,
       cau: S.tat.map(function (y) {
