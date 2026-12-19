@@ -87,7 +87,7 @@
    "Câu 1": "A：你去哪儿？\nB：我去学校。",
    "Pinyin câu 1": "A: Nǐ qù nǎr?\nB: Wǒ qù xuéxiào.",
    "Nghĩa câu 1": "A: Bạn đi đâu?\nB: Mình đến trường.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/b2a3ad9551.mp3|assets/am/cau/360c06ccff.mp3",
    "Câu 2": "小狗在这儿，小猫在哪儿？",
    "Pinyin câu 2": "Xiǎogǒu zài zhèr, xiǎomāo zài nǎr?",
    "Nghĩa câu 2": "Con chó ở đây, con mèo ở đâu?",
@@ -112,7 +112,7 @@
    "Câu 2": "A：小猫在哪儿？\nB：小猫在那儿。",
    "Pinyin câu 2": "A: Xiǎomāo zài nǎr?\nB: Xiǎomāo zài nàr.",
    "Nghĩa câu 2": "A: Con mèo ở đâu?\nB: Con mèo ở đó.",
-   "Đọc câu 2": ""
+   "Đọc câu 2": "assets/am/nam1/1996fdf28a.mp3|assets/am/cau/deb688245e.mp3"
   },
   {
    "Mã": "1-0467",
@@ -129,7 +129,7 @@
    "Câu 1": "A：我的杯子呢？\nB：杯子在这儿。",
    "Pinyin câu 1": "A: Wǒ de bēizi ne?\nB: Bēizi zài zhèr.",
    "Nghĩa câu 1": "A: Cốc của mình đâu?\nB: Cốc ở đây.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/63cf8da083.mp3|assets/am/cau/6e578f6ee8.mp3",
    "Câu 2": "这儿的米饭很好吃。",
    "Pinyin câu 2": "Zhèr de mǐfàn hěn hǎochī.",
    "Nghĩa câu 2": "Cơm ở đây rất ngon.",
@@ -213,7 +213,7 @@
    "Câu 1": "A：小狗在哪儿？\nB：小狗在椅子下面。",
    "Pinyin câu 1": "A: Xiǎogǒu zài nǎr?\nB: Xiǎogǒu zài yǐzi xiàmiàn.",
    "Nghĩa câu 1": "A: Con chó ở đâu?\nB: Con chó ở dưới ghế.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/ab1419336b.mp3|assets/am/cau/0d44ab196d.mp3",
    "Câu 2": "桌子下面有什么？",
    "Pinyin câu 2": "Zhuōzi xiàmiàn yǒu shénme?",
    "Nghĩa câu 2": "Dưới bàn có gì?",
@@ -276,7 +276,7 @@
    "Câu 1": "A：你儿子在哪儿工作？\nB：我儿子在医院工作。",
    "Pinyin câu 1": "A: Nǐ érzi zài nǎr gōngzuò?\nB: Wǒ érzi zài yīyuàn gōngzuò.",
    "Nghĩa câu 1": "A: Con trai anh làm việc ở đâu?\nB: Con trai tôi làm việc ở bệnh viện.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/2ecddf4683.mp3|assets/am/cau/818f23bcd2.mp3",
    "Câu 2": "你爸爸妈妈有几个儿子？",
    "Pinyin câu 2": "Nǐ bàba māma yǒu jǐ ge érzi?",
    "Nghĩa câu 2": "Bố mẹ bạn có mấy người con trai?",
@@ -343,7 +343,7 @@
    "Câu 2": "A：你去哪儿？\nB：我去医院看医生。",
    "Pinyin câu 2": "A: Nǐ qù nǎr?\nB: Wǒ qù yīyuàn kàn yīshēng.",
    "Nghĩa câu 2": "A: Bạn đi đâu?\nB: Mình đến bệnh viện khám bệnh.",
-   "Đọc câu 2": ""
+   "Đọc câu 2": "assets/am/nam1/b2a3ad9551.mp3|assets/am/cau/889009ec45.mp3"
   }
  ],
  "boThu": [
@@ -1300,7 +1300,8 @@
    "hoi": [
     "你在哪儿工作？",
     "Nǐ zài nǎr gōngzuò?",
-    "Bạn làm việc ở đâu?"
+    "Bạn làm việc ở đâu?",
+    "assets/am/nam1/f5b1fa54c7.mp3"
    ],
    "dap": [
     "我是学生，我不工作。",
@@ -1361,7 +1362,8 @@
    "hoi": [
     "你女儿在哪儿工作？",
     "Nǐ nǚ’ér zài nǎr gōngzuò?",
-    "Con gái bạn làm việc ở đâu?"
+    "Con gái bạn làm việc ở đâu?",
+    "assets/am/nam1/cd9b1dbd60.mp3"
    ],
    "dap": [
     "她是老师，在学校工作。",
@@ -1391,7 +1393,8 @@
    "hoi": [
     "请问，李老师在吗？",
     "Qǐngwèn, Lǐ lǎoshī zài ma?",
-    "Xin hỏi, cô Lý có ở đây không?"
+    "Xin hỏi, cô Lý có ở đây không?",
+    "assets/am/nam1/2eb8770ab1.mp3"
    ],
    "dap": [
     "不在，李老师在医院。",
@@ -1452,7 +1455,8 @@
    "hoi": [
     "小狗在哪儿？",
     "Xiǎogǒu zài nǎr?",
-    "Con chó ở đâu?"
+    "Con chó ở đâu?",
+    "assets/am/nam1/ab1419336b.mp3"
    ],
    "dap": [
     "小狗在椅子下面。",
@@ -1482,7 +1486,8 @@
    "hoi": [
     "你去哪儿？",
     "Nǐ qù nǎr?",
-    "Bạn đi đâu?"
+    "Bạn đi đâu?",
+    "assets/am/nam1/b2a3ad9551.mp3"
    ],
    "dap": [
     "我去医院看医生。",
@@ -1926,7 +1931,8 @@
     {
      "han": "小猫在哪儿？",
      "py": "Xiǎomāo zài nǎr?",
-     "viet": "Con mèo ở đâu?"
+     "viet": "Con mèo ở đâu?",
+     "doc": "assets/am/nam1/1996fdf28a.mp3"
     },
     {
      "han": "小猫在那儿。",
@@ -1936,7 +1942,8 @@
     {
      "han": "小狗在哪儿？",
      "py": "Xiǎogǒu zài nǎr?",
-     "viet": "Con chó ở đâu?"
+     "viet": "Con chó ở đâu?",
+     "doc": "assets/am/nam1/ab1419336b.mp3"
     },
     {
      "han": "小狗在椅子下面。",
@@ -1982,7 +1989,8 @@
     {
      "han": "你在哪儿工作？",
      "py": "Nǐ zài nǎr gōngzuò?",
-     "viet": "Anh làm việc ở đâu?"
+     "viet": "Anh làm việc ở đâu?",
+     "doc": "assets/am/nam1/f5b1fa54c7.mp3"
     },
     {
      "han": "我在学校工作。",
@@ -1992,7 +2000,8 @@
     {
      "han": "你儿子在哪儿工作？",
      "py": "Nǐ érzi zài nǎr gōngzuò?",
-     "viet": "Con trai anh làm việc ở đâu?"
+     "viet": "Con trai anh làm việc ở đâu?",
+     "doc": "assets/am/nam1/2ecddf4683.mp3"
     },
     {
      "han": "我儿子在医院工作，他是医生。",
@@ -2049,7 +2058,8 @@
     {
      "han": "他在哪儿呢？",
      "py": "Tā zài nǎr ne?",
-     "viet": "Bố bạn ở đâu vậy?"
+     "viet": "Bố bạn ở đâu vậy?",
+     "doc": "assets/am/nam1/0b7ba0e9f7.mp3"
     },
     {
      "han": "他在医院。",
