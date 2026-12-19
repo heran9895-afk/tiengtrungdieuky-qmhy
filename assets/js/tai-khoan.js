@@ -733,7 +733,7 @@
   // ---------- Cổng đăng nhập (19/12/2026): chưa đăng nhập thì che cả trang ----------
   function veCong(loi) {
     var cong = document.querySelector('.tk-cong'), gc = document.getElementById('tk-cong-giau');
-    if (TK) { if (cong) cong.remove(); if (gc) gc.remove(); document.body.classList.remove('tk-bi-khoa'); return; }
+    if (TK || /\/gioi-thieu\.html$/.test(location.pathname)) { if (cong) cong.remove(); if (gc) gc.remove(); document.body.classList.remove('tk-bi-khoa'); return; }
     if (!gc) { gc = document.createElement('style'); gc.id = 'tk-cong-giau'; gc.textContent = 'body>*:not(.tk-cong):not(.tk-pop):not(.tk-toast){visibility:hidden!important}'; document.head.appendChild(gc); }
     if (!cong) { cong = document.createElement('div'); cong.className = 'tk-cong'; cong.setAttribute('role', 'alertdialog'); document.body.appendChild(cong); }
     document.body.classList.add('tk-bi-khoa');
