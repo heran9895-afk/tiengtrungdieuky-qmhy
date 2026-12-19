@@ -27,7 +27,7 @@
    "Câu 2": "A：我们去哪儿吃饭？\nB：去学校后边的饭店吧。",
    "Pinyin câu 2": "A: Wǒmen qù nǎr chī fàn?\nB: Qù xuéxiào hòubian de fàndiàn ba.",
    "Nghĩa câu 2": "A: Chúng ta đi đâu ăn cơm?\nB: Đến nhà hàng phía sau trường đi.",
-   "Đọc câu 2": "我们去哪儿吃饭？去学校后边的饭店吧。"
+   "Đọc câu 2": "assets/am/nam1/96590344bb.mp3|assets/am/cau/2c463c4e0d.mp3"
   },
   {
    "Mã": "1-0462",
@@ -123,7 +123,7 @@
    "Cấp HSK": "1",
    "Thuận bút": "",
    "Cụm từ": "一辆车 | yí liàng chē\n坐车 | zuò chē\n骑车 | qí chē",
-   "Đọc từ": "",
+   "Đọc từ": "assets/am/tu/a237edce26.mp3",
    "_nhom": "tuVung",
    "Câu 1": "爸爸给她买一辆新车。",
    "Pinyin câu 1": "Bàba gěi tā mǎi yí liàng xīn chē.",
@@ -405,7 +405,7 @@
    "Câu 2": "A：你弟弟在哪儿？\nB：他在幼儿园呢。",
    "Pinyin câu 2": "A: Nǐ dìdi zài nǎr?\nB: Tā zài yòu’éryuán ne.",
    "Nghĩa câu 2": "A: Em trai bạn đâu?\nB: Em ấy đang ở nhà trẻ.",
-   "Đọc câu 2": "你弟弟在哪儿？他在幼儿园呢。"
+   "Đọc câu 2": "assets/am/nam1/5befb244ea.mp3|assets/am/cau/655ef27909.mp3"
   },
   {
    "Mã": "2-0399",
@@ -489,7 +489,7 @@
    "Câu 2": "A：你看中医还是看西医？\nB：我看西医。",
    "Pinyin câu 2": "A: Nǐ kàn zhōngyī háishi kàn xīyī?\nB: Wǒ kàn xīyī.",
    "Nghĩa câu 2": "A: Bạn khám Đông y hay khám Tây y?\nB: Mình khám Tây y.",
-   "Đọc câu 2": "你看中医还是看西医？我看西医。"
+   "Đọc câu 2": "assets/am/nam1/05bc55ca0c.mp3|assets/am/cau/822705619e.mp3"
   },
   {
    "Mã": "1-0074",
@@ -695,7 +695,7 @@
    "Câu 1": "A：你会说中文吗？\nB：会，我会说中文和英文。",
    "Pinyin câu 1": "A: Nǐ huì shuō Zhōngwén ma?\nB: Huì, wǒ huì shuō Zhōngwén hé Yīngwén.",
    "Nghĩa câu 1": "A: Bạn biết nói tiếng Trung không?\nB: Biết, mình biết nói tiếng Trung và tiếng Anh.",
-   "Đọc câu 1": "你会说中文吗？会，我会说中文和英文。",
+   "Đọc câu 1": "assets/am/nam1/0b43338439.mp3|assets/am/cau/9e1d731ef4.mp3",
    "Câu 2": "妈妈问我什么时候起床，我说七点。",
    "Pinyin câu 2": "Māma wèn wǒ shénme shíhou qǐchuáng, wǒ shuō qī diǎn.",
    "Nghĩa câu 2": "Mẹ hỏi tôi mấy giờ dậy, tôi nói bảy giờ.",
@@ -2625,7 +2625,8 @@
    "hoi": [
     "李文正在做什么？",
     "Lǐ Wén zhèngzài zuò shénme?",
-    "Lý Văn đang làm gì?"
+    "Lý Văn đang làm gì?",
+    "assets/am/nam1/7546053184.mp3"
    ],
    "dap": [
     "他正在找饭店。",
@@ -2656,7 +2657,8 @@
    "hoi": [
     "李文开车没开车？",
     "Lǐ Wén kāichē méi kāichē?",
-    "Lý Văn có lái xe không?"
+    "Lý Văn có lái xe không?",
+    "assets/am/nam1/099ddc67bc.mp3"
    ],
    "dap": [
     "他没开车，他坐车呢。",
@@ -2687,7 +2689,8 @@
    "hoi": [
     "李文还在读大学吗？",
     "Lǐ Wén hái zài dú dàxué ma?",
-    "Lý Văn vẫn đang học đại học à?"
+    "Lý Văn vẫn đang học đại học à?",
+    "assets/am/nam1/967af77c03.mp3"
    ],
    "dap": [
     "对，他还在读大学。",
@@ -2718,7 +2721,8 @@
    "hoi": [
     "李文学什么？",
     "Lǐ Wén xué shénme?",
-    "Lý Văn học ngành gì?"
+    "Lý Văn học ngành gì?",
+    "assets/am/nam1/8e84b7c7f1.mp3"
    ],
    "dap": [
     "他学医。",
@@ -3629,7 +3633,8 @@
     {
      "han": "喂，李文，你什么时候能到饭店？",
      "py": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?",
-     "viet": "Alô, Lý Văn, khi nào cậu đến được nhà hàng?"
+     "viet": "Alô, Lý Văn, khi nào cậu đến được nhà hàng?",
+     "doc": "assets/am/nu2/4a35984634.mp3"
     },
     {
      "han": "还不知道，正在找呢。它是不是在超市后边？",
