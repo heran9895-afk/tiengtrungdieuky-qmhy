@@ -4,7 +4,7 @@
    Khoá Gemini: Cài đặt dự án → Thuộc tính tập lệnh → GEMINI_KEY = khoá của dự án "TTDK cham khau ngu" (gói MIỄN PHÍ, không gắn thanh toán).
    Hết lượt miễn phí thì Gemini báo lỗi, máy trả { ok:false } — không phát sinh tiền.
    Ghi mỗi lượt vào trang tính "ChamKN" để cô xem lại. */
-var KN_MO_HINH = 'gemini-flash-latest';
+var KN_MO_HINH = ['gemini-flash-lite-latest', 'gemini-flash-latest'];   // mô hình 1 nhanh (~0,5 s); bận thì thử mô hình 2
 var KN_TRAN_HS = 40;      // mỗi tài khoản tối đa 40 lượt / ngày
 var KN_TRAN_WEB = 600;    // cả web tối đa 600 lượt / ngày (dưới hạn mức miễn phí)
 
@@ -34,14 +34,18 @@ function chamKN(p, d) {
     'Hãy đánh giá: có đúng yêu cầu đề không (dùng đúng từ cho sẵn / trả lời đúng câu hỏi), ngữ pháp, dùng từ. Khen điểm tốt, chỉ ra tối đa 2 lỗi chính.',
     'Trả về JSON đúng mẫu: {"diem": số nguyên 0-10, "dat": true/false, "nhanXet": "1–3 câu tiếng Việt, thân thiện, ngắn gọn", "cauSua": "câu tiếng Trung đã sửa hoặc câu hay hơn (để trống nếu đã tốt)", "pinyinSua": "pinyin có dấu của cauSua"}'
   ].filter(String).join('\n');
-  var r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + KN_MO_HINH + ':generateContent', {
-    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
-    headers: { 'x-goog-api-key': key },
-    payload: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: lenh }] }],
-      generationConfig: { temperature: 0.2, responseMimeType: 'application/json', maxOutputTokens: 600 } })
-  });
-  var ma = r.getResponseCode();
-  if (ma === 429) return { ok: false, het: true, loi: 'Máy nhận xét đang bận hoặc hết lượt miễn phí. Em thử lại sau ít phút nhé!' };
+  var r, ma;
+  for (var k = 0; k < KN_MO_HINH.length; k++) {
+    r = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + KN_MO_HINH[k] + ':generateContent', {
+      method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+      headers: { 'x-goog-api-key': key },
+      payload: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: lenh }] }],
+        generationConfig: { temperature: 0.2, responseMimeType: 'application/json', maxOutputTokens: 1024 } })
+    });
+    ma = r.getResponseCode();
+    if (ma !== 429 && ma !== 500 && ma !== 503) break;
+  }
+  if (ma === 429 || ma === 503) return { ok: false, het: true, loi: 'Máy nhận xét đang bận hoặc hết lượt miễn phí. Em thử lại sau ít phút nhé!' };
   if (ma !== 200) return { ok: false, loi: 'Máy nhận xét chưa trả lời được (mã ' + ma + ')' };
   var kq;
   try {
