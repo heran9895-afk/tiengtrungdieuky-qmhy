@@ -278,7 +278,7 @@
   "Mã": "MR-0035",
   "Chữ Hán": "将心比心",
   "Pinyin": "jiāngxīnbǐxīn",
-  "Âm Hán Việt": "TƯƠNG TÂM TỶ",
+  "Âm Hán Việt": "TƯƠNG TÂM TỶ TÂM",
   "Nghĩa tiếng Việt": "đặt mình trong hoàn cảnh người khác",
   "Cấp HSK": "MR"
  },
@@ -317,7 +317,7 @@
   "Mã": "MR-0040",
   "Chữ Hán": "两败俱伤",
   "Pinyin": "liǎngbàijùshāng",
-  "Âm Hán Việt": "LƯỠNG",
+  "Âm Hán Việt": "LƯỠNG BẠI CÂU THƯƠNG",
   "Nghĩa tiếng Việt": "hai bên cùng thiệt hại",
   "Cấp HSK": "MR"
  },
@@ -638,7 +638,7 @@
   "Mã": "MR-0080",
   "Chữ Hán": "当地政府",
   "Pinyin": "dāngdì zhèngfǔ",
-  "Âm Hán Việt": "ĐƯƠNG",
+  "Âm Hán Việt": "ĐƯƠNG ĐỊA CHÍNH PHỦ",
   "Nghĩa tiếng Việt": "chính quyền bản địa",
   "Cấp HSK": "MR"
  },
@@ -799,7 +799,7 @@
   "Mã": "MR-0100",
   "Chữ Hán": "软座车厢",
   "Pinyin": "ruǎn zuò chēxiāng",
-  "Âm Hán Việt": "NHUYỄN TỌA",
+  "Âm Hán Việt": "NHUYỄN TỌA XA SƯƠNG",
   "Nghĩa tiếng Việt": "toa ghế ngồi mềm",
   "Cấp HSK": "MR"
  },
@@ -807,7 +807,7 @@
   "Mã": "MR-0101",
   "Chữ Hán": "硬座车厢",
   "Pinyin": "yìngzuò chēxiāng",
-  "Âm Hán Việt": "NGẠNH TỌA",
+  "Âm Hán Việt": "NGẠNH TỌA XA SƯƠNG",
   "Nghĩa tiếng Việt": "toa ghế ngồi cứng",
   "Cấp HSK": "MR"
  },
@@ -1059,7 +1059,7 @@
   "Mã": "MR-0132",
   "Chữ Hán": "贸易公司",
   "Pinyin": "màoyì gōngsī",
-  "Âm Hán Việt": "MẬU DỊCH",
+  "Âm Hán Việt": "MẬU DỊCH CÔNG TY",
   "Nghĩa tiếng Việt": "công ty thương mại",
   "Cấp HSK": "MR"
  },
@@ -1164,7 +1164,7 @@
   "Mã": "MR-0145",
   "Chữ Hán": "银行家",
   "Pinyin": "yínháng jiā",
-  "Âm Hán Việt": "NGÂN HÀNG",
+  "Âm Hán Việt": "NGÂN HÀNG GIA",
   "Nghĩa tiếng Việt": "chủ ngân hàng",
   "Cấp HSK": "MR"
  },
@@ -1229,7 +1229,7 @@
   "Mã": "MR-0153",
   "Chữ Hán": "思想家",
   "Pinyin": "sīxiǎngjiā",
-  "Âm Hán Việt": "TƯ",
+  "Âm Hán Việt": "TƯ TƯỞNG GIA",
   "Nghĩa tiếng Việt": "nhà tư tưởng",
   "Cấp HSK": "MR"
  },
@@ -1317,7 +1317,7 @@
   "Mã": "MR-0164",
   "Chữ Hán": "访问者",
   "Pinyin": "fǎngwèn zhě",
-  "Âm Hán Việt": "PHỎNG",
+  "Âm Hán Việt": "PHỎNG VẤN GIẢ",
   "Nghĩa tiếng Việt": "khách thăm quan",
   "Cấp HSK": "MR"
  },
@@ -1349,7 +1349,7 @@
   "Mã": "MR-0168",
   "Chữ Hán": "劳动者",
   "Pinyin": "láodòng zhě",
-  "Âm Hán Việt": "LAO",
+  "Âm Hán Việt": "LAO ĐỘNG GIẢ",
   "Nghĩa tiếng Việt": "người lao động",
   "Cấp HSK": "MR"
  },
@@ -1422,7 +1422,7 @@
   "Mã": "MR-0177",
   "Chữ Hán": "使用者",
   "Pinyin": "shǐyòng zhě",
-  "Âm Hán Việt": "SỬ",
+  "Âm Hán Việt": "SỬ DỤNG GIẢ",
   "Nghĩa tiếng Việt": "người sử dụng",
   "Cấp HSK": "MR"
  },
@@ -1454,7 +1454,7 @@
   "Mã": "MR-0181",
   "Chữ Hán": "经营者",
   "Pinyin": "jīngyíng zhě",
-  "Âm Hán Việt": "KINH DOANH",
+  "Âm Hán Việt": "KINH DOANH GIẢ",
   "Nghĩa tiếng Việt": "người kinh doanh",
   "Cấp HSK": "MR"
  },
@@ -1623,7 +1623,7 @@
   "Mã": "MR-0202",
   "Chữ Hán": "当代人",
   "Pinyin": "dāngdài rén",
-  "Âm Hán Việt": "ĐƯƠNG",
+  "Âm Hán Việt": "ĐƯƠNG ĐẠI NHÂN",
   "Nghĩa tiếng Việt": "kẻ đương thời",
   "Cấp HSK": "MR"
  },
@@ -1688,7 +1688,7 @@
   "Mã": "MR-0210",
   "Chữ Hán": "正常人",
   "Pinyin": "zhèngcháng rén",
-  "Âm Hán Việt": "CHÍNH",
+  "Âm Hán Việt": "CHÍNH THƯỜNG NHÂN",
   "Nghĩa tiếng Việt": "người bình thường",
   "Cấp HSK": "MR"
  },
@@ -1865,7 +1865,7 @@
   "Mã": "MR-0232",
   "Chữ Hán": "营业执照",
   "Pinyin": "yíngyè zhízhào",
-  "Âm Hán Việt": "DOANH",
+  "Âm Hán Việt": "DOANH NGHIỆP CHẤP CHIẾU",
   "Nghĩa tiếng Việt": "giấy phép kinh doanh",
   "Cấp HSK": "MR"
  },
@@ -1873,7 +1873,7 @@
   "Mã": "MR-0233",
   "Chữ Hán": "合作伙伴",
   "Pinyin": "hézuò huǒbàn",
-  "Âm Hán Việt": "HỢP",
+  "Âm Hán Việt": "HỢP TÁC HỎA BẠN",
   "Nghĩa tiếng Việt": "đối tác",
   "Cấp HSK": "MR"
  },
@@ -2001,7 +2001,7 @@
   "Mã": "MR-0249",
   "Chữ Hán": "主要角色",
   "Pinyin": "zhǔyào juésè",
-  "Âm Hán Việt": "CHỦ",
+  "Âm Hán Việt": "CHỦ YẾU GIÁC SẮC",
   "Nghĩa tiếng Việt": "diễn viên chính",
   "Cấp HSK": "MR"
  },
@@ -2073,7 +2073,7 @@
   "Mã": "MR-0258",
   "Chữ Hán": "理想主义者",
   "Pinyin": "lǐxiǎng zhǔyì zhě",
-  "Âm Hán Việt": "LÝ TƯỞNG CHỦ",
+  "Âm Hán Việt": "LÝ TƯỞNG CHỦ NGHĨA GIẢ",
   "Nghĩa tiếng Việt": "người theo chủ nghĩa lý tưởng",
   "Cấp HSK": "MR"
  },
@@ -2081,7 +2081,7 @@
   "Mã": "MR-0259",
   "Chữ Hán": "完美主义者",
   "Pinyin": "wánměi zhǔyì zhě",
-  "Âm Hán Việt": "HOÀN MỸ CHỦ",
+  "Âm Hán Việt": "HOÀN MỸ CHỦ NGHĨA GIẢ",
   "Nghĩa tiếng Việt": "người theo chủ nghĩa hoàn hảo",
   "Cấp HSK": "MR"
  },
@@ -2089,7 +2089,7 @@
   "Mã": "MR-0260",
   "Chữ Hán": "现实主义者",
   "Pinyin": "xiànshí zhǔyì zhě",
-  "Âm Hán Việt": "HIỆN THỰC CHỦ",
+  "Âm Hán Việt": "HIỆN THỰC CHỦ NGHĨA GIẢ",
   "Nghĩa tiếng Việt": "người theo chủ nghĩa hiện thực",
   "Cấp HSK": "MR"
  },
@@ -2292,7 +2292,7 @@
   "Mã": "MR-0285",
   "Chữ Hán": "过期药",
   "Pinyin": "guòqī yào",
-  "Âm Hán Việt": "QUÁ",
+  "Âm Hán Việt": "QUÁ KỲ DƯỢC",
   "Nghĩa tiếng Việt": "thuốc hết hạn",
   "Cấp HSK": "MR"
  },
@@ -2348,7 +2348,7 @@
   "Mã": "MR-0292",
   "Chữ Hán": "银行密码",
   "Pinyin": "yínháng mìmǎ",
-  "Âm Hán Việt": "NGÂN HÀNG",
+  "Âm Hán Việt": "NGÂN HÀNG MẬT MÃ",
   "Nghĩa tiếng Việt": "mật khẩu ngân hàng",
   "Cấp HSK": "MR"
  },
@@ -2356,7 +2356,7 @@
   "Mã": "MR-0293",
   "Chữ Hán": "银行账户",
   "Pinyin": "yínháng zhànghù",
-  "Âm Hán Việt": "NGÂN HÀNG",
+  "Âm Hán Việt": "NGÂN HÀNG TRƯỚNG HỘ",
   "Nghĩa tiếng Việt": "tài khoản ngân hàng",
   "Thuận bút": "账",
   "Cấp HSK": "MR"
@@ -2478,7 +2478,7 @@
   "Mã": "MR-0308",
   "Chữ Hán": "单位证明",
   "Pinyin": "dānwèi zhèngmíng",
-  "Âm Hán Việt": "ĐƠN",
+  "Âm Hán Việt": "ĐƠN VỊ CHỨNG MINH",
   "Nghĩa tiếng Việt": "chứng nhận của đơn vị",
   "Cấp HSK": "MR"
  },
@@ -2486,7 +2486,7 @@
   "Mã": "MR-0309",
   "Chữ Hán": "营业执照",
   "Pinyin": "yíngyè zhízhào",
-  "Âm Hán Việt": "DOANH",
+  "Âm Hán Việt": "DOANH NGHIỆP CHẤP CHIẾU",
   "Nghĩa tiếng Việt": "giấy phép đăng ký kinh doanh",
   "Cấp HSK": "MR"
  },
@@ -2566,7 +2566,7 @@
   "Mã": "MR-0319",
   "Chữ Hán": "运输工具",
   "Pinyin": "yùnshū gōngjù",
-  "Âm Hán Việt": "VẬN THÂU",
+  "Âm Hán Việt": "VẬN THÂU CÔNG CỤ",
   "Nghĩa tiếng Việt": "công cụ vận chuyển",
   "Cấp HSK": "MR"
  },
@@ -2607,7 +2607,7 @@
   "Mã": "MR-0324",
   "Chữ Hán": "过期食品",
   "Pinyin": "guòqī shípǐn",
-  "Âm Hán Việt": "QUÁ",
+  "Âm Hán Việt": "QUÁ KỲ THỰC PHẨM",
   "Nghĩa tiếng Việt": "đồ ăn quá hạn",
   "Cấp HSK": "MR"
  },
@@ -2648,7 +2648,7 @@
   "Mã": "MR-0329",
   "Chữ Hán": "神经过敏",
   "Pinyin": "shénjīng guòmǐn",
-  "Âm Hán Việt": "THẦN KINH QUÁ",
+  "Âm Hán Việt": "THẦN KINH QUÁ MẪN",
   "Nghĩa tiếng Việt": "thần kinh quá mẫn cảm",
   "Cấp HSK": "MR"
  },
@@ -2656,7 +2656,7 @@
   "Mã": "MR-0330",
   "Chữ Hán": "皮肤过敏",
   "Pinyin": "pífū guòmǐn",
-  "Âm Hán Việt": "BÌ PHU QUÁ",
+  "Âm Hán Việt": "BÌ PHU QUÁ MẪN",
   "Nghĩa tiếng Việt": "dị ứng da",
   "Cấp HSK": "MR"
  },
@@ -2670,8 +2670,8 @@
  {
   "Mã": "MR-0332",
   "Chữ Hán": "鼻子发痒",
-  "Pinyin": "bí zǐ fā yǎng",
-  "Âm Hán Việt": "TỴ TỬ",
+  "Pinyin": "bízi fāyǎng",
+  "Âm Hán Việt": "TỴ TỬ PHÁT DƯƠNG",
   "Nghĩa tiếng Việt": "ngứa mũi",
   "Thuận bút": "痒",
   "Cấp HSK": "MR"
@@ -2687,8 +2687,8 @@
  {
   "Mã": "MR-0334",
   "Chữ Hán": "爱挑刺儿",
-  "Pinyin": "ài tiāocì er",
-  "Âm Hán Việt": "ÁI KHIÊU",
+  "Pinyin": "ài tiāocìr",
+  "Âm Hán Việt": "ÁI THIÊU THÍCH NHI",
   "Nghĩa tiếng Việt": "thích xoi mói",
   "Cấp HSK": "MR"
  },
@@ -2801,7 +2801,7 @@
   "Mã": "MR-0348",
   "Chữ Hán": "拿主意",
   "Pinyin": "ná zhǔyì",
-  "Âm Hán Việt": "NÃ CHỦ",
+  "Âm Hán Việt": "NÃ CHỦ Ý",
   "Nghĩa tiếng Việt": "quyết định",
   "Cấp HSK": "MR"
  },
@@ -2890,7 +2890,7 @@
   "Mã": "MR-0359",
   "Chữ Hán": "没红过脸",
   "Pinyin": "méi hóngguò liǎn",
-  "Âm Hán Việt": "MỘT HỒNG QUÁ",
+  "Âm Hán Việt": "MỘT HỒNG QUÁ KIỂM",
   "Nghĩa tiếng Việt": "không bao giờ nổi giận",
   "Cấp HSK": "MR"
  },
@@ -2945,7 +2945,7 @@
   "Mã": "MR-0366",
   "Chữ Hán": "吹胡子瞪眼",
   "Pinyin": "chuī húzi dèngyǎn",
-  "Âm Hán Việt": "XUY",
+  "Âm Hán Việt": "XUY HỒ TỬ TRỪNG NHÃN",
   "Nghĩa tiếng Việt": "phẫn nộ, giận dữ",
   "Thuận bút": "瞪",
   "Cấp HSK": "MR"
@@ -3049,7 +3049,7 @@
   "Mã": "MR-0379",
   "Chữ Hán": "清官难断家务事",
   "Pinyin": "qīngguān nán duàn jiāwù shì",
-  "Âm Hán Việt": "THANH QUAN NAN ĐOẠN",
+  "Âm Hán Việt": "THANH QUAN NAN ĐOẠN GIA VỤ SỰ",
   "Nghĩa tiếng Việt": "mỗi cây mỗi hoa, mỗi nhà mỗi cảnh",
   "Cấp HSK": "MR"
  },
@@ -3057,7 +3057,7 @@
   "Mã": "MR-0380",
   "Chữ Hán": "三天打鱼两天晒网",
   "Pinyin": "sān tiān dǎ yú liǎng tiān shài wǎng",
-  "Âm Hán Việt": "TAM THIÊN ĐẢ NGƯ LƯỠNG",
+  "Âm Hán Việt": "TAM THIÊN ĐẢ NGƯ LƯỠNG THIÊN SÁI VÕNG",
   "Nghĩa tiếng Việt": "bữa đực bữa cái",
   "Cấp HSK": "MR"
  },
@@ -3065,7 +3065,7 @@
   "Mã": "MR-0381",
   "Chữ Hán": "摸不着头脑",
   "Pinyin": "mō bùzháo tóunǎo",
-  "Âm Hán Việt": "MÒ",
+  "Âm Hán Việt": "MÔ BẤT TRƯỚC ĐẦU NÃO",
   "Nghĩa tiếng Việt": "không thể hiểu nổi chuyện gì đang xảy ra",
   "Cấp HSK": "MR"
  },
@@ -3073,7 +3073,7 @@
   "Mã": "MR-0382",
   "Chữ Hán": "坐过了站",
   "Pinyin": "zuòguòle zhàn",
-  "Âm Hán Việt": "TỌA QUÁ",
+  "Âm Hán Việt": "TỌA QUÁ LIỄU TRẠM",
   "Nghĩa tiếng Việt": "đi quá trạm",
   "Cấp HSK": "MR"
  },
@@ -3184,7 +3184,7 @@
   "Mã": "MR-0396",
   "Chữ Hán": "并非如此",
   "Pinyin": "bìngfēi rúcǐ",
-  "Âm Hán Việt": "TỊNH",
+  "Âm Hán Việt": "TỊNH PHI NHƯ THỬ",
   "Nghĩa tiếng Việt": "chỉ có như vậy",
   "Cấp HSK": "MR"
  },
@@ -3341,7 +3341,7 @@
   "Mã": "MR-0415",
   "Chữ Hán": "营养价值",
   "Pinyin": "yíngyǎng jiàzhí",
-  "Âm Hán Việt": "DOANH",
+  "Âm Hán Việt": "DOANH DƯỠNG GIÁ TRỊ",
   "Nghĩa tiếng Việt": "giá trị dinh dưỡng",
   "Cấp HSK": "MR"
  },
@@ -3420,7 +3420,7 @@
   "Mã": "MR-0425",
   "Chữ Hán": "做过手脚",
   "Pinyin": "zuòguò shǒujiǎo",
-  "Âm Hán Việt": "TỐ QUÁ",
+  "Âm Hán Việt": "TỐ QUÁ THỦ CƯỚC",
   "Nghĩa tiếng Việt": "thực hiện thao tác",
   "Cấp HSK": "MR"
  },
@@ -3436,7 +3436,7 @@
   "Mã": "MR-0427",
   "Chữ Hán": "深奥的哲理",
   "Pinyin": "shēn'ào de zhélǐ",
-  "Âm Hán Việt": "THÂM ẢO",
+  "Âm Hán Việt": "THÂM ÁO ĐÍCH TRIẾT LÝ",
   "Nghĩa tiếng Việt": "triết lý sâu sắc",
   "Thuận bút": "奥",
   "Cấp HSK": "MR"
@@ -3510,7 +3510,7 @@
   "Mã": "MR-0436",
   "Chữ Hán": "传统行业",
   "Pinyin": "chuántǒng hángyè",
-  "Âm Hán Việt": "TRUYỀN THỐNG HÀNG",
+  "Âm Hán Việt": "TRUYỀN THỐNG HÀNG NGHIỆP",
   "Nghĩa tiếng Việt": "ngành nghề truyền thống",
   "Cấp HSK": "MR"
  },
@@ -3754,7 +3754,7 @@
   "Mã": "MR-0466",
   "Chữ Hán": "首选礼物",
   "Pinyin": "shǒuxuǎn lǐwù",
-  "Âm Hán Việt": "THỦ",
+  "Âm Hán Việt": "THỦ TUYỂN LỄ VẬT",
   "Nghĩa tiếng Việt": "món quà điển hình, món quà tiêu biểu",
   "Cấp HSK": "MR"
  },
