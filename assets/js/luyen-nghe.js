@@ -8,7 +8,7 @@
   function luu(k, v) { try { localStorage.setItem('qm-ln-' + k, JSON.stringify(v)); } catch (e) {} }
   function doc(k, md) { try { var v = JSON.parse(localStorage.getItem('qm-ln-' + k)); return v == null ? md : v; } catch (e) { return md; } }
 
-  fetch(GOC + 'data/luyen-nghe.json?v=20261220b').then(function (r) { return r.json(); }).then(function (ds) {
+  fetch(GOC + 'data/luyen-nghe.json?v=20261220c').then(function (r) { return r.json(); }).then(function (ds) {
     var b = q && ds.filter(function (x) { return x.id === q; })[0];
     if (b) moBai(b, ds); else danhSach(ds);
   }).catch(function () { KHUNG.innerHTML = '<p class="ln-loi">Không tải được danh sách bài. Bạn thử tải lại trang nhé.</p>'; });

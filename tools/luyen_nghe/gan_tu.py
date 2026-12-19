@@ -8,8 +8,9 @@ import json, glob, re, sys, os, hashlib, subprocess
 sys.path.insert(0, os.path.dirname(__file__))
 from tieu_dung import TU
 from tu_hskk import T
-T = dict(T); T['tieu-dung'] = TU
-HV_SUA = {'喧嚣': 'HUYÊN HIÊU', '逻辑思维': 'LA TẬP TƯ DUY'}
+from tu_hskk2 import T2
+T = dict(T); T['tieu-dung'] = TU; T.update(T2)
+HV_SUA = {'喧嚣': 'HUYÊN HIÊU', '逻辑思维': 'LA TẬP TƯ DUY', '喂食': 'ÚY THỰC'}
 PY_SUA = {'逻辑思维': 'luó·jí sīwéi', '节假日': 'jiéjiàrì'}
 R = 'data/'
 K = {}; import collections; hvc = collections.defaultdict(collections.Counter)
