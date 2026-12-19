@@ -314,7 +314,7 @@
 
   /* ---------- nạp ---------- */
   GOC_EL.querySelector('#knChia').innerHTML = '<p class="kn-hd" style="text-align:center">Đang nạp…</p>';
-  var AM_RANH = null; try { fetch(ROOT + 'data/am-ranh.json?v=20261217a').then(function (r) { return r.ok ? r.json() : null; }).then(function (m) { AM_RANH = m; }).catch(function () {}); } catch (e) {}
+  var AM_RANH = null; try { fetch(ROOT + 'data/am-ranh.json?v=20261220a').then(function (r) { return r.ok ? r.json() : null; }).then(function (m) { AM_RANH = m; }).catch(function () {}); } catch (e) {}
   try { fetch(ROOT + 'assets/am/ban-do.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (m) { BAN_DO = m; }).catch(function () {}); } catch (e) {}
   fetch(window.QM_KN_TEP || (ROOT + 'data/bai/khau-ngu-1-5.json')).then(function (r) { return r.json(); }).then(function (d) {
     DL = d; chonDs(); veChia();

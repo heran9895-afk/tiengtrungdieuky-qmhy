@@ -9,7 +9,7 @@ G[1] = dict(
        ('你叫什么名字？','Nǐ jiào shénme míngzi?','Bạn tên là gì?'),
        ('我家有四口人。','Wǒ jiā yǒu sì kǒu rén.','Nhà tôi có bốn người.'),
        ('我是越南人，我的中文老师是中国人。','Wǒ shì Yuènán rén, wǒ de Zhōngwén lǎoshī shì Zhōngguó rén.','Tôi là người Việt Nam, giáo viên tiếng Trung của tôi là người Trung Quốc.'),
-       ('今天星期天，我休息，我想做饺子。','Jīntiān Xīngqītiān, wǒ xiūxi, wǒ xiǎng zuò jiǎozi.','Hôm nay là Chủ nhật, tôi nghỉ, tôi muốn làm sủi cảo.')],
+       ('今天星期天，我休息，我想包饺子。','Jīntiān Xīngqītiān, wǒ xiūxi, wǒ xiǎng bāo jiǎozi.','Hôm nay là Chủ nhật, tôi nghỉ, tôi muốn gói sủi cảo.')],
  tu=[('是','shì','我是学生。','Wǒ shì xuéshēng.','Tôi là học sinh.'),
      ('也','yě','我是越南人，我的朋友也是越南人。','Wǒ shì Yuènán rén, wǒ de péngyou yě shì Yuènán rén.','Tôi là người Việt Nam, bạn của tôi cũng là người Việt Nam.'),
      ('有','yǒu','我有一个哥哥。','Wǒ yǒu yí ge gēge.','Tôi có một anh trai.')],
