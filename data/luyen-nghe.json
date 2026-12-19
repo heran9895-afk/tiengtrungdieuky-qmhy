@@ -4874,11 +4874,11 @@
  },
  {
   "id": "tieu-dung",
-  "nhom": "Đoạn văn nâng cao · HSK 4–5",
+  "nhom": "Bài nói mẫu HSKK · HSK 4–5",
   "zh": "年轻人的消费观念正在发生变化",
   "vi": "Quan niệm tiêu dùng của giới trẻ đang thay đổi",
-  "cap": "HSK 4–5",
-  "dang": "Đoạn văn",
+  "cap": "HSKK 4–5",
+  "dang": "Bài nói mẫu",
   "dai": 128.8,
   "cau": [
    {
@@ -5623,6 +5623,7 @@
     "vi": "khả năng tài chính",
     "am": "assets/am/tu/accf1704a6.mp3"
    }
-  ]
+  ],
+  "nguon": "Hán ngữ Tuệ Văn"
  }
 ]
