@@ -28,7 +28,7 @@
    "Câu 2": "A：你想买大杯子吗？\nB：不，我想买小杯子。",
    "Pinyin câu 2": "A: Nǐ xiǎng mǎi dà bēizi ma?\nB: Bù, wǒ xiǎng mǎi xiǎo bēizi.",
    "Nghĩa câu 2": "A: Bạn muốn mua cốc to à?\nB: Không, mình muốn mua cốc nhỏ.",
-   "Đọc câu 2": ""
+   "Đọc câu 2": "assets/am/nam1/15137c2cc0.mp3|assets/am/cau/c6494d3fb6.mp3"
   },
   {
    "Mã": "2-0375",
@@ -66,7 +66,7 @@
    "Câu 1": "A：你家有狗吗？\nB：没有，我家有猫。",
    "Pinyin câu 1": "A: Nǐ jiā yǒu gǒu ma?\nB: Méiyǒu, wǒ jiā yǒu māo.",
    "Nghĩa câu 1": "A: Nhà bạn có chó không?\nB: Không có, nhà mình có mèo.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/682cb93e9f.mp3|assets/am/cau/58017bc7e8.mp3",
    "Câu 2": "他们家有一只很好看的狗。",
    "Pinyin câu 2": "Tāmen jiā yǒu yì zhī hěn hǎokàn de gǒu.",
    "Nghĩa câu 2": "Nhà họ có một con chó rất đẹp.",
@@ -150,7 +150,7 @@
    "Câu 1": "A：李老师在学校吗？\nB：她不在学校，她在家。",
    "Pinyin câu 1": "A: Lǐ lǎoshī zài xuéxiào ma?\nB: Tā bú zài xuéxiào, tā zài jiā.",
    "Nghĩa câu 1": "A: Cô Lý có ở trường không?\nB: Cô ấy không ở trường, cô ấy ở nhà.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/c814fc0dd2.mp3|assets/am/cau/b2ebc90735.mp3",
    "Câu 2": "他们在家学中文。",
    "Pinyin câu 2": "Tāmen zài jiā xué Zhōngwén.",
    "Nghĩa câu 2": "Họ học tiếng Trung ở nhà.",
@@ -171,7 +171,7 @@
    "Câu 1": "A：你想买椅子吗？\nB：不，我想买杯子。",
    "Pinyin câu 1": "A: Nǐ xiǎng mǎi yǐzi ma?\nB: Bù, wǒ xiǎng mǎi bēizi.",
    "Nghĩa câu 1": "A: Bạn có muốn mua ghế không?\nB: Không, mình muốn mua cốc.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/217b4fe40a.mp3|assets/am/cau/403d9a0660.mp3",
    "Câu 2": "这个椅子是我爸爸的。",
    "Pinyin câu 2": "Zhè ge yǐzi shì wǒ bàba de.",
    "Nghĩa câu 2": "Cái ghế này là của bố tôi.",
@@ -238,7 +238,7 @@
    "Câu 2": "A：你们做什么工作？\nB：我是中文老师。",
    "Pinyin câu 2": "A: Nǐmen zuò shénme gōngzuò?\nB: Wǒ shì Zhōngwén lǎoshī.",
    "Nghĩa câu 2": "A: Các bạn làm nghề gì?\nB: Tôi là giáo viên tiếng Trung.",
-   "Đọc câu 2": ""
+   "Đọc câu 2": "assets/am/nam1/359fad81ae.mp3|assets/am/cau/2f29e13e84.mp3"
   },
   {
    "Mã": "1-0004",
@@ -255,7 +255,7 @@
    "Câu 1": "A：你爸爸在家吗？\nB：不在家。",
    "Pinyin câu 1": "A: Nǐ bàba zài jiā ma?\nB: Bú zài jiā.",
    "Nghĩa câu 1": "A: Bố bạn có ở nhà không?\nB: Không ở nhà.",
-   "Đọc câu 1": "",
+   "Đọc câu 1": "assets/am/nam1/c3be49605d.mp3|assets/am/cau/fbaa45248b.mp3",
    "Câu 2": "我爸爸是汉语老师。",
    "Pinyin câu 2": "Wǒ bàba shì Hànyǔ lǎoshī.",
    "Nghĩa câu 2": "Bố tôi là giáo viên tiếng Trung.",
@@ -322,7 +322,7 @@
    "Câu 2": "A：你爸爸是医生吗？\nB：是，他在医院工作。",
    "Pinyin câu 2": "A: Nǐ bàba shì yīshēng ma?\nB: Shì, tā zài yīyuàn gōngzuò.",
    "Nghĩa câu 2": "A: Bố bạn là bác sĩ à?\nB: Đúng vậy, bố mình làm việc ở bệnh viện.",
-   "Đọc câu 2": ""
+   "Đọc câu 2": "assets/am/nam1/144f2e2d43.mp3|assets/am/cau/4c473547a7.mp3"
   },
   {
    "Mã": "1-0429",
@@ -1330,7 +1330,8 @@
    "hoi": [
     "我的杯子呢？",
     "Wǒ de bēizi ne?",
-    "Cốc của mình đâu?"
+    "Cốc của mình đâu?",
+    "assets/am/nam1/63cf8da083.mp3"
    ],
    "dap": [
     "在那儿，椅子下面。",
@@ -1420,7 +1421,8 @@
    "hoi": [
     "你爸爸做什么工作？",
     "Nǐ bàba zuò shénme gōngzuò?",
-    "Bố bạn làm nghề gì?"
+    "Bố bạn làm nghề gì?",
+    "assets/am/nam1/82a7f64f2a.mp3"
    ],
    "dap": [
     "我爸爸是医生。",
@@ -1510,7 +1512,8 @@
    "hoi": [
     "你家有几口人？",
     "Nǐ jiā yǒu jǐ kǒu rén?",
-    "Nhà bạn có mấy người?"
+    "Nhà bạn có mấy người?",
+    "assets/am/nam1/2448f20875.mp3"
    ],
    "dap": [
     "我家有四口人。",
@@ -2035,7 +2038,8 @@
     {
      "han": "你爸爸在家吗？",
      "py": "Nǐ bàba zài jiā ma?",
-     "viet": "Bố bạn có ở nhà không?"
+     "viet": "Bố bạn có ở nhà không?",
+     "doc": "assets/am/nam1/c3be49605d.mp3"
     },
     {
      "han": "不在家。",
