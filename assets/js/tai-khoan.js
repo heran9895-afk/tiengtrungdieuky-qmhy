@@ -5,7 +5,7 @@
    1. Trạng thái từng phần của bài (Từ vựng, Ngữ pháp, Ôn tập, Bài tập, Test): luôn chạy, lưu trên máy (khoá "qm-phan-v1").
       Trang bài: dấu ✓ trên phần đã xong · Trang HSK: "x/y phần đã xong" · Trang chủ: nút "Học tiếp".
    2. Đăng nhập Google + hồ sơ học sinh + đồng bộ tiến độ: chỉ bật khi cau-hinh.js có QM_TK_API và QM_GOOGLE_CLIENT_ID.
-      (19/12/2026) BẮT BUỘC ĐĂNG NHẬP: chưa đăng nhập thì mọi trang (kể cả nội dung miễn phí) bị che bằng màn đăng nhập (veCong);
+      (19/12/2026) BẮT BUỘC ĐĂNG NHẬP — (20/12) cô mở lại phần miễn phí: chỉ /giao-vien/, /lop/ bị che bằng màn đăng nhập (veCong); trang miễn phí chỉ có lời mời nhẹ (moiDangNhap);
       header.js giấu nội dung ngay từ đầu khi máy chưa có phiên. Đăng nhập Google là đủ để xem; bài theo lớp vẫn theo luật khoá ở mục 4.
    3. Lượt truy cập: mỗi lần mở trang gửi một dòng lên máy chủ tài khoản (khi có QM_TK_API).
    4. (04/11/2026, máy chủ 2026-11-04a) Lớp học: hồ sơ nhập MÃ LỚP cô đưa; em trong lớp chỉ vào được bài cô đã mở cho lớp
@@ -733,7 +733,12 @@
   // ---------- Cổng đăng nhập (19/12/2026): chưa đăng nhập thì che cả trang ----------
   function veCong(loi) {
     var cong = document.querySelector('.tk-cong'), gc = document.getElementById('tk-cong-giau');
-    if (TK || /\/gioi-thieu\.html$/.test(location.pathname)) { if (cong) cong.remove(); if (gc) gc.remove(); document.body.classList.remove('tk-bi-khoa'); return; }
+    var canDN = window.QM_CAN_DN ? QM_CAN_DN() : /\/(giao-vien|lop)\//.test(location.pathname);
+    if (TK || !canDN) {
+      if (cong) cong.remove(); if (gc) gc.remove(); if (!document.querySelector('.tk-khoa-man')) document.body.classList.remove('tk-bi-khoa');
+      if (!TK) moiDangNhap(); else { var mn = document.querySelector('.tk-moi-dn'); if (mn) mn.remove(); }
+      return;
+    }
     if (!gc) { gc = document.createElement('style'); gc.id = 'tk-cong-giau'; gc.textContent = 'body>*:not(.tk-cong):not(.tk-pop):not(.tk-toast){visibility:hidden!important}'; document.head.appendChild(gc); }
     if (!cong) { cong = document.createElement('div'); cong.className = 'tk-cong'; cong.setAttribute('role', 'alertdialog'); document.body.appendChild(cong); }
     document.body.classList.add('tk-bi-khoa');
@@ -746,6 +751,20 @@
       var o = cong.querySelector('.tk-gbtn'); if (!o) return; o.innerHTML = '';
       google.accounts.id.renderButton(o, { theme: 'filled_blue', size: 'large', text: 'signin_with', shape: 'pill', locale: 'vi', width: Math.min(300, o.clientWidth || 280) });
     }, function () { var o = cong.querySelector('.tk-gbtn'); if (o) o.innerHTML = '<span class="tk-loi">Chưa tải được nút đăng nhập Google. Bạn kiểm tra mạng rồi <a href="javascript:location.reload()">tải lại trang</a> nhé.</span>'; });
+  }
+
+  // Lời mời đăng nhập nhẹ (không che trang) ở phần miễn phí: hiện sau 15 giây, mỗi phiên trình duyệt một lần
+  function moiDangNhap() {
+    if (ssDoc('qm-moi-dn') || document.querySelector('.tk-moi-dn')) return;
+    setTimeout(function () {
+      if (TK || ssDoc('qm-moi-dn') || document.querySelector('.tk-moi-dn')) return;
+      try { sessionStorage.setItem('qm-moi-dn', '1'); } catch (e) {}
+      var b = document.createElement('div'); b.className = 'tk-moi-dn'; b.setAttribute('role', 'dialog');
+      b.innerHTML = '<span>📌 Đăng nhập Google để <b>lưu tiến độ, điểm</b> và học tiếp trên mọi máy.</span>' +
+        '<button type="button" class="tk-btn chinh" data-m="dn">Đăng nhập</button><button type="button" class="tk-moi-dong" data-m="x" aria-label="Đóng">✕</button>';
+      b.addEventListener('click', function (e) { var m = (e.target.closest('[data-m]') || {}).dataset; if (!m) return; b.remove(); if (m.m === 'dn') manDangNhap(); });
+      document.body.appendChild(b);
+    }, 15000);
   }
 
   function batDau() {

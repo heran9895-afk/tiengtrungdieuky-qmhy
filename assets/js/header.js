@@ -61,8 +61,10 @@
 /* Bắt buộc đăng nhập (19/12/2026): máy chưa có phiên đăng nhập thì giấu nội dung ngay từ đầu, tai-khoan.js hiện màn đăng nhập
    (hoặc gỡ lớp giấu nếu web chưa bật đăng nhập). Lỡ tai-khoan.js không nạp được sau 8 giây: tự gỡ để trang không trắng mãi. */
 (function () {
+  // (20/12/2026) Cô chốt mở lại phần miễn phí: chỉ trang giáo viên / lớp mới bắt đăng nhập ngay. Bài thuộc lớp vẫn khoá theo lớp (tai-khoan.js veKhoa).
+  window.QM_CAN_DN = function (p) { return /\/(giao-vien|lop)\//.test(p || location.pathname); };
   var co = false; try { var t = JSON.parse(localStorage.getItem('qm-tk-v1')); co = !!(t && t.phien); } catch (e) {}
-  if (co || /\/gioi-thieu\.html$/.test(location.pathname)) return;   // trang Giới thiệu: mở cho mọi người
+  if (co || !window.QM_CAN_DN()) return;
   var st = document.createElement('style'); st.id = 'tk-cong-giau';
   st.textContent = 'body>*:not(.tk-cong):not(.tk-pop):not(.tk-toast){visibility:hidden!important}';
   (document.head || document.documentElement).appendChild(st);
