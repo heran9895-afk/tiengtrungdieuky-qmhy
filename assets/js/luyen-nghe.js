@@ -8,7 +8,7 @@
   function luu(k, v) { try { localStorage.setItem('qm-ln-' + k, JSON.stringify(v)); } catch (e) {} }
   function doc(k, md) { try { var v = JSON.parse(localStorage.getItem('qm-ln-' + k)); return v == null ? md : v; } catch (e) { return md; } }
 
-  fetch(GOC + 'data/luyen-nghe.json?v=20261217b').then(function (r) { return r.json(); }).then(function (ds) {
+  fetch(GOC + 'data/luyen-nghe.json?v=20261219a').then(function (r) { return r.json(); }).then(function (ds) {
     var b = q && ds.filter(function (x) { return x.id === q; })[0];
     if (b) moBai(b, ds); else danhSach(ds);
   }).catch(function () { KHUNG.innerHTML = '<p class="ln-loi">Không tải được danh sách bài. Bạn thử tải lại trang nhé.</p>'; });
@@ -38,8 +38,9 @@
       '<p class="ln-ve"><a href="./">‹ Tất cả bài nghe</a></p>' +
       '<div class="ln-dau"><div class="ln-dau-zh">' + esc(b.zh) + '</div><div class="ln-dau-vi">' + esc(b.vi) +
       (b.hoi ? ' · ' + esc(b.hoi) : '') + '</div><div class="ln-dau-meta">' + esc(b.cap) + ' · ' + C.length + ' câu · ' + mmss(b.dai) +
-      (b.nguon ? ' · Nguồn text: ' + esc(b.nguon) : '') + '</div></div>' +
-      '<div class="card ln-noi"><div class="ln-dem"></div><div class="ln-py"></div><div class="ln-han"></div><div class="ln-vi"></div>' +
+      (b.nguon ? ' · Nguồn text: ' + esc(b.nguon) : '') + '</div>' +
+      (b.tu && b.tu.length ? '<a class="ln-tu-nut" href="#ln-tu">📚 Từ vựng trong bài (' + b.tu.length + ')</a>' : '') + '</div>' +
+      '<div class="ln-vung"><div class="card ln-noi"><div class="ln-dem"></div><div class="ln-py"></div><div class="ln-han"></div><div class="ln-vi"></div>' +
       '<div class="ln-thanh"><i></i></div>' +
       '<div class="ln-nut">' +
         '<button class="ln-b" data-l="lui" title="Câu trước">⏮</button>' +
@@ -55,7 +56,11 @@
       '<div class="ln-ds">' + C.map(function (c, k) {
         return '<div class="ln-dong" data-i="' + k + '"><span class="ln-tg">' + mmss(c.a) + '</span><div class="ln-nd">' +
           '<div class="ln-d-py">' + esc(c.py) + '</div><div class="ln-d-han" data-i="' + k + '">' + hanHtml(c) + '</div><div class="ln-d-vi">' + esc(c.vi) + '</div><div class="ln-cham"></div></div></div>';
-      }).join('') + '</div>' +
+      }).join('') + '</div></div>' +
+      (b.tu && b.tu.length ? '<div class="card ln-tu" id="ln-tu"><h2 class="ln-tu-tit">📚 Từ vựng trong bài</h2><div class="ln-tu-ds">' + b.tu.map(function (t, k) {
+        return '<div class="ln-tu-dong">' + (t.am ? '<button class="ln-tu-loa" data-tu="' + k + '" title="Nghe">🔊</button>' : '<span class="ln-tu-loa"></span>') +
+          '<div><div class="ln-tu-han">' + esc(t.han) + '</div><div class="ln-tu-py">' + esc(t.py) + '</div></div><div class="ln-tu-vi">' + esc(t.vi) + '</div></div>';
+      }).join('') + '</div></div>' : '') +
       (sau ? '<p class="ln-tiep"><a class="btn" href="?bai=' + sau.id + '">Bài tiếp: ' + esc(sau.zh) + ' ›</a></p>' : '');
 
     /* Pinyin trên từng chữ (cô chốt 17/12): tách âm tiết bằng QM_THANH.tachAmTiet (thanh-dieu.js); tách không được thì giữ dòng pinyin như cũ */
@@ -158,6 +163,8 @@
 
     KHUNG.addEventListener('click', function (e) {
       if (e.target.closest('.ln-cham')) return;
+      var tl = e.target.closest('.ln-tu-loa[data-tu]');
+      if (tl) { am.pause(); clearTimeout(cho); cho = null; try { (window._lnTu = window._lnTu || new Audio()).src = GOC + b.tu[+tl.dataset.tu].am; window._lnTu.play(); } catch (er) {} return; }
       var x = e.target.closest('button, .ln-dong'); if (!x) return;
       if (x.classList.contains('ln-dong')) return nhay(+x.dataset.i, true);
       if (x.dataset.l === 'choi') {
