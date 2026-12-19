@@ -5,7 +5,8 @@
    1. Trạng thái từng phần của bài (Từ vựng, Ngữ pháp, Ôn tập, Bài tập, Test): luôn chạy, lưu trên máy (khoá "qm-phan-v1").
       Trang bài: dấu ✓ trên phần đã xong · Trang HSK: "x/y phần đã xong" · Trang chủ: nút "Học tiếp".
    2. Đăng nhập Google + hồ sơ học sinh + đồng bộ tiến độ: chỉ bật khi cau-hinh.js có QM_TK_API và QM_GOOGLE_CLIENT_ID.
-      Không chặn nội dung: chưa đăng nhập vẫn học, làm bài như cũ.
+      (19/12/2026) BẮT BUỘC ĐĂNG NHẬP: chưa đăng nhập thì mọi trang (kể cả nội dung miễn phí) bị che bằng màn đăng nhập (veCong);
+      header.js giấu nội dung ngay từ đầu khi máy chưa có phiên. Đăng nhập Google là đủ để xem; bài theo lớp vẫn theo luật khoá ở mục 4.
    3. Lượt truy cập: mỗi lần mở trang gửi một dòng lên máy chủ tài khoản (khi có QM_TK_API).
    4. (04/11/2026, máy chủ 2026-11-04a) Lớp học: hồ sơ nhập MÃ LỚP cô đưa; em trong lớp chỉ vào được bài cô đã mở cho lớp
       (bài chưa mở: thẻ khoá, vào thẳng thì che trang); ô "📋 Bài cô giao" ở trang chủ / trang chương trình / trang cấp.
@@ -224,14 +225,14 @@
     goi('truyCap', { trang: location.pathname.replace(/^.*?(chuong-trinh-hsk|thu-vien|index\.html|gioi-thieu\.html|$)/, '$1') || '/', maPhien: maPhien, thietBi: thietBi,
       hoSoId: TK && TK.hoSoId || '' }, true).catch(function () {});
   }
-  if (!BAT) { window.QM_TK = { hoSoId: function () { return ''; }, hoSoDang: function () { return null; }, dangNhap: function () {} }; return; }
+  if (!BAT) { var gc = document.getElementById('tk-cong-giau'); if (gc) gc.remove(); window.QM_TK = { hoSoId: function () { return ''; }, hoSoDang: function () { return null; }, dangNhap: function () {} }; return; }
 
   // =====================================================================
   // 2. TÀI KHOẢN
   // =====================================================================
   function luuTK() { ghi(K_TK, TK); }
   function hoSoDang() { return TK && TK.hoSoId ? (TK.hoSo || []).filter(function (h) { return h.hoSoId === TK.hoSoId; })[0] || null : null; }
-  function hetPhien() { if (!TK) return; TK = null; luuTK(); baoNho('Phiên đăng nhập đã hết hạn. Bạn đăng nhập lại để tiếp tục lưu tiến độ nhé.'); veNut(); ganBaiLam(); }
+  function hetPhien() { if (!TK) return; TK = null; luuTK(); veNut(); ganBaiLam(); veCong('Phiên đăng nhập đã hết hạn. Bạn đăng nhập lại để học tiếp nhé.'); }
   function baoNho(t) { var b = document.createElement('div'); b.className = 'tk-toast'; b.textContent = t; document.body.appendChild(b); setTimeout(function () { b.remove(); }, 4200); }
 
   // ---------- Nút tài khoản trên thanh menu ----------
@@ -272,7 +273,7 @@
   function manDangNhap(loiMoi) {
     var b = moBang('<div class="tk-ico">🎓</div><h3>Đăng nhập</h3><p class="tk-loi-moi">' + esc(loiMoi || 'Đăng nhập để lưu điểm và tiến độ học. Đổi máy, đổi điện thoại vẫn học tiếp được.') + '</p>' +
       '<div class="tk-gbtn"><span class="tk-cho">Đang tải nút đăng nhập Google…</span></div><p class="tk-bao" aria-live="polite"></p>' + DU_LIEU +
-      '<p class="tk-nho">Không đăng nhập vẫn xem bài, làm bài bình thường.</p>');
+      '');
     taiGIS(function () {
       var o = b.querySelector('.tk-gbtn'); if (!o) return; o.innerHTML = '';
       google.accounts.id.renderButton(o, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill', locale: 'vi', width: Math.min(300, o.clientWidth || 280) });
@@ -293,9 +294,9 @@
     gis.then(xong, loi || function () {});
   }
   function nhanThe(resp) {
-    var bao = pop && pop.querySelector('.tk-bao'); if (bao) bao.textContent = '⏳ Đang đăng nhập…';
+    var bao = (pop && pop.classList.contains('on') && pop.querySelector('.tk-bao')) || document.querySelector('.tk-cong p.tk-bao[aria-live]'); if (bao) bao.textContent = '⏳ Đang đăng nhập…';
     goi('dangNhap', { idToken: resp.credential }).then(function (d) {
-      TK = { phien: d.phien, nguoiDung: d.nguoiDung, hoSo: d.hoSo || [], hoSoId: '', giaoVien: !!d.giaoVien, moi: d.moi || null }; luuTK(); veNut(); veLop();
+      TK = { phien: d.phien, nguoiDung: d.nguoiDung, hoSo: d.hoSo || [], hoSoId: '', giaoVien: !!d.giaoVien, moi: d.moi || null }; luuTK(); veCong(); veNut(); veLop();
       if (!TK.hoSo.length) return TK.giaoVien ? manGiaoVien(true) : manTaoHoSo(true);
       if (TK.hoSo.length === 1) return chonHoSo(TK.hoSo[0].hoSoId);
       manChonHoSo();
@@ -729,7 +730,26 @@
     laGiaoVien: function () { if (TK && !TK.giaoVien) { TK.giaoVien = true; luuTK(); veNut(); } } };
   var LA_TRANG_GV = /\/giao-vien\/(index\.html)?$/.test(location.pathname);
 
+  // ---------- Cổng đăng nhập (19/12/2026): chưa đăng nhập thì che cả trang ----------
+  function veCong(loi) {
+    var cong = document.querySelector('.tk-cong'), gc = document.getElementById('tk-cong-giau');
+    if (TK) { if (cong) cong.remove(); if (gc) gc.remove(); document.body.classList.remove('tk-bi-khoa'); return; }
+    if (!gc) { gc = document.createElement('style'); gc.id = 'tk-cong-giau'; gc.textContent = 'body>*:not(.tk-cong):not(.tk-pop):not(.tk-toast){visibility:hidden!important}'; document.head.appendChild(gc); }
+    if (!cong) { cong = document.createElement('div'); cong.className = 'tk-cong'; cong.setAttribute('role', 'alertdialog'); document.body.appendChild(cong); }
+    document.body.classList.add('tk-bi-khoa');
+    cong.innerHTML = '<div class="tk-khoa-in"><img class="tk-cong-logo" src="' + ROOT + 'assets/img/logo.webp" alt="" onerror="this.remove()">' +
+      '<h3>Chào mừng bạn đến với Tiếng Trung Diệu Kỳ</h3><p>Bạn đăng nhập bằng tài khoản Google để xem bài học, kho từ vựng và làm bài nhé. Đăng nhập một lần, đổi máy hay đổi điện thoại vẫn học tiếp được.</p>' +
+      (loi ? '<p class="tk-bao" style="margin-top:8px">⚠️ ' + esc(loi) + '</p>' : '') +
+      '<div class="tk-gbtn" style="margin:16px auto 6px;display:flex;justify-content:center"><span class="tk-cho">Đang tải nút đăng nhập Google…</span></div><p class="tk-bao" aria-live="polite"></p>' +
+      DU_LIEU.replace(/ <a [^>]*>Xem chi tiết<\/a>/, '') + '</div>';
+    taiGIS(function () {
+      var o = cong.querySelector('.tk-gbtn'); if (!o) return; o.innerHTML = '';
+      google.accounts.id.renderButton(o, { theme: 'filled_blue', size: 'large', text: 'signin_with', shape: 'pill', locale: 'vi', width: Math.min(300, o.clientWidth || 280) });
+    }, function () { var o = cong.querySelector('.tk-gbtn'); if (o) o.innerHTML = '<span class="tk-loi">Chưa tải được nút đăng nhập Google. Bạn kiểm tra mạng rồi <a href="javascript:location.reload()">tải lại trang</a> nhé.</span>'; });
+  }
+
   function batDau() {
+    veCong();
     veNut(); ganBaiLam(); veLop(); veNutNhan();
     if (!TK || LA_TRANG_GV) return;
     keoTin();                          // trang giáo viên: không hỏi hồ sơ học sinh

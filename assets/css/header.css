@@ -310,3 +310,8 @@ a.tk-btn{text-decoration:none;text-align:center;box-sizing:border-box}
   .header-top{flex-wrap:wrap;justify-content:center}
   .contact-block{flex-direction:row;align-items:center}
 }
+/* Cổng đăng nhập bắt buộc (19/12/2026) */
+.tk-cong{position:fixed;inset:0;z-index:3060;display:flex;align-items:center;justify-content:center;padding:16px;background:#faf7f0;overflow-y:auto}
+.tk-cong .tk-khoa-in{max-width:430px}
+.tk-cong-logo{width:76px;height:76px;object-fit:contain;display:block;margin:0 auto 4px}
+.tk-cong .tk-nho{margin-top:10px;font-size:12.5px;line-height:1.5;color:var(--muted,#7c7264);font-weight:600}

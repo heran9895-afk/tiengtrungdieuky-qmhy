@@ -58,6 +58,16 @@
     };
   } catch (e) {}
 })();
+/* Bắt buộc đăng nhập (19/12/2026): máy chưa có phiên đăng nhập thì giấu nội dung ngay từ đầu, tai-khoan.js hiện màn đăng nhập
+   (hoặc gỡ lớp giấu nếu web chưa bật đăng nhập). Lỡ tai-khoan.js không nạp được sau 8 giây: tự gỡ để trang không trắng mãi. */
+(function () {
+  var co = false; try { var t = JSON.parse(localStorage.getItem('qm-tk-v1')); co = !!(t && t.phien); } catch (e) {}
+  if (co) return;
+  var st = document.createElement('style'); st.id = 'tk-cong-giau';
+  st.textContent = 'body>*:not(.tk-cong):not(.tk-pop):not(.tk-toast){visibility:hidden!important}';
+  (document.head || document.documentElement).appendChild(st);
+  setTimeout(function () { if (!window.QM_TK_DA_NAP) { var s = document.getElementById('tk-cong-giau'); if (s) s.remove(); } }, 8000);
+})();
 /* Chế độ dạy trên lớp (mở từ tab "Dạy trên lớp" của trang giáo viên, trong khung iframe): ?day=1 ẩn header/chân trang cho rộng màn hình;
    &xemhs=1 = xem như học sinh (ẩn công cụ giáo viên). */
 (function () {
