@@ -271,7 +271,7 @@ DOAN_VAN = [
              {'vi': 'Hôm qua là thứ Bảy, tôi cũng đi làm.', 'zh': ['昨天是星期六，我也上班。']},
              {'vi': 'Ngày mai là ngày 13 tháng 10, là sinh nhật của em gái tôi.', 'zh': ['明天是十月十三号，是我妹妹的生日。'], 'goiY': ['号']},
              {'vi': 'Tôi biết nấu ăn. Tôi biết làm mì sợi, sủi cảo, cũng biết làm một vài món.', 'zh': ['我会做饭。我会做面条儿、饺子，也会做一些菜。'], 'goiY': ['面条儿', '一些']},
-             {'vi': 'Ngày mai tôi muốn làm sủi cảo, em gái tôi rất thích ăn sủi cảo.', 'zh': ['明天我想做饺子，我妹妹很喜欢吃饺子。']},
+             {'vi': 'Ngày mai tôi muốn gói sủi cảo, em gái tôi rất thích ăn sủi cảo.', 'zh': ['明天我想包饺子，我妹妹很喜欢吃饺子。']},
              {'vi': 'Mẹ tôi không biết làm sủi cảo, mẹ biết làm bánh bao.', 'zh': ['我妈妈不会做饺子，她会做包子。']},
              {'vi': 'Bố tôi không biết nấu ăn, ông chỉ thích ăn thôi!', 'zh': ['我爸爸不会做饭，他只喜欢吃！']}]},
     {'ma': 'd3',
