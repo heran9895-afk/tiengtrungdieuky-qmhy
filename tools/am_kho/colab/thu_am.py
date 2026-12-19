@@ -19,7 +19,7 @@ import collections, os, re, json, time, wave, base64, hashlib, subprocess, diffl
 
 CFG = dict(repo=None, work=None, asr=None, key=None, model=None, voice='Sulafat',
            usd_gio=0.81,        # giá ~0,81 USD / giờ âm thanh tới 31/12/2026 (gấp đôi từ 1/1/2027)
-           vnd_usd=26000, tran_kho=80, max_dong=44, max_chu=40, so_lan_thu_lai=2, kho='heran9895-afk/tiengtrungdieuky-qmhy')
+           vnd_usd=26000, tran_kho=100, max_dong=44, max_chu=40, so_lan_thu_lai=2, kho='heran9895-afk/tiengtrungdieuky-qmhy')
 SR = 24000
 API = 'https://generativelanguage.googleapis.com/v1beta/'
 
