@@ -173,6 +173,50 @@
   function dongMau(c) {
     return '<div class="kn-da-mau"><span class="hanzi">' + esc(c.h) + '</span>' + loa(c.h) + '<div class="kn-py nho">' + esc(c.p) + '</div><div class="kn-vi">' + esc(c.v) + '</div></div>';
   }
+  // ---- Máy nhận xét câu trả lời tự do (20/12/2026): chỉ ở trang đáp án cuối gói, không làm phân tán lúc làm bài ----
+  // Nghe bằng SpeechRecognition zh-CN → gửi máy chủ tài khoản (lệnh chamKN, Gemini gói miễn phí) → hiện nhận xét + câu sửa. Mỗi em tối đa 40 lượt/ngày.
+  var SR_KN = window.SpeechRecognition || window.webkitSpeechRecognition;
+  function deCuaCau(c) {
+    if (c.d === 'tu' || c.d === 'hinhTu') return 'Đặt câu với từ ' + c.tu + ' (' + c.tp + ')' + (c.d === 'hinhTu' ? ' theo nội dung tranh' : '');
+    if (c.d === 'hinh' || c.d === 'thuc') return 'Câu hỏi: ' + c.q;
+    if (c.d === 'doan') return c.de + (c.hoi ? ' — Câu hỏi định hướng: ' + c.hoi.map(function (h) { return h[0]; }).join(' ') : '');
+    return c.h;
+  }
+  function ganNhanXet(el, c) {
+    var dangNghe = null, chu = '';
+    var ve = function (noi) { el.innerHTML = '<div class="kn-nx-dau"><button type="button" class="kn-b nho" data-nx-b>🎤 Nói để máy nhận xét</button>' +
+      '<small>Máy nghe em trả lời rồi nhận xét (gợi ý của máy, cô sẽ xem lại).</small></div>' + (noi || ''); };
+    ve();
+    el.addEventListener('click', function (e) {
+      if (!e.target.closest('[data-nx-b]')) return;
+      if (dangNghe) { dangNghe.stop(); return; }
+      if (!(window.QM_TK && QM_TK.nguoiDung && QM_TK.nguoiDung())) { ve('<div class="kn-nx-kq">🔑 Em đăng nhập Google để dùng máy nhận xét nhé.</div>'); return; }
+      dungAm(); chu = '';
+      var r = new SR_KN(); r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; dangNghe = r;
+      var dai = c.d === 'doan' ? 90000 : 20000, hen = setTimeout(function () { try { r.stop(); } catch (x) {} }, dai);
+      var nut = function () { return el.querySelector('[data-nx-b]'); };
+      ve('<div class="kn-nx-kq">🎙️ Đang nghe… nói xong bấm <b>Dừng</b>.<div class="kn-nx-nghe"></div></div>'); nut().textContent = '⏹ Dừng';
+      r.onresult = function (ev) { var t = ''; for (var k = 0; k < ev.results.length; k++) t += ev.results[k][0].transcript; chu = t; var o = el.querySelector('.kn-nx-nghe'); if (o) o.textContent = t; };
+      r.onerror = function () {};
+      r.onend = function () {
+        clearTimeout(hen); dangNghe = null;
+        if (!chu.trim()) { ve('<div class="kn-nx-kq">Máy chưa nghe rõ, em bấm 🎤 nói lại to và rõ hơn nhé.</div>'); return; }
+        ve('<div class="kn-nx-kq"><div>Máy nghe được: <b class="hanzi">' + esc(chu) + '</b></div><div class="kn-nx-cho">⏳ Máy đang nhận xét…</div></div>');
+        var trang = location.pathname.replace(/^.*?chuong-trinh-hsk/, 'chuong-trinh-hsk');
+        QM_TK.goi('chamKN', { nghe: chu, dang: c.d, de: deCuaCau(c), mau: c.h, trinhDo: 'HSK 1', hoSoId: QM_TK.hoSoId(), trang: trang }).then(function (o) {
+          var n = o.nx || {}, mau = n.diem >= 8 ? '#1b7f3b' : n.diem >= 5 ? '#b7791f' : '#c0392b';
+          ve('<div class="kn-nx-kq"><div>Máy nghe được: <b class="hanzi">' + esc(chu) + '</b></div>' +
+            '<div class="kn-nx-diem" style="color:' + mau + '">' + (n.dat ? '✅' : '✍️') + ' ' + n.diem + '/10</div>' +
+            '<div>' + esc(n.nhanXet || '') + '</div>' +
+            (n.cauSua ? '<div class="kn-nx-sua">Gợi ý: <b class="hanzi">' + esc(n.cauSua) + '</b>' + loa(n.cauSua) + '<div class="kn-py nho">' + esc(n.pinyinSua || '') + '</div></div>' : '') +
+            '<small class="kn-nx-luot">Còn ' + (o.conLuot != null ? o.conLuot : '') + ' lượt máy nhận xét hôm nay.</small></div>');
+        }).catch(function (x) { ve('<div class="kn-nx-kq"><div>Máy nghe được: <b class="hanzi">' + esc(chu) + '</b></div><div>⚠️ ' + esc(x.message || 'Máy nhận xét chưa trả lời được') + '</div></div>'); });
+      };
+      try { r.start(); } catch (x) { dangNghe = null; ve('<div class="kn-nx-kq">Máy không bật được micro, em kiểm tra quyền micro nhé.</div>'); }
+    });
+  }
+  (function () { var st = document.createElement('style'); st.textContent = '.kn-nx{margin-top:8px;padding:8px 12px;border-radius:10px;background:#f3f8ff;border:1px dashed #6b9bd1}.kn-nx-dau{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.kn-nx-dau small,.kn-nx-luot{color:#7c7264;font-size:13px}.kn-nx-kq{margin-top:6px;line-height:1.6}.kn-nx-nghe{font-size:18px;color:#333}.kn-nx-diem{font-weight:700;font-size:18px}.kn-nx-sua{margin-top:4px;padding:6px 10px;background:#fff;border-radius:8px}.kn-nx-cho{color:#7c7264}'; document.head.appendChild(st); })();
+
   function veDapAn() {
     if (window.QM_PHAN) QM_PHAN.danhDau('xong');              // làm trọn một gói: phần Khẩu ngữ đã xong (để cô giao bài theo dõi)
     var ten = GD.ten ? esc(GD.ten) + ' đã làm xong ' : 'Đã làm xong ';
@@ -187,7 +231,8 @@
         if (d === 'hinh' || d === 'thuc') de = '<div class="kn-da-de">' + (d === 'hinh' && c.a && (C.filter(function (x) { return x.a === c.a; })[0] === c) ? anhHtml(c.a) : '') +
           'Câu hỏi: <b class="hanzi">' + esc(c.q) + '</b>' + loa(c.q) + '<div class="kn-py nho">' + esc(c.qp) + '</div></div>';
         if (d === 'doan') de = '<div class="kn-da-de">Đề: <b>' + esc(c.de) + '</b></div>';
-        return '<li>' + de + '<div class="kn-da-nhan">' + (d === 'thuc' || d === 'doan' ? 'Gợi ý trả lời (mỗi em nói theo thông tin của mình)' : 'Đáp án tham khảo') + '</div>' + dongMau(c) + '</li>';
+        return '<li>' + de + '<div class="kn-da-nhan">' + (d === 'thuc' || d === 'doan' ? 'Gợi ý trả lời (mỗi em nói theo thông tin của mình)' : 'Đáp án tham khảo') + '</div>' + dongMau(c) +
+          (SR_KN ? '<div class="kn-nx" data-nx="' + C.indexOf(c) + '"></div>' : '') + '</li>';
       }).join('') + '</ol></div>';
     }).join('');
     $('#knThe').innerHTML = '<div class="kn-ket"><h2>🎉 ' + ten + (laTongHop() ? 'Gói tổng hợp' : 'Gói ' + GD.goi) + '!</h2><p>Dưới đây là lời đề và đáp án tham khảo của cả gói. Bấm 🔊 để nghe lại.</p></div>' + noi +
@@ -200,6 +245,7 @@
       QM_CHAM.gan(el, { han: c.h, py: c.p, dai: (kq && kq.dai) || 3, kqSan: kq, am: mp && AM_RANH && AM_RANH[mp], lech: 0,
         mau: function () { return layMau(c.h); }, phatMau: function () { dungAm(); return phat1(c.h).catch(function () {}); } });
     });
+    $('#knThe').querySelectorAll('[data-nx]').forEach(function (el) { ganNhanXet(el, C[+el.getAttribute('data-nx')]); });
     $('#knLai').onclick = function () { if (laTongHop()) C = taoTongHop(); i = 0; KQ = {}; veCau(); };
     $('#knXongGoi').onclick = function () { if (GD.ten) danhXong(GD.ten, true); veChia(); };
   }
