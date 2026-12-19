@@ -8,7 +8,7 @@
   function luu(k, v) { try { localStorage.setItem('qm-ln-' + k, JSON.stringify(v)); } catch (e) {} }
   function doc(k, md) { try { var v = JSON.parse(localStorage.getItem('qm-ln-' + k)); return v == null ? md : v; } catch (e) { return md; } }
 
-  fetch(GOC + 'data/luyen-nghe.json?v=20261220a').then(function (r) { return r.json(); }).then(function (ds) {
+  fetch(GOC + 'data/luyen-nghe.json?v=20261220b').then(function (r) { return r.json(); }).then(function (ds) {
     var b = q && ds.filter(function (x) { return x.id === q; })[0];
     if (b) moBai(b, ds); else danhSach(ds);
   }).catch(function () { KHUNG.innerHTML = '<p class="ln-loi">Không tải được danh sách bài. Bạn thử tải lại trang nhé.</p>'; });
@@ -58,8 +58,8 @@
           '<div class="ln-d-py">' + esc(c.py) + '</div><div class="ln-d-han" data-i="' + k + '">' + hanHtml(c) + '</div><div class="ln-d-vi">' + esc(c.vi) + '</div><div class="ln-cham"></div></div></div>';
       }).join('') + '</div></div>' +
       (b.tu && b.tu.length ? '<div class="card ln-tu" id="ln-tu"><h2 class="ln-tu-tit">📚 Từ vựng trong bài</h2><div class="ln-tu-ds">' + b.tu.map(function (t, k) {
-        return '<div class="ln-tu-dong">' + (t.am ? '<button class="ln-tu-loa" data-tu="' + k + '" title="Nghe">🔊</button>' : '<span class="ln-tu-loa"></span>') +
-          '<div><div class="ln-tu-han">' + esc(t.han) + '</div><div class="ln-tu-py">' + esc(t.py) + '</div></div><div class="ln-tu-vi">' + esc(t.vi) + '</div></div>';
+        return '<button type="button" class="ln-tu-dong" data-tm="' + k + '"><span class="ln-tu-mo">›</span>' +
+          '<span><span class="ln-tu-han">' + esc(t.han) + '</span><span class="ln-tu-py">' + esc(t.py) + '</span></span><span class="ln-tu-vi">' + esc(t.vi) + '</span></button>';
       }).join('') + '</div></div>' : '') +
       (sau ? '<p class="ln-tiep"><a class="btn" href="?bai=' + sau.id + '">Bài tiếp: ' + esc(sau.zh) + ' ›</a></p>' : '');
 
@@ -69,24 +69,87 @@
       RUBY = RUBY || {}; if (c.han in RUBY) return RUBY[c.han];
       var ds = window.QM_THANH ? QM_THANH.tachAmTiet(c.py, c.han) : null, out = null;
       if (ds) {
-        var i = 0, chu = [].slice.call(c.han); out = '';
+        var i = 0, chu = [].slice.call(c.han), ph = []; out = '';
         for (var k = 0; k < chu.length; k++) {
           var ch = chu[k];
-          if (!/[\u3400-\u9fff\u3007]/.test(ch)) { out += '<span class="ln-dc">' + esc(ch) + '</span>'; continue; }
+          if (!/[\u3400-\u9fff\u3007]/.test(ch)) { ph[k] = '<span class="ln-dc">' + esc(ch) + '</span>'; continue; }
           var d = ds[i];
-          if (!d || d.c !== ch) { out = null; break; }
+          if (!d || d.c !== ch) { ph = null; break; }
           var py = d.py, er = /r$/.test(py) && chu[k + 1] === '儿' && d.t !== undefined && !/^er$/i.test(py);
-          out += '<ruby>' + esc(ch) + '<rt>' + esc(er ? py.slice(0, -1) : py) + '</rt></ruby>';
-          if (er) { out += '<ruby>儿<rt>r</rt></ruby>'; k++; }
+          ph[k] = '<ruby>' + esc(ch) + '<rt>' + esc(er ? py.slice(0, -1) : py) + '</rt></ruby>';
+          if (er) { ph[k + 1] = '<ruby>儿<rt>r</rt></ruby>'; k++; }
           i++;
         }
       }
+      if (ds) out = ph ? boc(ph, c.han) : null;
       return (RUBY[c.han] = out);
     }
-    function hanHtml(c) { var r = trenChu ? rubyCua(c) : null; return r || esc(c.han); }
+    // Từ mới của chủ đề (b.tu): bôi đỏ, gạch chân trong câu; bấm vào mở thẻ từ (lấy từ kho 9 cấp / Mở rộng)
+    function viTriTu(han) {
+      var dau = {}, phu = [], TU = b.tu || [];
+      TU.map(function (t, k) { return { t: t, k: k }; }).sort(function (x, y) { return y.t.han.length - x.t.han.length; }).forEach(function (o) {
+        var i = han.indexOf(o.t.han);
+        while (i >= 0) {
+          var trung = false; for (var j = i; j < i + o.t.han.length; j++) if (phu[j]) trung = true;
+          if (!trung) { dau[i] = { k: o.k, n: o.t.han.length }; for (j = i; j < i + o.t.han.length; j++) phu[j] = 1; }
+          i = han.indexOf(o.t.han, i + 1);
+        }
+      });
+      return dau;
+    }
+    function boc(parts, han) {                               // parts[i] = html của ký tự thứ i (theo mảng ký tự)
+      var dau = viTriTu(han), out = '';
+      for (var i = 0; i < parts.length; i++) {
+        var d = dau[i];
+        if (d) { out += '<span class="ln-tm" data-tm="' + d.k + '" role="button" tabindex="0">' + parts.slice(i, i + d.n).join('') + '</span>'; i += d.n - 1; }
+        else out += parts[i];
+      }
+      return out;
+    }
+    function hanHtml(c) {
+      var r = trenChu ? rubyCua(c) : null;
+      if (r) return r;
+      if (!(b.tu && b.tu.length)) return esc(c.han);
+      return boc([].map.call(c.han, function (ch) { return esc(ch); }), c.han);
+    }
     function veLaiHan() {
       KHUNG.querySelectorAll('.ln-d-han[data-i]').forEach(function (el) { el.innerHTML = hanHtml(C[+el.dataset.i]); });
       var c = C[Math.max(0, cur)]; if (c) $('.ln-han').innerHTML = hanHtml(c);
+    }
+    /* Thẻ từ: lấy từ kho (QM_TV của tu-vung-chung.js); kho chưa tải được thì hiện thông tin có sẵn trong bài */
+    var hopTu;
+    function moTheTu(k) {
+      var t = b.tu[k]; if (!t) return;
+      if (!hopTu) {
+        hopTu = document.createElement('div'); hopTu.className = 'tv-hop'; document.body.appendChild(hopTu);
+        hopTu.addEventListener('click', function (e) {
+          if (e.target === hopTu || e.target.closest('.tv-x')) { hopTu.classList.remove('on'); document.body.style.overflow = ''; if (window.QM_TV) QM_TV.dungDoc(); return; }
+          var m = e.target.closest('.tv-mo-py'); if (m) m.classList.toggle('hien');
+          var sk = e.target.closest('[data-tu-k]'); if (sk) moTheTu(+sk.dataset.tuK);
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && hopTu.classList.contains('on')) { hopTu.classList.remove('on'); document.body.style.overflow = ''; } });
+      }
+      var TV = window.QM_TV;
+      function ve(w) {
+        var loa = function (x, to, d) { return TV ? TV.nutLoa(x, to, d) : ''; };
+        w = w || { han: t.han, py: t.py, nghia: t.vi, hv: '', loai: '', cum: [], cau: [] };
+        var cap = t.cap === 'MR' ? 'Mở rộng' : 'HSK ' + t.cap;
+        hopTu.innerHTML = '<div class="tv-ct"><button type="button" class="tv-x" aria-label="Đóng">✕</button>' +
+          '<div class="tv-dau"><div class="tv-dau-chu"><div class="tv-ct-han hanzi">' + esc(w.han) + '</div>' + loa(w.han, true, w.doc) + '</div>' +
+          '<div class="tv-dau-tt"><div class="tv-ct-py">' + (TV ? TV.pyHtml(w.py) : esc(w.py)) + '</div><div class="tv-ct-nghia">' + esc(w.nghia || t.vi) + '</div>' +
+          '<div class="tv-the-tag">' + (w.hv ? '<span class="tag gold">Hán Việt: ' + esc(w.hv) + '</span>' : '') + (w.loai ? '<span class="tag">' + esc(w.loai) + '</span>' : '') +
+          '<span class="tag red">' + esc(cap) + '</span></div></div></div>' +
+          (w.cum && w.cum.length ? '<div class="tv-muc"><span class="tv-nhan">Cụm kết hợp</span><ul class="tv-cum">' + w.cum.map(function (c) {
+            return '<li>' + loa(c.han, false) + '<span class="tv-mo-py" tabindex="0"><span class="hanzi">' + esc(c.han) + '</span>' + (c.py ? '<i class="tv-py-an">' + esc(c.py) + '</i>' : '') + '</span></li>'; }).join('') + '</ul></div>' : '') +
+          (w.cau && w.cau.length ? '<div class="tv-muc"><span class="tv-nhan">Câu ví dụ</span><ol class="tv-cau">' + w.cau.map(function (c) {
+            return '<li>' + loa(c.han, false, c.doc) + '<div class="tv-mo-py" tabindex="0"><div class="hanzi">' + esc(c.han) + '</div>' + (c.py ? '<div class="tv-cau-py tv-py-an">' + esc(c.py) + '</div>' : '') + (c.viet ? '<div class="tv-cau-viet tv-py-an">' + esc(c.viet) + '</div>' : '') + '</div></li>'; }).join('') + '</ol></div>' : '') +
+          ((w.cum && w.cum.length) || (w.cau && w.cau.length) ? '<p class="tv-goi-y">👆 Bấm vào cụm từ, câu để xem phiên âm và nghĩa</p>' : '') +
+          '<div class="tv-dieu-huong"><button type="button" class="tv-truoc" data-tu-k="' + ((k - 1 + b.tu.length) % b.tu.length) + '">‹ Từ trước</button><span>' + (k + 1) + ' / ' + b.tu.length +
+          '</span><button type="button" class="tv-sau" data-tu-k="' + ((k + 1) % b.tu.length) + '">Từ sau ›</button></div></div>';
+        hopTu.classList.add('on'); document.body.style.overflow = 'hidden';
+      }
+      ve(null);
+      if (TV && t.cap) TV.taiCap(t.cap).then(function (ds) { var w = ds.filter(function (x) { return x.ma === t.ma; })[0]; if (w && hopTu.classList.contains('on')) ve(w); }).catch(function () {});
     }
     var $ = function (s) { return KHUNG.querySelector(s); }, dong = KHUNG.querySelectorAll('.ln-dong');
     var GOIY = { thuong: 'Nghe liền mạch cả bài. Bấm vào câu bất kỳ để nghe từ câu đó.',
@@ -163,8 +226,8 @@
 
     KHUNG.addEventListener('click', function (e) {
       if (e.target.closest('.ln-cham')) return;
-      var tl = e.target.closest('.ln-tu-loa[data-tu]');
-      if (tl) { am.pause(); clearTimeout(cho); cho = null; try { (window._lnTu = window._lnTu || new Audio()).src = GOC + b.tu[+tl.dataset.tu].am; window._lnTu.play(); } catch (er) {} return; }
+      var tm = e.target.closest('[data-tm]');
+      if (tm) { e.stopPropagation(); am.pause(); clearTimeout(cho); cho = null; $('.ln-noi').classList.remove('ln-den-luot'); moTheTu(+tm.dataset.tm); return; }
       var x = e.target.closest('button, .ln-dong'); if (!x) return;
       if (x.classList.contains('ln-dong')) return nhay(+x.dataset.i, true);
       if (x.dataset.l === 'choi') {
@@ -186,6 +249,7 @@
     });
     document.addEventListener('keydown', function (e) {
       if (e.target.closest('input, textarea')) return;
+      if (e.target.closest && e.target.closest('.ln-tm') && (e.key === 'Enter')) { e.preventDefault(); e.target.closest('.ln-tm').click(); return; }
       if (e.code === 'Space') { e.preventDefault(); $('[data-l=choi]').click(); }
       if (e.code === 'ArrowLeft') nhay(cur - 1, true);
       if (e.code === 'ArrowRight') nhay(cur + 1, true);

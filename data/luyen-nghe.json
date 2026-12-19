@@ -3397,6 +3397,148 @@
      11.18
     ]
    }
+  ],
+  "tu": [
+   {
+    "han": "放松身心",
+    "py": "fàngsōng shēnxīn",
+    "vi": "thư giãn thể chất và tinh thần",
+    "cap": "MR",
+    "ma": "MR-0468"
+   },
+   {
+    "han": "节假日",
+    "py": "jiéjiàrì",
+    "vi": "ngày nghỉ lễ",
+    "cap": "6",
+    "ma": "6-0444"
+   },
+   {
+    "han": "前往",
+    "py": "qiánwǎng",
+    "vi": "đi đến, hướng đến",
+    "cap": "3",
+    "ma": "3-0553"
+   },
+   {
+    "han": "自然风光",
+    "py": "zìrán fēngguāng",
+    "vi": "cảnh quan thiên nhiên",
+    "cap": "MR",
+    "ma": "MR-0469"
+   },
+   {
+    "han": "开阔眼界",
+    "py": "kāikuò yǎnjiè",
+    "vi": "mở rộng tầm nhìn",
+    "cap": "MR",
+    "ma": "MR-0470"
+   },
+   {
+    "han": "人生经历",
+    "py": "rénshēng jīnglì",
+    "vi": "trải nghiệm cuộc sống",
+    "cap": "MR",
+    "ma": "MR-0471"
+   },
+   {
+    "han": "接触",
+    "py": "jiēchù",
+    "vi": "tiếp xúc",
+    "cap": "5",
+    "ma": "5-0397"
+   },
+   {
+    "han": "习俗",
+    "py": "xísú",
+    "vi": "phong tục, tập quán",
+    "cap": "7-9",
+    "ma": "79-4423"
+   },
+   {
+    "han": "居民",
+    "py": "jūmín",
+    "vi": "cư dân",
+    "cap": "4",
+    "ma": "4-0420"
+   },
+   {
+    "han": "亲身体验",
+    "py": "qīnshēn tǐyàn",
+    "vi": "trải nghiệm trực tiếp",
+    "cap": "MR",
+    "ma": "MR-0472"
+   },
+   {
+    "han": "生动",
+    "py": "shēngdòng",
+    "vi": "sinh động",
+    "cap": "3",
+    "ma": "3-0630"
+   },
+   {
+    "han": "深刻",
+    "py": "shēnkè",
+    "vi": "sâu sắc",
+    "cap": "3",
+    "ma": "3-0624"
+   },
+   {
+    "han": "住宿",
+    "py": "zhùsù",
+    "vi": "lưu trú, chỗ ở",
+    "cap": "7-9",
+    "ma": "79-5466"
+   },
+   {
+    "han": "旅途",
+    "py": "lǚtú",
+    "vi": "hành trình, chuyến đi",
+    "cap": "7-9",
+    "ma": "79-2727"
+   },
+   {
+    "han": "环节",
+    "py": "huánjié",
+    "vi": "khâu, công đoạn",
+    "cap": "5",
+    "ma": "5-0334"
+   },
+   {
+    "han": "应变能力",
+    "py": "yìngbiàn nénglì",
+    "vi": "khả năng ứng biến",
+    "cap": "MR",
+    "ma": "MR-0473"
+   },
+   {
+    "han": "语言障碍",
+    "py": "yǔyán zhàng'ài",
+    "vi": "rào cản ngôn ngữ",
+    "cap": "MR",
+    "ma": "MR-0474"
+   },
+   {
+    "han": "忽略",
+    "py": "hūlüè",
+    "vi": "bỏ qua, xem nhẹ",
+    "cap": "6",
+    "ma": "6-0382"
+   },
+   {
+    "han": "展示",
+    "py": "zhǎnshì",
+    "vi": "thể hiện, trưng bày",
+    "cap": "5",
+    "ma": "5-0972"
+   },
+   {
+    "han": "审视",
+    "py": "shěnshì",
+    "vi": "xem xét, nhìn nhận kỹ lưỡng",
+    "cap": "7-9",
+    "ma": "79-3639"
+   }
   ]
  },
  {
@@ -4129,6 +4271,148 @@
      9.78,
      9.91
     ]
+   }
+  ],
+  "tu": [
+   {
+    "han": "居住环境",
+    "py": "jūzhù huánjìng",
+    "vi": "môi trường cư trú",
+    "cap": "MR",
+    "ma": "MR-0475"
+   },
+   {
+    "han": "社会资源",
+    "py": "shèhuì zīyuán",
+    "vi": "nguồn lực xã hội",
+    "cap": "MR",
+    "ma": "MR-0476"
+   },
+   {
+    "han": "乡村",
+    "py": "xiāngcūn",
+    "vi": "nông thôn, làng quê",
+    "cap": "5",
+    "ma": "5-0824"
+   },
+   {
+    "han": "缓慢",
+    "py": "huǎnmàn",
+    "vi": "chậm rãi",
+    "cap": "7-9",
+    "ma": "79-1757"
+   },
+   {
+    "han": "特色",
+    "py": "tèsè",
+    "vi": "nét đặc trưng",
+    "cap": "3",
+    "ma": "3-0698"
+   },
+   {
+    "han": "人群",
+    "py": "rénqún",
+    "vi": "nhóm người",
+    "cap": "3",
+    "ma": "3-0591"
+   },
+   {
+    "han": "完善",
+    "py": "wánshàn",
+    "vi": "hoàn thiện",
+    "cap": "3",
+    "ma": "3-0744"
+   },
+   {
+    "han": "医疗条件",
+    "py": "yīliáo tiáojiàn",
+    "vi": "điều kiện y tế",
+    "cap": "MR",
+    "ma": "MR-0477"
+   },
+   {
+    "han": "就业机会",
+    "py": "jiùyè jīhuì",
+    "vi": "cơ hội việc làm",
+    "cap": "MR",
+    "ma": "MR-0478"
+   },
+   {
+    "han": "娱乐设施",
+    "py": "yúlè shèshī",
+    "vi": "cơ sở giải trí",
+    "cap": "MR",
+    "ma": "MR-0479"
+   },
+   {
+    "han": "多样化",
+    "py": "duōyànghuà",
+    "vi": "đa dạng hóa",
+    "cap": "MR",
+    "ma": "MR-0480"
+   },
+   {
+    "han": "伴随",
+    "py": "bànsuí",
+    "vi": "đi kèm, song hành",
+    "cap": "7-9",
+    "ma": "79-0081"
+   },
+   {
+    "han": "拥挤",
+    "py": "yōngjǐ",
+    "vi": "đông đúc, chen chúc",
+    "cap": "7-9",
+    "ma": "79-5027"
+   },
+   {
+    "han": "职场",
+    "py": "zhíchǎng",
+    "vi": "môi trường làm việc",
+    "cap": "MR",
+    "ma": "MR-0481"
+   },
+   {
+    "han": "处于",
+    "py": "chǔyú",
+    "vi": "ở trong trạng thái nào đó",
+    "cap": "4",
+    "ma": "4-0111"
+   },
+   {
+    "han": "清新",
+    "py": "qīngxīn",
+    "vi": "trong lành, tươi mát",
+    "cap": "7-9",
+    "ma": "79-3344"
+   },
+   {
+    "han": "喧嚣",
+    "py": "xuānxiāo",
+    "vi": "sự ồn ào, náo nhiệt",
+    "cap": "MR",
+    "ma": "MR-0482"
+   },
+   {
+    "han": "公共服务",
+    "py": "gōnggòng fúwù",
+    "vi": "dịch vụ công",
+    "cap": "MR",
+    "ma": "MR-0483"
+   },
+   {
+    "han": "城乡",
+    "py": "chéng xiāng",
+    "vi": "thành thị và nông thôn",
+    "cap": "6",
+    "ma": "6-0128"
+   },
+   {
+    "han": "灵活",
+    "py": "línghuó",
+    "vi": "linh hoạt",
+    "cap": "6",
+    "ma": "6-0549"
    }
   ]
  },
@@ -4870,6 +5154,148 @@
      4.73
     ]
    }
+  ],
+  "tu": [
+   {
+    "han": "渠道",
+    "py": "qúdào",
+    "vi": "kênh, phương thức tiếp cận",
+    "cap": "6",
+    "ma": "6-0673"
+   },
+   {
+    "han": "获取",
+    "py": "huòqǔ",
+    "vi": "thu nhận, có được",
+    "cap": "4",
+    "ma": "4-0348"
+   },
+   {
+    "han": "零散",
+    "py": "língsǎn",
+    "vi": "rời rạc, lẻ tẻ",
+    "cap": "MR",
+    "ma": "MR-0484"
+   },
+   {
+    "han": "浏览",
+    "py": "liúlǎn",
+    "vi": "xem lướt, đọc lướt",
+    "cap": "7-9",
+    "ma": "79-2676"
+   },
+   {
+    "han": "静下心来",
+    "py": "jìng xià xīn lái",
+    "vi": "tĩnh tâm, bình tâm lại",
+    "cap": "MR",
+    "ma": "MR-0485"
+   },
+   {
+    "han": "范围",
+    "py": "fànwéi",
+    "vi": "phạm vi",
+    "cap": "3",
+    "ma": "3-0184"
+   },
+   {
+    "han": "书籍",
+    "py": "shūjí",
+    "vi": "sách vở",
+    "cap": "7-9",
+    "ma": "79-3801"
+   },
+   {
+    "han": "领域",
+    "py": "lǐngyù",
+    "vi": "lĩnh vực",
+    "cap": "7-9",
+    "ma": "79-2673"
+   },
+   {
+    "han": "突破",
+    "py": "tūpò",
+    "vi": "đột phá, vượt qua",
+    "cap": "5",
+    "ma": "5-0770"
+   },
+   {
+    "han": "限制",
+    "py": "xiànzhì",
+    "vi": "giới hạn, hạn chế",
+    "cap": "4",
+    "ma": "4-0796"
+   },
+   {
+    "han": "全面",
+    "py": "quánmiàn",
+    "vi": "toàn diện",
+    "cap": "3",
+    "ma": "3-0574"
+   },
+   {
+    "han": "独立思考",
+    "py": "dúlì sīkǎo",
+    "vi": "tư duy độc lập",
+    "cap": "MR",
+    "ma": "MR-0486"
+   },
+   {
+    "han": "精力",
+    "py": "jīnglì",
+    "vi": "tinh lực, sức lực",
+    "cap": "4",
+    "ma": "4-0414"
+   },
+   {
+    "han": "逻辑思维",
+    "py": "luó·jí sīwéi",
+    "vi": "tư duy logic",
+    "cap": "MR",
+    "ma": "MR-0487"
+   },
+   {
+    "han": "语言表达",
+    "py": "yǔyán biǎodá",
+    "vi": "biểu đạt ngôn ngữ",
+    "cap": "MR",
+    "ma": "MR-0488"
+   },
+   {
+    "han": "烦恼",
+    "py": "fánnǎo",
+    "vi": "phiền muộn, lo lắng",
+    "cap": "7-9",
+    "ma": "79-1043"
+   },
+   {
+    "han": "启发",
+    "py": "qǐfā",
+    "vi": "gợi mở, khơi gợi",
+    "cap": "5",
+    "ma": "5-0573"
+   },
+   {
+    "han": "包容心",
+    "py": "bāoróngxīn",
+    "vi": "lòng bao dung",
+    "cap": "MR",
+    "ma": "MR-0489"
+   },
+   {
+    "han": "运用",
+    "py": "yùnyòng",
+    "vi": "vận dụng",
+    "cap": "4",
+    "ma": "4-0921"
+   },
+   {
+    "han": "财富",
+    "py": "cáifù",
+    "vi": "tài sản, của cải",
+    "cap": "4",
+    "ma": "4-0062"
+   }
   ]
  },
  {
@@ -5507,121 +5933,141 @@
     "han": "消费观念",
     "py": "xiāofèi guānniàn",
     "vi": "quan niệm tiêu dùng",
-    "am": "assets/am/tu/26d3b9918e.mp3"
+    "cap": "MR",
+    "ma": "MR-0490"
    },
    {
     "han": "实用性",
     "py": "shíyòngxìng",
     "vi": "tính thiết thực",
-    "am": "assets/am/tu/42f24492af.mp3"
+    "cap": "MR",
+    "ma": "MR-0491"
    },
    {
     "han": "情感体验",
     "py": "qínggǎn tǐyàn",
     "vi": "trải nghiệm cảm xúc",
-    "am": "assets/am/tu/68e6dbf7a0.mp3"
+    "cap": "MR",
+    "ma": "MR-0492"
    },
    {
     "han": "精神满足",
     "py": "jīngshén mǎnzú",
     "vi": "sự thỏa mãn về tinh thần",
-    "am": "assets/am/tu/0145768055.mp3"
+    "cap": "MR",
+    "ma": "MR-0493"
    },
    {
     "han": "展览",
     "py": "zhǎnlǎn",
     "vi": "triển lãm",
-    "am": "assets/am/tu/4932ee5775.mp3"
+    "cap": "5",
+    "ma": "5-0971"
    },
    {
     "han": "昂贵",
     "py": "ángguì",
     "vi": "đắt đỏ",
-    "am": "assets/am/tu/99d9931be8.mp3"
+    "cap": "7-9",
+    "ma": "79-0029"
    },
    {
     "han": "付费",
     "py": "fùfèi",
     "vi": "trả phí, chi trả",
-    "am": "assets/am/tu/310f84dcc8.mp3"
+    "cap": "7-9",
+    "ma": "79-1206"
    },
    {
     "han": "理性消费",
     "py": "lǐxìng xiāofèi",
     "vi": "tiêu dùng lý trí",
-    "am": "assets/am/tu/5b8d093c30.mp3"
+    "cap": "MR",
+    "ma": "MR-0494"
    },
    {
     "han": "上涨",
     "py": "shàngzhǎng",
     "vi": "tăng lên",
-    "am": "assets/am/tu/b7b0e38c9d.mp3"
+    "cap": "5",
+    "ma": "5-0650"
    },
    {
     "han": "不确定性",
     "py": "búquèdìngxìng",
     "vi": "tính bất định",
-    "am": "assets/am/tu/c02847be7e.mp3"
+    "cap": "MR",
+    "ma": "MR-0495"
    },
    {
     "han": "制定",
     "py": "zhìdìng",
     "vi": "xây dựng, đề ra",
-    "am": "assets/am/tu/5635f00627.mp3"
+    "cap": "3",
+    "ma": "3-0922"
    },
    {
     "han": "开支",
     "py": "kāizhī",
     "vi": "khoản chi tiêu",
-    "am": "assets/am/tu/78d078e8d5.mp3"
+    "cap": "7-9",
+    "ma": "79-2347"
    },
    {
     "han": "储蓄",
     "py": "chǔxù",
     "vi": "tiết kiệm, tích lũy tiền",
-    "am": "assets/am/tu/c86ed50924.mp3"
+    "cap": "7-9",
+    "ma": "79-0570"
    },
    {
     "han": "盲目",
     "py": "mángmù",
     "vi": "mù quáng",
-    "am": "assets/am/tu/980a301157.mp3"
+    "cap": "7-9",
+    "ma": "79-2796"
    },
    {
     "han": "性价比",
     "py": "xìngjiàbǐ",
     "vi": "tỷ lệ giữa chất lượng và giá cả",
-    "am": "assets/am/tu/8f5f7c1bc4.mp3"
+    "cap": "7-9",
+    "ma": "79-4654"
    },
    {
     "han": "消费行为",
     "py": "xiāofèi xíngwéi",
     "vi": "hành vi tiêu dùng",
-    "am": "assets/am/tu/b8bbb958bc.mp3"
+    "cap": "MR",
+    "ma": "MR-0496"
    },
    {
     "han": "激发",
     "py": "jīfā",
     "vi": "kích thích, khơi dậy",
-    "am": "assets/am/tu/11149d3aa4.mp3"
+    "cap": "7-9",
+    "ma": "79-1866"
    },
    {
     "han": "冲动消费",
     "py": "chōngdòng xiāofèi",
     "vi": "tiêu dùng bốc đồng",
-    "am": "assets/am/tu/5d266d72ea.mp3"
+    "cap": "MR",
+    "ma": "MR-0497"
    },
    {
     "han": "财务规划",
     "py": "cáiwù guīhuà",
     "vi": "hoạch định tài chính",
-    "am": "assets/am/tu/d0fb3924db.mp3"
+    "cap": "MR",
+    "ma": "MR-0498"
    },
    {
     "han": "经济能力",
     "py": "jīngjì nénglì",
     "vi": "khả năng tài chính",
-    "am": "assets/am/tu/accf1704a6.mp3"
+    "cap": "MR",
+    "ma": "MR-0499"
    }
   ],
   "nguon": "Hán ngữ Tuệ Văn"
