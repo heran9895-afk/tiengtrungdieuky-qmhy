@@ -1187,6 +1187,9 @@ def bang_nghe(cap, tu, den, tat_ca=False):
     ve()
 
 
+THU_LAI_CHU = {'涨'}   # 涨 → 掌 / 丈 (21/12/2026)
+
+
 def thu_lai_da_chon(cap, tu, den):
     D = thu_muc(cap, tu, den); ds = _doc(D + 'ds.json'); dot = 'cap-%s_%04d-%04d' % (cap, tu, den)
     # Mục có dãy số (一→幺) hoặc 广 thu từ trước khi có cách gửi mới mà máy cho qua: tự thu lại một lần
@@ -1194,6 +1197,11 @@ def thu_lai_da_chon(cap, tu, den):
     for it in ds:
         if it.get('file') and not it.get('tts2') and it.get('text') not in DA_SUA and doc_tts(it['text']) != it['text'] and it.get('quyet') != 'thu_lai':
             it['quyet'] = 'thu_lai'; it['ghi_chu'] = it.get('ghi_chu') or ''
+    # 21/12/2026: thu lại MỘT lần mọi mục có chữ trong THU_LAI_CHU (đã có file từ trước khi có quy tắc gửi chữ mới), dù đã đẩy
+    for it in ds:
+        if it.get('file') and any(c in it['text'] for c in THU_LAI_CHU) and not it.get('lai_chu') and it.get('quyet') != 'thu_lai':
+            it['lai_chu'] = True; it['quyet'] = 'thu_lai'; it['ghi_chu'] = ''
+            if 'cô báo sai / cụt: nghe lại' not in (it.get('co') or []): it['co'] = (it.get('co') or []) + ['cô báo sai / cụt: nghe lại']
     if str(cap) == '7-9':
         for it in ds:
             if not it.get('file'): continue
