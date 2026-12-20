@@ -975,9 +975,9 @@ def thu_lai_nhom(D, its, dot, ep=False):
     it0 = its[0]; typ = 'chu' if it0['typ'] == 'chu' else it0['typ']; giong = it0.get('giong', 'Sulafat')
     st = tao_style(its, typ, giong=giong).replace('Pronunciation of the lines, in the same order:',
                                                     'The list is read twice (two rounds). Pronunciation of the lines of each round, in order:')
-    dk = sorted({c for it in its for c in chu_doc_khac(it['text'])})
+    dk = sorted({c for it in its for c in chu_doc_khac(doc_tts(it['text']))})   # 20/12/2026: Style cũng dùng chữ GỬI (doc_tts), không lộ chữ gốc 逮/好好
     if dk: st += '\nPay attention to: ' + ', '.join(dk) + ' (read as in the pinyin above).'
-    gc = [(it['text'], it.get('ghi_chu', '').strip()) for it in its if it.get('ghi_chu', '').strip()]
+    gc = [(doc_tts(it['text']), doc_tts(it.get('ghi_chu', '').strip())) for it in its if it.get('ghi_chu', '').strip()]
     if gc: st += '\nTeacher notes (follow exactly): ' + '; '.join('%s: %s' % x for x in gc)
     # mục có "……" ở giữa (像……似的): Gemini hay nuốt chữ đầu hoặc đọc chữ đầu quá ngắn, sổ lại tưởng là tiếng thở rồi bỏ
     ell = [it['text'] for it in its if '……' in it['text'].strip('…')]
