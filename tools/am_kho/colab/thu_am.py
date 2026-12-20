@@ -351,7 +351,9 @@ DONG_AM_GUI = [('卑鄙', '卑比'),            # bēibǐ (Gemini đọc bēibī
                ('剥橘子', '包橘子'), ('剥花生', '包花生'), ('剥虾', '包虾'), ('剥得', '包得'),   # 剥 bāo (Gemini đọc bō); 剥夺/剥削 giữ bō
                ('好好', '毫好'),
                ('逮捕', '待补'),
-               ('高涨', '高掌')]   # 涨 zhǎng (Gemini đọc zhàng), cô báo 21/12/2026   # 逮捕 dàibǔ: 代捕 vẫn bị đọc dái (Gemini nhận ra là 逮捕) → 待补 (từ thật, đọc dàibǔ), cô báo 20/12/2026   # 好好 háohǎo (Gemini đọc hǎohāo), cô báo 20/12/2026; cách này đã dùng cho video shadowing
+               ('高涨', '高掌'),
+               ('脸涨', '脸丈'), ('脑涨', '脑丈'), ('涨大', '丈大'), ('涨红', '丈红'),   # 涨 zhàng (phồng, đỏ bừng): gửi 丈
+               ('涨', '掌')]   # các chỗ còn lại 涨 zhǎng (giá, nước, nhiệt tình dâng lên): Gemini hay đọc zhàng/zhāng → gửi 掌 (cô hỏi 21/12/2026)   # 涨 zhǎng (Gemini đọc zhàng), cô báo 21/12/2026   # 逮捕 dàibǔ: 代捕 vẫn bị đọc dái (Gemini nhận ra là 逮捕) → 待补 (từ thật, đọc dàibǔ), cô báo 20/12/2026   # 好好 háohǎo (Gemini đọc hǎohāo), cô báo 20/12/2026; cách này đã dùng cho video shadowing
 # Mục HSK 7–9 phải thu lại (thu ở ô 5 cùng các mục cô chọn): chữ cuối bị cụt mà cắt lại không cứu được, và các mục có chữ trên
 EP_79 = {'非得去', '遏制', '妒忌', '大款', '蠢事', '点子', '赏赐', '感到胆怯', '沉着冷静', '毫不胆怯', '出点子', '好点子',
          '财政赤字', '公司董事', '担任董事', '房间布局', '敦厚老实', '模样标致'}
