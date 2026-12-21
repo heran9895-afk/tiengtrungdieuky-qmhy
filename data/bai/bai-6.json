@@ -99,7 +99,7 @@
    "Nghĩa tiếng Việt": "đi",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "去学汉语 | qù xué Hànyǔ\n去上班 | qù shàngbān\n去做饭 | qù zuò fàn",
+   "Cụm từ": "去学汉语 | qù xué Hànyǔ\n去上班 | qù shàngbān\n去做饭 | qù zuòfàn",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "爸爸去上班了。",
@@ -162,7 +162,7 @@
    "Nghĩa tiếng Việt": "đánh; gọi (điện thoại)",
    "Cấp HSK": "1",
    "Thuận bút": "打",
-   "Cụm từ": "打电话 | dǎ diànhuà\n打车 | dǎ chē\n不打电话 | bù dǎ diànhuà",
+   "Cụm từ": "打电话 | dǎ diànhuà\n打车 | dǎchē\n不打电话 | bù dǎ diànhuà",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我想给他打电话。",
@@ -233,7 +233,7 @@
    "Nghĩa câu 1": "A: Ngày mai các bạn đi đâu?\nB: Chúng tôi đi Trung Quốc.",
    "Đọc câu 1": "assets/am/nam1/8632543333.mp3|assets/am/cau/e7259293df.mp3",
    "Câu 2": "你想去哪里吃饭？",
-   "Pinyin câu 2": "Nǐ xiǎng qù nǎlǐ chī fàn?",
+   "Pinyin câu 2": "Nǐ xiǎng qù nǎlǐ chīfàn?",
    "Nghĩa câu 2": "Bạn muốn đi đâu ăn cơm?",
    "Đọc câu 2": ""
   },
@@ -414,11 +414,11 @@
    "Nghĩa tiếng Việt": "ăn",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "吃饭 | chī fàn\n吃什么 | chī shénme\n想吃饺子 | xiǎng chī jiǎozi",
+   "Cụm từ": "吃饭 | chīfàn\n吃什么 | chī shénme\n想吃饺子 | xiǎng chī jiǎozi",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你们去哪儿吃饭？\nB：我们去饭店吃饭。",
-   "Pinyin câu 1": "A: Nǐmen qù nǎr chī fàn?\nB: Wǒmen qù fàndiàn chī fàn.",
+   "Pinyin câu 1": "A: Nǐmen qù nǎr chīfàn?\nB: Wǒmen qù fàndiàn chīfàn.",
    "Nghĩa câu 1": "A: Các bạn đi đâu ăn cơm?\nB: Chúng tôi đến nhà hàng ăn cơm.",
    "Đọc câu 1": "assets/am/nam1/1bdb4a8401.mp3|assets/am/cau/76dcf9fa5e.mp3",
    "Câu 2": "我不想吃面包，想吃饺子。",
@@ -855,7 +855,7 @@
    "Nghĩa tiếng Việt": "mở; lái (xe)",
    "Cấp HSK": "1",
    "Thuận bút": "开",
-   "Cụm từ": "开车 | kāi chē\n开车去 | kāi chē qù\n开车去上班 | kāi chē qù shàngbān",
+   "Cụm từ": "开车 | kāichē\n开车去 | kāichē qù\n开车去上班 | kāichē qù shàngbān",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "他们开车去饭店吃饭。",
@@ -3354,7 +3354,7 @@
    "nhieu": [
     [
      "我很喜欢吃饭。",
-     "Wǒ hěn xǐhuan chī fàn.",
+     "Wǒ hěn xǐhuan chīfàn.",
      ""
     ],
     [
@@ -4457,7 +4457,7 @@
     },
     {
      "han": "好的，我打车。",
-     "py": "Hǎo de, wǒ dǎ chē.",
+     "py": "Hǎo de, wǒ dǎchē.",
      "viet": "Được, mình gọi xe.",
      "doc": "assets/am/nam1/07090c357b.mp3"
     }

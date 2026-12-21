@@ -116,7 +116,7 @@ BAI += [
   phan(P_D2, 'doc-ghep', [
     C('d2-1', '今天几月几号？', 'Jīntiān jǐ yuè jǐ hào?', 'B', 'Hôm nay là ngày mấy tháng mấy?'),
     C('d2-2', '明天星期几？', 'Míngtiān xīngqī jǐ?', 'D', 'Ngày mai là thứ mấy?'),
-    C('d2-3', '你会做饭吗？', 'Nǐ huì zuò fàn ma?', 'A', 'Bạn có biết nấu cơm không?'),
+    C('d2-3', '你会做饭吗？', 'Nǐ huì zuòfàn ma?', 'A', 'Bạn có biết nấu cơm không?'),
     C('d2-4', '这些包子好吃吗？', 'Zhèxiē bāozi hǎochī ma?', 'F', 'Mấy cái bánh bao này có ngon không?'),
     C('d2-5', '你哪天上班？', 'Nǐ nǎ tiān shàngbān?', 'C', 'Bạn đi làm vào hôm nào?')],
     luaChon=[L('A', '会，我会做面条儿。', 'Huì, wǒ huì zuò miàntiáor.'), L('B', '今天十一月五号。', 'Jīntiān shíyī yuè wǔ hào.'), L('C', '我星期一上班。', 'Wǒ xīngqīyī shàngbān.'),
@@ -125,7 +125,7 @@ BAI += [
     C('d3-1', '这（　）饺子是我妈妈做的。', 'Zhè (　) jiǎozi shì wǒ māma zuò de.', 'C', 'Mấy cái sủi cảo này là mẹ tôi làm.'),
     C('d3-2', '我有一（　）新电脑。', 'Wǒ yǒu yì (　) xīn diànnǎo.', 'E', 'Tôi có một chiếc máy tính mới.'),
     C('d3-3', '今天十月一（　）。', 'Jīntiān shí yuè yī (　).', 'D', 'Hôm nay là ngày mùng một tháng mười.'),
-    C('d3-4', '你（　）做饭吗？', 'Nǐ (　) zuò fàn ma?', 'A', 'Bạn có biết nấu cơm không?'),
+    C('d3-4', '你（　）做饭吗？', 'Nǐ (　) zuòfàn ma?', 'A', 'Bạn có biết nấu cơm không?'),
     C('d3-5', '这个面包（　）好吃！', 'Zhège miànbāo (　) hǎochī!', 'B', 'Cái bánh mì này ngon thật!')],
     luaChon=[L('A', '会', 'huì'), L('B', '真', 'zhēn'), L('C', '些', 'xiē'), L('D', '号', 'hào'), L('E', '台', 'tái'), L('F', '天', 'tiān')]),
   phan(P_D4, 'doc-hoi', [
@@ -182,7 +182,7 @@ NGHE = {
     N1('n1-3', '做饭', 'zuò fàn', [T('A', 'b5-nau-an', 'Nấu ăn trong bếp'), T('B', 'b5-nghi-ngoi', 'Nằm nghỉ trên sofa'), T('C', 'b4-dong-nghiep', 'Làm việc ở văn phòng')], 'A', 'nấu cơm')]),
   phan(P_N2, 'nghe', [
     N2('n2-1', '今天几号？', 'Jīntiān jǐ hào?', [L('A', '星期三', 'xīngqīsān'), L('B', '十五号', 'shíwǔ hào'), L('C', '三个', 'sān ge')], 'B', 'Hôm nay ngày mấy?'),
-    N2('n2-2', '你会做饭吗？', 'Nǐ huì zuò fàn ma?', [L('A', '会，我会做饺子。', 'Huì, wǒ huì zuò jiǎozi.'), L('B', '我很喜欢。', 'Wǒ hěn xǐhuan.'), L('C', '今天是我的生日。', 'Jīntiān shì wǒ de shēngrì.')], 'A', 'Bạn có biết nấu cơm không?'),
+    N2('n2-2', '你会做饭吗？', 'Nǐ huì zuòfàn ma?', [L('A', '会，我会做饺子。', 'Huì, wǒ huì zuò jiǎozi.'), L('B', '我很喜欢。', 'Wǒ hěn xǐhuan.'), L('C', '今天是我的生日。', 'Jīntiān shì wǒ de shēngrì.')], 'A', 'Bạn có biết nấu cơm không?'),
     N2('n2-3', '明天星期几？', 'Míngtiān xīngqī jǐ?', [L('A', '星期五', 'xīngqīwǔ'), L('B', '五月', 'wǔ yuè'), L('C', '五个', 'wǔ ge')], 'A', 'Ngày mai thứ mấy?')]),
   phan(P_N3, 'tranh', [
     N3('n3-1', ('这是你的新电脑吗？', 'Zhè shì nǐ de xīn diànnǎo ma?'), ('对，是新的。', 'Duì, shì xīn de.'), 'C', 'A: Đây là máy tính mới của bạn à? — B: Đúng, máy mới.'),
@@ -355,8 +355,8 @@ BAI += [
       hoi={'han': '爸爸今天：', 'py': 'Bàba jīntiān:'}, pa=[L('A', '休息', 'xiūxi'), L('B', '工作', 'gōngzuò'), L('C', '在家', 'zài jiā')]),
     C('d4-3', '我妈妈在学校工作，她是老师。我在学校吃午饭。', 'Wǒ māma zài xuéxiào gōngzuò, tā shì lǎoshī. Wǒ zài xuéxiào chī wǔfàn.', 'A', '',
       hoi={'han': '妈妈在哪儿工作？', 'py': 'Māma zài nǎr gōngzuò?'}, pa=[L('A', '学校', 'xuéxiào'), L('B', '医院', 'yīyuàn'), L('C', '书店', 'shūdiàn')]),
-    C('d4-4', '我们家晚上在家吃饭，我和爸爸妈妈一起吃。', 'Wǒmen jiā wǎnshang zài jiā chī fàn, wǒ hé bàba māma yìqǐ chī.', 'B', '',
-      hoi={'han': '他晚上在哪儿吃饭？', 'py': 'Tā wǎnshang zài nǎr chī fàn?'}, pa=[L('A', '学校', 'xuéxiào'), L('B', '家', 'jiā'), L('C', '饭店', 'fàndiàn')])])]},
+    C('d4-4', '我们家晚上在家吃饭，我和爸爸妈妈一起吃。', 'Wǒmen jiā wǎnshang zài jiā chīfàn, wǒ hé bàba māma yìqǐ chī.', 'B', '',
+      hoi={'han': '他晚上在哪儿吃饭？', 'py': 'Tā wǎnshang zài nǎr chīfàn?'}, pa=[L('A', '学校', 'xuéxiào'), L('B', '家', 'jiā'), L('C', '饭店', 'fàndiàn')])])]},
  {'bai': 9, 'ten': '我明天上午在学校学习', 'tenViet': 'Sáng mai mình học ở trường', 'phienBan': '2026-11-24a', 'phan': [
   phan(P_AT, 'at', [('yi3', ['yi4', 'yu3', 'ye3']), ('chang4', ['chang2', 'zhang4', 'cang4']), ('ge1', ['ge2', 'ke1', 'he1']), ('wan2', ['wan3', 'wang2', 'wen2']),
                     ('zuo3', ['zuo4', 'zu3', 'zuo2']), ('you4', ['you3', 'yu4', 'yao4']), ('shou3', ['shou4', 'sou3', 'zhou3']), ('ba3', ['ba4', 'pa3', 'bo3']),
@@ -365,7 +365,7 @@ BAI += [
     C('d1-1', '这把椅子很新。', 'Zhè bǎ yǐzi hěn xīn.', 'A', ''),
     C('d1-2', '他在家看电视。', 'Tā zài jiā kàn diànshì.', 'B', ''),
     C('d1-3', '我家有一只小狗。', 'Wǒ jiā yǒu yì zhī xiǎo gǒu.', 'C', ''),
-    C('d1-4', '我们去外边唱歌。', 'Wǒmen qù wàibian chàng gē.', 'D', ''),
+    C('d1-4', '我们去外边唱歌。', 'Wǒmen qù wàibian chànggē.', 'D', ''),
     C('d1-5', '我喜欢在家读书。', 'Wǒ xǐhuan zài jiā dúshū.', 'E', '')],
     anh=[{'k': 'A', 'src': A + 'b9-ghe.webp', 'alt': 'Một cái ghế'}, {'k': 'B', 'src': A + 'b9-tv.webp', 'alt': 'Cái ti vi'},
          {'k': 'C', 'src': A + 'b9-cho.webp', 'alt': 'Một chú chó con'}, {'k': 'D', 'src': A + 'b9-hat.webp', 'alt': 'Micro hát'},
@@ -375,7 +375,7 @@ BAI += [
     C('d2-2', '你喜欢哪本书？', 'Nǐ xǐhuan nǎ běn shū?', 'B', ''),
     C('d2-3', '你和谁去外边玩？', 'Nǐ hé shéi qù wàibian wán?', 'C', ''),
     C('d2-4', '你明天上午在哪儿学习？', 'Nǐ míngtiān shàngwǔ zài nǎr xuéxí?', 'D', ''),
-    C('d2-5', '她唱歌好听吗？', 'Tā chàng gē hǎotīng ma?', 'E', '')],
+    C('d2-5', '她唱歌好听吗？', 'Tā chànggē hǎotīng ma?', 'E', '')],
     luaChon=[L('A', '是医院。', 'Shì yīyuàn.'), L('B', '我喜欢这本。', 'Wǒ xǐhuan zhè běn.'), L('C', '我和朋友去。', 'Wǒ hé péngyou qù.'),
              L('D', '我在学校学习。', 'Wǒ zài xuéxiào xuéxí.'), L('E', '非常好听！', 'Fēicháng hǎotīng!'), L('F', '我家在那边。', 'Wǒ jiā zài nàbian.')]),
   phan(P_D3, 'doc-dien', [
@@ -390,7 +390,7 @@ BAI += [
       hoi={'han': '学校在他家的：', 'py': 'Xuéxiào zài tā jiā de:'}, pa=[L('A', '前边', 'qiánbian'), L('B', '后边', 'hòubian'), L('C', '左边', 'zuǒbian')]),
     C('d4-2', '我有两本中文书，第二本很好看，我很喜欢。', 'Wǒ yǒu liǎng běn Zhōngwén shū, dì-èr běn hěn hǎokàn, wǒ hěn xǐhuan.', 'B', '',
       hoi={'han': '哪本书很好看？', 'py': 'Nǎ běn shū hěn hǎokàn?'}, pa=[L('A', '第一本', 'dì-yī běn'), L('B', '第二本', 'dì-èr běn'), L('C', '第三本', 'dì-sān běn')]),
-    C('d4-3', '晚上我和朋友们去外边唱歌，他们说我唱歌很好听。', 'Wǎnshang wǒ hé péngyoumen qù wàibian chàng gē, tāmen shuō wǒ chàng gē hěn hǎotīng.', 'C', '',
+    C('d4-3', '晚上我和朋友们去外边唱歌，他们说我唱歌很好听。', 'Wǎnshang wǒ hé péngyoumen qù wàibian chànggē, tāmen shuō wǒ chànggē hěn hǎotīng.', 'C', '',
       hoi={'han': '他晚上做什么？', 'py': 'Tā wǎnshang zuò shénme?'}, pa=[L('A', '看电视', 'kàn diànshì'), L('B', '学习', 'xuéxí'), L('C', '唱歌', 'chàng gē')]),
     C('d4-4', '明天上午我在学校学习，下午在家看电视，和小狗玩。', 'Míngtiān shàngwǔ wǒ zài xuéxiào xuéxí, xiàwǔ zài jiā kàn diànshì, hé xiǎo gǒu wán.', 'B', '',
       hoi={'han': '他明天下午在哪儿？', 'py': 'Tā míngtiān xiàwǔ zài nǎr?'}, pa=[L('A', '学校', 'xuéxiào'), L('B', '家', 'jiā'), L('C', '外边', 'wàibian')])])]},
@@ -402,7 +402,7 @@ NGHE[8] = [
     N1('n1-3', '医生', 'yīshēng', [T('A', 'b7-benh-vien', 'Bệnh viện'), T('B', 'b8-bac-si', 'Bác sĩ với ống nghe'), T('C', 'b6-com', 'Một bát cơm')], 'B', '')]),
   phan(P_N2, 'nghe', [
     N2('n2-1', '你的手机在哪儿？', 'Nǐ de shǒujī zài nǎr?', [L('A', '在桌子上。', 'Zài zhuōzi shang.'), L('B', '我很忙。', 'Wǒ hěn máng.'), L('C', '它很漂亮。', 'Tā hěn piàoliang.')], 'A', ''),
-    N2('n2-2', '你爸爸在哪儿工作？', 'Nǐ bàba zài nǎr gōngzuò?', [L('A', '我在家吃饭。', 'Wǒ zài jiā chī fàn.'), L('B', '他在医院工作。', 'Tā zài yīyuàn gōngzuò.'), L('C', '我有两只猫。', 'Wǒ yǒu liǎng zhī māo.')], 'B', ''),
+    N2('n2-2', '你爸爸在哪儿工作？', 'Nǐ bàba zài nǎr gōngzuò?', [L('A', '我在家吃饭。', 'Wǒ zài jiā chīfàn.'), L('B', '他在医院工作。', 'Tā zài yīyuàn gōngzuò.'), L('C', '我有两只猫。', 'Wǒ yǒu liǎng zhī māo.')], 'B', ''),
     N2('n2-3', '你家有几个房间？', 'Nǐ jiā yǒu jǐ ge fángjiān?', [L('A', '我家有三个房间。', 'Wǒ jiā yǒu sān ge fángjiān.'), L('B', '我家在学校前面。', 'Wǒ jiā zài xuéxiào qiánmiàn.'), L('C', '我没看见。', 'Wǒ méi kànjiàn.')], 'A', '')]),
   phan(P_N3, 'tranh', [
     N3('n3-1', ('你的小猫漂亮吗？', 'Nǐ de xiǎo māo piàoliang ma?'), ('很漂亮，我很爱它。', 'Hěn piàoliang, wǒ hěn ài tā.'), 'A', ''),
@@ -423,19 +423,19 @@ NGHE[9] = [
     N1('n1-3', '小狗', 'xiǎo gǒu', [T('A', 'b9-cho', 'Một chú chó con'), T('B', 'b9-ghe', 'Một cái ghế'), T('C', 'b9-hat', 'Micro hát')], 'A', '')]),
   phan(P_N2, 'nghe', [
     N2('n2-1', '你家前边有什么？', 'Nǐ jiā qiánbian yǒu shénme?', [L('A', '有一家超市。', 'Yǒu yì jiā chāoshì.'), L('B', '我家在学校。', 'Wǒ jiā zài xuéxiào.'), L('C', '我在家看电视。', 'Wǒ zài jiā kàn diànshì.')], 'A', ''),
-    N2('n2-2', '你明天上午在哪儿学习？', 'Nǐ míngtiān shàngwǔ zài nǎr xuéxí?', [L('A', '我在学校学习。', 'Wǒ zài xuéxiào xuéxí.'), L('B', '我明天很忙。', 'Wǒ míngtiān hěn máng.'), L('C', '我喜欢唱歌。', 'Wǒ xǐhuan chàng gē.')], 'A', ''),
-    N2('n2-3', '你喜欢唱歌吗？', 'Nǐ xǐhuan chàng gē ma?', [L('A', '喜欢，我喜欢唱中文歌。', 'Xǐhuan, wǒ xǐhuan chàng Zhōngwén gē.'), L('B', '我家有一只狗。', 'Wǒ jiā yǒu yì zhī gǒu.'), L('C', '书在桌子上。', 'Shū zài zhuōzi shang.')], 'A', '')]),
+    N2('n2-2', '你明天上午在哪儿学习？', 'Nǐ míngtiān shàngwǔ zài nǎr xuéxí?', [L('A', '我在学校学习。', 'Wǒ zài xuéxiào xuéxí.'), L('B', '我明天很忙。', 'Wǒ míngtiān hěn máng.'), L('C', '我喜欢唱歌。', 'Wǒ xǐhuan chànggē.')], 'A', ''),
+    N2('n2-3', '你喜欢唱歌吗？', 'Nǐ xǐhuan chànggē ma?', [L('A', '喜欢，我喜欢唱中文歌。', 'Xǐhuan, wǒ xǐhuan chàng Zhōngwén gē.'), L('B', '我家有一只狗。', 'Wǒ jiā yǒu yì zhī gǒu.'), L('C', '书在桌子上。', 'Shū zài zhuōzi shang.')], 'A', '')]),
   phan(P_N3, 'tranh', [
     N3('n3-1', ('你晚上做什么？', 'Nǐ wǎnshang zuò shénme?'), ('我在家看电视。', 'Wǒ zài jiā kàn diànshì.'), 'C', ''),
     N3('n3-2', ('你家有狗吗？', 'Nǐ jiā yǒu gǒu ma?'), ('有，我有一只小狗。', 'Yǒu, wǒ yǒu yì zhī xiǎo gǒu.'), 'B', ''),
-    N3('n3-3', ('你们晚上去哪儿？', 'Nǐmen wǎnshang qù nǎr?'), ('我们去外边唱歌。', 'Wǒmen qù wàibian chàng gē.'), 'A', '')],
+    N3('n3-3', ('你们晚上去哪儿？', 'Nǐmen wǎnshang qù nǎr?'), ('我们去外边唱歌。', 'Wǒmen qù wàibian chànggē.'), 'A', '')],
     anh=[T('A', 'b9-hat', 'Micro hát'), T('B', 'b9-cho', 'Một chú chó con'), T('C', 'b9-tv', 'Cái ti vi'), T('D', 'b9-ghe', 'Một cái ghế')]),
   phan(P_N4, 'nghe', [
     N4('n4-1', ('学校前边有一家书店，后边是医院。', 'Xuéxiào qiánbian yǒu yì jiā shūdiàn, hòubian shì yīyuàn.'), ('医院在学校的哪边？', 'Yīyuàn zài xuéxiào de nǎ bian?'),
        [L('A', '前边', 'qiánbian'), L('B', '后边', 'hòubian'), L('C', '左边', 'zuǒbian')], 'B', ''),
-    N4('n4-2', ('我的朋友唱歌很好听，我也想唱。', 'Wǒ de péngyou chàng gē hěn hǎotīng, wǒ yě xiǎng chàng.'), ('谁唱歌很好听？', 'Shéi chàng gē hěn hǎotīng?'),
+    N4('n4-2', ('我的朋友唱歌很好听，我也想唱。', 'Wǒ de péngyou chànggē hěn hǎotīng, wǒ yě xiǎng chàng.'), ('谁唱歌很好听？', 'Shéi chànggē hěn hǎotīng?'),
        [L('A', '我', 'wǒ'), L('B', '我的朋友', 'wǒ de péngyou'), L('C', '老师', 'lǎoshī')], 'B', ''),
-    N4('n4-3', ('我在外边唱歌，朋友在家看电视。', 'Wǒ zài wàibian chàng gē, péngyou zài jiā kàn diànshì.'), ('谁在外边？', 'Shéi zài wàibian?'),
+    N4('n4-3', ('我在外边唱歌，朋友在家看电视。', 'Wǒ zài wàibian chànggē, péngyou zài jiā kàn diànshì.'), ('谁在外边？', 'Shéi zài wàibian?'),
        [L('A', '我', 'wǒ'), L('B', '朋友', 'péngyou'), L('C', '小狗', 'xiǎo gǒu')], 'A', '')])]
 
 # ---------------- Bài 10 (soạn 02/12/2026) — tranh b10-*.webp lấy ảnh Unsplash thật (chờ tải về), giọng phần Nghe chờ thu Gemini ----------------
@@ -529,7 +529,7 @@ BAI += [
     C('d3-2', '你（　）什么？我找我的手机。', 'Nǐ (　) shénme? Wǒ zhǎo wǒ de shǒujī.', 'B', ''),
     C('d3-3', '妈妈（　）弟弟说：“起床吧！”', 'Māma (　) dìdi shuō: “Qǐchuáng ba!”', 'C', ''),
     C('d3-4', '这件衣服太贵了，不（　）买！', 'Zhè jiàn yīfu tài guì le, bú (　) mǎi!', 'D', ''),
-    C('d3-5', '学校后边有一家饭店，我们去（　）吃饭吧。', 'Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chī fàn ba.', 'E', '')],
+    C('d3-5', '学校后边有一家饭店，我们去（　）吃饭吧。', 'Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chīfàn ba.', 'E', '')],
     luaChon=[L('A', '时候', 'shíhou'), L('B', '找', 'zhǎo'), L('C', '对', 'duì'), L('D', '要', 'yào'), L('E', '那里', 'nàlǐ'), L('F', '正在', 'zhèngzài')]),
   phan(P_D4, 'doc-hoi', [
     C('d4-1', '早上八点，弟弟还在睡觉呢。妈妈问他：“你今天去不去超市？”', 'Zǎoshang bā diǎn, dìdi hái zài shuìjiào ne. Māma wèn tā: “Nǐ jīntiān qù bu qù chāoshì?”', 'B', '',

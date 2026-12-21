@@ -84,7 +84,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "我们去那儿吃饭吧。",
-   "Pinyin câu 1": "Wǒmen qù nàr chī fàn ba.",
+   "Pinyin câu 1": "Wǒmen qù nàr chīfàn ba.",
    "Nghĩa câu 1": "Chúng ta đến chỗ đó ăn cơm nhé.",
    "Đọc câu 1": "",
    "Câu 2": "A：男孩子的衣服在哪儿？\nB：在那儿。",
@@ -1495,7 +1495,7 @@
       ],
       [
        "我们去那儿吃饭吧。",
-       "Wǒmen qù nàr chī fàn ba.",
+       "Wǒmen qù nàr chīfàn ba.",
        "Chúng ta đến chỗ đó ăn cơm nhé.",
        [
         [
@@ -5011,7 +5011,7 @@
     "dang": "chon",
     "dd": "zn-noi",
     "cau": "我们去那＿吃饭吧。",
-    "py": "Wǒmen qù nàr chī fàn ba.",
+    "py": "Wǒmen qù nàr chīfàn ba.",
     "nghia": "Chúng ta đến chỗ đó ăn cơm nhé.",
     "dap": "儿",
     "nhieu": [

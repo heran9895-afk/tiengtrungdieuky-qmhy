@@ -106,7 +106,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "我们去那儿吃饭。",
-   "Pinyin câu 1": "Wǒmen qù nàr chī fàn.",
+   "Pinyin câu 1": "Wǒmen qù nàr chīfàn.",
    "Nghĩa câu 1": "Chúng tôi đến đó ăn cơm.",
    "Đọc câu 1": "",
    "Câu 2": "A：小猫在哪儿？\nB：小猫在那儿。",
@@ -911,7 +911,7 @@
       ],
       [
        "在朋友家吃饭",
-       "zài péngyou jiā chī fàn",
+       "zài péngyou jiā chīfàn",
        "",
        [
         [
@@ -1688,7 +1688,7 @@
   },
   {
    "han": "我们去那儿吃饭。",
-   "py": "Wǒmen qù nàr chī fàn.",
+   "py": "Wǒmen qù nàr chīfàn.",
    "viet": "Chúng tôi đến đó ăn cơm.",
    "tu": [
     "那儿"
@@ -1721,7 +1721,7 @@
   },
   {
    "han": "中午我们在家做饭。",
-   "py": "Zhōngwǔ wǒmen zài jiā zuò fàn.",
+   "py": "Zhōngwǔ wǒmen zài jiā zuòfàn.",
    "viet": "Buổi trưa chúng tôi nấu cơm ở nhà.",
    "tu": [
     "在"
@@ -1729,7 +1729,7 @@
   },
   {
    "han": "今天下午我在朋友家吃饭。",
-   "py": "Jīntiān xiàwǔ wǒ zài péngyou jiā chī fàn.",
+   "py": "Jīntiān xiàwǔ wǒ zài péngyou jiā chīfàn.",
    "viet": "Chiều nay tôi ăn cơm ở nhà bạn.",
    "tu": [
     "在"

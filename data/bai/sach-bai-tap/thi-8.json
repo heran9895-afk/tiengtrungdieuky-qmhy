@@ -287,7 +287,7 @@
       {
        "k": "A",
        "han": "我在家吃饭。",
-       "py": "Wǒ zài jiā chī fàn."
+       "py": "Wǒ zài jiā chīfàn."
       },
       {
        "k": "B",
@@ -1173,12 +1173,12 @@
     {
      "ma": "d4-4",
      "han": "我们家晚上在家吃饭，我和爸爸妈妈一起吃。",
-     "py": "Wǒmen jiā wǎnshang zài jiā chī fàn, wǒ hé bàba māma yìqǐ chī.",
+     "py": "Wǒmen jiā wǎnshang zài jiā chīfàn, wǒ hé bàba māma yìqǐ chī.",
      "dap": "B",
      "vi": "",
      "hoi": {
       "han": "他晚上在哪儿吃饭？",
-      "py": "Tā wǎnshang zài nǎr chī fàn?"
+      "py": "Tā wǎnshang zài nǎr chīfàn?"
      },
      "pa": [
       {
@@ -1201,10 +1201,10 @@
     {
      "ma": "d4-5",
      "han": "学校前面有一家书店，我下课后去书店看书。",
-     "py": "Xuéxiào qiánmiàn yǒu yì jiā shūdiàn, wǒ xià kè hòu qù shūdiàn kàn shū.",
+     "py": "Xuéxiào qiánmiàn yǒu yì jiā shūdiàn, wǒ xiàkè hòu qù shūdiàn kàn shū.",
      "hoi": {
       "han": "他下课后去哪儿？",
-      "py": "Tā xià kè hòu qù nǎr?"
+      "py": "Tā xiàkè hòu qù nǎr?"
      },
      "pa": [
       {

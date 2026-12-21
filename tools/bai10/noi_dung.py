@@ -34,7 +34,7 @@ TU = [
   ('这儿的菜真好吃！', 'Zhèr de cài zhēn hǎochī!', 'Món ăn ở đây ngon thật!', 'slide')),
  ('那儿', 'nàr', 'đại từ', 'ở kia, chỗ đó', 'tuVung', 1,
   [('去那儿', 'qù nàr'), ('在那儿', 'zài nàr'), ('那儿的人', 'nàr de rén')],
-  ('我们去那儿吃饭吧。', 'Wǒmen qù nàr chī fàn ba.', 'Chúng ta đến chỗ đó ăn cơm nhé.', 'slide'),
+  ('我们去那儿吃饭吧。', 'Wǒmen qù nàr chīfàn ba.', 'Chúng ta đến chỗ đó ăn cơm nhé.', 'slide'),
   ('A：男孩子的衣服在哪儿？\nB：在那儿。', 'A: Nán háizi de yīfu zài nǎr?\nB: Zài nàr.', 'A: Quần áo con trai ở đâu?\nB: Ở chỗ kia.', 'bk')),
  ('这边', 'zhèbiān', 'đại từ', 'bên này, phía này', 'tuVung', 1,
   [('在这边', 'zài zhèbiān'), ('超市这边', 'chāoshì zhèbiān'), ('这边的超市', 'zhèbiān de chāoshì')],

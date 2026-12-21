@@ -54,7 +54,7 @@ TU = [
  ('哪里', 'nǎ·lǐ', 'đại từ', 'đâu, ở đâu', 'moRong', 1,
   [('去哪里', 'qù nǎlǐ'), ('想去哪里', 'xiǎng qù nǎlǐ'), ('他们去哪里', 'tāmen qù nǎlǐ')],
   ('A：明天你们去哪里？\nB：我们去中国。', 'A: Míngtiān nǐmen qù nǎlǐ?\nB: Wǒmen qù Zhōngguó.', 'A: Ngày mai các bạn đi đâu?\nB: Chúng tôi đi Trung Quốc.', 'moi'),
-  ('你想去哪里吃饭？', 'Nǐ xiǎng qù nǎlǐ chī fàn?', 'Bạn muốn đi đâu ăn cơm?', 'moi')),
+  ('你想去哪里吃饭？', 'Nǐ xiǎng qù nǎlǐ chīfàn?', 'Bạn muốn đi đâu ăn cơm?', 'moi')),
  # ===== Chặng 2: siêu thị, mua đồ, ăn uống =====
  ('超市', 'chāoshì', 'danh từ', 'siêu thị', 'tuVung', 2,
   [('去超市', 'qù chāoshì'), ('大超市', 'dà chāoshì'), ('这家超市', 'zhè jiā chāoshì')],
@@ -90,7 +90,7 @@ TU = [
   ('我不喝牛奶，你想喝吗？', 'Wǒ bù hē niúnǎi, nǐ xiǎng hē ma?', 'Tôi không uống sữa, bạn muốn uống không?', 'slide')),
  ('吃', 'chī', 'động từ', 'ăn', 'tuVung', 2,
   [('吃饭', 'chī fàn'), ('吃什么', 'chī shénme'), ('想吃饺子', 'xiǎng chī jiǎozi')],
-  ('A：你们去哪儿吃饭？\nB：我们去饭店吃饭。', 'A: Nǐmen qù nǎr chī fàn?\nB: Wǒmen qù fàndiàn chī fàn.', 'A: Các bạn đi đâu ăn cơm?\nB: Chúng tôi đến nhà hàng ăn cơm.', 'slide'),
+  ('A：你们去哪儿吃饭？\nB：我们去饭店吃饭。', 'A: Nǐmen qù nǎr chīfàn?\nB: Wǒmen qù fàndiàn chīfàn.', 'A: Các bạn đi đâu ăn cơm?\nB: Chúng tôi đến nhà hàng ăn cơm.', 'slide'),
   ('我不想吃面包，想吃饺子。', 'Wǒ bù xiǎng chī miànbāo, xiǎng chī jiǎozi.', 'Tôi không muốn ăn bánh mì, muốn ăn sủi cảo.', 'moi')),
  ('卖', 'mài', 'động từ', 'bán', 'moRong', 2,
   [('卖东西', 'mài dōngxi'), ('卖饺子', 'mài jiǎozi'), ('卖牛奶', 'mài niúnǎi')],

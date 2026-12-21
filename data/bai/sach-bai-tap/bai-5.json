@@ -235,7 +235,7 @@
       {
        "ai": "",
        "han": "做饭",
-       "py": "zuò fàn"
+       "py": "zuòfàn"
       }
      ],
      "anh": [
@@ -333,7 +333,7 @@
       {
        "ai": "",
        "han": "你会做饭吗？",
-       "py": "Nǐ huì zuò fàn ma?"
+       "py": "Nǐ huì zuòfàn ma?"
       }
      ],
      "pa": [
@@ -783,7 +783,7 @@
     {
      "ma": "d2-3",
      "han": "你会做饭吗？",
-     "py": "Nǐ huì zuò fàn ma?",
+     "py": "Nǐ huì zuòfàn ma?",
      "dap": "B",
      "vi": "Bạn có biết nấu cơm không?"
     },
@@ -872,7 +872,7 @@
     {
      "ma": "d3-4",
      "han": "你（　）做饭吗？",
-     "py": "Nǐ (　) zuò fàn ma?",
+     "py": "Nǐ (　) zuòfàn ma?",
      "dap": "B",
      "vi": "Bạn có biết nấu cơm không?"
     },
@@ -943,7 +943,7 @@
       {
        "k": "C",
        "han": "做饭",
-       "py": "zuò fàn"
+       "py": "zuòfàn"
       }
      ]
     },

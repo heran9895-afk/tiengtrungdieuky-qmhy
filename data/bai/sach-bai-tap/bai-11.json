@@ -842,7 +842,7 @@
     {
      "ma": "d3-1",
      "han": "吃饭的（　），我喜欢看电视。",
-     "py": "Chī fàn de (　), wǒ xǐhuan kàn diànshì.",
+     "py": "Chīfàn de (　), wǒ xǐhuan kàn diànshì.",
      "dap": "B",
      "vi": ""
     },
@@ -870,7 +870,7 @@
     {
      "ma": "d3-5",
      "han": "学校后边有一家饭店，我们去（　）吃饭吧。",
-     "py": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chī fàn ba.",
+     "py": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chīfàn ba.",
      "dap": "F",
      "vi": ""
     }
@@ -985,7 +985,7 @@
       {
        "k": "B",
        "han": "吃饭",
-       "py": "chī fàn"
+       "py": "chīfàn"
       },
       {
        "k": "C",

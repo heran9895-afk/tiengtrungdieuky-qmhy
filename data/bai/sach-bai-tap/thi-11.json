@@ -553,7 +553,7 @@
       {
        "ai": "男",
        "han": "我们去哪里吃饭？",
-       "py": "Wǒmen qù nǎlǐ chī fàn?"
+       "py": "Wǒmen qù nǎlǐ chīfàn?"
       },
       {
        "ai": "女",
@@ -1018,7 +1018,7 @@
     {
      "ma": "d3-1",
      "han": "吃饭的（　），我喜欢看电视。",
-     "py": "Chī fàn de (　), wǒ xǐhuan kàn diànshì.",
+     "py": "Chīfàn de (　), wǒ xǐhuan kàn diànshì.",
      "dap": "B",
      "vi": ""
     },
@@ -1046,7 +1046,7 @@
     {
      "ma": "d3-5",
      "han": "学校后边有一家饭店，我们去（　）吃饭吧。",
-     "py": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chī fàn ba.",
+     "py": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chīfàn ba.",
      "dap": "F",
      "vi": ""
     }
@@ -1161,7 +1161,7 @@
       {
        "k": "B",
        "han": "吃饭",
-       "py": "chī fàn"
+       "py": "chīfàn"
       },
       {
        "k": "C",
@@ -1201,7 +1201,7 @@
     {
      "ma": "d4-5",
      "han": "现在晚上九点，爸爸在看电视，妈妈在做饭，我正在读书呢。",
-     "py": "Xiànzài wǎnshang jiǔ diǎn, bàba zài kàn diànshì, māma zài zuò fàn, wǒ zhèngzài dúshū ne.",
+     "py": "Xiànzài wǎnshang jiǔ diǎn, bàba zài kàn diànshì, māma zài zuòfàn, wǒ zhèngzài dúshū ne.",
      "hoi": {
       "han": "妈妈在做什么？",
       "py": "Māma zài zuò shénme?"
@@ -1215,7 +1215,7 @@
       {
        "k": "B",
        "han": "做饭",
-       "py": "zuò fàn"
+       "py": "zuòfàn"
       },
       {
        "k": "C",

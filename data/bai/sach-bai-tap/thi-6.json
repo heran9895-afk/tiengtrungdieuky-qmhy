@@ -734,19 +734,19 @@
       {
        "ai": "",
        "han": "我爸爸开车去上班，我妈妈坐地铁去。",
-       "py": "Wǒ bàba kāi chē qù shàng bān, wǒ māma zuò dìtiě qù."
+       "py": "Wǒ bàba kāichē qù shàngbān, wǒ māma zuò dìtiě qù."
       },
       {
        "ai": "问",
        "han": "他妈妈怎么去上班？",
-       "py": "Tā māma zěnme qù shàng bān?"
+       "py": "Tā māma zěnme qù shàngbān?"
       }
      ],
      "pa": [
       {
        "k": "A",
        "han": "开车",
-       "py": "kāi chē"
+       "py": "kāichē"
       },
       {
        "k": "B",

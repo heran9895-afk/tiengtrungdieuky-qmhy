@@ -21,7 +21,7 @@ CAU = [
  ['我家没有狗。', 'Wǒ jiā méiyǒu gǒu.', 'Nhà tôi không có chó.', 'mei'],
  ['他今天没去学校。', 'Tā jīntiān méi qù xuéxiào.', 'Hôm nay anh ấy không đến trường.', 'mei'],
  ['我还没吃早饭呢。', 'Wǒ hái méi chī zǎofàn ne.', 'Tôi vẫn chưa ăn sáng đấy.', 'mei'],
- ['昨天晚上我没做饭。', 'Zuótiān wǎnshang wǒ méi zuò fàn.', 'Tối qua tôi không nấu cơm.', 'mei'],
+ ['昨天晚上我没做饭。', 'Zuótiān wǎnshang wǒ méi zuòfàn.', 'Tối qua tôi không nấu cơm.', 'mei'],
  ['妈妈明天不上班。', 'Māma míngtiān bú shàngbān.', 'Ngày mai mẹ không đi làm.', 'mei'],
  ['我不是医生。', 'Wǒ bú shì yīshēng.', 'Tôi không phải bác sĩ.', 'mei'],
  ['这家书店不大。', 'Zhè jiā shūdiàn bú dà.', 'Hiệu sách này không lớn.', 'mei'],
@@ -66,7 +66,7 @@ HD = [
  dict(hoi=L('明天上午你能去书店吗？', 'Míngtiān shàngwǔ nǐ néng qù shūdiàn ma?', 'Sáng mai bạn có thể đến hiệu sách không?'), dap=L('对不起，我有课，不能去。', 'Duìbuqǐ, wǒ yǒu kè, bù néng qù.', 'Xin lỗi, mình có tiết, không đi được.'),
       nhieu=[L('书店在学校里。', 'Shūdiàn zài xuéxiào li.'), L('我想买一本书。', 'Wǒ xiǎng mǎi yì běn shū.'), L('明天星期六。', 'Míngtiān xīngqīliù.')]),
  dict(hoi=L('你吃午饭了没有？', 'Nǐ chī wǔfàn le méiyǒu?', 'Bạn ăn trưa chưa?'), dap=L('还没吃呢。', 'Hái méi chī ne.', 'Vẫn chưa ăn đấy.'),
-      nhieu=[L('午饭很好吃。', 'Wǔfàn hěn hǎochī.'), L('我想吃面条。', 'Wǒ xiǎng chī miàntiáo.'), L('我在家吃饭。', 'Wǒ zài jiā chī fàn.')]),
+      nhieu=[L('午饭很好吃。', 'Wǔfàn hěn hǎochī.'), L('我想吃面条。', 'Wǒ xiǎng chī miàntiáo.'), L('我在家吃饭。', 'Wǒ zài jiā chīfàn.')]),
  dict(hoi=L('医生的工作忙吗？', 'Yīshēng de gōngzuò máng ma?', 'Công việc của bác sĩ có bận không?'), dap=L('很忙，病人非常多。', 'Hěn máng, bìngrén fēicháng duō.', 'Rất bận, bệnh nhân vô cùng đông.'),
       nhieu=[L('医生在医院。', 'Yīshēng zài yīyuàn.'), L('他是我爸爸。', 'Tā shì wǒ bàba.'), L('医院很大。', 'Yīyuàn hěn dà.')]),
 ]

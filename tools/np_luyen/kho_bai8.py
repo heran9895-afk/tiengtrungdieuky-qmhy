@@ -74,6 +74,6 @@ CAU = {8: [
  D('ne-dk', '明天我有时间，能去书店。', 'Míngtiān wǒ yǒu shíjiān, néng qù shūdiàn.', 'Có điều kiện cho phép thì dùng **能**.'),
  H('ne-xp', '不能。', 'Bù néng.', '我能在这里吃午饭吗？', 'Wǒ néng zài zhèlǐ chī wǔfàn ma?', ['你想吃什么？', '你在哪儿吃午饭？'], 'Xin phép: **能……吗？**, từ chối: **不能**.'),
  X('ne-xp', ['neng'], '你能到学校吗？', 'Nǐ néng dào xuéxiào ma?', 'Bạn có thể đến trường không?', ['你', '能', '到学校', '吗']),
- C('ne-hui', '我今天有课，不＿做饭。', 'Wǒ jīntiān yǒu kè, bù néng zuò fàn.', 'Hôm nay tôi có tiết, không thể nấu cơm.', '能', ['很', '在'], 'Điều kiện không cho phép → **不能**.'),
- D('ne-hui', '我会做饭。', 'Wǒ huì zuò fàn.', '**会** = biết làm nhờ học.'),
+ C('ne-hui', '我今天有课，不＿做饭。', 'Wǒ jīntiān yǒu kè, bù néng zuòfàn.', 'Hôm nay tôi có tiết, không thể nấu cơm.', '能', ['很', '在'], 'Điều kiện không cho phép → **不能**.'),
+ D('ne-hui', '我会做饭。', 'Wǒ huì zuòfàn.', '**会** = biết làm nhờ học.'),
 ]}

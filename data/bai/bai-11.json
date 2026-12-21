@@ -25,7 +25,7 @@
    "Nghĩa câu 1": "Món ăn của nhà hàng này rất ngon.",
    "Đọc câu 1": "",
    "Câu 2": "A：我们去哪儿吃饭？\nB：去学校后边的饭店吧。",
-   "Pinyin câu 2": "A: Wǒmen qù nǎr chī fàn?\nB: Qù xuéxiào hòubian de fàndiàn ba.",
+   "Pinyin câu 2": "A: Wǒmen qù nǎr chīfàn?\nB: Qù xuéxiào hòubian de fàndiàn ba.",
    "Nghĩa câu 2": "A: Chúng ta đi đâu ăn cơm?\nB: Đến nhà hàng phía sau trường đi.",
    "Đọc câu 2": "assets/am/nam1/96590344bb.mp3|assets/am/cau/2c463c4e0d.mp3"
   },
@@ -80,7 +80,7 @@
    "Nghĩa tiếng Việt": "lúc, khi",
    "Cấp HSK": "1",
    "Thuận bút": "候",
-   "Cụm từ": "什么时候 | shénme shíhou\n那个时候 | nàge shíhou\n吃饭的时候 | chī fàn de shíhou",
+   "Cụm từ": "什么时候 | shénme shíhou\n那个时候 | nàge shíhou\n吃饭的时候 | chīfàn de shíhou",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你什么时候下班？\nB：晚上六点。",
@@ -88,7 +88,7 @@
    "Nghĩa câu 1": "A: Bạn tan làm lúc nào?\nB: Sáu giờ tối.",
    "Đọc câu 1": "assets/am/nam1/a97a72bcb0.mp3|assets/am/cau/71c0a269e0.mp3",
    "Câu 2": "吃饭的时候，我喜欢看电视。",
-   "Pinyin câu 2": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+   "Pinyin câu 2": "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
    "Nghĩa câu 2": "Lúc ăn cơm, tôi thích xem ti vi.",
    "Đọc câu 2": ""
   },
@@ -185,7 +185,7 @@
    "Nghĩa tiếng Việt": "đang (đang làm gì)",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "在吃饭 | zài chī fàn\n在工作呢 | zài gōngzuò ne\n在找 | zài zhǎo",
+   "Cụm từ": "在吃饭 | zài chīfàn\n在工作呢 | zài gōngzuò ne\n在找 | zài zhǎo",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "学生们在上课。",
@@ -231,7 +231,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "学校后边有一家饭店，我们去那里吃饭吧。",
-   "Pinyin câu 1": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù nàlǐ chī fàn ba.",
+   "Pinyin câu 1": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù nàlǐ chīfàn ba.",
    "Nghĩa câu 1": "Phía sau trường có một nhà hàng, chúng ta đến đó ăn cơm nhé.",
    "Đọc câu 1": "",
    "Câu 2": "他们家那里有幼儿园、小学，也有中学。",
@@ -874,7 +874,7 @@
      "cum": [
       [
        "吃饭的时候",
-       "chī fàn de shíhou",
+       "chīfàn de shíhou",
        "",
        [
         [
@@ -921,7 +921,7 @@
      "viDu": [
       [
        "吃饭的时候，我喜欢看电视。",
-       "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+       "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
        "Lúc ăn cơm, tôi thích xem ti vi.",
        [
         [
@@ -940,7 +940,7 @@
       ],
       [
        "妈妈做饭时我去商店买东西。",
-       "Māma zuò fàn shí wǒ qù shāngdiàn mǎi dōngxi.",
+       "Māma zuòfàn shí wǒ qù shāngdiàn mǎi dōngxi.",
        "Lúc mẹ nấu cơm, tôi đi cửa hàng mua đồ.",
        [
         [
@@ -1383,7 +1383,7 @@
      "cum": [
       [
        "正在饭店吃饭",
-       "zhèng zài fàndiàn chī fàn",
+       "zhèng zài fàndiàn chīfàn",
        "",
        [
         [
@@ -1419,7 +1419,7 @@
      "viDu": [
       [
        "他们正在饭店吃饭。",
-       "Tāmen zhèng zài fàndiàn chī fàn.",
+       "Tāmen zhèng zài fàndiàn chīfàn.",
        "Họ đang ăn cơm ở nhà hàng.",
        [
         [
@@ -1438,7 +1438,7 @@
       ],
       [
        "姐姐在房间里唱歌呢。",
-       "Jiějie zài fángjiān li chàng gē ne.",
+       "Jiějie zài fángjiān li chànggē ne.",
        "Chị gái đang hát trong phòng.",
        [
         [
@@ -2952,7 +2952,7 @@
   },
   {
    "han": "他们正在饭店吃饭。",
-   "py": "Tāmen zhèng zài fàndiàn chī fàn.",
+   "py": "Tāmen zhèng zài fàndiàn chīfàn.",
    "viet": "Họ đang ăn cơm ở nhà hàng.",
    "tu": [
     "饭店",
@@ -2990,7 +2990,7 @@
   },
   {
    "han": "王老师正在做饭。",
-   "py": "Wáng lǎoshī zhèngzài zuò fàn.",
+   "py": "Wáng lǎoshī zhèngzài zuòfàn.",
    "viet": "Cô Vương đang nấu cơm.",
    "tu": [
     "正在"
@@ -2999,7 +2999,7 @@
   },
   {
    "han": "他在饭店吃饭呢。",
-   "py": "Tā zài fàndiàn chī fàn ne.",
+   "py": "Tā zài fàndiàn chīfàn ne.",
    "viet": "Anh ấy đang ăn cơm ở nhà hàng.",
    "tu": [
     "饭店",
@@ -3009,7 +3009,7 @@
   },
   {
    "han": "姐姐在房间里唱歌呢。",
-   "py": "Jiějie zài fángjiān li chàng gē ne.",
+   "py": "Jiějie zài fángjiān li chànggē ne.",
    "viet": "Chị gái đang hát trong phòng.",
    "tu": [
     "在"
@@ -3549,7 +3549,7 @@
      },
      {
       "han": "他喜欢唱歌。",
-      "py": "Tā xǐhuan chàng gē."
+      "py": "Tā xǐhuan chànggē."
      }
     ],
     "3": [
@@ -3980,7 +3980,7 @@
     "dang": "chon",
     "dd": "sh-de",
     "cau": "吃饭的＿，我喜欢看电视。",
-    "py": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+    "py": "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
     "nghia": "Lúc ăn cơm, tôi thích xem ti vi.",
     "dap": "时候",
     "nhieu": [
@@ -4017,7 +4017,7 @@
     "dang": "chon",
     "dd": "sh-de",
     "cau": "妈妈做饭＿我去商店买东西。",
-    "py": "Māma zuò fàn shí wǒ qù shāngdiàn mǎi dōngxi.",
+    "py": "Māma zuòfàn shí wǒ qù shāngdiàn mǎi dōngxi.",
     "nghia": "Lúc mẹ nấu cơm, tôi đi cửa hàng mua đồ.",
     "dap": "时",
     "nhieu": [
@@ -4032,11 +4032,11 @@
     "dang": "dungSai",
     "dd": "sh-dau",
     "cau": "的时候吃饭，我喜欢看电视。",
-    "py": "De shíhou chī fàn, wǒ xǐhuan kàn diànshì.",
+    "py": "De shíhou chīfàn, wǒ xǐhuan kàn diànshì.",
     "dung": false,
     "gt": "**的时候** đứng **sau** động từ: 吃饭的时候.",
     "sua": "吃饭的时候，我喜欢看电视。",
-    "pySua": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
+    "pySua": "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -4236,7 +4236,7 @@
     "dang": "chon",
     "dd": "zz-noi",
     "cau": "他们正＿饭店吃饭。",
-    "py": "Tāmen zhèng zài fàndiàn chī fàn.",
+    "py": "Tāmen zhèng zài fàndiàn chīfàn.",
     "nghia": "Họ đang ăn cơm ở nhà hàng.",
     "dap": "在",
     "nhieu": [
@@ -4251,7 +4251,7 @@
     "dang": "xep",
     "dd": "zz-noi",
     "cau": "姐姐在房间里唱歌呢。",
-    "py": "Jiějie zài fángjiān li chàng gē ne.",
+    "py": "Jiějie zài fángjiān li chànggē ne.",
     "nghia": "Chị gái đang hát trong phòng.",
     "khoi": [
      "姐姐",

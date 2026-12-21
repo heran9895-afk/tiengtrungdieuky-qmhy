@@ -112,7 +112,7 @@
       {
        "ai": "",
        "han": "做饭",
-       "py": "zuò fàn"
+       "py": "zuòfàn"
       }
      ],
      "anh": [
@@ -280,7 +280,7 @@
       {
        "ai": "",
        "han": "你会做饭吗？",
-       "py": "Nǐ huì zuò fàn ma?"
+       "py": "Nǐ huì zuòfàn ma?"
       }
      ],
      "pa": [
@@ -734,7 +734,7 @@
       {
        "ai": "",
        "han": "明天是星期六，我不上班。",
-       "py": "Míngtiān shì xīngqīliù, wǒ bú shàng bān."
+       "py": "Míngtiān shì xīngqīliù, wǒ bú shàngbān."
       },
       {
        "ai": "问",
@@ -950,7 +950,7 @@
     {
      "ma": "d2-3",
      "han": "你会做饭吗？",
-     "py": "Nǐ huì zuò fàn ma?",
+     "py": "Nǐ huì zuòfàn ma?",
      "dap": "B",
      "vi": "Bạn có biết nấu cơm không?"
     },
@@ -1039,7 +1039,7 @@
     {
      "ma": "d3-4",
      "han": "你（　）做饭吗？",
-     "py": "Nǐ (　) zuò fàn ma?",
+     "py": "Nǐ (　) zuòfàn ma?",
      "dap": "B",
      "vi": "Bạn có biết nấu cơm không?"
     },
@@ -1110,7 +1110,7 @@
       {
        "k": "C",
        "han": "做饭",
-       "py": "zuò fàn"
+       "py": "zuòfàn"
       }
      ]
     },
@@ -1201,7 +1201,7 @@
     {
      "ma": "d4-5",
      "han": "王一飞今天上班，明天休息。",
-     "py": "Wáng Yīfēi jīntiān shàng bān, míngtiān xiūxi.",
+     "py": "Wáng Yīfēi jīntiān shàngbān, míngtiān xiūxi.",
      "hoi": {
       "han": "王一飞哪天休息？",
       "py": "Wáng Yīfēi nǎ tiān xiūxi?"

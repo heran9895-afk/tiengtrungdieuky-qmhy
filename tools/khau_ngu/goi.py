@@ -24,13 +24,13 @@ G[1] = dict(
  thuc=[('你叫什么名字？','Nǐ jiào shénme míngzi?','我叫李文。','Wǒ jiào Lǐ Wén.','Tôi tên là Lý Văn.'),
        ('你是哪国人？','Nǐ shì nǎ guó rén?','我是越南人。','Wǒ shì Yuènán rén.','Tôi là người Việt Nam.'),
        ('你家有几口人？','Nǐ jiā yǒu jǐ kǒu rén?','我家有三口人。','Wǒ jiā yǒu sān kǒu rén.','Nhà tôi có ba người.'),
-       ('你会做饭吗？','Nǐ huì zuò fàn ma?','我会做饭。','Wǒ huì zuò fàn.','Tôi biết nấu cơm.')],
+       ('你会做饭吗？','Nǐ huì zuòfàn ma?','我会做饭。','Wǒ huì zuòfàn.','Tôi biết nấu cơm.')],
  doan=dict(de='自我介绍 — Giới thiệu bản thân',
    hoi=[('你叫什么名字？','Nǐ jiào shénme míngzi?'),('你是哪国人？今年多大？','Nǐ shì nǎ guó rén? Jīnnián duō dà?'),('你家有几口人？有谁？','Nǐ jiā yǒu jǐ kǒu rén? Yǒu shéi?'),('你会做什么？喜欢吃什么？','Nǐ huì zuò shénme? Xǐhuan chī shénme?')],
    tuGoi=['叫','是','人','岁','家','口','和','会','喜欢'],
    khung='大家好！我叫……。我是……人，今年……岁。我家有……口人，……和我。我会……，我喜欢……。很高兴认识大家！',
    mau=('大家好！我叫李文。我是越南人，今年十六岁。我家有四口人，爸爸、妈妈、妹妹和我。我会做饭，我喜欢吃饺子。很高兴认识大家！',
-        'Dàjiā hǎo! Wǒ jiào Lǐ Wén. Wǒ shì Yuènán rén, jīnnián shíliù suì. Wǒ jiā yǒu sì kǒu rén, bàba, māma, mèimei hé wǒ. Wǒ huì zuò fàn, wǒ xǐhuan chī jiǎozi. Hěn gāoxìng rènshi dàjiā!',
+        'Dàjiā hǎo! Wǒ jiào Lǐ Wén. Wǒ shì Yuènán rén, jīnnián shíliù suì. Wǒ jiā yǒu sì kǒu rén, bàba, māma, mèimei hé wǒ. Wǒ huì zuòfàn, wǒ xǐhuan chī jiǎozi. Hěn gāoxìng rènshi dàjiā!',
         'Chào mọi người! Tôi tên là Lý Văn. Tôi là người Việt Nam, năm nay mười sáu tuổi. Nhà tôi có bốn người: bố, mẹ, em gái và tôi. Tôi biết nấu cơm, tôi thích ăn sủi cảo. Rất vui được làm quen với mọi người!')))
 
 G[2] = dict(
@@ -116,25 +116,25 @@ G[4] = dict(
        ('你星期几休息？','Nǐ xīngqī jǐ xiūxi?','我星期天休息。','Wǒ Xīngqītiān xiūxi.','Tôi nghỉ vào Chủ nhật.'),
        ('我们有多少个同学？','Wǒmen yǒu duōshao ge tóngxué?','我们有二十个同学。','Wǒmen yǒu èrshí ge tóngxué.','Chúng ta có hai mươi bạn học.')],
  doan=dict(de='我的星期天 — Chủ nhật của tôi',
-   hoi=[('星期天你休息吗？','Xīngqītiān nǐ xiūxi ma?'),('星期天你做什么？','Xīngqītiān nǐ zuò shénme?'),('你会做饭吗？做什么？','Nǐ huì zuò fàn ma? Zuò shénme?'),('你想去看谁？','Nǐ xiǎng qù kàn shéi?')],
+   hoi=[('星期天你休息吗？','Xīngqītiān nǐ xiūxi ma?'),('星期天你做什么？','Xīngqītiān nǐ zuò shénme?'),('你会做饭吗？做什么？','Nǐ huì zuòfàn ma? Zuò shénme?'),('你想去看谁？','Nǐ xiǎng qù kàn shéi?')],
    tuGoi=['星期天','休息','做饭','会','想','去','看','高兴'],
    khung='星期天我不……，我休息。我会……，星期天我做……。我想去看……。星期天我很高兴！',
    mau=('星期天我不上班，我休息。我会做饭，星期天我做饺子。我爸爸妈妈也很喜欢吃饺子。我还想去看我的老同学。星期天我很高兴！',
-        'Xīngqītiān wǒ bú shàngbān, wǒ xiūxi. Wǒ huì zuò fàn, Xīngqītiān wǒ zuò jiǎozi. Wǒ bàba māma yě hěn xǐhuan chī jiǎozi. Wǒ hái xiǎng qù kàn wǒ de lǎo tóngxué. Xīngqītiān wǒ hěn gāoxìng!',
+        'Xīngqītiān wǒ bú shàngbān, wǒ xiūxi. Wǒ huì zuòfàn, Xīngqītiān wǒ zuò jiǎozi. Wǒ bàba māma yě hěn xǐhuan chī jiǎozi. Wǒ hái xiǎng qù kàn wǒ de lǎo tóngxué. Xīngqītiān wǒ hěn gāoxìng!',
         'Chủ nhật tôi không đi làm, tôi nghỉ. Tôi biết nấu cơm, Chủ nhật tôi làm sủi cảo. Bố mẹ tôi cũng rất thích ăn sủi cảo. Tôi còn muốn đi thăm bạn học cũ. Chủ nhật tôi rất vui!')))
 
 G[5] = dict(
  nghe=[('真好吃！','Zhēn hǎochī!','Ngon thật!'),
-       ('我会做饭。','Wǒ huì zuò fàn.','Tôi biết nấu cơm.'),
+       ('我会做饭。','Wǒ huì zuòfàn.','Tôi biết nấu cơm.'),
        ('你喜欢吃饺子吗？','Nǐ xǐhuan chī jiǎozi ma?','Bạn có thích ăn sủi cảo không?'),
        ('这些包子很好吃。','Zhèxiē bāozi hěn hǎochī.','Những cái bánh bao này rất ngon.'),
        ('我会做面条儿，也会做一些越南菜。','Wǒ huì zuò miàntiáor, yě huì zuò yìxiē Yuènán cài.','Tôi biết làm mì, cũng biết nấu một vài món Việt Nam.'),
-       ('星期天我妈妈做饭，我和爸爸也做。','Xīngqītiān wǒ māma zuò fàn, wǒ hé bàba yě zuò.','Chủ nhật mẹ tôi nấu cơm, tôi và bố cũng nấu.')],
+       ('星期天我妈妈做饭，我和爸爸也做。','Xīngqītiān wǒ māma zuòfàn, wǒ hé bàba yě zuò.','Chủ nhật mẹ tôi nấu cơm, tôi và bố cũng nấu.')],
  tu=[('会','huì','我会说中文。','Wǒ huì shuō Zhōngwén.','Tôi biết nói tiếng Trung.'),
      ('吃','chī','我想吃面条儿。','Wǒ xiǎng chī miàntiáor.','Tôi muốn ăn mì.'),
      ('一些','yìxiē','我会做一些中国菜。','Wǒ huì zuò yìxiē Zhōngguó cài.','Tôi biết nấu một vài món Trung Quốc.')],
  hinhTu=[('包子','bāozi','đĩa bánh bao','我喜欢吃包子。','Wǒ xǐhuan chī bāozi.','Tôi thích ăn bánh bao.'),
-         ('做饭','zuò fàn','hai người đang nấu ăn trong bếp','他们会做饭。','Tāmen huì zuò fàn.','Họ biết nấu cơm.'),
+         ('做饭','zuò fàn','hai người đang nấu ăn trong bếp','他们会做饭。','Tāmen huì zuòfàn.','Họ biết nấu cơm.'),
          ('星期一','Xīngqīyī','khối gỗ ghi 星期一','星期一我不休息。','Xīngqīyī wǒ bù xiūxi.','Thứ Hai tôi không nghỉ.')],
  hinh=('gia đình 4 người (bố, mẹ, con gái, con trai) ngồi ăn cơm',
    [('他们家有几口人？','Tāmen jiā yǒu jǐ kǒu rén?','他们家有四口人。','Tāmen jiā yǒu sì kǒu rén.','Nhà họ có bốn người.'),
@@ -143,14 +143,14 @@ G[5] = dict(
     ('他们高兴吗？','Tāmen gāoxìng ma?','他们很高兴。','Tāmen hěn gāoxìng.','Họ rất vui.')]),
  thuc=[('你喜欢吃什么菜？','Nǐ xǐhuan chī shénme cài?','我喜欢吃越南菜。','Wǒ xǐhuan chī Yuènán cài.','Tôi thích ăn món Việt Nam.'),
        ('你会做什么？','Nǐ huì zuò shénme?','我会做面条儿。','Wǒ huì zuò miàntiáor.','Tôi biết làm mì.'),
-       ('你家谁会做饭？','Nǐ jiā shéi huì zuò fàn?','我妈妈会做饭。','Wǒ māma huì zuò fàn.','Mẹ tôi biết nấu cơm.'),
+       ('你家谁会做饭？','Nǐ jiā shéi huì zuòfàn?','我妈妈会做饭。','Wǒ māma huì zuòfàn.','Mẹ tôi biết nấu cơm.'),
        ('你喜欢吃中国菜吗？','Nǐ xǐhuan chī Zhōngguó cài ma?','我很喜欢吃中国菜。','Wǒ hěn xǐhuan chī Zhōngguó cài.','Tôi rất thích ăn món Trung Quốc.')],
  doan=dict(de='我会做饭 — Tôi biết nấu ăn',
-   hoi=[('你会做饭吗？','Nǐ huì zuò fàn ma?'),('你会做什么？','Nǐ huì zuò shénme?'),('你喜欢吃什么？','Nǐ xǐhuan chī shénme?'),('星期天谁做饭？','Xīngqītiān shéi zuò fàn?')],
+   hoi=[('你会做饭吗？','Nǐ huì zuòfàn ma?'),('你会做什么？','Nǐ huì zuò shénme?'),('你喜欢吃什么？','Nǐ xǐhuan chī shénme?'),('星期天谁做饭？','Xīngqītiān shéi zuòfàn?')],
    tuGoi=['会','做饭','做','饺子','面条儿','菜','喜欢','吃','好吃'],
    khung='我会……。我会做……，也会做……。我喜欢吃……。星期天……做饭，……很好吃！',
    mau=('我会做饭。我会做面条儿，也会做一些越南菜。我很喜欢吃饺子，饺子真好吃！星期天我和妈妈做饭，我们的菜很好吃！',
-        'Wǒ huì zuò fàn. Wǒ huì zuò miàntiáor, yě huì zuò yìxiē Yuènán cài. Wǒ hěn xǐhuan chī jiǎozi, jiǎozi zhēn hǎochī! Xīngqītiān wǒ hé māma zuò fàn, wǒmen de cài hěn hǎochī!',
+        'Wǒ huì zuòfàn. Wǒ huì zuò miàntiáor, yě huì zuò yìxiē Yuènán cài. Wǒ hěn xǐhuan chī jiǎozi, jiǎozi zhēn hǎochī! Xīngqītiān wǒ hé māma zuòfàn, wǒmen de cài hěn hǎochī!',
         'Tôi biết nấu cơm. Tôi biết làm mì, cũng biết nấu một vài món Việt Nam. Tôi rất thích ăn sủi cảo, sủi cảo ngon thật! Chủ nhật tôi và mẹ nấu cơm, món ăn của chúng tôi rất ngon!')))
 
 G[6] = dict(
@@ -180,7 +180,7 @@ G[6] = dict(
    tuGoi=['叫','今年','岁','工作','忙','会','喜欢','爱'],
    khung='我爸爸（妈妈）叫……，今年……岁。他（她）是……，他（她）的工作很……。他（她）会……，他（她）喜欢……。我很爱我爸爸（妈妈）。',
    mau=('我妈妈叫王一雪，今年四十二岁。她是中文老师，她的工作很忙。她有很多学生。她会做饭，也会做饺子。她很喜欢她的工作。我很爱我妈妈。',
-        'Wǒ māma jiào Wáng Yīxuě, jīnnián sìshí\'èr suì. Tā shì Zhōngwén lǎoshī, tā de gōngzuò hěn máng. Tā yǒu hěn duō xuéshēng. Tā huì zuò fàn, yě huì zuò jiǎozi. Tā hěn xǐhuan tā de gōngzuò. Wǒ hěn ài wǒ māma.',
+        'Wǒ māma jiào Wáng Yīxuě, jīnnián sìshí\'èr suì. Tā shì Zhōngwén lǎoshī, tā de gōngzuò hěn máng. Tā yǒu hěn duō xuéshēng. Tā huì zuòfàn, yě huì zuò jiǎozi. Tā hěn xǐhuan tā de gōngzuò. Wǒ hěn ài wǒ māma.',
         'Mẹ tôi tên là Vương Nhất Tuyết, năm nay bốn mươi hai tuổi. Mẹ là giáo viên tiếng Trung, công việc của mẹ rất bận. Mẹ có rất nhiều học sinh. Mẹ biết nấu cơm, cũng biết làm sủi cảo. Mẹ rất thích công việc của mình. Tôi rất yêu mẹ tôi.')))
 
 G[7] = dict(
@@ -300,7 +300,7 @@ G[10] = dict(
    tuGoi=['同学','多少','男生','女生','好朋友','叫','岁','老师','喜欢'],
    khung='我们有……个同学，……个男生，……个女生。我的好朋友叫……，他/她今年……岁。我们的中文老师很好，我们很喜欢她。',
    mau=('我们有二十个同学，八个男生，十二个女生。我的好朋友叫白家月，她今年十六岁。她会说中文，也会做饭。我们的中文老师很好，我们很喜欢她。',
-        'Wǒmen yǒu èrshí ge tóngxué, bā ge nánshēng, shí\'èr ge nǚshēng. Wǒ de hǎo péngyou jiào Bái Jiāyuè, tā jīnnián shíliù suì. Tā huì shuō Zhōngwén, yě huì zuò fàn. Wǒmen de Zhōngwén lǎoshī hěn hǎo, wǒmen hěn xǐhuan tā.',
+        'Wǒmen yǒu èrshí ge tóngxué, bā ge nánshēng, shí\'èr ge nǚshēng. Wǒ de hǎo péngyou jiào Bái Jiāyuè, tā jīnnián shíliù suì. Tā huì shuō Zhōngwén, yě huì zuòfàn. Wǒmen de Zhōngwén lǎoshī hěn hǎo, wǒmen hěn xǐhuan tā.',
         'Lớp chúng tôi có hai mươi bạn, tám bạn nam, mười hai bạn nữ. Bạn thân của tôi tên là Bạch Gia Nguyệt, năm nay bạn ấy mười sáu tuổi. Bạn ấy biết nói tiếng Trung, cũng biết nấu cơm. Cô giáo tiếng Trung của chúng tôi rất tốt, chúng tôi rất quý cô.')))
 
 ANH_GOI = {

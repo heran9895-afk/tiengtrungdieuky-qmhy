@@ -320,7 +320,7 @@
    },
    {
     "han": "我妹妹八岁，她喜欢唱歌。",
-    "py": "Wǒ mèimei bā suì, tā xǐhuan chàng gē.",
+    "py": "Wǒ mèimei bā suì, tā xǐhuan chànggē.",
     "vi": "Em gái mình tám tuổi, em ấy thích hát.",
     "a": 28.59,
     "b": 32.86,
@@ -359,7 +359,7 @@
    },
    {
     "han": "晚上，我们一起吃饭，一起看电视。",
-    "py": "Wǎnshang, wǒmen yìqǐ chī fàn, yìqǐ kàn diànshì.",
+    "py": "Wǎnshang, wǒmen yìqǐ chīfàn, yìqǐ kàn diànshì.",
     "vi": "Buổi tối, cả nhà cùng ăn cơm, cùng xem tivi.",
     "a": 37.06,
     "b": 42.13,

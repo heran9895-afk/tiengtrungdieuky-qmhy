@@ -350,7 +350,7 @@
       {
        "k": "C",
        "han": "我喜欢唱歌。",
-       "py": "Wǒ xǐhuan chàng gē."
+       "py": "Wǒ xǐhuan chànggē."
       }
      ],
      "dap": "A",
@@ -363,7 +363,7 @@
       {
        "ai": "",
        "han": "你喜欢唱歌吗？",
-       "py": "Nǐ xǐhuan chàng gē ma?"
+       "py": "Nǐ xǐhuan chànggē ma?"
       }
      ],
      "pa": [
@@ -482,7 +482,7 @@
       {
        "ai": "B",
        "han": "我们去外边唱歌。",
-       "py": "Wǒmen qù wàibian chàng gē."
+       "py": "Wǒmen qù wàibian chànggē."
       }
      ],
      "dap": "B",
@@ -573,12 +573,12 @@
       {
        "ai": "",
        "han": "我的朋友唱歌很好听，我也想唱。",
-       "py": "Wǒ de péngyou chàng gē hěn hǎotīng, wǒ yě xiǎng chàng."
+       "py": "Wǒ de péngyou chànggē hěn hǎotīng, wǒ yě xiǎng chàng."
       },
       {
        "ai": "问",
        "han": "谁唱歌很好听？",
-       "py": "Shéi chàng gē hěn hǎotīng?"
+       "py": "Shéi chànggē hěn hǎotīng?"
       }
      ],
      "pa": [
@@ -608,7 +608,7 @@
       {
        "ai": "",
        "han": "我在外边唱歌，朋友在家看电视。",
-       "py": "Wǒ zài wàibian chàng gē, péngyou zài jiā kàn diànshì."
+       "py": "Wǒ zài wàibian chànggē, péngyou zài jiā kàn diànshì."
       },
       {
        "ai": "问",
@@ -708,7 +708,7 @@
     {
      "ma": "d1-4",
      "han": "我们去外边唱歌。",
-     "py": "Wǒmen qù wàibian chàng gē.",
+     "py": "Wǒmen qù wàibian chànggē.",
      "dap": "E",
      "vi": ""
     },
@@ -797,7 +797,7 @@
     {
      "ma": "d2-5",
      "han": "她唱歌好听吗？",
-     "py": "Tā chàng gē hǎotīng ma?",
+     "py": "Tā chànggē hǎotīng ma?",
      "dap": "F",
      "vi": ""
     }
@@ -978,7 +978,7 @@
     {
      "ma": "d4-3",
      "han": "晚上我和朋友们去外边唱歌，他们说我唱歌很好听。",
-     "py": "Wǎnshang wǒ hé péngyoumen qù wàibian chàng gē, tāmen shuō wǒ chàng gē hěn hǎotīng.",
+     "py": "Wǎnshang wǒ hé péngyoumen qù wàibian chànggē, tāmen shuō wǒ chànggē hěn hǎotīng.",
      "dap": "C",
      "vi": "",
      "hoi": {
@@ -999,7 +999,7 @@
       {
        "k": "C",
        "han": "唱歌",
-       "py": "chàng gē"
+       "py": "chànggē"
       }
      ]
     },

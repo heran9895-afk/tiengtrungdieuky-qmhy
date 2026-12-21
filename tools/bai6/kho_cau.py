@@ -66,7 +66,7 @@ HD = [
  dict(hoi=L('你喝牛奶吗？', 'Nǐ hē niúnǎi ma?', 'Bạn có uống sữa không?'), dap=L('我不喝牛奶，我喝茶。', 'Wǒ bù hē niúnǎi, wǒ hē chá.', 'Mình không uống sữa, mình uống trà.'),
       nhieu=[L('我想买牛奶。', 'Wǒ xiǎng mǎi niúnǎi.'), L('这是我的茶。', 'Zhè shì wǒ de chá.'), L('我有一些朋友。', 'Wǒ yǒu yìxiē péngyou.')]),
  dict(hoi=L('你早饭吃什么？', 'Nǐ zǎofàn chī shénme?', 'Bữa sáng bạn ăn gì?'), dap=L('我早饭吃包子，喝牛奶。', 'Wǒ zǎofàn chī bāozi, hē niúnǎi.', 'Bữa sáng mình ăn bánh bao, uống sữa.'),
-      nhieu=[L('我很喜欢吃饭。', 'Wǒ hěn xǐhuan chī fàn.'), L('我早上很忙。', 'Wǒ zǎoshang hěn máng.'), L('妈妈做早饭。', 'Māma zuò zǎofàn.')]),
+      nhieu=[L('我很喜欢吃饭。', 'Wǒ hěn xǐhuan chīfàn.'), L('我早上很忙。', 'Wǒ zǎoshang hěn máng.'), L('妈妈做早饭。', 'Māma zuò zǎofàn.')]),
  dict(hoi=L('那边的包子好吃吗？', 'Nàbiān de bāozi hǎochī ma?', 'Bánh bao ở bên kia có ngon không?'), dap=L('非常好吃。', 'Fēicháng hǎochī.', 'Rất ngon.'),
       nhieu=[L('我不想吃包子。', 'Wǒ bù xiǎng chī bāozi.'), L('那边有一家饭店。', 'Nàbiān yǒu yì jiā fàndiàn.'), L('我会做包子。', 'Wǒ huì zuò bāozi.')]),
  dict(hoi=L('你怎么去超市？', 'Nǐ zěnme qù chāoshì?', 'Bạn đến siêu thị bằng cách nào?'), dap=L('我坐公共汽车去。', 'Wǒ zuò gōnggòng qìchē qù.', 'Mình đi bằng xe buýt.'),
@@ -93,7 +93,7 @@ HT = [
              2: [L('超市很大。', 'Chāoshì hěn dà.'), L('我不喝牛奶。', 'Wǒ bù hē niúnǎi.'), L('我坐出租车去。', 'Wǒ zuò chūzūchē qù.')]}),
  dict(ten='Đi taxi đến nhà hàng', luot=[L('我们怎么去饭店？', 'Wǒmen zěnme qù fàndiàn?', 'Chúng ta đến nhà hàng bằng cách nào?'),
       L('我们坐出租车去。', 'Wǒmen zuò chūzūchē qù.', 'Chúng ta đi taxi.'),
-      L('好的，我打车。', 'Hǎo de, wǒ dǎ chē.', 'Được, mình gọi xe.')],
+      L('好的，我打车。', 'Hǎo de, wǒ dǎchē.', 'Được, mình gọi xe.')],
       nhieu={1: [L('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.'), L('这家饭店很大。', 'Zhè jiā fàndiàn hěn dà.'), L('我不去饭店。', 'Wǒ bú qù fàndiàn.')],
              2: [L('我想去超市。', 'Wǒ xiǎng qù chāoshì.'), L('明天我休息。', 'Míngtiān wǒ xiūxi.'), L('我喜欢骑自行车。', 'Wǒ xǐhuan qí zìxíngchē.')]}),
 ]

@@ -25,7 +25,7 @@ NGU_PHAP = [
           C('你去商店买[哪些:codinh]东西？', 'Nǐ qù shāngdiàn mǎi nǎxiē dōngxi?', 'Bạn đến cửa hàng mua những thứ gì?')]),
    dict(noiDung='Nơi chốn: 这儿 / 那儿 / 哪儿 (= 这里 / 那里 / 哪里)',
     cum=[C('在[这儿:codinh]', 'zài zhèr'), C('去[那儿:codinh]', 'qù nàr'), C('在[哪儿:codinh]', 'zài nǎr')],
-    viDu=[C('[这儿:codinh]的菜真好吃！', 'Zhèr de cài zhēn hǎochī!', 'Món ăn ở đây ngon thật!'), C('我们去[那儿:codinh]吃饭吧。', 'Wǒmen qù nàr chī fàn ba.', 'Chúng ta đến chỗ đó ăn cơm nhé.')]),
+    viDu=[C('[这儿:codinh]的菜真好吃！', 'Zhèr de cài zhēn hǎochī!', 'Món ăn ở đây ngon thật!'), C('我们去[那儿:codinh]吃饭吧。', 'Wǒmen qù nàr chīfàn ba.', 'Chúng ta đến chỗ đó ăn cơm nhé.')]),
    dict(noiDung='Phía, bên: 这边 / 那边 / 哪边',
     cum=[C('在[这边:codinh]', 'zài zhèbiān'), C('超市[这边:codinh]', 'chāoshì zhèbiān'), C('[这边:codinh]的超市', 'zhèbiān de chāoshì')],
     viDu=[C('[这边:codinh]是饭店，[那边:codinh]是超市。', 'Zhèbiān shì fàndiàn, nàbiān shì chāoshì.', 'Bên này là nhà hàng, bên kia là siêu thị.'),

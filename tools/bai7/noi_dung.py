@@ -34,7 +34,7 @@ TU = [
   ('她下午四点半下课。', 'Tā xiàwǔ sì diǎn bàn xiàkè.', 'Chiều cô ấy 4 rưỡi tan học.', 'slide')),
  ('晚上', 'wǎnshang', 'danh từ', 'buổi tối', 'tuVung', 1,
   [('晚上六点', 'wǎnshang liù diǎn'), ('今天晚上', 'jīntiān wǎnshang'), ('昨天晚上', 'zuótiān wǎnshang')],
-  ('星期天晚上我们去饭店吃饭。', 'Xīngqītiān wǎnshang wǒmen qù fàndiàn chī fàn.', 'Tối chủ nhật chúng tôi đến nhà hàng ăn cơm.', 'slide'),
+  ('星期天晚上我们去饭店吃饭。', 'Xīngqītiān wǎnshang wǒmen qù fàndiàn chīfàn.', 'Tối chủ nhật chúng tôi đến nhà hàng ăn cơm.', 'slide'),
   ('他们昨天晚上十点四十分去买东西。', 'Tāmen zuótiān wǎnshang shí diǎn sìshí fēn qù mǎi dōngxi.', 'Tối qua 10 giờ 40 họ đi mua đồ.', 'slide')),
  ('点', 'diǎn', 'lượng từ', 'giờ (chỉ thời điểm)', 'tuVung', 1,
   [('八点', 'bā diǎn'), ('两点钟', 'liǎng diǎn zhōng'), ('几点', 'jǐ diǎn')],

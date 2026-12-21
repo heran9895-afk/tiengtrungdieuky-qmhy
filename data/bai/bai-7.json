@@ -15,7 +15,7 @@
    "Nghĩa tiếng Việt": "bây giờ, hiện tại",
    "Cấp HSK": "1",
    "Thuận bút": "现在",
-   "Cụm từ": "现在做饭 | xiànzài zuò fàn\n现在去 | xiànzài qù\n现在不忙 | xiànzài bù máng",
+   "Cụm từ": "现在做饭 | xiànzài zuòfàn\n现在去 | xiànzài qù\n现在不忙 | xiànzài bù máng",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "你现在想去哪儿？",
@@ -124,7 +124,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "星期天晚上我们去饭店吃饭。",
-   "Pinyin câu 1": "Xīngqītiān wǎnshang wǒmen qù fàndiàn chī fàn.",
+   "Pinyin câu 1": "Xīngqītiān wǎnshang wǒmen qù fàndiàn chīfàn.",
    "Nghĩa câu 1": "Tối chủ nhật chúng tôi đến nhà hàng ăn cơm.",
    "Đọc câu 1": "",
    "Câu 2": "他们昨天晚上十点四十分去买东西。",
@@ -309,7 +309,7 @@
    "Nghĩa tiếng Việt": "nhé, đi (đề nghị); phỏng đoán",
    "Cấp HSK": "1",
    "Thuận bút": "吧",
-   "Cụm từ": "去吧 | qù ba\n见吧 | jiàn ba\n吃饭了吧 | chī fàn le ba",
+   "Cụm từ": "去吧 | qù ba\n见吧 | jiàn ba\n吃饭了吧 | chīfàn le ba",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：我们下午三点见吧。\nB：好的。",
@@ -330,7 +330,7 @@
    "Nghĩa tiếng Việt": "buổi trưa",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "中午十二点 | zhōngwǔ shí'èr diǎn\n明天中午 | míngtiān zhōngwǔ\n中午吃饭 | zhōngwǔ chī fàn",
+   "Cụm từ": "中午十二点 | zhōngwǔ shí'èr diǎn\n明天中午 | míngtiān zhōngwǔ\n中午吃饭 | zhōngwǔ chīfàn",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我中午十二点吃午饭。",
@@ -414,7 +414,7 @@
    "Nghĩa tiếng Việt": "trước",
    "Cấp HSK": "1",
    "Thuận bút": "前",
-   "Cụm từ": "超市前 | chāoshì qián\n吃饭前 | chī fàn qián\n星期六前 | xīngqīliù qián",
+   "Cụm từ": "超市前 | chāoshì qián\n吃饭前 | chīfàn qián\n星期六前 | xīngqīliù qián",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "超市前是饭店。",
@@ -422,7 +422,7 @@
    "Nghĩa câu 1": "Phía trước siêu thị là nhà hàng.",
    "Đọc câu 1": "",
    "Câu 2": "吃饭前我想喝杯水。",
-   "Pinyin câu 2": "Chī fàn qián wǒ xiǎng hē bēi shuǐ.",
+   "Pinyin câu 2": "Chīfàn qián wǒ xiǎng hē bēi shuǐ.",
    "Nghĩa câu 2": "Trước khi ăn cơm tôi muốn uống một cốc nước.",
    "Đọc câu 2": ""
   },
@@ -729,7 +729,7 @@
    "Nghĩa tiếng Việt": "khám bệnh, đi khám",
    "Cấp HSK": "1",
    "Thuận bút": "病",
-   "Cụm từ": "去医院看病 | qù yīyuàn kàn bìng\n看病 | kàn bìng\n去看病 | qù kàn bìng",
+   "Cụm từ": "去医院看病 | qù yīyuàn kànbìng\n看病 | kànbìng\n去看病 | qù kànbìng",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "他们在医院看病。",
@@ -1622,7 +1622,7 @@
      "cum": [
       [
        "吃饭前",
-       "chī fàn qián",
+       "chīfàn qián",
        "",
        [
         [
@@ -1867,7 +1867,7 @@
      "cum": [
       [
        "你吃饭了吧？",
-       "nǐ chī fàn le ba?",
+       "nǐ chīfàn le ba?",
        "",
        [
         [
@@ -1888,7 +1888,7 @@
      "viDu": [
       [
        "今天中午你吃饭了吧？",
-       "Jīntiān zhōngwǔ nǐ chī fàn le ba?",
+       "Jīntiān zhōngwǔ nǐ chīfàn le ba?",
        "",
        [
         [
@@ -3712,7 +3712,7 @@
     ],
     [
      "他在家里做饭。",
-     "Tā zài jiā li zuò fàn.",
+     "Tā zài jiā li zuòfàn.",
      ""
     ],
     [
@@ -3815,7 +3815,7 @@
   },
   {
    "han": "吃饭前我想喝杯水。",
-   "py": "Chī fàn qián wǒ xiǎng hē bēi shuǐ.",
+   "py": "Chīfàn qián wǒ xiǎng hē bēi shuǐ.",
    "viet": "Trước khi ăn cơm tôi muốn uống một cốc nước.",
    "tu": [
     "前",
@@ -3909,7 +3909,7 @@
   },
   {
    "han": "妈妈在家做饭呢。",
-   "py": "Māma zài jiā zuò fàn ne.",
+   "py": "Māma zài jiā zuòfàn ne.",
    "viet": "Mẹ đang nấu cơm ở nhà đấy.",
    "tu": [
     "呢",
@@ -4079,7 +4079,7 @@
   },
   {
    "han": "我不在家吃饭。",
-   "py": "Wǒ bú zài jiā chī fàn.",
+   "py": "Wǒ bú zài jiā chīfàn.",
    "viet": "Tôi không ăn cơm ở nhà.",
    "tu": [
     "在",
@@ -4929,7 +4929,7 @@
     "dang": "chon",
     "dd": "gi-khac",
     "cau": "我们十二点＿吃饭。",
-    "py": "Wǒmen shí'èr diǎn bàn chī fàn.",
+    "py": "Wǒmen shí'èr diǎn bàn chīfàn.",
     "nghia": "Chúng tôi 12 rưỡi ăn cơm.",
     "dap": "半",
     "nhieu": [
@@ -5092,7 +5092,7 @@
     "dang": "chon",
     "dd": "qh-dt",
     "cau": "吃饭＿我想喝杯水。",
-    "py": "Chī fàn qián wǒ xiǎng hē bēi shuǐ.",
+    "py": "Chīfàn qián wǒ xiǎng hē bēi shuǐ.",
     "nghia": "Trước khi ăn cơm tôi muốn uống một cốc nước.",
     "dap": "前",
     "nhieu": [
@@ -5215,7 +5215,7 @@
     "dang": "chon",
     "dd": "ba-pd",
     "cau": "今天中午你吃饭了＿？",
-    "py": "Jīntiān zhōngwǔ nǐ chī fàn le ba?",
+    "py": "Jīntiān zhōngwǔ nǐ chīfàn le ba?",
     "nghia": "Trưa nay bạn ăn cơm rồi phải không?",
     "dap": "吧",
     "nhieu": [
@@ -5305,7 +5305,7 @@
     "dang": "chon",
     "dd": "ne-tt",
     "cau": "我在家里做饭＿。",
-    "py": "Wǒ zài jiā li zuò fàn ne.",
+    "py": "Wǒ zài jiā li zuòfàn ne.",
     "nghia": "Tôi đang nấu cơm ở nhà đấy.",
     "dap": "呢",
     "nhieu": [
@@ -5639,7 +5639,7 @@
     "dang": "chon",
     "dd": "zg-bu",
     "cau": "我＿在家吃饭。",
-    "py": "Wǒ bú zài jiā chī fàn.",
+    "py": "Wǒ bú zài jiā chīfàn.",
     "nghia": "Tôi không ăn cơm ở nhà.",
     "dap": "不",
     "nhieu": [
@@ -5654,7 +5654,7 @@
     "dang": "dungSai",
     "dd": "zg-bu",
     "cau": "我在家不吃饭。",
-    "py": "Wǒ zài jiā bù chī fàn.",
+    "py": "Wǒ zài jiā bù chīfàn.",
     "dung": true,
     "gt": "Câu này đúng nhưng nghĩa khác: \"ở nhà tôi không ăn cơm\" (nhấn mạnh 不 trước ĐT)."
    },

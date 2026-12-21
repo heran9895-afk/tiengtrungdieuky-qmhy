@@ -267,7 +267,7 @@
    "Nghĩa tiếng Việt": "làm",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "做饭 | zuò fàn\n做菜 | zuò cài\n做什么 | zuò shénme",
+   "Cụm từ": "做饭 | zuòfàn\n做菜 | zuò cài\n做什么 | zuò shénme",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "明天星期六，你做什么？",
@@ -338,7 +338,7 @@
    "Nghĩa câu 1": "Buổi tối tôi cùng các bạn đi xem phim.",
    "Đọc câu 1": "",
    "Câu 2": "我和妈妈在家里做饭。",
-   "Pinyin câu 2": "Wǒ hé māma zài jiā li zuò fàn.",
+   "Pinyin câu 2": "Wǒ hé māma zài jiā li zuòfàn.",
    "Nghĩa câu 2": "Tôi cùng mẹ nấu cơm ở nhà.",
    "Đọc câu 2": ""
   },
@@ -372,11 +372,11 @@
    "Nghĩa tiếng Việt": "hát",
    "Cấp HSK": "1",
    "Thuận bút": "唱",
-   "Cụm từ": "唱歌 | chàng gē\n唱中文歌 | chàng Zhōngwén gē\n唱几首歌 | chàng jǐ shǒu gē",
+   "Cụm từ": "唱歌 | chànggē\n唱中文歌 | chàng Zhōngwén gē\n唱几首歌 | chàng jǐ shǒu gē",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "晚上我们去外边唱歌吧。",
-   "Pinyin câu 1": "Wǎnshang wǒmen qù wàibian chàng gē ba.",
+   "Pinyin câu 1": "Wǎnshang wǒmen qù wàibian chànggē ba.",
    "Nghĩa câu 1": "Buổi tối chúng ta ra ngoài hát nhé.",
    "Đọc câu 1": "",
    "Câu 2": "老师请他们唱几首中文歌。",
@@ -397,7 +397,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你喜欢唱歌吗？\nB：很喜欢。",
-   "Pinyin câu 1": "A: Nǐ xǐhuan chàng gē ma?\nB: Hěn xǐhuan.",
+   "Pinyin câu 1": "A: Nǐ xǐhuan chànggē ma?\nB: Hěn xǐhuan.",
    "Nghĩa câu 1": "A: Bạn có thích hát không?\nB: Rất thích.",
    "Đọc câu 1": "assets/am/nam1/c7fd93ba8b.mp3|assets/am/cau/c0c07c043c.mp3",
    "Câu 2": "我喜欢听中文歌。",
@@ -418,11 +418,11 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "你唱歌很好听。",
-   "Pinyin câu 1": "Nǐ chàng gē hěn hǎotīng.",
+   "Pinyin câu 1": "Nǐ chànggē hěn hǎotīng.",
    "Nghĩa câu 1": "Bạn hát rất hay.",
    "Đọc câu 1": "",
    "Câu 2": "A：他唱歌好听吗？\nB：不太好听。",
-   "Pinyin câu 2": "A: Tā chàng gē hǎotīng ma?\nB: Bú tài hǎotīng.",
+   "Pinyin câu 2": "A: Tā chànggē hǎotīng ma?\nB: Bú tài hǎotīng.",
    "Nghĩa câu 2": "A: Anh ấy hát có hay không?\nB: Không hay lắm.",
    "Đọc câu 2": "assets/am/nam1/4d13f1c0d7.mp3|assets/am/cau/28e7939ff2.mp3"
   },
@@ -2413,7 +2413,7 @@
       ],
       [
        "和妈妈做饭",
-       "hé māma zuò fàn",
+       "hé māma zuòfàn",
        "",
        [
         [
@@ -2445,7 +2445,7 @@
      "viDu": [
       [
        "晚上我和朋友们去外边唱歌。",
-       "Wǎnshang wǒ hé péngyoumen qù wàibian chàng gē.",
+       "Wǎnshang wǒ hé péngyoumen qù wàibian chànggē.",
        "",
        [
         [
@@ -2619,7 +2619,7 @@
   {
    "hoi": [
     "你喜欢唱歌吗？",
-    "Nǐ xǐhuan chàng gē ma?",
+    "Nǐ xǐhuan chànggē ma?",
     "Bạn có thích hát không?",
     "assets/am/nam1/c7fd93ba8b.mp3"
    ],
@@ -2641,7 +2641,7 @@
     ],
     [
      "他唱歌很好听。",
-     "Tā chàng gē hěn hǎotīng.",
+     "Tā chànggē hěn hǎotīng.",
      ""
     ]
    ],
@@ -2743,7 +2743,7 @@
   {
    "hoi": [
     "你和谁去唱歌？",
-    "Nǐ hé shéi qù chàng gē?",
+    "Nǐ hé shéi qù chànggē?",
     "Bạn đi hát cùng ai?",
     "assets/am/nam1/29d3e0addb.mp3"
    ],
@@ -2755,12 +2755,12 @@
    "nhieu": [
     [
      "我喜欢唱歌。",
-     "Wǒ xǐhuan chàng gē.",
+     "Wǒ xǐhuan chànggē.",
      ""
     ],
     [
      "他唱歌很好听。",
-     "Tā chàng gē hěn hǎotīng.",
+     "Tā chànggē hěn hǎotīng.",
      ""
     ],
     [
@@ -2939,13 +2939,13 @@
    ],
    "dap": [
     "他白天在家里读书，晚上和朋友们去外边唱歌。",
-    "Tā báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.",
+    "Tā báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chànggē.",
     "Ban ngày anh ấy đọc sách ở nhà, buổi tối cùng các bạn ra ngoài hát."
    ],
    "nhieu": [
     [
      "他喜欢唱歌。",
-     "Tā xǐhuan chàng gē.",
+     "Tā xǐhuan chànggē.",
      ""
     ],
     [
@@ -2971,7 +2971,7 @@
    ],
    "dap": [
     "她在家里做饭、看电视，和孩子们、小狗玩。",
-    "Tā zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
+    "Tā zài jiā li zuòfàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
     "Cô ấy nấu cơm, xem ti vi ở nhà, chơi cùng bọn trẻ và chú chó nhỏ."
    ],
    "nhieu": [
@@ -3281,7 +3281,7 @@
   },
   {
    "han": "他今天晚上在朋友家吃饭。",
-   "py": "Tā jīntiān wǎnshang zài péngyou jiā chī fàn.",
+   "py": "Tā jīntiān wǎnshang zài péngyou jiā chīfàn.",
    "viet": "Tối nay anh ấy ăn cơm ở nhà bạn.",
    "tu": [
     "家",
@@ -3341,7 +3341,7 @@
   },
   {
    "han": "你和谁去唱歌？",
-   "py": "Nǐ hé shéi qù chàng gē?",
+   "py": "Nǐ hé shéi qù chànggē?",
    "viet": "Bạn đi hát cùng ai?",
    "tu": [
     "和",
@@ -3487,7 +3487,7 @@
   },
   {
    "han": "我白天在家里读书，晚上和朋友们去外边唱歌。",
-   "py": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.",
+   "py": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chànggē.",
    "viet": "Ban ngày mình đọc sách ở nhà, buổi tối cùng các bạn ra ngoài hát.",
    "tu": [
     "家",
@@ -3514,7 +3514,7 @@
   },
   {
    "han": "我在家里做饭、看电视，和孩子们、小狗玩。",
-   "py": "Wǒ zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
+   "py": "Wǒ zài jiā li zuòfàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
    "viet": "Tôi nấu cơm, xem ti vi ở nhà, chơi cùng bọn trẻ và chú chó nhỏ.",
    "tu": [
     "家",
@@ -3663,12 +3663,12 @@
     },
     {
      "han": "我白天在家读书，晚上和朋友们去外边唱歌。",
-     "py": "Wǒ báitiān zài jiā dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.",
+     "py": "Wǒ báitiān zài jiā dúshū, wǎnshang hé péngyoumen qù wàibian chànggē.",
      "viet": "Ban ngày mình đọc sách ở nhà, buổi tối cùng các bạn ra ngoài hát."
     },
     {
      "han": "你唱歌好听吗？",
-     "py": "Nǐ chàng gē hǎotīng ma?",
+     "py": "Nǐ chànggē hǎotīng ma?",
      "viet": "Bạn hát có hay không?",
      "doc": "assets/am/nam1/6ed781f7c3.mp3"
     }
@@ -3887,12 +3887,12 @@
     },
     {
      "han": "我白天在家里读书，晚上和朋友们去外边唱歌。",
-     "py": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.",
+     "py": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chànggē.",
      "viet": "Ban ngày mình đọc sách ở nhà, buổi tối cùng các bạn ra ngoài hát."
     },
     {
      "han": "你唱歌很好听。",
-     "py": "Nǐ chàng gē hěn hǎotīng.",
+     "py": "Nǐ chànggē hěn hǎotīng.",
      "viet": "Bạn hát rất hay.",
      "doc": "assets/am/nam1/dab51ab56c.mp3"
     },
@@ -3903,7 +3903,7 @@
     },
     {
      "han": "我在家里做饭、看电视，和孩子们、小狗玩。",
-     "py": "Wǒ zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
+     "py": "Wǒ zài jiā li zuòfàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
      "viet": "Tôi nấu cơm, xem ti vi ở nhà, chơi cùng bọn trẻ và chú chó nhỏ.",
      "doc": "assets/am/nam1/d874c6e5f6.mp3"
     }
@@ -3926,7 +3926,7 @@
     "3": [
      {
       "han": "我也想唱歌。",
-      "py": "Wǒ yě xiǎng chàng gē."
+      "py": "Wǒ yě xiǎng chànggē."
      },
      {
       "han": "我是你的朋友。",
@@ -4653,7 +4653,7 @@
     "dang": "chon",
     "dd": "he-gt",
     "cau": "晚上我＿朋友们去外边唱歌。",
-    "py": "Wǎnshang wǒ hé péngyoumen qù wàibian chàng gē.",
+    "py": "Wǎnshang wǒ hé péngyoumen qù wàibian chànggē.",
     "nghia": "Buổi tối tôi cùng các bạn ra ngoài hát.",
     "dap": "和",
     "nhieu": [
@@ -4695,7 +4695,7 @@
     "dang": "dungSai",
     "dd": "he-pd",
     "cau": "我不和妈妈在家做饭。",
-    "py": "Wǒ bù hé māma zài jiā zuò fàn.",
+    "py": "Wǒ bù hé māma zài jiā zuòfàn.",
     "dung": true,
     "gt": "**不** đặt trước **和**."
    }
