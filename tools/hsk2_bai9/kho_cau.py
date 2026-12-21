@@ -15,7 +15,7 @@ CAU = [
  ('他在医院。', 'Tā zài yīyuàn.', 'Bố mình ở bệnh viện.', ''),
  ('我家有一只小猫。', 'Wǒ jiā yǒu yì zhī xiǎomāo.', 'Nhà tôi có một con mèo.', ''),
  ('她家有两只狗。', 'Tā jiā yǒu liǎng zhī gǒu.', 'Nhà cô ấy có hai con chó.', ''),
- ('你们是好人，他们也是。', 'Nǐmen shì hǎo rén, tāmen yě shì.', 'Các bạn là người tốt, họ cũng vậy.', ''),
+ ('你们是好人，他们也是。', 'Nǐmen shì hǎorén, tāmen yě shì.', 'Các bạn là người tốt, họ cũng vậy.', ''),
  ('中国是一个很大的国家。', 'Zhōngguó shì yí ge hěn dà de guójiā.', 'Trung Quốc là một đất nước rất rộng lớn.', ''),
  ('他们有一个好看的女儿。', 'Tāmen yǒu yí ge hǎokàn de nǚ’ér.', 'Họ có một cô con gái xinh đẹp.', ''),
  ('他是不好的人。', 'Tā shì bù hǎo de rén.', 'Anh ta là người không tốt.', ''),

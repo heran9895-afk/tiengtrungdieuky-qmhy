@@ -593,7 +593,7 @@
       ],
       [
        "好人",
-       "hǎo rén",
+       "hǎorén",
        "",
        [
         [
@@ -1664,7 +1664,7 @@
   },
   {
    "han": "你们是好人，他们也是。",
-   "py": "Nǐmen shì hǎo rén, tāmen yě shì.",
+   "py": "Nǐmen shì hǎorén, tāmen yě shì.",
    "viet": "Các bạn là người tốt, họ cũng vậy.",
    "tu": []
   },

@@ -36,8 +36,8 @@ THEM = {
 4: {
  'n1': [N1('n1-4', '爷爷和奶奶', 'yéye hé nǎinai', ['b4-ong-ba', 'b4-vo-chong', 'b4-hai-be'], 'A', 'ông nội và bà nội'),
         N1('n1-5', '我们老师', 'wǒmen lǎoshī', ['b4-be-trai', 'b4-dong-nghiep', 'b4-thay-giao'], 'C', 'thầy giáo của chúng tôi')],
- 'n2': [N2('n2-4', '你叫什么名字？', 'Nǐ jiào shénme míngzi?', [('我叫李文。', 'Wǒ jiào Lǐ Wén.'), ('我是中国人。', 'Wǒ shì Zhōngguórén.'), ('我很好。', 'Wǒ hěn hǎo.')], 'A', 'Bạn tên là gì?'),
-        N2('n2-5', '你爸爸做什么工作？', 'Nǐ bàba zuò shénme gōngzuò?', [('他今年四十岁。', 'Tā jīnnián sìshí suì.'), ('他是中国人。', 'Tā shì Zhōngguórén.'), ('他是老师。', 'Tā shì lǎoshī.')], 'C', 'Bố bạn làm nghề gì?')],
+ 'n2': [N2('n2-4', '你叫什么名字？', 'Nǐ jiào shénme míngzi?', [('我叫李文。', 'Wǒ jiào Lǐ Wén.'), ('我是中国人。', 'Wǒ shì Zhōngguó rén.'), ('我很好。', 'Wǒ hěn hǎo.')], 'A', 'Bạn tên là gì?'),
+        N2('n2-5', '你爸爸做什么工作？', 'Nǐ bàba zuò shénme gōngzuò?', [('他今年四十岁。', 'Tā jīnnián sìshí suì.'), ('他是中国人。', 'Tā shì Zhōngguó rén.'), ('他是老师。', 'Tā shì lǎoshī.')], 'C', 'Bố bạn làm nghề gì?')],
  'anh3': ['b4-be-trai', 'b4-vo-chong'],
  'n3': [N3('n3-4', ('你有儿子吗？', 'Nǐ yǒu érzi ma?'), ('有，我儿子今年两岁。', 'Yǒu, wǒ érzi jīnnián liǎng suì.'), 'E', 'Nam: Chị có con trai không? — Nữ: Có, con trai tôi năm nay hai tuổi.'),
         N3('n3-5', ('这是谁？', 'Zhè shì shéi?'), ('这是我和我老公。', 'Zhè shì wǒ hé wǒ lǎogōng.'), 'F', 'Nam: Đây là ai? — Nữ: Đây là tôi và chồng tôi.')],

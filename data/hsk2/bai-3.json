@@ -193,11 +193,11 @@
    "Nghĩa tiếng Việt": "người",
    "Cấp HSK": "1",
    "Thuận bút": "人",
-   "Cụm từ": "好人 | hǎo rén\n一个人 | yí ge rén\n中国人 | Zhōngguó rén\n美国人 | Měiguó rén\n越南人 | Yuènán rén",
+   "Cụm từ": "好人 | hǎorén\n一个人 | yí ge rén\n中国人 | Zhōngguó rén\n美国人 | Měiguó rén\n越南人 | Yuènán rén",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "他是好人。",
-   "Pinyin câu 1": "Tā shì hǎo rén.",
+   "Pinyin câu 1": "Tā shì hǎorén.",
    "Nghĩa câu 1": "Anh ấy là người tốt.",
    "Đọc câu 1": "",
    "Câu 2": "我不是中国人，我是越南人。",
@@ -1904,7 +1904,7 @@
   },
   {
    "han": "她是一个好人。",
-   "py": "Tā shì yí ge hǎo rén.",
+   "py": "Tā shì yí ge hǎorén.",
    "viet": "Cô ấy là một người tốt.",
    "tu": [
     "是",

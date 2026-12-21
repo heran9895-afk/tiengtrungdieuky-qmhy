@@ -9,7 +9,7 @@ NGU_PHAP = [
   'y': [
    {'noiDung': 'TT đơn âm tiết + DT',
     'cum': [['小猫', 'xiǎomāo', '', [['小', 'tt'], ['猫', 'dt']]],
-            ['好人', 'hǎo rén', '', [['好', 'tt'], ['人', 'dt']]],
+            ['好人', 'hǎorén', '', [['好', 'tt'], ['人', 'dt']]],
             ['大杯子', 'dà bēizi', '', [['大', 'tt'], ['杯子', 'dt']]]],
     'viDu': [['小明是好学生。', 'Xiǎomíng shì hǎo xué·shēng.', 'Tiểu Minh là học sinh ngoan.', [['小明是', None], ['好', 'tt'], ['学生', 'dt'], ['。', None]]]]},
    {'noiDung': '(Phó từ +) TT + 的 + DT',
