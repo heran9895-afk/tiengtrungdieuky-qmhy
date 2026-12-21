@@ -1196,7 +1196,7 @@ THU_LAI_CHU = {'涨'}   # 涨 → 掌 / 丈 (21/12/2026)
 
 
 class _EpLaiChu(_EpChu):
-    def __contains__(self, k): return k not in ('涨',) and _EpChu.__contains__(self, k)   # 5-0976 涨 đọc riêng: bên soạn đã ghép âm zhǎng, cô duyệt 21/12
+    def __contains__(self, k): return k not in ('涨', chuan('为了迎接国庆，公司组织了歌咏活动，员工们的热情空前高涨。')) and _EpChu.__contains__(self, k)   # 5-0976 涨 và 79-1312 câu 2: bên soạn đã ghép âm zhǎng, cô duyệt 21/12
 
 
 EP_LAI_CHU = _EpLaiChu(*THU_LAI_CHU)
@@ -1211,7 +1211,7 @@ def thu_lai_da_chon(cap, tu, den):
             it['quyet'] = 'thu_lai'; it['ghi_chu'] = it.get('ghi_chu') or ''
     # 21/12/2026: thu lại MỘT lần mọi mục có chữ trong THU_LAI_CHU (đã có file từ trước khi có quy tắc gửi chữ mới), dù đã đẩy
     for it in ds:
-        if it.get('file') and any(c in it['text'] for c in THU_LAI_CHU) and not it.get('lai_chu') and it.get('quyet') != 'thu_lai':
+        if it.get('file') and it['k'] in EP_LAI_CHU and not it.get('lai_chu') and it.get('quyet') != 'thu_lai':
             it['lai_chu'] = True; it['quyet'] = 'thu_lai'; it['ghi_chu'] = ''
             if 'cô báo sai / cụt: nghe lại' not in (it.get('co') or []): it['co'] = (it.get('co') or []) + ['cô báo sai / cụt: nghe lại']
     if str(cap) == '7-9':
