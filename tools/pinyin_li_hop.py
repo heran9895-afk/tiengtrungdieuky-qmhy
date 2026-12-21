@@ -64,6 +64,7 @@ def tim(t, VO, py_file):
         s = t[a:b]
         if HAN.search(s): gan = ([s] + gan)[:4]
         if re.search(r'"Pinyin":\s*"$', t[max(0, a - 14):a]): continue      # mục từ: giữ như chuẩn
+        if re.search(r'D[ìi] \S+ kè[：:]', s): continue                       # tên bài: chép đúng như sách
         for m in AM.finditer(s):
             k = re.sub("[·'’]", '', m.group()).lower()
             if k not in VO: continue
