@@ -174,6 +174,8 @@ def gom(cap, tu, den, ep=None):
     for w in d[tu - 1:den]:
         ma = w['Mã']; doc = (w.get('Đọc từ') or '').strip()
         if doc.startswith('assets/') and chuan(w['Chữ Hán']) not in (ep or ()): bo.append((ma + ' từ', 'đã có file'))
+        elif doc.startswith('assets/'):   # 21/12/2026: từ đã có file nhưng phải thu lại (ep, vd. có 涨) → ghi đè ô Đọc từ
+            add(w['Chữ Hán'], w.get('Pinyin'), 'tu', ma + ' từ', [ma, 'Đọc từ'])
         else:
             o = [ma, 'Đọc từ'] if doc == '-' else None
             add(w['Chữ Hán'] if doc == '-' else pick(doc, w['Chữ Hán']), w.get('Pinyin'), 'tu', ma + ' từ', o, [ma, 'Đọc từ'])
@@ -185,7 +187,10 @@ def gom(cap, tu, den, ep=None):
         for i in (1, 2):
             c = w.get('Câu %d' % i); doc = (w.get('Đọc câu %d' % i) or '').strip()
             if not c: continue
-            if doc.startswith('assets/'): bo.append((ma + ' câu%d' % i, 'đã có file')); continue
+            if doc.startswith('assets/'):
+                if ep is not None and chuan(c) in ep:   # 21/12/2026: câu đã có file nhưng phải thu lại (vd. có 涨) → thu lại, ghi đè ô Đọc câu
+                    add(c, w.get('Pinyin câu %d' % i), 'cau', ma + ' câu%d' % i, [ma, 'Đọc câu %d' % i]); continue
+                bo.append((ma + ' câu%d' % i, 'đã có file')); continue
             o = [ma, 'Đọc câu %d' % i] if doc == '-' else None
             add(c if doc == '-' else pick(doc, c), w.get('Pinyin câu %d' % i), 'cau', ma + ' câu%d' % i, o)
     # cờ "cô cần nghe" (nhận dạng không kiểm được thanh điệu). 儿化 không còn là cờ (bác Nhiên 22/11/2026: Gemini gần như không đọc sai 儿)
@@ -750,7 +755,7 @@ def chay_dot(cap, tu, den, gioi_han_luot=None):
             cap, tu, den, sum(it['typ'] == 'tu' for it in ds), sum(it['typ'] == 'chu' for it in ds), sum(it['typ'] == 'cau' for it in ds), len(bo)))
     elif 'bai' in str(cap): bo_sung_moi(cap, tu, den, D, ds)
     elif str(cap) == '2': bo_sung_moi(cap, tu, den, D, ds, REDO_HSK2)
-    else: bo_sung_moi(cap, tu, den, D, ds, _EpChu(*THU_LAI_CHU))   # 21/12/2026: mục có 涨 đã thu ở đợt cũ khác → thêm vào đợt này để thu lại bằng 掌/丈 · 14/12/2026: kho đã thu rồi mà có câu mới (rà soát toàn kho) → thêm vào đợt cũ
+    else: bo_sung_moi(cap, tu, den, D, ds, EP_LAI_CHU)   # 21/12/2026: mục có 涨 đã thu ở đợt cũ khác → thêm vào đợt này để thu lại bằng 掌/丈 · 14/12/2026: kho đã thu rồi mà có câu mới (rà soát toàn kho) → thêm vào đợt cũ
     L = _doc(D + 'luot.json')
     moi_am = tach_hai_am(ds)
     if moi_am and L is not None:
@@ -1188,6 +1193,13 @@ def bang_nghe(cap, tu, den, tat_ca=False):
 
 
 THU_LAI_CHU = {'涨'}   # 涨 → 掌 / 丈 (21/12/2026)
+
+
+class _EpLaiChu(_EpChu):
+    def __contains__(self, k): return k not in ('涨',) and _EpChu.__contains__(self, k)   # 5-0976 涨 đọc riêng: bên soạn đã ghép âm zhǎng, cô duyệt 21/12
+
+
+EP_LAI_CHU = _EpLaiChu(*THU_LAI_CHU)
 
 
 def thu_lai_da_chon(cap, tu, den):
