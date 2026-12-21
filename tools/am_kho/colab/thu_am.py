@@ -1045,7 +1045,8 @@ def thu_lai_tu_dong(cap, tu, den, ds=None):
 
 def bao_het_han_muc(e):
     print('\n⏸ %s\n   Phần đã thu vẫn lưu trong Drive. Sau khoảng 15 giờ chiều (giờ VN) chạy lại ô 2 → ô 3: sổ làm tiếp, không thu lại phần đã có.\n'
-          '   Trong lúc chờ có thể chạy ô 4 (nghe) và ô 6 (đẩy phần đạt lên web).' % e)
+          '   Trong lúc chờ có thể chạy ô 4 (nghe) và ô 6 (đẩy phần đạt lên web).\n'
+          '   Mục máy thấy lỗi mà chưa kịp tự thu lại nằm ở nhóm riêng trong ô 4: đừng nghe vội, chạy lại ô 3 cho máy thu lại trước.' % e)
 
 
 def can_nghe(it): return (it.get('co') or it.get('loi')) and it.get('quyet') != 'dat'
@@ -1084,9 +1085,13 @@ def bang_nghe(cap, tu, den, tat_ca=False):
     NHOM = collections.OrderedDict()
     NHOM['vua'] = ('Bản mới vừa thu lại (ô 5 lần gần nhất)', [it for it in co_file if moi_nhat and it.get('dot_thu') == moi_nhat and can_nghe(it) and it.get('quyet') != 'thu_lai'])
     vua = {id(it) for it in NHOM['vua'][1]}
-    chua = [it for it in co_file if can_nghe(it) and it.get('quyet') != 'thu_lai' and id(it) not in vua]
+    # 22/12/2026: hết hạn mức trước bước "tự thu lại" (đợt 1501–2250) thì mục máy thấy lỗi CHƯA được máy thu lại lần nào → để riêng, cô chưa cần nghe
+    cho_may = [it for it in co_file if it.get('loi') and not it.get('lan') and not it.get('quyet') and id(it) not in vua]
+    ch = {id(it) for it in cho_may}
+    chua = [it for it in co_file if can_nghe(it) and it.get('quyet') != 'thu_lai' and id(it) not in vua and id(it) not in ch]
     chua.sort(key=lambda it: 0 if it.get('loi') else 1)   # mục máy thấy lỗi (khớp thấp, cụt…) lên trước; chỉ "đa âm" để sau
     NHOM['chua'] = ('Chưa nghe lần nào (lỗi trước, đa âm sau)', chua)
+    if cho_may: NHOM['may'] = ('Máy thấy lỗi, chờ máy tự thu lại (chạy ô 3 khi còn hạn mức) — CHƯA cần nghe', cho_may)
     NHOM['cho'] = ('Đã chọn Thu lại, chờ chạy ô 5', [it for it in co_file if it.get('quyet') == 'thu_lai'])
     # 15/12/2026: nhóm "Lần nghe gần nhất" — đúng những mục cô vừa nghe & chọn ở lần chạy ô 4 trước (sửa nhanh chỗ bấm nhầm).
     # Mục chọn trước khi có mốc giờ: lấy các mục đã chọn có file thu trong vòng 12 giờ quanh file mới nhất.
