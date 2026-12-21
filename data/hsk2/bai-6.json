@@ -207,7 +207,7 @@
    "Nghĩa tiếng Việt": "chữ",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "一个字 | yí ge zì\n这个字 | zhè ge zì\n写字 | xiě zì",
+   "Cụm từ": "一个字 | yí ge zì\n这个字 | zhè ge zì\n写字 | xiězì",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "这个字我会读，不会写。",
@@ -1126,7 +1126,7 @@
    "nhieu": [
     [
      "我会写字。",
-     "Wǒ huì xiě zì.",
+     "Wǒ huì xiězì.",
      "Mình biết viết chữ."
     ],
     [

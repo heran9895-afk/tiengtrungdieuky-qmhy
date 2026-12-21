@@ -64,7 +64,7 @@ HD = [
   'nhieu': [('李老师是中国人。', 'Lǐ lǎoshī shì Zhōngguó rén.', 'Cô Lý là người Trung Quốc.'), ('我是李老师的学生。', 'Wǒ shì Lǐ lǎoshī de xué·shēng.', 'Mình là học sinh của cô Lý.'), ('不客气。', 'Bú kèqi.', 'Đừng khách sáo.')]},
  {'hoi': ('你爸爸做什么工作？', 'Nǐ bàba zuò shénme gōngzuò?', 'Bố bạn làm nghề gì?'),
   'dap': ('我爸爸是医生。', 'Wǒ bàba shì yīshēng.', 'Bố mình là bác sĩ.'),
-  'nhieu': [('我爸爸在家。', 'Wǒ bàba zài jiā.', 'Bố mình ở nhà.'), ('我爸爸五十岁。', 'Wǒ bàba wǔshí suì.', 'Bố mình 50 tuổi.'), ('我爸爸想喝茶。', 'Wǒ bàba xiǎng hē chá.', 'Bố mình muốn uống trà.')]},
+  'nhieu': [('我爸爸在家。', 'Wǒ bàba zài jiā.', 'Bố mình ở nhà.'), ('我爸爸五十岁。', 'Wǒ bàba wǔshí suì.', 'Bố mình 50 tuổi.'), ('我爸爸想喝茶。', 'Wǒ bàba xiǎng hēchá.', 'Bố mình muốn uống trà.')]},
  {'hoi': ('小狗在哪儿？', 'Xiǎogǒu zài nǎr?', 'Con chó ở đâu?'),
   'dap': ('小狗在椅子下面。', 'Xiǎogǒu zài yǐzi xiàmiàn.', 'Con chó ở dưới ghế.'),
   'nhieu': [('我家有小狗。', 'Wǒ jiā yǒu xiǎogǒu.', 'Nhà mình có chó.'), ('那是我的小狗。', 'Nà shì wǒ de xiǎogǒu.', 'Đó là con chó của mình.'), ('小狗很好看。', 'Xiǎogǒu hěn hǎokàn.', 'Con chó rất xinh.')]},

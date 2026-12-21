@@ -2,7 +2,8 @@
 """Phiên âm từ li hợp — quy tắc cô chốt 22/12/2026 (web, HSK 2.0, HSK 3.0):
   - Mục từ mới: giữ ∥ (chī∥fàn). Cụm từ và câu: viết LIỀN (chīfàn, zuòfàn, shàngkè).
   - Bị chen chữ thì tách: chīle fàn, shàngle yì jié kè, diǎnle diǎn tóu.
-  - Từ không có ∥ trong kho (看书, 喝茶, 打电话): động từ và tân ngữ viết tách.
+  - Cụm quen dùng không có mục riêng trong kho, cô chốt viết liền như 吃饭: danh sách LIEN_THEM.
+  - Còn lại (打电话, 看电视…): động từ và tân ngữ viết tách.
 Danh sách từ li hợp lấy từ trường Pinyin có ∥ trong data/tu-vung/cap-*.json.
 
   python3 tools/pinyin_li_hop.py kiem   # liệt kê chỗ còn viết tách
@@ -13,6 +14,8 @@ GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHU = 'a-zA-ZāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüĀÁǍÀĒÉĚÈŌÓǑÒ'
 AM = re.compile('[' + CHU + "·'’]+")
 BO_QUA = ('tools/am_kho/',)          # nhật ký thu âm: giữ như lúc thu
+LIEN_THEM = {'吃药': 'chī yào', '写字': 'xiě zì', '喝茶': 'hē chá', '喝酒': 'hē jiǔ', '洗手': 'xǐ shǒu',
+             '坐船': 'zuò chuán', '开门': 'kāi mén', '做事': 'zuò shì'}   # cô chốt 22/12/2026
 DUOI = ('.json', '.js', '.html', '.py', '.jsonl')
 
 def li_hop():
@@ -22,6 +25,7 @@ def li_hop():
             if '∥' in w['Pinyin']:
                 a, b = w['Pinyin'].split('∥', 1)
                 d.setdefault((a.lower(), b.lstrip('·').lower()), set()).add(w['Chữ Hán'])
+    for han, py in LIEN_THEM.items(): d.setdefault(tuple(py.split()), set()).add(han)
     return d
 
 def tim(t, LH):
@@ -33,6 +37,7 @@ def tim(t, LH):
         if not tu: continue
         if i and t[k[i-1][1]:x[0]] == ' ' and k[i-1][2].lower() in (x[2].lower() + 'le', x[2].lower()): continue   # 点了点头
         if not any(w in t[max(0, x[0] - 350):y[1] + 200] for w in tu): continue                                      # đồng âm
+        if re.search(r'Dì \S+ kè[：:][^"\n]*$', t[max(0, x[0] - 80):x[0]]): continue                                          # tên bài chép đúng như sách
         yield x, y
 
 def main():

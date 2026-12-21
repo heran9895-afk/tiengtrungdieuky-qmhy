@@ -3,11 +3,11 @@
 DOC_TU = {}
 
 CAU = [
- ('我想喝茶。', 'Wǒ xiǎng hē chá.', 'Tôi muốn uống trà.', ''),
+ ('我想喝茶。', 'Wǒ xiǎng hēchá.', 'Tôi muốn uống trà.', ''),
  ('你想喝什么？', 'Nǐ xiǎng hē shénme?', 'Bạn muốn uống gì?', ''),
  ('你想吃什么？', 'Nǐ xiǎng chī shénme?', 'Bạn muốn ăn gì?', ''),
  ('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.', 'Tôi muốn ăn cơm.', ''),
- ('我不想喝茶，我想喝水。', 'Wǒ bù xiǎng hē chá, wǒ xiǎng hē shuǐ.', 'Tôi không muốn uống trà, tôi muốn uống nước.', ''),
+ ('我不想喝茶，我想喝水。', 'Wǒ bù xiǎng hēchá, wǒ xiǎng hē shuǐ.', 'Tôi không muốn uống trà, tôi muốn uống nước.', ''),
  ('你想不想去中国？', 'Nǐ xiǎng bu xiǎng qù Zhōngguó?', 'Bạn có muốn đi Trung Quốc không?', ''),
  ('明天你想去学校吗？', 'Míngtiān nǐ xiǎng qù xuéxiào ma?', 'Ngày mai bạn có muốn đến trường không?', ''),
  ('他想看汉语书。', 'Tā xiǎng kàn Hànyǔ shū.', 'Anh ấy muốn đọc sách tiếng Trung.', ''),
@@ -47,7 +47,7 @@ CAU = [
 
 HD = [
  {'hoi': ('你想喝什么？', 'Nǐ xiǎng hē shénme?', 'Bạn muốn uống gì?'),
-  'dap': ('我想喝茶。', 'Wǒ xiǎng hē chá.', 'Mình muốn uống trà.'),
+  'dap': ('我想喝茶。', 'Wǒ xiǎng hēchá.', 'Mình muốn uống trà.'),
   'nhieu': [('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.', 'Mình muốn ăn cơm.'), ('我想去商店。', 'Wǒ xiǎng qù shāngdiàn.', 'Mình muốn đi cửa hàng.'), ('二十八块。', 'Èrshíbā kuài.', '28 đồng.')]},
  {'hoi': ('你想吃什么？', 'Nǐ xiǎng chī shénme?', 'Bạn muốn ăn gì?'),
   'dap': ('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.', 'Mình muốn ăn cơm.'),
@@ -66,21 +66,21 @@ HD = [
   'nhieu': [('我下午去商店。', 'Wǒ xiàwǔ qù shāngdiàn.', 'Buổi chiều mình đi cửa hàng.'), ('那个商店很大。', 'Nà ge shāngdiàn hěn dà.', 'Cửa hàng kia rất to.'), ('我没有钱。', 'Wǒ méi·yǒu qián.', 'Mình không có tiền.')]},
  {'hoi': ('那个人是谁？', 'Nà ge rén shì shéi?', 'Người kia là ai?'),
   'dap': ('那是我的汉语老师。', 'Nà shì wǒ de Hànyǔ lǎoshī.', 'Đó là cô giáo dạy tiếng Trung của mình.'),
-  'nhieu': [('那是我的汉语书。', 'Nà shì wǒ de Hànyǔ shū.', 'Đó là sách tiếng Trung của mình.'), ('他想喝茶。', 'Tā xiǎng hē chá.', 'Anh ấy muốn uống trà.'), ('那个杯子是我的。', 'Nà ge bēizi shì wǒ de.', 'Cái cốc kia là của mình.')]},
+  'nhieu': [('那是我的汉语书。', 'Nà shì wǒ de Hànyǔ shū.', 'Đó là sách tiếng Trung của mình.'), ('他想喝茶。', 'Tā xiǎng hēchá.', 'Anh ấy muốn uống trà.'), ('那个杯子是我的。', 'Nà ge bēizi shì wǒ de.', 'Cái cốc kia là của mình.')]},
  {'hoi': ('你会写多少汉字？', 'Nǐ huì xiě duōshao Hànzì?', 'Bạn biết viết bao nhiêu chữ Hán?'),
   'dap': ('我会写五十个。', 'Wǒ huì xiě wǔshí ge.', 'Mình biết viết 50 chữ.'),
   'nhieu': [('我会说汉语。', 'Wǒ huì shuō Hànyǔ.', 'Mình biết nói tiếng Trung.'), ('五十块钱。', 'Wǔshí kuài qián.', '50 đồng.'), ('我想写汉字。', 'Wǒ xiǎng xiě Hànzì.', 'Mình muốn viết chữ Hán.')]},
- {'hoi': ('你想喝茶吗？', 'Nǐ xiǎng hē chá ma?', 'Bạn có muốn uống trà không?'),
+ {'hoi': ('你想喝茶吗？', 'Nǐ xiǎng hēchá ma?', 'Bạn có muốn uống trà không?'),
   'dap': ('不想，我想喝水。', 'Bù xiǎng, wǒ xiǎng hē shuǐ.', 'Không, mình muốn uống nước.'),
   'nhieu': [('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.', 'Mình muốn ăn cơm.'), ('中国茶多少钱？', 'Zhōngguó chá duōshao qián?', 'Trà Trung Quốc bao nhiêu tiền?'), ('我想去商店。', 'Wǒ xiǎng qù shāngdiàn.', 'Mình muốn đi cửa hàng.')]},
 ]
 
 HT = [
  {'ten': 'Bài khóa 1 · Ở trường',
-  'luot': [('你想喝什么？', 'Nǐ xiǎng hē shénme?', 'Bạn muốn uống gì?'), ('我想喝茶。', 'Wǒ xiǎng hē chá.', 'Mình muốn uống trà.'),
+  'luot': [('你想喝什么？', 'Nǐ xiǎng hē shénme?', 'Bạn muốn uống gì?'), ('我想喝茶。', 'Wǒ xiǎng hēchá.', 'Mình muốn uống trà.'),
            ('你想吃什么？', 'Nǐ xiǎng chī shénme?', 'Bạn muốn ăn gì?'), ('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.', 'Mình muốn ăn cơm.')],
   'nhieu': {1: [('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.'), ('我想去商店。', 'Wǒ xiǎng qù shāngdiàn.'), ('我有一个杯子。', 'Wǒ yǒu yí ge bēizi.')],
-            3: [('我想喝茶。', 'Wǒ xiǎng hē chá.'), ('我想买杯子。', 'Wǒ xiǎng mǎi bēizi.'), ('米饭三块。', 'Mǐfàn sān kuài.')]}},
+            3: [('我想喝茶。', 'Wǒ xiǎng hēchá.'), ('我想买杯子。', 'Wǒ xiǎng mǎi bēizi.'), ('米饭三块。', 'Mǐfàn sān kuài.')]}},
  {'ten': 'Bài khóa 2 · Ở nhà',
   'luot': [('下午你想做什么？', 'Xiàwǔ nǐ xiǎng zuò shénme?', 'Buổi chiều bạn muốn làm gì?'), ('下午我想去商店。', 'Xiàwǔ wǒ xiǎng qù shāngdiàn.', 'Buổi chiều mình muốn đi cửa hàng.'),
            ('你想买什么？', 'Nǐ xiǎng mǎi shénme?', 'Bạn muốn mua gì?'), ('我想买一个杯子。', 'Wǒ xiǎng mǎi yí ge bēizi.', 'Mình muốn mua một cái cốc.')],

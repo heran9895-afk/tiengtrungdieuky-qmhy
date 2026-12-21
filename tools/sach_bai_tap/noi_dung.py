@@ -287,7 +287,7 @@ NGHE[6] = [
   phan(P_N3, 'tranh', [
     N3('n3-1', ('你想吃米饭吗？', 'Nǐ xiǎng chī mǐfàn ma?'), ('不想，我想吃包子。', 'Bù xiǎng, wǒ xiǎng chī bāozi.'), 'B', ''),
     N3('n3-2', ('你怎么去上班？', 'Nǐ zěnme qù shàngbān?'), ('我骑自行车去。', 'Wǒ qí zìxíngchē qù.'), 'A', ''),
-    N3('n3-3', ('你喝茶吗？', 'Nǐ hē chá ma?'), ('我想喝奶茶。', 'Wǒ xiǎng hē nǎichá.'), 'C', '')],
+    N3('n3-3', ('你喝茶吗？', 'Nǐ hēchá ma?'), ('我想喝奶茶。', 'Wǒ xiǎng hē nǎichá.'), 'C', '')],
     anh=[T('A', 'b6-xe-dap', 'Xe đạp'), T('B', 'b5-banh-bao', 'Bánh bao'), T('C', 'b6-tra-sua', 'Ly trà sữa'), T('D', 'b6-dien-thoai', 'Điện thoại')]),
   phan(P_N4, 'nghe', [
     N4('n4-1', ('我明天去超市买东西，我想买牛奶。', 'Wǒ míngtiān qù chāoshì mǎi dōngxi, wǒ xiǎng mǎi niúnǎi.'), ('他明天去哪儿？', 'Tā míngtiān qù nǎr?'),

@@ -63,7 +63,7 @@ HD = [
       nhieu=[L('我不想吃晚饭。', 'Wǒ bù xiǎng chī wǎnfàn.'), L('晚饭很好吃。', 'Wǎnfàn hěn hǎochī.'), L('妈妈做晚饭。', 'Māma zuò wǎnfàn.')]),
  dict(hoi=L('你去超市买什么？', 'Nǐ qù chāoshì mǎi shénme?', 'Bạn đi siêu thị mua gì?'), dap=L('我想买些牛奶和面包。', 'Wǒ xiǎng mǎi xiē niúnǎi hé miànbāo.', 'Mình muốn mua một ít sữa và bánh mì.'),
       nhieu=[L('这家超市很大。', 'Zhè jiā chāoshì hěn dà.'), L('我星期天去超市。', 'Wǒ xīngqītiān qù chāoshì.'), L('我不喝牛奶。', 'Wǒ bù hē niúnǎi.')]),
- dict(hoi=L('你喝牛奶吗？', 'Nǐ hē niúnǎi ma?', 'Bạn có uống sữa không?'), dap=L('我不喝牛奶，我喝茶。', 'Wǒ bù hē niúnǎi, wǒ hē chá.', 'Mình không uống sữa, mình uống trà.'),
+ dict(hoi=L('你喝牛奶吗？', 'Nǐ hē niúnǎi ma?', 'Bạn có uống sữa không?'), dap=L('我不喝牛奶，我喝茶。', 'Wǒ bù hē niúnǎi, wǒ hēchá.', 'Mình không uống sữa, mình uống trà.'),
       nhieu=[L('我想买牛奶。', 'Wǒ xiǎng mǎi niúnǎi.'), L('这是我的茶。', 'Zhè shì wǒ de chá.'), L('我有一些朋友。', 'Wǒ yǒu yìxiē péngyou.')]),
  dict(hoi=L('你早饭吃什么？', 'Nǐ zǎofàn chī shénme?', 'Bữa sáng bạn ăn gì?'), dap=L('我早饭吃包子，喝牛奶。', 'Wǒ zǎofàn chī bāozi, hē niúnǎi.', 'Bữa sáng mình ăn bánh bao, uống sữa.'),
       nhieu=[L('我很喜欢吃饭。', 'Wǒ hěn xǐhuan chīfàn.'), L('我早上很忙。', 'Wǒ zǎoshang hěn máng.'), L('妈妈做早饭。', 'Māma zuò zǎofàn.')]),

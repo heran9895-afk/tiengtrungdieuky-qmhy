@@ -540,15 +540,15 @@
    "Nghĩa tiếng Việt": "trà",
    "Cấp HSK": "1",
    "Thuận bút": "茶",
-   "Cụm từ": "喝茶 | hē chá\n中国茶 | Zhōngguó chá\n买茶 | mǎi chá",
+   "Cụm từ": "喝茶 | hēchá\n中国茶 | Zhōngguó chá\n买茶 | mǎi chá",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "你喝茶吗？",
-   "Pinyin câu 1": "Nǐ hē chá ma?",
+   "Pinyin câu 1": "Nǐ hēchá ma?",
    "Nghĩa câu 1": "Bạn có uống trà không?",
    "Đọc câu 1": "",
    "Câu 2": "我不喝茶，我喝牛奶。",
-   "Pinyin câu 2": "Wǒ bù hē chá, wǒ hē niúnǎi.",
+   "Pinyin câu 2": "Wǒ bù hēchá, wǒ hē niúnǎi.",
    "Nghĩa câu 2": "Tôi không uống trà, tôi uống sữa.",
    "Đọc câu 2": ""
   },
@@ -3317,7 +3317,7 @@
    ],
    "dap": [
     "我不喝牛奶，我喝茶。",
-    "Wǒ bù hē niúnǎi, wǒ hē chá.",
+    "Wǒ bù hē niúnǎi, wǒ hēchá.",
     "Mình không uống sữa, mình uống trà."
    ],
    "nhieu": [

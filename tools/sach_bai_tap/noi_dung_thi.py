@@ -73,7 +73,7 @@ THEM = {
         N2('n2-5', '你几点上班？', 'Nǐ jǐ diǎn shàngbān?', [('我在医院。', 'Wǒ zài yīyuàn.'), ('他八点下课。', 'Tā bā diǎn xiàkè.'), ('我早上八点上班。', 'Wǒ zǎoshang bā diǎn shàngbān.')], 'C', 'Mấy giờ bạn đi làm?')],
  'anh3': ['b7-xem-phim', 'b7-ly-tra'],
  'n3': [N3('n3-4', ('我们晚上去看电影吧。', 'Wǒmen wǎnshang qù kàn diànyǐng ba.'), ('好，几点去？', 'Hǎo, jǐ diǎn qù?'), 'E', 'Nam: Tối nay mình đi xem phim đi. — Nữ: Được, mấy giờ đi?'),
-        N3('n3-5', ('请喝茶。', 'Qǐng hē chá.'), ('好的，谢谢！', 'Hǎo de, xièxie!'), 'F', 'Nam: Mời chị uống trà. — Nữ: Vâng, cảm ơn!')],
+        N3('n3-5', ('请喝茶。', 'Qǐng hēchá.'), ('好的，谢谢！', 'Hǎo de, xièxie!'), 'F', 'Nam: Mời chị uống trà. — Nữ: Vâng, cảm ơn!')],
  'n4': [N4('n4-4', ('现在差十分八点，我们八点上课。', 'Xiànzài chà shí fēn bā diǎn, wǒmen bā diǎn shàngkè.'), ('现在几点？', 'Xiànzài jǐ diǎn?'), [('七点五十分', 'qī diǎn wǔshí fēn'), ('八点', 'bā diǎn'), ('八点十分', 'bā diǎn shí fēn')], 'A', 'Bây giờ là tám giờ kém mười, tám giờ chúng tôi vào học. — Hỏi: Bây giờ là mấy giờ?'),
         N4('n4-5', ('我哥哥在学校学习，我姐姐在医院工作。', 'Wǒ gēge zài xuéxiào xuéxí, wǒ jiějie zài yīyuàn gōngzuò.'), ('他姐姐在哪儿工作？', 'Tā jiějie zài nǎr gōngzuò?'), [('学校', 'xuéxiào'), ('商店', 'shāngdiàn'), ('医院', 'yīyuàn')], 'C', 'Anh trai tôi học ở trường, chị gái tôi làm việc ở bệnh viện. — Hỏi: Chị gái anh ấy làm việc ở đâu?')],
  'd4': [D4('d4-5', ('王一飞中午十二点吃午饭，下午一点上课。', 'Wáng Yīfēi zhōngwǔ shí’èr diǎn chī wǔfàn, xiàwǔ yì diǎn shàngkè.'), ('王一飞几点上课？', 'Wáng Yīfēi jǐ diǎn shàngkè?'), [('十二点', 'shí’èr diǎn'), ('下午一点', 'xiàwǔ yì diǎn'), ('下午两点', 'xiàwǔ liǎng diǎn')], 'B', 'Vương Nhất Phi ăn trưa lúc 12 giờ, 1 giờ chiều vào học.')]},
