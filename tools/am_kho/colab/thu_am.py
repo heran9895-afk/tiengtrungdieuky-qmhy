@@ -750,7 +750,7 @@ def chay_dot(cap, tu, den, gioi_han_luot=None):
             cap, tu, den, sum(it['typ'] == 'tu' for it in ds), sum(it['typ'] == 'chu' for it in ds), sum(it['typ'] == 'cau' for it in ds), len(bo)))
     elif 'bai' in str(cap): bo_sung_moi(cap, tu, den, D, ds)
     elif str(cap) == '2': bo_sung_moi(cap, tu, den, D, ds, REDO_HSK2)
-    else: bo_sung_moi(cap, tu, den, D, ds)   # 14/12/2026: kho đã thu rồi mà có câu mới (rà soát toàn kho) → thêm vào đợt cũ
+    else: bo_sung_moi(cap, tu, den, D, ds, _EpChu(*THU_LAI_CHU))   # 21/12/2026: mục có 涨 đã thu ở đợt cũ khác → thêm vào đợt này để thu lại bằng 掌/丈 · 14/12/2026: kho đã thu rồi mà có câu mới (rà soát toàn kho) → thêm vào đợt cũ
     L = _doc(D + 'luot.json')
     moi_am = tach_hai_am(ds)
     if moi_am and L is not None:
