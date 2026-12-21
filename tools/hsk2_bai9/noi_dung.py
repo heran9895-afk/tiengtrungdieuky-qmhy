@@ -33,7 +33,7 @@ TU = [
   ('小狗在这儿，小猫在哪儿？', 'Xiǎogǒu zài zhèr, xiǎomāo zài nǎr?', 'Con chó ở đây, con mèo ở đâu?', 'slide')),
  ('那儿', 'nàr', 'đại từ', 'chỗ đó, ở đó', 'tuVung', 1,
   [('去那儿', 'qù nàr'), ('在那儿', 'zài nàr'), ('那儿的商店', 'nàr de shāngdiàn')],
-  ('我们去那儿吃饭。', 'Wǒmen qù nàr chīfàn.', 'Chúng tôi đến đó ăn cơm.', 'slide'),
+  ('我们去那儿吃饭。', 'Wǒmen qù nàr chī fàn.', 'Chúng tôi đến đó ăn cơm.', 'slide'),
   ('A：小猫在哪儿？\nB：小猫在那儿。', 'A: Xiǎomāo zài nǎr?\nB: Xiǎomāo zài nàr.', 'A: Con mèo ở đâu?\nB: Con mèo ở đó.', 'slide')),
  ('这儿', 'zhèr', 'đại từ', 'chỗ này, ở đây', 'moRong', 1,
   [('去这儿', 'qù zhèr'), ('在这儿', 'zài zhèr'), ('这儿的茶', 'zhèr de chá')],

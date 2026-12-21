@@ -176,7 +176,7 @@
       {
        "ai": "",
        "han": "唱歌",
-       "py": "chànggē"
+       "py": "chàng gē"
       }
      ],
      "anh": [
@@ -297,7 +297,7 @@
       {
        "k": "C",
        "han": "我喜欢唱歌。",
-       "py": "Wǒ xǐhuan chànggē."
+       "py": "Wǒ xǐhuan chàng gē."
       }
      ],
      "dap": "A",
@@ -312,7 +312,7 @@
       {
        "ai": "",
        "han": "你喜欢唱歌吗？",
-       "py": "Nǐ xǐhuan chànggē ma?"
+       "py": "Nǐ xǐhuan chàng gē ma?"
       }
      ],
      "pa": [
@@ -356,7 +356,7 @@
       {
        "k": "B",
        "han": "我喜欢读书。",
-       "py": "Wǒ xǐhuan dúshū."
+       "py": "Wǒ xǐhuan dú shū."
       },
       {
        "k": "C",
@@ -393,7 +393,7 @@
       {
        "k": "C",
        "han": "他喜欢唱歌。",
-       "py": "Tā xǐhuan chànggē."
+       "py": "Tā xǐhuan chàng gē."
       }
      ],
      "dap": "B",
@@ -516,7 +516,7 @@
       {
        "ai": "B",
        "han": "我们去外边唱歌。",
-       "py": "Wǒmen qù wàibian chànggē."
+       "py": "Wǒmen qù wàibian chàng gē."
       }
      ],
      "dap": "B",
@@ -558,7 +558,7 @@
       {
        "ai": "女",
        "han": "对，我很喜欢读书。",
-       "py": "Duì, wǒ hěn xǐhuan dúshū."
+       "py": "Duì, wǒ hěn xǐhuan dú shū."
       }
      ],
      "dap": "F",
@@ -658,12 +658,12 @@
       {
        "ai": "",
        "han": "我的朋友唱歌很好听，我也想唱。",
-       "py": "Wǒ de péngyou chànggē hěn hǎotīng, wǒ yě xiǎng chàng."
+       "py": "Wǒ de péngyou chàng gē hěn hǎotīng, wǒ yě xiǎng chàng."
       },
       {
        "ai": "问",
        "han": "谁唱歌很好听？",
-       "py": "Shéi chànggē hěn hǎotīng?"
+       "py": "Shéi chàng gē hěn hǎotīng?"
       }
      ],
      "pa": [
@@ -696,7 +696,7 @@
       {
        "ai": "",
        "han": "我在外边唱歌，朋友在家看电视。",
-       "py": "Wǒ zài wàibian chànggē, péngyou zài jiā kàn diànshì."
+       "py": "Wǒ zài wàibian chàng gē, péngyou zài jiā kàn diànshì."
       },
       {
        "ai": "问",
@@ -875,14 +875,14 @@
     {
      "ma": "d1-4",
      "han": "我们去外边唱歌。",
-     "py": "Wǒmen qù wàibian chànggē.",
+     "py": "Wǒmen qù wàibian chàng gē.",
      "dap": "E",
      "vi": ""
     },
     {
      "ma": "d1-5",
      "han": "我喜欢在家读书。",
-     "py": "Wǒ xǐhuan zài jiā dúshū.",
+     "py": "Wǒ xǐhuan zài jiā dú shū.",
      "dap": "F",
      "vi": ""
     }
@@ -964,7 +964,7 @@
     {
      "ma": "d2-5",
      "han": "她唱歌好听吗？",
-     "py": "Tā chànggē hǎotīng ma?",
+     "py": "Tā chàng gē hǎotīng ma?",
      "dap": "F",
      "vi": ""
     }
@@ -1145,7 +1145,7 @@
     {
      "ma": "d4-3",
      "han": "晚上我和朋友们去外边唱歌，他们说我唱歌很好听。",
-     "py": "Wǎnshang wǒ hé péngyoumen qù wàibian chànggē, tāmen shuō wǒ chànggē hěn hǎotīng.",
+     "py": "Wǎnshang wǒ hé péngyoumen qù wàibian chàng gē, tāmen shuō wǒ chàng gē hěn hǎotīng.",
      "dap": "C",
      "vi": "",
      "hoi": {
@@ -1166,7 +1166,7 @@
       {
        "k": "C",
        "han": "唱歌",
-       "py": "chànggē"
+       "py": "chàng gē"
       }
      ]
     },

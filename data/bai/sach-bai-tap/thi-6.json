@@ -490,7 +490,7 @@
       {
        "ai": "A",
        "han": "你怎么去上班？",
-       "py": "Nǐ zěnme qù shàngbān?"
+       "py": "Nǐ zěnme qù shàng bān?"
       },
       {
        "ai": "B",
@@ -511,7 +511,7 @@
       {
        "ai": "A",
        "han": "你喝茶吗？",
-       "py": "Nǐ hēchá ma?"
+       "py": "Nǐ hē chá ma?"
       },
       {
        "ai": "B",
@@ -734,19 +734,19 @@
       {
        "ai": "",
        "han": "我爸爸开车去上班，我妈妈坐地铁去。",
-       "py": "Wǒ bàba kāichē qù shàngbān, wǒ māma zuò dìtiě qù."
+       "py": "Wǒ bàba kāi chē qù shàng bān, wǒ māma zuò dìtiě qù."
       },
       {
        "ai": "问",
        "han": "他妈妈怎么去上班？",
-       "py": "Tā māma zěnme qù shàngbān?"
+       "py": "Tā māma zěnme qù shàng bān?"
       }
      ],
      "pa": [
       {
        "k": "A",
        "han": "开车",
-       "py": "kāichē"
+       "py": "kāi chē"
       },
       {
        "k": "B",
@@ -854,7 +854,7 @@
     {
      "ma": "d1-1",
      "han": "他骑自行车去上班。",
-     "py": "Tā qí zìxíngchē qù shàngbān.",
+     "py": "Tā qí zìxíngchē qù shàng bān.",
      "dap": "B",
      "vi": ""
     },

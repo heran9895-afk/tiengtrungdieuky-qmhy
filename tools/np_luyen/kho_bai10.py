@@ -38,7 +38,7 @@ CAU = {10: [
  C('zn-nhieu', '这＿书是我的。', 'Zhèxiē shū shì wǒ de.', 'Những quyển sách này là của tôi.', '些', ['儿', '边'], 'Số nhiều: **这些 + DT**.'),
  D('zn-nhieu', '这些本书是我的。', 'Zhèxiē běn shū shì wǒ de.', '**这些** đứng thẳng trước danh từ, không thêm lượng từ.', '这些书是我的。', 'Zhèxiē shū shì wǒ de.', 'luuY'),
  H('zn-nhieu', '我想买一些苹果和香蕉。', 'Wǒ xiǎng mǎi yìxiē píngguǒ hé xiāngjiāo.', '你想买哪些水果？', 'Nǐ xiǎng mǎi nǎxiē shuǐguǒ?', ['你想买几斤苹果？', '你喜欢这个商店吗？'], 'Hỏi nhiều thứ: **哪些 + DT**.'),
- C('zn-noi', '我们去那＿吃饭吧。', 'Wǒmen qù nàr chīfàn ba.', 'Chúng ta đến chỗ đó ăn cơm nhé.', '儿', ['些', '个'], 'Nơi chốn: **那儿**.'),
+ C('zn-noi', '我们去那＿吃饭吧。', 'Wǒmen qù nàr chī fàn ba.', 'Chúng ta đến chỗ đó ăn cơm nhé.', '儿', ['些', '个'], 'Nơi chốn: **那儿**.'),
  H('zn-noi', '在这儿。', 'Zài zhèr.', '你的手机在哪儿？', 'Nǐ de shǒujī zài nǎr?', ['你的手机怎么样？', '这是谁的手机？'], 'Hỏi nơi chốn: **哪儿**; đáp: **这儿 / 那儿**.'),
  C('zn-bien', '杯子在这＿，衣服在那边。', 'Bēizi zài zhèbiān, yīfu zài nàbiān.', 'Cốc ở bên này, quần áo ở bên kia.', '边', ['些', '个'], 'Phía, bên: **这边 / 那边**.'),
  D('zn-bien', '这边的超市很大。', 'Zhèbiān de chāoshì hěn dà.', '**这边的超市** = siêu thị ở bên này.'),

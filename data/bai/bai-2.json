@@ -234,11 +234,11 @@
    "Đọc từ": "assets/am/tu/2a2c4feb01.mp3",
    "_nhom": "tuVung",
    "Câu 1": "A：李文，对不起你。\nB：没事。",
-   "Pinyin câu 1": "A: Lǐ Wén, duìbuqǐ nǐ.\nB: Méishì.",
+   "Pinyin câu 1": "A: Lǐ Wén, duìbuqǐ nǐ.\nB: Méi shì.",
    "Nghĩa câu 1": "A: Lý Văn, mình xin lỗi bạn.\nB: Không sao.",
    "Đọc câu 1": "assets/am/nam2/3878371b79.mp3|assets/am/nam1/3e806ae3c2.mp3",
    "Câu 2": "A：王老师，对不起您！\nB：没事！",
-   "Pinyin câu 2": "A: Wáng lǎoshī, duìbuqǐ nín!\nB: Méishì!",
+   "Pinyin câu 2": "A: Wáng lǎoshī, duìbuqǐ nín!\nB: Méi shì!",
    "Nghĩa câu 2": "A: Cô Vương, em xin lỗi cô!\nB: Không sao!",
    "Đọc câu 2": "assets/am/nam1/478e334a50.mp3|assets/am/cau/3e806ae3c2.mp3"
   },
@@ -1860,7 +1860,7 @@
     ],
     [
      "没事。",
-     "Méishì.",
+     "Méi shì.",
      "Không sao.",
      "assets/am/cau/3e806ae3c2.mp3"
     ],
@@ -1964,7 +1964,7 @@
     ],
     [
      "没事。",
-     "Méishì.",
+     "Méi shì.",
      "Không sao.",
      "assets/am/cau/3e806ae3c2.mp3"
     ],
@@ -2520,7 +2520,7 @@
   },
   {
    "han": "没事，我很好。",
-   "py": "Méishì, wǒ hěn hǎo.",
+   "py": "Méi shì, wǒ hěn hǎo.",
    "viet": "Không sao, tôi khỏe.",
    "tu": [
     "没事",
@@ -2531,7 +2531,7 @@
   },
   {
    "han": "没事，你坐。",
-   "py": "Méishì, nǐ zuò.",
+   "py": "Méi shì, nǐ zuò.",
    "viet": "Không sao, bạn ngồi đi.",
    "tu": [
     "没事",
@@ -2798,7 +2798,7 @@
     "1": [
      {
       "han": "没事。",
-      "py": "Méishì.",
+      "py": "Méi shì.",
       "doc": "assets/am/cau/3e806ae3c2.mp3"
      },
      {

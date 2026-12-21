@@ -2,7 +2,7 @@
  "bai": 7,
  "ten": "第七课：我晚上六点半下班",
  "tenViet": "Bài 7: Em tan làm lúc 6 rưỡi tối",
- "pinyinTen": "Dì qī kè: Wǒ wǎnshang liù diǎn bàn xiàbān",
+ "pinyinTen": "Dì qī kè: Wǒ wǎnshang liù diǎn bàn xià bān",
  "tenRieng": [],
  "maBaiTap": "bai7-bai-tap",
  "tu": [
@@ -15,7 +15,7 @@
    "Nghĩa tiếng Việt": "bây giờ, hiện tại",
    "Cấp HSK": "1",
    "Thuận bút": "现在",
-   "Cụm từ": "现在做饭 | xiànzài zuòfàn\n现在去 | xiànzài qù\n现在不忙 | xiànzài bù máng",
+   "Cụm từ": "现在做饭 | xiànzài zuò fàn\n现在去 | xiànzài qù\n现在不忙 | xiànzài bù máng",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "你现在想去哪儿？",
@@ -107,7 +107,7 @@
    "Nghĩa câu 1": "Chiều nay chúng ta đi rạp xem phim nhé.",
    "Đọc câu 1": "",
    "Câu 2": "她下午四点半下课。",
-   "Pinyin câu 2": "Tā xiàwǔ sì diǎn bàn xiàkè.",
+   "Pinyin câu 2": "Tā xiàwǔ sì diǎn bàn xià kè.",
    "Nghĩa câu 2": "Chiều cô ấy 4 rưỡi tan học.",
    "Đọc câu 2": ""
   },
@@ -124,7 +124,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "星期天晚上我们去饭店吃饭。",
-   "Pinyin câu 1": "Xīngqītiān wǎnshang wǒmen qù fàndiàn chīfàn.",
+   "Pinyin câu 1": "Xīngqītiān wǎnshang wǒmen qù fàndiàn chī fàn.",
    "Nghĩa câu 1": "Tối chủ nhật chúng tôi đến nhà hàng ăn cơm.",
    "Đọc câu 1": "",
    "Câu 2": "他们昨天晚上十点四十分去买东西。",
@@ -149,7 +149,7 @@
    "Nghĩa câu 1": "Bây giờ là mấy giờ?",
    "Đọc câu 1": "",
    "Câu 2": "爸爸八点去医院上班。",
-   "Pinyin câu 2": "Bàba bā diǎn qù yīyuàn shàngbān.",
+   "Pinyin câu 2": "Bàba bā diǎn qù yīyuàn shàng bān.",
    "Nghĩa câu 2": "Bố 8 giờ đến bệnh viện làm việc.",
    "Đọc câu 2": ""
   },
@@ -246,11 +246,11 @@
    "Nghĩa tiếng Việt": "lên lớp, vào học",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "去上课 | qù shàngkè\n不上课 | bú shàngkè\n上汉语课 | shàng Hànyǔ kè",
+   "Cụm từ": "去上课 | qù shàng kè\n不上课 | bú shàng kè\n上汉语课 | shàng Hànyǔ kè",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你几点上课？\nB：我上午十点上课。",
-   "Pinyin câu 1": "A: Nǐ jǐ diǎn shàngkè?\nB: Wǒ shàngwǔ shí diǎn shàngkè.",
+   "Pinyin câu 1": "A: Nǐ jǐ diǎn shàng kè?\nB: Wǒ shàngwǔ shí diǎn shàng kè.",
    "Nghĩa câu 1": "A: Mấy giờ bạn vào học?\nB: 10 giờ sáng tôi vào học.",
    "Đọc câu 1": "assets/am/nam1/e45790b169.mp3|assets/am/cau/17db6c39d0.mp3",
    "Câu 2": "今天晚上我们上汉语课。",
@@ -267,15 +267,15 @@
    "Nghĩa tiếng Việt": "tan học",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "几点下课 | jǐ diǎn xiàkè\n下课了 | xiàkè le\n下午下课 | xiàwǔ xiàkè",
+   "Cụm từ": "几点下课 | jǐ diǎn xià kè\n下课了 | xià kè le\n下午下课 | xiàwǔ xià kè",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "我们几点上课？几点下课？",
-   "Pinyin câu 1": "Wǒmen jǐ diǎn shàngkè? Jǐ diǎn xiàkè?",
+   "Pinyin câu 1": "Wǒmen jǐ diǎn shàng kè? Jǐ diǎn xià kè?",
    "Nghĩa câu 1": "Mấy giờ chúng ta vào học? Mấy giờ tan học?",
    "Đọc câu 1": "",
    "Câu 2": "下课了，我想去超市买些牛奶。",
-   "Pinyin câu 2": "Xiàkè le, wǒ xiǎng qù chāoshì mǎi xiē niúnǎi.",
+   "Pinyin câu 2": "Xià kè le, wǒ xiǎng qù chāoshì mǎi xiē niúnǎi.",
    "Nghĩa câu 2": "Tan học rồi, tôi muốn đi siêu thị mua một ít sữa.",
    "Đọc câu 2": ""
   },
@@ -309,7 +309,7 @@
    "Nghĩa tiếng Việt": "nhé, đi (đề nghị); phỏng đoán",
    "Cấp HSK": "1",
    "Thuận bút": "吧",
-   "Cụm từ": "去吧 | qù ba\n见吧 | jiàn ba\n吃饭了吧 | chīfàn le ba",
+   "Cụm từ": "去吧 | qù ba\n见吧 | jiàn ba\n吃饭了吧 | chī fàn le ba",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：我们下午三点见吧。\nB：好的。",
@@ -330,7 +330,7 @@
    "Nghĩa tiếng Việt": "buổi trưa",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "中午十二点 | zhōngwǔ shí'èr diǎn\n明天中午 | míngtiān zhōngwǔ\n中午吃饭 | zhōngwǔ chīfàn",
+   "Cụm từ": "中午十二点 | zhōngwǔ shí'èr diǎn\n明天中午 | míngtiān zhōngwǔ\n中午吃饭 | zhōngwǔ chī fàn",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我中午十二点吃午饭。",
@@ -414,7 +414,7 @@
    "Nghĩa tiếng Việt": "trước",
    "Cấp HSK": "1",
    "Thuận bút": "前",
-   "Cụm từ": "超市前 | chāoshì qián\n吃饭前 | chīfàn qián\n星期六前 | xīngqīliù qián",
+   "Cụm từ": "超市前 | chāoshì qián\n吃饭前 | chī fàn qián\n星期六前 | xīngqīliù qián",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "超市前是饭店。",
@@ -422,7 +422,7 @@
    "Nghĩa câu 1": "Phía trước siêu thị là nhà hàng.",
    "Đọc câu 1": "",
    "Câu 2": "吃饭前我想喝杯水。",
-   "Pinyin câu 2": "Chīfàn qián wǒ xiǎng hē bēi shuǐ.",
+   "Pinyin câu 2": "Chī fàn qián wǒ xiǎng hē bēi shuǐ.",
    "Nghĩa câu 2": "Trước khi ăn cơm tôi muốn uống một cốc nước.",
    "Đọc câu 2": ""
   },
@@ -561,11 +561,11 @@
    "Nghĩa tiếng Việt": "bệnh viện",
    "Cấp HSK": "1",
    "Thuận bút": "医",
-   "Cụm từ": "去医院 | qù yīyuàn\n这家医院 | zhè jiā yīyuàn\n去医院上班 | qù yīyuàn shàngbān",
+   "Cụm từ": "去医院 | qù yīyuàn\n这家医院 | zhè jiā yīyuàn\n去医院上班 | qù yīyuàn shàng bān",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "爸爸八点去医院上班。",
-   "Pinyin câu 1": "Bàba bā diǎn qù yīyuàn shàngbān.",
+   "Pinyin câu 1": "Bàba bā diǎn qù yīyuàn shàng bān.",
    "Nghĩa câu 1": "Bố 8 giờ đến bệnh viện làm việc.",
    "Đọc câu 1": "",
    "Câu 2": "A：你去哪儿？\nB：我去医院看医生。",
@@ -603,11 +603,11 @@
    "Nghĩa tiếng Việt": "trợ từ cuối câu: khẳng định sự thật",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "上课呢 | shàngkè ne\n还有事呢 | hái yǒu shì ne\n在家呢 | zài jiā ne",
+   "Cụm từ": "上课呢 | shàng kè ne\n还有事呢 | hái yǒu shì ne\n在家呢 | zài jiā ne",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "我明天下午两点还上课呢。",
-   "Pinyin câu 1": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne.",
+   "Pinyin câu 1": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàng kè ne.",
    "Nghĩa câu 1": "Hai giờ chiều mai tôi còn có tiết đấy.",
    "Đọc câu 1": "",
    "Câu 2": "李文晚上还有事呢。",
@@ -624,15 +624,15 @@
    "Nghĩa tiếng Việt": "đi làm",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "去医院上班 | qù yīyuàn shàngbān\n几点上班 | jǐ diǎn shàngbān\n不上班 | bú shàngbān",
+   "Cụm từ": "去医院上班 | qù yīyuàn shàng bān\n几点上班 | jǐ diǎn shàng bān\n不上班 | bú shàng bān",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "你爸爸几点上班？",
-   "Pinyin câu 1": "Nǐ bàba jǐ diǎn shàngbān?",
+   "Pinyin câu 1": "Nǐ bàba jǐ diǎn shàng bān?",
    "Nghĩa câu 1": "Bố bạn mấy giờ đi làm?",
    "Đọc câu 1": "",
    "Câu 2": "妈妈晚上八点去医院上班。",
-   "Pinyin câu 2": "Māma wǎnshang bā diǎn qù yīyuàn shàngbān.",
+   "Pinyin câu 2": "Māma wǎnshang bā diǎn qù yīyuàn shàng bān.",
    "Nghĩa câu 2": "Mẹ 8 giờ tối đến bệnh viện làm việc.",
    "Đọc câu 2": ""
   },
@@ -729,15 +729,15 @@
    "Nghĩa tiếng Việt": "khám bệnh, đi khám",
    "Cấp HSK": "1",
    "Thuận bút": "病",
-   "Cụm từ": "去医院看病 | qù yīyuàn kànbìng\n看病 | kànbìng\n去看病 | qù kànbìng",
+   "Cụm từ": "去医院看病 | qù yīyuàn kàn bìng\n看病 | kàn bìng\n去看病 | qù kàn bìng",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "他们在医院看病。",
-   "Pinyin câu 1": "Tāmen zài yīyuàn kànbìng.",
+   "Pinyin câu 1": "Tāmen zài yīyuàn kàn bìng.",
    "Nghĩa câu 1": "Họ đang khám bệnh ở bệnh viện.",
    "Đọc câu 1": "",
    "Câu 2": "奶奶今天去医院看病。",
-   "Pinyin câu 2": "Nǎinai jīntiān qù yīyuàn kànbìng.",
+   "Pinyin câu 2": "Nǎinai jīntiān qù yīyuàn kàn bìng.",
    "Nghĩa câu 2": "Hôm nay bà đến bệnh viện khám bệnh.",
    "Đọc câu 2": ""
   },
@@ -926,7 +926,7 @@
    "Nghĩa câu 1": "Chúng tôi đi xe buýt đến trường.",
    "Đọc câu 1": "",
    "Câu 2": "我哥哥坐公交车去上班。",
-   "Pinyin câu 2": "Wǒ gēge zuò gōngjiāochē qù shàngbān.",
+   "Pinyin câu 2": "Wǒ gēge zuò gōngjiāochē qù shàng bān.",
    "Nghĩa câu 2": "Anh trai tôi đi xe buýt đi làm.",
    "Đọc câu 2": ""
   },
@@ -1622,7 +1622,7 @@
      "cum": [
       [
        "吃饭前",
-       "chīfàn qián",
+       "chī fàn qián",
        "",
        [
         [
@@ -1867,7 +1867,7 @@
      "cum": [
       [
        "你吃饭了吧？",
-       "nǐ chīfàn le ba?",
+       "nǐ chī fàn le ba?",
        "",
        [
         [
@@ -1888,7 +1888,7 @@
      "viDu": [
       [
        "今天中午你吃饭了吧？",
-       "Jīntiān zhōngwǔ nǐ chīfàn le ba?",
+       "Jīntiān zhōngwǔ nǐ chī fàn le ba?",
        "",
        [
         [
@@ -1907,7 +1907,7 @@
       ],
       [
        "你们坐公交车去上课吧？",
-       "Nǐmen zuò gōngjiāochē qù shàngkè ba?",
+       "Nǐmen zuò gōngjiāochē qù shàng kè ba?",
        "",
        [
         [
@@ -1959,7 +1959,7 @@
      "cum": [
       [
        "还上课呢",
-       "hái shàngkè ne",
+       "hái shàng kè ne",
        "",
        [
         [
@@ -1999,7 +1999,7 @@
      "viDu": [
       [
        "我明天下午两点还上课呢。",
-       "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne.",
+       "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàng kè ne.",
        "",
        [
         [
@@ -2270,7 +2270,7 @@
      "viDu": [
       [
        "她上午十点半上课。",
-       "Tā shàngwǔ shí diǎn bàn shàngkè.",
+       "Tā shàngwǔ shí diǎn bàn shàng kè.",
        "",
        [
         [
@@ -2293,7 +2293,7 @@
       ],
       [
        "明天下午我还上课呢。",
-       "Míngtiān xiàwǔ wǒ hái shàngkè ne.",
+       "Míngtiān xiàwǔ wǒ hái shàng kè ne.",
        "",
        [
         [
@@ -2773,7 +2773,7 @@
       ],
       [
        "他们在医院看病。",
-       "Tāmen zài yīyuàn kànbìng.",
+       "Tāmen zài yīyuàn kàn bìng.",
        "",
        [
         [
@@ -3192,13 +3192,13 @@
   {
    "hoi": [
     "你几点上课？",
-    "Nǐ jǐ diǎn shàngkè?",
+    "Nǐ jǐ diǎn shàng kè?",
     "Mấy giờ bạn vào học?",
     "assets/am/nam1/e45790b169.mp3"
    ],
    "dap": [
     "我上午十点上课。",
-    "Wǒ shàngwǔ shí diǎn shàngkè.",
+    "Wǒ shàngwǔ shí diǎn shàng kè.",
     "Mình vào học lúc 10 giờ sáng."
    ],
    "nhieu": [
@@ -3209,7 +3209,7 @@
     ],
     [
      "我很喜欢上课。",
-     "Wǒ hěn xǐhuan shàngkè.",
+     "Wǒ hěn xǐhuan shàng kè.",
      ""
     ],
     [
@@ -3223,13 +3223,13 @@
   {
    "hoi": [
     "你几点下课？",
-    "Nǐ jǐ diǎn xiàkè?",
+    "Nǐ jǐ diǎn xià kè?",
     "Mấy giờ bạn tan học?",
     "assets/am/nam1/b8814ac4a2.mp3"
    ],
    "dap": [
     "我下午四点半下课。",
-    "Wǒ xiàwǔ sì diǎn bàn xiàkè.",
+    "Wǒ xiàwǔ sì diǎn bàn xià kè.",
     "Mình 4 rưỡi chiều tan học."
    ],
    "nhieu": [
@@ -3254,13 +3254,13 @@
   {
    "hoi": [
     "你爸爸几点上班？",
-    "Nǐ bàba jǐ diǎn shàngbān?",
+    "Nǐ bàba jǐ diǎn shàng bān?",
     "Bố bạn mấy giờ đi làm?",
     "assets/am/nam1/5cb35de25e.mp3"
    ],
    "dap": [
     "他早上八点去医院上班。",
-    "Tā zǎoshang bā diǎn qù yīyuàn shàngbān.",
+    "Tā zǎoshang bā diǎn qù yīyuàn shàng bān.",
     "Bố mình 8 giờ sáng đến bệnh viện làm việc."
    ],
    "nhieu": [
@@ -3493,7 +3493,7 @@
     ],
     [
      "她很喜欢上课。",
-     "Tā hěn xǐhuan shàngkè.",
+     "Tā hěn xǐhuan shàng kè.",
      ""
     ]
    ],
@@ -3567,24 +3567,24 @@
   {
    "hoi": [
     "白家月明天下午几点下课？",
-    "Bái Jiāyuè míngtiān xiàwǔ jǐ diǎn xiàkè?",
+    "Bái Jiāyuè míngtiān xiàwǔ jǐ diǎn xià kè?",
     "Chiều mai mấy giờ Bạch Gia Nguyệt tan học?",
     "assets/am/nam1/0c76832d73.mp3"
    ],
    "dap": [
     "她四点半下课。",
-    "Tā sì diǎn bàn xiàkè.",
+    "Tā sì diǎn bàn xià kè.",
     "Cô ấy 4 rưỡi tan học."
    ],
    "nhieu": [
     [
      "她下午两点上课。",
-     "Tā xiàwǔ liǎng diǎn shàngkè.",
+     "Tā xiàwǔ liǎng diǎn shàng kè.",
      ""
     ],
     [
      "她很喜欢上课。",
-     "Tā hěn xǐhuan shàngkè.",
+     "Tā hěn xǐhuan shàng kè.",
      ""
     ],
     [
@@ -3631,13 +3631,13 @@
   {
    "hoi": [
     "刘明几点去医院上班？",
-    "Liú Míng jǐ diǎn qù yīyuàn shàngbān?",
+    "Liú Míng jǐ diǎn qù yīyuàn shàng bān?",
     "Lưu Minh mấy giờ đến bệnh viện làm việc?",
     "assets/am/nam1/649724bc22.mp3"
    ],
    "dap": [
     "他八点去医院上班。",
-    "Tā bā diǎn qù yīyuàn shàngbān.",
+    "Tā bā diǎn qù yīyuàn shàng bān.",
     "Anh ấy 8 giờ đến bệnh viện làm việc."
    ],
    "nhieu": [
@@ -3648,7 +3648,7 @@
     ],
     [
      "他晚上下班。",
-     "Tā wǎnshang xiàbān.",
+     "Tā wǎnshang xià bān.",
      ""
     ],
     [
@@ -3663,19 +3663,19 @@
   {
    "hoi": [
     "王一雪几点下班？",
-    "Wáng Yīxuě jǐ diǎn xiàbān?",
+    "Wáng Yīxuě jǐ diǎn xià bān?",
     "Vương Nhất Tuyết mấy giờ tan làm?",
     "assets/am/nam1/91bb07b542.mp3"
    ],
    "dap": [
     "她晚上六点半下班。",
-    "Tā wǎnshang liù diǎn bàn xiàbān.",
+    "Tā wǎnshang liù diǎn bàn xià bān.",
     "Cô ấy 6 rưỡi tối tan làm."
    ],
    "nhieu": [
     [
      "她早上八点上班。",
-     "Tā zǎoshang bā diǎn shàngbān.",
+     "Tā zǎoshang bā diǎn shàng bān.",
      ""
     ],
     [
@@ -3707,12 +3707,12 @@
    "nhieu": [
     [
      "他去医院上班。",
-     "Tā qù yīyuàn shàngbān.",
+     "Tā qù yīyuàn shàng bān.",
      ""
     ],
     [
      "他在家里做饭。",
-     "Tā zài jiā li zuòfàn.",
+     "Tā zài jiā li zuò fàn.",
      ""
     ],
     [
@@ -3749,7 +3749,7 @@
   },
   {
    "han": "我们下午四点半下课。",
-   "py": "Wǒmen xiàwǔ sì diǎn bàn xiàkè.",
+   "py": "Wǒmen xiàwǔ sì diǎn bàn xià kè.",
    "viet": "Chiều chúng tôi 4 rưỡi tan học.",
    "tu": [
     "半",
@@ -3784,7 +3784,7 @@
   },
   {
    "han": "他早上七点一刻去上班。",
-   "py": "Tā zǎoshang qī diǎn yí kè qù shàngbān.",
+   "py": "Tā zǎoshang qī diǎn yí kè qù shàng bān.",
    "viet": "Sáng anh ấy 7 giờ 15 đi làm.",
    "tu": [
     "早上",
@@ -3815,7 +3815,7 @@
   },
   {
    "han": "吃饭前我想喝杯水。",
-   "py": "Chīfàn qián wǒ xiǎng hē bēi shuǐ.",
+   "py": "Chī fàn qián wǒ xiǎng hē bēi shuǐ.",
    "viet": "Trước khi ăn cơm tôi muốn uống một cốc nước.",
    "tu": [
     "前",
@@ -3825,7 +3825,7 @@
   },
   {
    "han": "下课后我们去超市吧。",
-   "py": "Xiàkè hòu wǒmen qù chāoshì ba.",
+   "py": "Xià kè hòu wǒmen qù chāoshì ba.",
    "viet": "Tan học xong chúng ta đi siêu thị nhé.",
    "tu": [
     "后",
@@ -3909,7 +3909,7 @@
   },
   {
    "han": "妈妈在家做饭呢。",
-   "py": "Māma zài jiā zuòfàn ne.",
+   "py": "Māma zài jiā zuò fàn ne.",
    "viet": "Mẹ đang nấu cơm ở nhà đấy.",
    "tu": [
     "呢",
@@ -3920,7 +3920,7 @@
   },
   {
    "han": "哥哥晚上还上班呢。",
-   "py": "Gēge wǎnshang hái shàngbān ne.",
+   "py": "Gēge wǎnshang hái shàng bān ne.",
    "viet": "Tối anh trai còn đi làm đấy.",
    "tu": [
     "晚上",
@@ -3962,7 +3962,7 @@
   },
   {
    "han": "她晚上八点也去医院上班。",
-   "py": "Tā wǎnshang bā diǎn yě qù yīyuàn shàngbān.",
+   "py": "Tā wǎnshang bā diǎn yě qù yīyuàn shàng bān.",
    "viet": "Tối 8 giờ cô ấy cũng đến bệnh viện làm việc.",
    "tu": [
     "晚上",
@@ -3974,7 +3974,7 @@
   },
   {
    "han": "我们明天上午十点还上课。",
-   "py": "Wǒmen míngtiān shàngwǔ shí diǎn hái shàngkè.",
+   "py": "Wǒmen míngtiān shàngwǔ shí diǎn hái shàng kè.",
    "viet": "Sáng mai 10 giờ chúng tôi vẫn học.",
    "tu": [
     "上午",
@@ -4059,7 +4059,7 @@
   },
   {
    "han": "爸爸在医院上班。",
-   "py": "Bàba zài yīyuàn shàngbān.",
+   "py": "Bàba zài yīyuàn shàng bān.",
    "viet": "Bố làm việc ở bệnh viện.",
    "tu": [
     "医院",
@@ -4079,7 +4079,7 @@
   },
   {
    "han": "我不在家吃饭。",
-   "py": "Wǒ bú zài jiā chīfàn.",
+   "py": "Wǒ bú zài jiā chī fàn.",
    "viet": "Tôi không ăn cơm ở nhà.",
    "tu": [
     "在",
@@ -4216,7 +4216,7 @@
   },
   {
    "han": "我明天下午两点还上课呢，四点半下课。",
-   "py": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne, sì diǎn bàn xiàkè.",
+   "py": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàng kè ne, sì diǎn bàn xià kè.",
    "viet": "Hai giờ chiều mai mình còn có tiết đấy, 4 rưỡi tan học.",
    "tu": [
     "半",
@@ -4232,7 +4232,7 @@
   },
   {
    "han": "我八点去医院上班，我晚上六点半下班。",
-   "py": "Wǒ bā diǎn qù yīyuàn shàngbān, wǒ wǎnshang liù diǎn bàn xiàbān.",
+   "py": "Wǒ bā diǎn qù yīyuàn shàng bān, wǒ wǎnshang liù diǎn bàn xià bān.",
    "viet": "Mình 8 giờ đến bệnh viện làm việc, 6 rưỡi tối tan làm.",
    "tu": [
     "半",
@@ -4264,18 +4264,18 @@
    "luot": [
     {
      "han": "你明天几点上课？",
-     "py": "Nǐ míngtiān jǐ diǎn shàngkè?",
+     "py": "Nǐ míngtiān jǐ diǎn shàng kè?",
      "viet": "Ngày mai mấy giờ bạn vào học?",
      "doc": "assets/am/nam1/8854d663eb.mp3"
     },
     {
      "han": "我上午十点上课。你呢？",
-     "py": "Wǒ shàngwǔ shí diǎn shàngkè. Nǐ ne?",
+     "py": "Wǒ shàngwǔ shí diǎn shàng kè. Nǐ ne?",
      "viet": "Mình 10 giờ sáng vào học. Còn bạn?"
     },
     {
      "han": "我下午两点上课。",
-     "py": "Wǒ xiàwǔ liǎng diǎn shàngkè.",
+     "py": "Wǒ xiàwǔ liǎng diǎn shàng kè.",
      "viet": "Mình 2 giờ chiều vào học.",
      "doc": "assets/am/nam1/89fa8bb941.mp3"
     }
@@ -4502,7 +4502,7 @@
     },
     {
      "han": "我明天下午两点还上课呢，四点半下课。",
-     "py": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne, sì diǎn bàn xiàkè.",
+     "py": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàng kè ne, sì diǎn bàn xià kè.",
      "viet": "Hai giờ chiều mai mình còn có tiết đấy, 4 rưỡi tan học.",
      "doc": "assets/am/nu2/b1135f1937.mp3"
     }
@@ -4551,13 +4551,13 @@
     },
     {
      "han": "我在家里呢。我八点去医院上班。",
-     "py": "Wǒ zài jiā li ne. Wǒ bā diǎn qù yīyuàn shàngbān.",
+     "py": "Wǒ zài jiā li ne. Wǒ bā diǎn qù yīyuàn shàng bān.",
      "viet": "Mình đang ở nhà. 8 giờ mình đến bệnh viện làm việc.",
      "doc": "assets/am/nam3/c46ae8f7ef.mp3"
     },
     {
      "han": "我晚上六点半下班。",
-     "py": "Wǒ wǎnshang liù diǎn bàn xiàbān.",
+     "py": "Wǒ wǎnshang liù diǎn bàn xià bān.",
      "viet": "Mình 6 rưỡi tối tan làm.",
      "doc": "assets/am/nu3/bd6eeeb202.mp3"
     },
@@ -4596,7 +4596,7 @@
      },
      {
       "han": "我晚上还上课呢。",
-      "py": "Wǒ wǎnshang hái shàngkè ne."
+      "py": "Wǒ wǎnshang hái shàng kè ne."
      },
      {
       "han": "我不想去。",
@@ -4837,7 +4837,7 @@
     "dang": "chon",
     "dd": "gi-tron",
     "cau": "现在八＿，我们去上课。",
-    "py": "Xiànzài bā diǎn, wǒmen qù shàngkè.",
+    "py": "Xiànzài bā diǎn, wǒmen qù shàng kè.",
     "nghia": "Bây giờ là 8 giờ, chúng ta đi học.",
     "dap": "点",
     "nhieu": [
@@ -4852,7 +4852,7 @@
     "dang": "xep",
     "dd": "gi-tron",
     "cau": "我们九点上课。",
-    "py": "Wǒmen jiǔ diǎn shàngkè.",
+    "py": "Wǒmen jiǔ diǎn shàng kè.",
     "nghia": "Chúng tôi 9 giờ vào học.",
     "khoi": [
      "我们",
@@ -4929,7 +4929,7 @@
     "dang": "chon",
     "dd": "gi-khac",
     "cau": "我们十二点＿吃饭。",
-    "py": "Wǒmen shí'èr diǎn bàn chīfàn.",
+    "py": "Wǒmen shí'èr diǎn bàn chī fàn.",
     "nghia": "Chúng tôi 12 rưỡi ăn cơm.",
     "dap": "半",
     "nhieu": [
@@ -5024,7 +5024,7 @@
     "dang": "chon",
     "dd": "gi-le",
     "cau": "我们十点＿分上课。",
-    "py": "Wǒmen shí diǎn shí fēn shàngkè.",
+    "py": "Wǒmen shí diǎn shí fēn shàng kè.",
     "nghia": "Chúng tôi 10 giờ 10 phút vào học.",
     "dap": "十",
     "nhieu": [
@@ -5092,7 +5092,7 @@
     "dang": "chon",
     "dd": "qh-dt",
     "cau": "吃饭＿我想喝杯水。",
-    "py": "Chīfàn qián wǒ xiǎng hē bēi shuǐ.",
+    "py": "Chī fàn qián wǒ xiǎng hē bēi shuǐ.",
     "nghia": "Trước khi ăn cơm tôi muốn uống một cốc nước.",
     "dap": "前",
     "nhieu": [
@@ -5153,11 +5153,11 @@
     "dang": "dungSai",
     "dd": "qh-vt",
     "cau": "我们后下课去超市。",
-    "py": "Wǒmen hòu xiàkè qù chāoshì.",
+    "py": "Wǒmen hòu xià kè qù chāoshì.",
     "dung": false,
     "gt": "**后** đứng **sau** cụm: 下课后.",
     "sua": "我们下课后去超市。",
-    "pySua": "Wǒmen xiàkè hòu qù chāoshì.",
+    "pySua": "Wǒmen xià kè hòu qù chāoshì.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -5166,7 +5166,7 @@
     "dang": "chon",
     "dd": "qh-vt",
     "cau": "下课＿我们去看电影。",
-    "py": "Xiàkè hòu wǒmen qù kàn diànyǐng.",
+    "py": "Xià kè hòu wǒmen qù kàn diànyǐng.",
     "nghia": "Tan học xong chúng ta đi xem phim.",
     "dap": "后",
     "nhieu": [
@@ -5215,7 +5215,7 @@
     "dang": "chon",
     "dd": "ba-pd",
     "cau": "今天中午你吃饭了＿？",
-    "py": "Jīntiān zhōngwǔ nǐ chīfàn le ba?",
+    "py": "Jīntiān zhōngwǔ nǐ chī fàn le ba?",
     "nghia": "Trưa nay bạn ăn cơm rồi phải không?",
     "dap": "吧",
     "nhieu": [
@@ -5268,7 +5268,7 @@
     "dang": "chon",
     "dd": "ne-sth",
     "cau": "我明天下午两点还上课＿。",
-    "py": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne.",
+    "py": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàng kè ne.",
     "nghia": "Hai giờ chiều mai tôi còn có tiết đấy.",
     "dap": "呢",
     "nhieu": [
@@ -5305,7 +5305,7 @@
     "dang": "chon",
     "dd": "ne-tt",
     "cau": "我在家里做饭＿。",
-    "py": "Wǒ zài jiā li zuòfàn ne.",
+    "py": "Wǒ zài jiā li zuò fàn ne.",
     "nghia": "Tôi đang nấu cơm ở nhà đấy.",
     "dap": "呢",
     "nhieu": [
@@ -5330,7 +5330,7 @@
     "dang": "chon",
     "dd": "ne-pb",
     "cau": "哥哥晚上还上班＿。",
-    "py": "Gēge wǎnshang hái shàngbān ne.",
+    "py": "Gēge wǎnshang hái shàng bān ne.",
     "nghia": "Tối anh trai còn đi làm đấy.",
     "dap": "呢",
     "nhieu": [
@@ -5398,7 +5398,7 @@
     "dang": "xep",
     "dd": "tn-tg",
     "cau": "她上午十点半上课。",
-    "py": "Tā shàngwǔ shí diǎn bàn shàngkè.",
+    "py": "Tā shàngwǔ shí diǎn bàn shàng kè.",
     "nghia": "Cô ấy 10 rưỡi sáng vào học.",
     "khoi": [
      "她",
@@ -5418,7 +5418,7 @@
     "dang": "xep",
     "dd": "tn-tg",
     "cau": "明天下午我还上课呢。",
-    "py": "Míngtiān xiàwǔ wǒ hái shàngkè ne.",
+    "py": "Míngtiān xiàwǔ wǒ hái shàng kè ne.",
     "nghia": "Chiều mai tôi còn có tiết đấy.",
     "khoi": [
      "明天下午",
@@ -5440,11 +5440,11 @@
     "dang": "dungSai",
     "dd": "tn-thu",
     "cau": "我还明天下午上课呢。",
-    "py": "Wǒ hái míngtiān xiàwǔ shàngkè ne.",
+    "py": "Wǒ hái míngtiān xiàwǔ shàng kè ne.",
     "dung": false,
     "gt": "Thời gian đứng trước phó từ.",
     "sua": "我明天下午还上课呢。",
-    "pySua": "Wǒ míngtiān xiàwǔ hái shàngkè ne.",
+    "pySua": "Wǒ míngtiān xiàwǔ hái shàng kè ne.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -5453,7 +5453,7 @@
     "dang": "chon",
     "dd": "tn-thu",
     "cau": "我明天下午＿上课呢。",
-    "py": "Wǒ míngtiān xiàwǔ hái shàngkè ne.",
+    "py": "Wǒ míngtiān xiàwǔ hái shàng kè ne.",
     "nghia": "Chiều mai tôi còn có tiết đấy.",
     "dap": "还",
     "nhieu": [
@@ -5592,7 +5592,7 @@
     "dang": "xep",
     "dd": "zg-gt",
     "cau": "他们在医院看病。",
-    "py": "Tāmen zài yīyuàn kànbìng.",
+    "py": "Tāmen zài yīyuàn kàn bìng.",
     "nghia": "Họ khám bệnh ở bệnh viện.",
     "khoi": [
      "他们",
@@ -5639,7 +5639,7 @@
     "dang": "chon",
     "dd": "zg-bu",
     "cau": "我＿在家吃饭。",
-    "py": "Wǒ bú zài jiā chīfàn.",
+    "py": "Wǒ bú zài jiā chī fàn.",
     "nghia": "Tôi không ăn cơm ở nhà.",
     "dap": "不",
     "nhieu": [
@@ -5654,7 +5654,7 @@
     "dang": "dungSai",
     "dd": "zg-bu",
     "cau": "我在家不吃饭。",
-    "py": "Wǒ zài jiā bù chīfàn.",
+    "py": "Wǒ zài jiā bù chī fàn.",
     "dung": true,
     "gt": "Câu này đúng nhưng nghĩa khác: \"ở nhà tôi không ăn cơm\" (nhấn mạnh 不 trước ĐT)."
    },

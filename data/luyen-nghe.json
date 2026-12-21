@@ -29,7 +29,7 @@
    },
    {
     "han": "早上七点，我起床。",
-    "py": "Zǎoshang qī diǎn, wǒ qǐchuáng.",
+    "py": "Zǎoshang qī diǎn, wǒ qǐ chuáng.",
     "vi": "Bảy giờ sáng, mình thức dậy.",
     "a": 5.29,
     "b": 8.27,
@@ -166,7 +166,7 @@
    },
    {
     "han": "十点半，我睡觉。",
-    "py": "Shí diǎn bàn, wǒ shuìjiào.",
+    "py": "Shí diǎn bàn, wǒ shuì jiào.",
     "vi": "Mười rưỡi, mình đi ngủ.",
     "a": 36.3,
     "b": 38.65,
@@ -320,7 +320,7 @@
    },
    {
     "han": "我妹妹八岁，她喜欢唱歌。",
-    "py": "Wǒ mèimei bā suì, tā xǐhuan chànggē.",
+    "py": "Wǒ mèimei bā suì, tā xǐhuan chàng gē.",
     "vi": "Em gái mình tám tuổi, em ấy thích hát.",
     "a": 28.59,
     "b": 32.86,
@@ -359,7 +359,7 @@
    },
    {
     "han": "晚上，我们一起吃饭，一起看电视。",
-    "py": "Wǎnshang, wǒmen yìqǐ chīfàn, yìqǐ kàn diànshì.",
+    "py": "Wǎnshang, wǒmen yìqǐ chī fàn, yìqǐ kàn diànshì.",
     "vi": "Buổi tối, cả nhà cùng ăn cơm, cùng xem tivi.",
     "a": 37.06,
     "b": 42.13,
@@ -511,7 +511,7 @@
    },
    {
     "han": "她喜欢看书，也喜欢唱歌。",
-    "py": "Tā xǐhuan kàn shū, yě xǐhuan chànggē.",
+    "py": "Tā xǐhuan kàn shū, yě xǐhuan chàng gē.",
     "vi": "Bạn ấy thích đọc sách, cũng thích hát.",
     "a": 19.87,
     "b": 23.47,
@@ -742,7 +742,7 @@
    },
    {
     "han": "她上课很认真，也很有意思。",
-    "py": "Tā shàngkè hěn rènzhēn, yě hěn yǒu yìsi.",
+    "py": "Tā shàng kè hěn rènzhēn, yě hěn yǒu yìsi.",
     "vi": "Cô ấy dạy rất nghiêm túc, cũng rất thú vị.",
     "a": 22.49,
     "b": 26.35,
@@ -763,7 +763,7 @@
    },
    {
     "han": "下课以后，我们常常去操场打篮球。",
-    "py": "Xiàkè yǐhòu, wǒmen chángcháng qù cāochǎng dǎ lánqiú.",
+    "py": "Xià kè yǐhòu, wǒmen chángcháng qù cāochǎng dǎ lánqiú.",
     "vi": "Sau khi hết tiết, bọn mình thường ra sân chơi bóng rổ.",
     "a": 27.05,
     "b": 32.05,
@@ -830,7 +830,7 @@
    },
    {
     "han": "放学以后，我和同学一起骑自行车回家。",
-    "py": "Fàngxué yǐhòu, wǒ hé tóngxué yìqǐ qí zìxíngchē huí jiā.",
+    "py": "Fàng xué yǐhòu, wǒ hé tóngxué yìqǐ qí zìxíngchē huí jiā.",
     "vi": "Tan học, mình cùng bạn học đạp xe về nhà.",
     "a": 42.21,
     "b": 47.73,
@@ -893,7 +893,7 @@
   "cau": [
    {
     "han": "我的爱好是听音乐和唱歌。",
-    "py": "Wǒ de àihào shì tīng yīnyuè hé chànggē.",
+    "py": "Wǒ de àihào shì tīng yīnyuè hé chàng gē.",
     "vi": "Sở thích của mình là nghe nhạc và hát.",
     "a": 0.3,
     "b": 5.08,
@@ -958,7 +958,7 @@
    },
    {
     "han": "周末，我常常和朋友去公园跑步。",
-    "py": "Zhōumò, wǒ chángcháng hé péngyou qù gōngyuán pǎobù.",
+    "py": "Zhōumò, wǒ chángcháng hé péngyou qù gōngyuán pǎo bù.",
     "vi": "Cuối tuần, mình thường cùng bạn bè ra công viên chạy bộ.",
     "a": 18.19,
     "b": 23.3,
@@ -1017,7 +1017,7 @@
    },
    {
     "han": "我爸爸喜欢看新闻，也喜欢喝茶。",
-    "py": "Wǒ bàba xǐhuan kàn xīnwén, yě xǐhuan hēchá.",
+    "py": "Wǒ bàba xǐhuan kàn xīnwén, yě xǐhuan hē chá.",
     "vi": "Bố mình thích xem thời sự, cũng thích uống trà.",
     "a": 31.12,
     "b": 36.67,
@@ -1040,7 +1040,7 @@
    },
    {
     "han": "我妈妈喜欢做饭，她做的菜特别好吃。",
-    "py": "Wǒ māma xǐhuan zuòfàn, tā zuò de cài tèbié hǎochī.",
+    "py": "Wǒ māma xǐhuan zuò fàn, tā zuò de cài tèbié hǎochī.",
     "vi": "Mẹ mình thích nấu ăn, món mẹ nấu ngon cực kì.",
     "a": 37.37,
     "b": 43.05,
@@ -1082,7 +1082,7 @@
    },
    {
     "han": "有空的时候，我们一起去唱歌吧！",
-    "py": "Yǒu kòng de shíhou, wǒmen yìqǐ qù chànggē ba!",
+    "py": "Yǒu kòng de shíhou, wǒmen yìqǐ qù chàng gē ba!",
     "vi": "Lúc nào rảnh, bọn mình cùng đi hát nhé!",
     "a": 46.54,
     "b": 50.65,
@@ -1244,7 +1244,7 @@
    },
    {
     "han": "明天是星期六，我不用上课。",
-    "py": "Míngtiān shì xīngqīliù, wǒ búyòng shàngkè.",
+    "py": "Míngtiān shì xīngqīliù, wǒ búyòng shàng kè.",
     "vi": "Ngày mai là thứ Bảy, mình không phải đi học.",
     "a": 29.65,
     "b": 33.88,
@@ -1285,7 +1285,7 @@
    },
    {
     "han": "我们还要一起去饭店吃饭。",
-    "py": "Wǒmen hái yào yìqǐ qù fàndiàn chīfàn.",
+    "py": "Wǒmen hái yào yìqǐ qù fàndiàn chī fàn.",
     "vi": "Bọn mình sẽ cùng đi nhà hàng ăn cơm nữa.",
     "a": 38.56,
     "b": 41.92,
@@ -1478,7 +1478,7 @@
    },
    {
     "han": "下雨的时候，妈妈开车送我去。",
-    "py": "Xià yǔ de shíhou, māma kāichē sòng wǒ qù.",
+    "py": "Xià yǔ de shíhou, māma kāi chē sòng wǒ qù.",
     "vi": "Lúc trời mưa, mẹ lái xe đưa mình đi.",
     "a": 31.58,
     "b": 35.37,
@@ -1500,7 +1500,7 @@
    },
    {
     "han": "我的同学小明家很近，他走路去学校。",
-    "py": "Wǒ de tóngxué Xiǎo Míng jiā hěn jìn, tā zǒulù qù xuéxiào.",
+    "py": "Wǒ de tóngxué Xiǎo Míng jiā hěn jìn, tā zǒu lù qù xuéxiào.",
     "vi": "Nhà bạn học Tiểu Minh của mình rất gần, bạn ấy đi bộ đến trường.",
     "a": 36.07,
     "b": 41.68,
@@ -1913,7 +1913,7 @@
    },
    {
     "han": "我常常在这里学习、上网。",
-    "py": "Wǒ chángcháng zài zhè·lǐ xuéxí, shàngwǎng.",
+    "py": "Wǒ chángcháng zài zhè·lǐ xuéxí, shàng wǎng.",
     "vi": "Mình thường học bài, lên mạng ở đây.",
     "a": 20.25,
     "b": 23.78,
@@ -2057,7 +2057,7 @@
    },
    {
     "han": "我的头很疼，还有一点儿发烧。",
-    "py": "Wǒ de tóu hěn téng, hái yǒu yìdiǎnr fāshāo.",
+    "py": "Wǒ de tóu hěn téng, hái yǒu yìdiǎnr fā shāo.",
     "vi": "Đầu mình rất đau, còn hơi sốt nữa.",
     "a": 5.48,
     "b": 10.05,
@@ -2078,7 +2078,7 @@
    },
    {
     "han": "今天早上妈妈带我去医院看病。",
-    "py": "Jīntiān zǎoshang māma dài wǒ qù yīyuàn kànbìng.",
+    "py": "Jīntiān zǎoshang māma dài wǒ qù yīyuàn kàn bìng.",
     "vi": "Sáng nay mẹ đưa mình đến bệnh viện khám bệnh.",
     "a": 10.75,
     "b": 14.79,
@@ -2313,7 +2313,7 @@
    },
    {
     "han": "在外地工作的人都要回老家过年。",
-    "py": "Zài wàidì gōngzuò de rén dōu yào huí lǎojiā guònián.",
+    "py": "Zài wàidì gōngzuò de rén dōu yào huí lǎojiā guò nián.",
     "vi": "Những người làm việc xa quê đều về quê ăn Tết.",
     "a": 13.34,
     "b": 17.83,
@@ -2378,7 +2378,7 @@
    },
    {
     "han": "春节前一天晚上，全家人在一起吃饭。",
-    "py": "Chūnjié qián yì tiān wǎnshang, quánjiā rén zài yìqǐ chīfàn.",
+    "py": "Chūnjié qián yì tiān wǎnshang, quánjiā rén zài yìqǐ chī fàn.",
     "vi": "Tối hôm trước Tết, cả nhà quây quần ăn cơm.",
     "a": 27.01,
     "b": 32.19,
@@ -2431,7 +2431,7 @@
    },
    {
     "han": "大家见面的时候都说新年快乐。",
-    "py": "Dàjiā jiànmiàn de shíhou dōu shuō xīnnián kuàilè.",
+    "py": "Dàjiā jiàn miàn de shíhou dōu shuō xīnnián kuàilè.",
     "vi": "Khi gặp nhau, mọi người đều chúc năm mới vui vẻ.",
     "a": 39.61,
     "b": 44.03,
@@ -2539,7 +2539,7 @@
    },
    {
     "han": "我的工作是带游客去参观有名的地方。",
-    "py": "Wǒ de gōngzuò shì dài yóukè qù cānguān yǒumíng de dìfang.",
+    "py": "Wǒ de gōngzuò shì dài yóukè qù cānguān yǒu míng de dìfang.",
     "vi": "Công việc của mình là đưa du khách đi tham quan những nơi nổi tiếng.",
     "a": 5.94,
     "b": 11.57,
@@ -2614,7 +2614,7 @@
    },
    {
     "han": "我每天早上七点就要出门。",
-    "py": "Wǒ měi tiān zǎoshang qī diǎn jiù yào chūmén.",
+    "py": "Wǒ měi tiān zǎoshang qī diǎn jiù yào chū mén.",
     "vi": "Ngày nào mình cũng phải ra khỏi nhà từ bảy giờ sáng.",
     "a": 23.44,
     "b": 26.89,
@@ -3220,7 +3220,7 @@
    },
    {
     "han": "不过，如今有些人过于重视拍照和分享旅行经历，反而忽略了旅行本身的乐趣。",
-    "py": "Búguò, rújīn yǒuxiē rén guòyú zhòngshì pāizhào hé fēnxiǎng lǚxíng jīnglì, fǎn'ér hūlüè le lǚxíng běnshēn de lèqù.",
+    "py": "Búguò, rújīn yǒuxiē rén guòyú zhòngshì pāi zhào hé fēnxiǎng lǚxíng jīnglì, fǎn'ér hūlüè le lǚxíng běnshēn de lèqù.",
     "vi": "Tuy nhiên, ngày nay một số người quá chú trọng việc chụp ảnh và chia sẻ trải nghiệm du lịch mà bỏ qua niềm vui của chính chuyến đi.",
     "a": 89.27,
     "b": 96.82,
@@ -3745,7 +3745,7 @@
    },
    {
     "han": "对于希望发展事业的年轻人来说，城市通常意味着更多的就业机会和更广阔的发展空间。",
-    "py": "Duìyú xīwàng fāzhǎn shìyè de niánqīngrén lái shuō, chéngshì tōngcháng yìwèizhe gèng duō de jiùyè jī·huì hé gèng guǎngkuò de fāzhǎn kōngjiān.",
+    "py": "Duìyú xīwàng fāzhǎn shìyè de niánqīngrén lái shuō, chéngshì tōngcháng yìwèizhe gèng duō de jiù yè jī·huì hé gèng guǎngkuò de fāzhǎn kōngjiān.",
     "vi": "Đối với những người trẻ mong muốn phát triển sự nghiệp, thành thị thường đồng nghĩa với nhiều cơ hội việc làm và không gian phát triển rộng lớn hơn.",
     "a": 37.94,
     "b": 46.69,
@@ -4059,7 +4059,7 @@
    },
    {
     "han": "不过，部分乡村地区仍然存在公共服务不足、就业机会有限等问题。",
-    "py": "Búguò, bùfen xiāngcūn dìqū réngrán cúnzài gōnggòng fúwù bùzú, jiùyè jī·huì yǒuxiàn děng wèntí.",
+    "py": "Búguò, bùfen xiāngcūn dìqū réngrán cúnzài gōnggòng fúwù bùzú, jiù yè jī·huì yǒuxiàn děng wèntí.",
     "vi": "Tuy nhiên, một số khu vực nông thôn vẫn tồn tại những vấn đề như dịch vụ công chưa đầy đủ và cơ hội việc làm còn hạn chế.",
     "a": 102.79,
     "b": 109.56,
@@ -4332,7 +4332,7 @@
    },
    {
     "han": "就业机会",
-    "py": "jiùyè jīhuì",
+    "py": "jiù yè jīhuì",
     "vi": "cơ hội việc làm",
     "cap": "MR",
     "ma": "MR-0478"
@@ -7928,7 +7928,7 @@
    },
    {
     "han": "当人们下班回家之前，还可以提前启动空调和热水器。",
-    "py": "Dàng rénmen xiàbān huí jiā zhīqián, hái kěyǐ tíqián qǐdòng kōngtiáo hé rèshuǐqì.",
+    "py": "Dàng rénmen xià bān huí jiā zhīqián, hái kěyǐ tíqián qǐdòng kōngtiáo hé rèshuǐqì.",
     "vi": "Trước khi đi làm về, mọi người còn có thể khởi động trước điều hòa và máy nước nóng.",
     "a": 53.46,
     "b": 59.24,
@@ -8090,7 +8090,7 @@
    },
    {
     "han": "通过分析用户的生活习惯，系统还能够合理安排设备的运行时间，从而降低家庭的用电成本。",
-    "py": "Tōngguò fēnxī yònghù de shēnghuó xíguàn, xìtǒng hái nénggòu hélǐ ānpái shèbèi de yùnxíng shíjiān, cóng'ér jiàngdī jiātíng de yòngdiàn chéngběn.",
+    "py": "Tōngguò fēnxī yònghù de shēnghuó xíguàn, xìtǒng hái nénggòu hélǐ ānpái shèbèi de yùnxíng shíjiān, cóng'ér jiàngdī jiātíng de yòng diàn chéngběn.",
     "vi": "Thông qua việc phân tích thói quen sinh hoạt của người dùng, hệ thống còn có thể sắp xếp hợp lý thời gian vận hành của thiết bị, từ đó giảm chi phí sử dụng điện của gia đình.",
     "a": 89.39,
     "b": 100.14,
@@ -8138,7 +8138,7 @@
    },
    {
     "han": "然而，智能家居的发展也面临一些挑战。",
-    "py": "Rán'ér, zhìnéng jiājū de fāzhǎn yě miànlín yìxiē tiǎozhàn.",
+    "py": "Rán'ér, zhìnéng jiājū de fāzhǎn yě miànlín yìxiē tiǎo zhàn.",
     "vi": "Tuy nhiên, sự phát triển của nhà thông minh cũng đối mặt với một số thách thức.",
     "a": 100.84,
     "b": 104.8,
@@ -9435,7 +9435,7 @@
    },
    {
     "han": "早期的电动汽车存在续航能力不足、充电时间较长等问题，影响了消费者的购买意愿。",
-    "py": "Zǎoqī de diàndòng qìchē cúnzài xùháng nénglì bùzú, chōngdiàn shíjiān jiào cháng děng wèntí, yǐngxiǎng le xiāofèizhě de gòumǎi yìyuàn.",
+    "py": "Zǎoqī de diàndòng qìchē cúnzài xùháng nénglì bùzú, chōng diàn shíjiān jiào cháng děng wèntí, yǐngxiǎng le xiāofèizhě de gòumǎi yìyuàn.",
     "vi": "Các dòng ô tô điện thời kỳ đầu tồn tại những vấn đề như quãng đường di chuyển sau mỗi lần sạc còn hạn chế, thời gian sạc tương đối dài, ảnh hưởng đến ý định mua xe của người tiêu dùng.",
     "a": 32.21,
     "b": 41.43,
@@ -9524,7 +9524,7 @@
    },
    {
     "han": "同时，快速充电技术的发展也在一定程度上缓解了用户的充电压力。",
-    "py": "Tóngshí, kuàisù chōngdiàn jìshù de fāzhǎn yě zài yídìng chéngdù shàng huǎnjiě le yònghù de chōngdiàn yālì.",
+    "py": "Tóngshí, kuàisù chōng diàn jìshù de fāzhǎn yě zài yídìng chéngdù shàng huǎnjiě le yònghù de chōng diàn yālì.",
     "vi": "Đồng thời, sự phát triển của công nghệ sạc nhanh cũng phần nào giảm bớt áp lực sạc điện của người sử dụng.",
     "a": 51.44,
     "b": 58.21,
@@ -9598,7 +9598,7 @@
    },
    {
     "han": "在一些地区，充电费用比燃油费用更低。",
-    "py": "Zài yìxiē dìqū, chōngdiàn fèiyong bǐ rányóu fèiyong gèng dī.",
+    "py": "Zài yìxiē dìqū, chōng diàn fèiyong bǐ rányóu fèiyong gèng dī.",
     "vi": "Tại một số khu vực, chi phí sạc điện thấp hơn chi phí nhiên liệu.",
     "a": 65.86,
     "b": 69.98,
@@ -9665,7 +9665,7 @@
    },
    {
     "han": "对于经常开车上下班的人来说，电动汽车已经成为一种值得考虑的选择。",
-    "py": "Duìyú jīngcháng kāichē shàngxiàbān de rén láishuō, diàndòng qìchē yǐjīng chéngwéi yì zhǒng zhíde kǎolǜ de xuǎnzé.",
+    "py": "Duìyú jīngcháng kāi chē shàngxiàbān de rén láishuō, diàndòng qìchē yǐjīng chéngwéi yì zhǒng zhíde kǎolǜ de xuǎnzé.",
     "vi": "Đối với những người thường xuyên lái xe đi làm, ô tô điện đã trở thành một lựa chọn đáng cân nhắc.",
     "a": 79.29,
     "b": 86.29,
@@ -9736,7 +9736,7 @@
    },
    {
     "han": "例如，部分地区的充电设施还不够完善，用户在长途旅行时可能遇到充电不便的问题。",
-    "py": "Lìrú, bùfen dìqū de chōngdiàn shèshī hái búgòu wánshàn, yònghù zài chángtú lǚxíng shí kěnéng yùdào chōngdiàn búbiàn de wèntí.",
+    "py": "Lìrú, bùfen dìqū de chōng diàn shèshī hái búgòu wánshàn, yònghù zài chángtú lǚxíng shí kěnéng yùdào chōng diàn búbiàn de wèntí.",
     "vi": "Chẳng hạn, cơ sở sạc điện tại một số khu vực vẫn chưa hoàn thiện, người sử dụng có thể gặp khó khăn khi sạc điện trong những chuyến đi dài.",
     "a": 92.8,
     "b": 101.63,
@@ -10955,7 +10955,7 @@
    },
    {
     "han": "然而，如果过于在意外界的评价，就容易失去独立判断的能力，甚至逐渐失去自我。",
-    "py": "Rán'ér, rúguǒ guòyú zàiyì wàijiè de píngjià, jiù róngyì shīqù dúlì pànduàn de nénglì, shènzhì zhújiàn shīqù zìwǒ.",
+    "py": "Rán'ér, rúguǒ guòyú zài yì wàijiè de píngjià, jiù róngyì shīqù dúlì pànduàn de nénglì, shènzhì zhújiàn shīqù zìwǒ.",
     "vi": "Tuy nhiên, nếu quá để tâm đến những đánh giá từ bên ngoài, chúng ta sẽ dễ mất đi khả năng phán đoán độc lập, thậm chí dần đánh mất chính mình.",
     "a": 14.59,
     "b": 22.58,
@@ -11267,7 +11267,7 @@
    },
    {
     "han": "当然，不在意别人的评价并不意味着拒绝接受任何批评。",
-    "py": "Dāngrán, bú zàiyì biérén de píngjià bìng bú yìwèizhe jùjué jiēshòu rènhé pīpíng.",
+    "py": "Dāngrán, bú zài yì biérén de píngjià bìng bú yìwèizhe jùjué jiēshòu rènhé pīpíng.",
     "vi": "Tất nhiên, không quá để tâm đến đánh giá của người khác không có nghĩa là từ chối tiếp nhận mọi lời phê bình.",
     "a": 76.14,
     "b": 81.53,
@@ -11349,7 +11349,7 @@
    },
    {
     "han": "对于合理的建议，我们应该虚心接受；对于缺乏依据的评价，则没有必要过分在意。",
-    "py": "Duìyú hélǐ de jiànyì, wǒmen yīnggāi xūxīn jiēshòu; duìyú quēfá yījù de píngjià, zé méiyǒu bìyào guòfèn zàiyì.",
+    "py": "Duìyú hélǐ de jiànyì, wǒmen yīnggāi xūxīn jiēshòu; duìyú quēfá yījù de píngjià, zé méiyǒu bìyào guò fèn zài yì.",
     "vi": "Đối với những lời góp ý hợp lý, chúng ta nên khiêm tốn tiếp thu; còn đối với những đánh giá thiếu căn cứ, chúng ta không cần quá bận tâm.",
     "a": 92.53,
     "b": 99.84,
@@ -12594,7 +12594,7 @@
    },
    {
     "han": "有些人认为，既然存在风险，就应该尽量避免；也有人认为，只有敢于冒险，才能抓住更多机会。",
-    "py": "Yǒuxiē rén rènwéi, jìrán cúnzài fēngxiǎn, jiù yīnggāi jǐnliàng bìmiǎn; yě yǒu rén rènwéi, zhǐyǒu gǎnyú màoxiǎn, cáinéng zhuāzhù gèng duō jīhuì.",
+    "py": "Yǒuxiē rén rènwéi, jìrán cúnzài fēngxiǎn, jiù yīnggāi jǐnliàng bìmiǎn; yě yǒu rén rènwéi, zhǐyǒu gǎnyú mào xiǎn, cáinéng zhuāzhù gèng duō jīhuì.",
     "vi": "Có người cho rằng đã có rủi ro thì nên tránh càng xa càng tốt. Có người lại cho rằng phải dám liều mới nắm được nhiều cơ hội hơn.",
     "a": 9.37,
     "b": 18.94,
@@ -12641,7 +12641,7 @@
    },
    {
     "han": "对于这个问题，我的态度是：既不盲目冒险，也不一味逃避。",
-    "py": "Duìyú zhège wèntí, wǒ de tàidù shì: jì bù mángmù màoxiǎn, yě bù yíwèi táobì.",
+    "py": "Duìyú zhège wèntí, wǒ de tàidù shì: jì bù mángmù mào xiǎn, yě bù yíwèi táobì.",
     "vi": "Về chuyện này, tôi không liều lĩnh một cách mù quáng, nhưng cũng không phải chỉ biết né tránh.",
     "a": 19.64,
     "b": 25.42,
@@ -12704,7 +12704,7 @@
    },
    {
     "han": "如果风险在可控范围内，而且这项工作能够帮助我积累经验、提高能力，我愿意接受挑战。",
-    "py": "Rúguǒ fēngxiǎn zài kěkòng fànwéi nèi, érqiě zhè xiàng gōngzuò nénggòu bāngzhù wǒ jīlěi jīngyàn, tígāo nénglì, wǒ yuànyì jiēshòu tiǎozhàn.",
+    "py": "Rúguǒ fēngxiǎn zài kěkòng fànwéi nèi, érqiě zhè xiàng gōngzuò nénggòu bāngzhù wǒ jīlěi jīngyàn, tígāo nénglì, wǒ yuànyì jiēshòu tiǎo zhàn.",
     "vi": "Nếu rủi ro nằm trong tầm kiểm soát và việc đó giúp tôi tích lũy kinh nghiệm, rèn thêm năng lực, tôi sẵn sàng đối mặt với thử thách.",
     "a": 31.78,
     "b": 40.78,
@@ -12750,7 +12750,7 @@
    },
    {
     "han": "例如，一名年轻员工有机会负责重要项目，虽然可能失败，但只要认真准备，即使结果不理想，也能从中学到很多东西。",
-    "py": "Lìrú, yì míng niánqīng yuángōng yǒu jīhuì fùzé zhòngyào xiàngmù, suīrán kěnéng shībài, dàn zhǐyào rènzhēn zhǔnbèi, jíshǐ jiēguǒ bù lǐxiǎng, yě néng cóngzhōng xuédào hěnduō dōngxi.",
+    "py": "Lìrú, yì míng niánqīng yuángōng yǒu jīhuì fùzé zhòngyào xiàngmù, suīrán kěnéng shībài, dàn zhǐyào rènzhēn zhǔnbèi, jíshǐ jiē guǒ bù lǐxiǎng, yě néng cóngzhōng xuédào hěnduō dōngxi.",
     "vi": "Chẳng hạn, một nhân viên trẻ được giao phụ trách dự án quan trọng. Dự án có thể thất bại, nhưng nếu chuẩn bị nghiêm túc thì dù kết quả không như ý, họ vẫn học được nhiều điều.",
     "a": 41.48,
     "b": 52.96,
@@ -13483,7 +13483,7 @@
    },
    {
     "han": "有些人为了赚钱而长期加班、熬夜，最后虽然收入增加了，健康却受到了影响，这显然得不偿失。",
-    "py": "Yǒuxiē rén wèile zhuànqián ér chángqī jiābān, áoyè, zuìhòu suīrán shōurù zēngjiā le, jiànkāng què shòudào le yǐngxiǎng, zhè xiǎnrán débùchángshī.",
+    "py": "Yǒuxiē rén wèile zhuàn qián ér chángqī jiā bān, áo yè, zuìhòu suīrán shōurù zēngjiā le, jiànkāng què shòudào le yǐngxiǎng, zhè xiǎnrán débùchángshī.",
     "vi": "Có người vì kiếm tiền mà thường xuyên làm thêm giờ, thức khuya. Rốt cuộc thu nhập tăng lên nhưng sức khỏe lại sút kém, được chẳng bằng mất.",
     "a": 69.68,
     "b": 80.5,
@@ -13531,7 +13531,7 @@
    },
    {
     "han": "当然，投资自己并不意味着花钱越多越好。",
-    "py": "Dāngrán, tóuzī zìjǐ bìng bú yìwèizhe huāqián yuè duō yuè hǎo.",
+    "py": "Dāngrán, tóuzī zìjǐ bìng bú yìwèizhe huā qián yuè duō yuè hǎo.",
     "vi": "Tất nhiên, đầu tư vào bản thân không có nghĩa là tiêu càng nhiều tiền càng tốt.",
     "a": 81.2,
     "b": 85.42,
@@ -14321,7 +14321,7 @@
    },
    {
     "han": "批评时要尊重对方，针对具体行为提出意见，而不是随意否定一个人的价值；赞美时也应该实事求是，避免过度夸奖。",
-    "py": "Pīpíng shí yào zūnzhòng duìfāng, zhēnduì jùtǐ xíngwéi tíchū yìjiàn, ér búshì suíyì fǒudìng yí gè rén de jiàzhí; zànměi shí yě yīnggāi shíshìqiúshì, bìmiǎn guòdù kuājiǎng.",
+    "py": "Pīpíng shí yào zūnzhòng duìfāng, zhēnduì jùtǐ xíngwéi tíchū yìjiàn, ér búshì suí yì fǒudìng yí gè rén de jiàzhí; zànměi shí yě yīnggāi shíshìqiúshì, bìmiǎn guòdù kuājiǎng.",
     "vi": "Khi chê, ta phải tôn trọng người nghe, chỉ nói về việc họ đã làm chứ không phủ nhận cả con người họ. Khi khen, ta phải nói đúng sự thật, đừng tâng bốc quá đà.",
     "a": 93.89,
     "b": 106.21,
@@ -15122,7 +15122,7 @@
    },
    {
     "han": "总而言之，宠物不是可以随意丢弃的玩具，而是需要关爱和保护的生命。",
-    "py": "Zǒng'éryánzhī, chǒngwù búshì kěyǐ suíyì diūqì de wánjù, ér shì xūyào guān'ài hé bǎohù de shēngmìng.",
+    "py": "Zǒng'éryánzhī, chǒngwù búshì kěyǐ suí yì diūqì de wánjù, ér shì xūyào guān'ài hé bǎohù de shēngmìng.",
     "vi": "Tóm lại, thú cưng không phải đồ chơi muốn vứt là vứt, mà là những sinh linh cần được thương yêu và che chở.",
     "a": 110.72,
     "b": 118.12,
@@ -15361,7 +15361,7 @@
   "cau": [
    {
     "han": "随着互联网技术的发展，居家办公逐渐成为一种新的工作方式。",
-    "py": "Suízhe hùliánwǎng jìshù de fāzhǎn, jūjiā bàngōng zhújiàn chéngwéi yì zhǒng xīn de gōngzuò fāngshì.",
+    "py": "Suízhe hùliánwǎng jìshù de fāzhǎn, jūjiā bàn gōng zhújiàn chéngwéi yì zhǒng xīn de gōngzuò fāngshì.",
     "vi": "Nhờ có mạng Internet, làm việc tại nhà dần thành một cách làm việc mới.",
     "a": 0.3,
     "b": 7.2,
@@ -15443,7 +15443,7 @@
    },
    {
     "han": "对于这种现象，我认为居家办公既有明显的优势，也存在一些问题。",
-    "py": "Duìyú zhè zhǒng xiànxiàng, wǒ rènwéi jūjiā bàngōng jìyǒu míngxiǎn de yōushì, yě cúnzài yìxiē wèntí.",
+    "py": "Duìyú zhè zhǒng xiànxiàng, wǒ rènwéi jūjiā bàn gōng jìyǒu míngxiǎn de yōushì, yě cúnzài yìxiē wèntí.",
     "vi": "Về chuyện này, tôi nghĩ làm việc tại nhà có cái lợi rõ ràng, nhưng cũng có mặt chưa ổn.",
     "a": 19.12,
     "b": 26.41,
@@ -15590,7 +15590,7 @@
    },
    {
     "han": "同时，企业也可以减少办公场地和日常运营方面的开支。",
-    "py": "Tóngshí, qǐyè yě kěyǐ jiǎnshǎo bàngōng chǎngdì hé rìcháng yùnyíng fāngmiàn de kāizhī.",
+    "py": "Tóngshí, qǐyè yě kěyǐ jiǎnshǎo bàn gōng chǎngdì hé rìcháng yùnyíng fāngmiàn de kāizhī.",
     "vi": "Công ty cũng bớt được tiền thuê chỗ làm và các khoản chi hằng ngày.",
     "a": 50.32,
     "b": 56.21,
@@ -15623,7 +15623,7 @@
    },
    {
     "han": "其次，居家办公能够提高工作安排的灵活性，让员工根据自身情况调整工作节奏。",
-    "py": "Qícì, jūjiā bàngōng nénggòu tígāo gōngzuò ānpái de línghuóxìng, ràng yuángōng gēnjù zìshēn qíngkuàng tiáozhěng gōngzuò jiézòu.",
+    "py": "Qícì, jūjiā bàn gōng nénggòu tígāo gōngzuò ānpái de línghuóxìng, ràng yuángōng gēnjù zìshēn qíngkuàng tiáozhěng gōngzuò jiézòu.",
     "vi": "Thứ hai, làm ở nhà thì việc sắp xếp công việc linh hoạt hơn, nhân viên có thể chỉnh nhịp làm cho hợp với hoàn cảnh của mình.",
     "a": 56.91,
     "b": 65.25,
@@ -15769,7 +15769,7 @@
    },
    {
     "han": "此外，有些人在家工作时难以区分工作时间和私人时间，结果看似更加自由，实际上却承受着更大的压力。",
-    "py": "Cǐwài, yǒuxiē rén zài jiā gōngzuò shí nányǐ qūfēn gōngzuò shíjiān hé sīrén shíjiān, jiēguǒ kànsì gèngjiā zìyóu, shíjì shang què chéngshòuzhe gèng dà de yālì.",
+    "py": "Cǐwài, yǒuxiē rén zài jiā gōngzuò shí nányǐ qūfēn gōngzuò shíjiān hé sīrén shíjiān, jiē guǒ kànsì gèngjiā zìyóu, shíjì shang què chéngshòuzhe gèng dà de yālì.",
     "vi": "Ngoài ra, có người làm ở nhà khó tách giờ làm khỏi giờ riêng. Kết quả là nhìn bề ngoài thì tự do hơn, nhưng thực ra lại chịu nhiều áp lực hơn.",
     "a": 86.42,
     "b": 97.92,
@@ -15822,7 +15822,7 @@
    },
    {
     "han": "因此，我认为企业应该根据工作性质制定灵活的办公制度。",
-    "py": "Yīncǐ, wǒ rènwéi qǐyè yīnggāi gēnjù gōngzuò xìngzhì zhìdìng línghuó de bàngōng zhìdù.",
+    "py": "Yīncǐ, wǒ rènwéi qǐyè yīnggāi gēnjù gōngzuò xìngzhì zhìdìng línghuó de bàn gōng zhìdù.",
     "vi": "Vì vậy, tôi nghĩ công ty nên đặt ra cách làm linh hoạt, tùy tính chất từng việc.",
     "a": 98.62,
     "b": 104.51,
@@ -15909,7 +15909,7 @@
    },
    {
     "han": "总而言之，我更支持居家办公与办公室办公相结合的模式。",
-    "py": "Zǒng'éryánzhī, wǒ gèng zhīchí jūjiā bàngōng yǔ bàngōngshì bàngōng xiāng jiéhé de móshì.",
+    "py": "Zǒng'éryánzhī, wǒ gèng zhīchí jūjiā bàn gōng yǔ bàngōngshì bàn gōng xiāng jiéhé de móshì.",
     "vi": "Tóm lại, tôi nghiêng về cách làm xen kẽ, khi thì ở nhà, lúc thì lên văn phòng.",
     "a": 116.1,
     "b": 122.02,
@@ -15943,7 +15943,7 @@
    },
    {
     "han": "只有在提高工作效率的同时，尊重员工的实际需求，才能真正发挥居家办公的优势。",
-    "py": "Zhǐyǒu zài tígāo gōngzuò xiàolǜ de tóngshí, zūnzhòng yuángōng de shíjì xūqiú, cáinéng zhēnzhèng fāhuī jūjiā bàngōng de yōushì.",
+    "py": "Zhǐyǒu zài tígāo gōngzuò xiàolǜ de tóngshí, zūnzhòng yuángōng de shíjì xūqiú, cáinéng zhēnzhèng fāhuī jūjiā bàn gōng de yōushì.",
     "vi": "Chỉ khi vừa làm việc có hiệu quả, vừa tôn trọng nhu cầu thực tế của nhân viên, ta mới phát huy được cái hay của việc làm ở nhà.",
     "a": 122.72,
     "b": 130.67,
@@ -15989,7 +15989,7 @@
   "tu": [
    {
     "han": "居家办公",
-    "py": "jūjiā bàngōng",
+    "py": "jūjiā bàn gōng",
     "vi": "làm việc tại nhà",
     "cap": "MR",
     "ma": "MR-0545"

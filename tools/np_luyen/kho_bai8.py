@@ -49,7 +49,7 @@ CAU = {8: [
  # 没
  C('mei-you', '他们家只有猫，＿有狗。', 'Tāmen jiā zhǐ yǒu māo, méiyǒu gǒu.', 'Nhà họ chỉ có mèo, không có chó.', '没', ['不', '很'], '**有** phủ định bằng **没有**.'),
  D('mei-you', '我不有手机。', 'Wǒ bù yǒu shǒujī.', '**有** phủ định bằng **没有**.', '我没有手机。', 'Wǒ méiyǒu shǒujī.', 'luuY'),
- C('mei-hai', '现在六点，爸爸还＿下班呢。', 'Xiànzài liù diǎn, bàba hái méi xiàbān ne.', 'Bây giờ 6 giờ, bố vẫn chưa tan làm đấy.', '没', ['不', '很'], 'Chưa làm: **还没……呢**.'),
+ C('mei-hai', '现在六点，爸爸还＿下班呢。', 'Xiànzài liù diǎn, bàba hái méi xià bān ne.', 'Bây giờ 6 giờ, bố vẫn chưa tan làm đấy.', '没', ['不', '很'], 'Chưa làm: **还没……呢**.'),
  X('mei-hai', ['mei'], '我还没吃午饭呢。', 'Wǒ hái méi chī wǔfàn ne.', 'Tôi vẫn chưa ăn trưa đấy.', ['我', '还', '没', '吃午饭', '呢']),
  H('mei-hai', '还没吃呢。', 'Hái méi chī ne.', '你吃午饭了没有？', 'Nǐ chī wǔfàn le méiyǒu?', ['你想吃什么？', '你在哪儿吃午饭？'], 'Hỏi **了没有**, đáp **还没……呢**.'),
  C('mei-bm', '我昨天＿去学校。', 'Wǒ zuótiān méi qù xuéxiào.', 'Hôm qua tôi không đến trường.', '没', ['不', '很'], 'Việc **đã qua** dùng **没**.'),
@@ -74,6 +74,6 @@ CAU = {8: [
  D('ne-dk', '明天我有时间，能去书店。', 'Míngtiān wǒ yǒu shíjiān, néng qù shūdiàn.', 'Có điều kiện cho phép thì dùng **能**.'),
  H('ne-xp', '不能。', 'Bù néng.', '我能在这里吃午饭吗？', 'Wǒ néng zài zhèlǐ chī wǔfàn ma?', ['你想吃什么？', '你在哪儿吃午饭？'], 'Xin phép: **能……吗？**, từ chối: **不能**.'),
  X('ne-xp', ['neng'], '你能到学校吗？', 'Nǐ néng dào xuéxiào ma?', 'Bạn có thể đến trường không?', ['你', '能', '到学校', '吗']),
- C('ne-hui', '我今天有课，不＿做饭。', 'Wǒ jīntiān yǒu kè, bù néng zuòfàn.', 'Hôm nay tôi có tiết, không thể nấu cơm.', '能', ['很', '在'], 'Điều kiện không cho phép → **不能**.'),
- D('ne-hui', '我会做饭。', 'Wǒ huì zuòfàn.', '**会** = biết làm nhờ học.'),
+ C('ne-hui', '我今天有课，不＿做饭。', 'Wǒ jīntiān yǒu kè, bù néng zuò fàn.', 'Hôm nay tôi có tiết, không thể nấu cơm.', '能', ['很', '在'], 'Điều kiện không cho phép → **不能**.'),
+ D('ne-hui', '我会做饭。', 'Wǒ huì zuò fàn.', '**会** = biết làm nhờ học.'),
 ]}

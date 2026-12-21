@@ -456,7 +456,7 @@ T2 = {
   ],
   [
    "充电",
-   "chōngdiàn",
+   "chōng diàn",
    "sạc điện"
   ],
   [
@@ -630,7 +630,7 @@ T2 = {
   ],
   [
    "在意",
-   "zàiyì",
+   "zài yì",
    "để tâm, bận tâm"
   ],
   [
@@ -839,7 +839,7 @@ T2 = {
   ],
   [
    "冒险",
-   "màoxiǎn",
+   "mào xiǎn",
    "mạo hiểm, liều"
   ],
   [
@@ -869,7 +869,7 @@ T2 = {
   ],
   [
    "挑战",
-   "tiǎozhàn",
+   "tiǎo zhàn",
    "thử thách"
   ],
   [
@@ -976,12 +976,12 @@ T2 = {
   ],
   [
    "加班",
-   "jiābān",
+   "jiā bān",
    "làm thêm giờ, tăng ca"
   ],
   [
    "熬夜",
-   "áoyè",
+   "áo yè",
    "thức khuya"
   ],
   [
@@ -1227,7 +1227,7 @@ T2 = {
  "lam-viec-tai-nha": [
   [
    "居家办公",
-   "jūjiā bàngōng",
+   "jūjiā bàn gōng",
    "làm việc tại nhà"
   ],
   [

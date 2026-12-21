@@ -175,7 +175,7 @@
       {
        "ai": "",
        "han": "喝茶",
-       "py": "Hēchá"
+       "py": "Hē chá"
       }
      ],
      "anh": [
@@ -353,7 +353,7 @@
       {
        "ai": "B",
        "han": "我想喝茶。",
-       "py": "Wǒ xiǎng hēchá."
+       "py": "Wǒ xiǎng hē chá."
       }
      ],
      "dap": "B",
@@ -463,7 +463,7 @@
       {
        "ai": "",
        "han": "我不想喝茶，我想喝水。",
-       "py": "Wǒ bù xiǎng hēchá, wǒ xiǎng hē shuǐ."
+       "py": "Wǒ bù xiǎng hē chá, wǒ xiǎng hē shuǐ."
       },
       {
        "ai": "问",
@@ -647,7 +647,7 @@
     {
      "ma": "d1-1",
      "han": "我想喝茶。",
-     "py": "Wǒ xiǎng hēchá.",
+     "py": "Wǒ xiǎng hē chá.",
      "dap": "B",
      "vi": ""
     },

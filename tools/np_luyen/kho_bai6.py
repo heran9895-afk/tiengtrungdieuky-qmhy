@@ -88,7 +88,7 @@ CAU = {6: [
  C('ld-md', '我们去饭店＿晚饭。', 'Wǒmen qù fàndiàn chī wǎnfàn.', 'Chúng tôi đến nhà hàng ăn tối.', '吃', ['坐', '给'], '去 + nơi chốn + **ĐT chỉ mục đích**.'),
  X('ld-md', ['lienDong'], '妈妈去超市买菜。', 'Māma qù chāoshì mǎi cài.', 'Mẹ đi siêu thị mua thức ăn.', ['妈妈', '去', '超市', '买菜']),
  C('ld-ct', '她＿出租车去超市。', 'Tā zuò chūzūchē qù chāoshì.', 'Cô ấy đi taxi đến siêu thị.', '坐', ['买', '想'], 'Đi bằng phương tiện: **坐 + phương tiện + 去**.'),
- X('ld-ct', ['lienDong'], '我们坐地铁去上班。', 'Wǒmen zuò dìtiě qù shàngbān.', 'Chúng tôi đi tàu điện ngầm đi làm.', ['我们', '坐', '地铁', '去', '上班']),
+ X('ld-ct', ['lienDong'], '我们坐地铁去上班。', 'Wǒmen zuò dìtiě qù shàng bān.', 'Chúng tôi đi tàu điện ngầm đi làm.', ['我们', '坐', '地铁', '去', '上班']),
  X('ld-kh', ['lienDong'], '我坐出租车去超市买东西。', 'Wǒ zuò chūzūchē qù chāoshì mǎi dōngxi.', 'Tôi đi taxi đến siêu thị mua đồ.', ['我', '坐', '出租车', '去', '超市', '买东西']),
  D('ld-kh', '我去超市坐出租车买东西。', 'Wǒ qù chāoshì zuò chūzūchē mǎi dōngxi.', '**Cách thức trước, mục đích sau**.', '我坐出租车去超市买东西。', 'Wǒ zuò chūzūchē qù chāoshì mǎi dōngxi.', 'luuY'),
  C('ld-bu', '他们＿骑车去饭店，他们坐出租车去。', 'Tāmen bù qí chē qù fàndiàn, tāmen zuò chūzūchē qù.', 'Họ không đạp xe đến nhà hàng, họ đi taxi.', '不', ['吗', '很'], '**不 / 想** đặt **trước V1**.'),

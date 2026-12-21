@@ -83,7 +83,7 @@ HD = [
   'nhieu': [('我吃中国菜。', 'Wǒ chī Zhōngguó cài.', 'Mình ăn món Trung Quốc.'), ('他是我哥哥。', 'Tā shì wǒ gēge.', 'Anh ấy là anh trai mình.'), ('我有三个朋友。', 'Wǒ yǒu sān ge péngyou.', 'Mình có ba người bạn.')]},
  {'hoi': ('你吃什么？', 'Nǐ chī shénme?', 'Bạn ăn gì?'),
   'dap': ('我吃越南菜。', 'Wǒ chī Yuènán cài.', 'Mình ăn món Việt Nam.'),
-  'nhieu': [('我会写字。', 'Wǒ huì xiězì.', 'Mình biết viết chữ.'), ('我会说汉语。', 'Wǒ huì shuō Hànyǔ.', 'Mình biết nói tiếng Trung.'), ('我是学生。', 'Wǒ shì xué·shēng.', 'Mình là học sinh.')]},
+  'nhieu': [('我会写字。', 'Wǒ huì xiě zì.', 'Mình biết viết chữ.'), ('我会说汉语。', 'Wǒ huì shuō Hànyǔ.', 'Mình biết nói tiếng Trung.'), ('我是学生。', 'Wǒ shì xué·shēng.', 'Mình là học sinh.')]},
  {'hoi': ('你会写汉字吗？', 'Nǐ huì xiě Hànzì ma?', 'Bạn biết viết chữ Hán không?'),
   'dap': ('我会读，不会写。', 'Wǒ huì dú, bú huì xiě.', 'Mình biết đọc, không biết viết.'),
   'nhieu': [('我叫李月。', 'Wǒ jiào Lǐ Yuè.', 'Mình tên là Lý Nguyệt.'), ('我是学生。', 'Wǒ shì xué·shēng.', 'Mình là học sinh.'), ('我吃中国菜。', 'Wǒ chī Zhōngguó cài.', 'Mình ăn món Trung Quốc.')]},

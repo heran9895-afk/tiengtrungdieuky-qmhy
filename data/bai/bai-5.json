@@ -149,7 +149,7 @@
    "Nghĩa câu 1": "Bố mẹ bạn chủ nhật có nghỉ không?",
    "Đọc câu 1": "assets/am/cau/61523a976c.mp3",
    "Câu 2": "星期天我也做饭。",
-   "Pinyin câu 2": "Xīngqītiān wǒ yě zuòfàn.",
+   "Pinyin câu 2": "Xīngqītiān wǒ yě zuò fàn.",
    "Nghĩa câu 2": "Chủ nhật tôi cũng nấu cơm.",
    "Đọc câu 2": "assets/am/cau/a4601e0b41.mp3"
   },
@@ -183,7 +183,7 @@
    "Nghĩa tiếng Việt": "biết (làm gì, nhờ học mà biết)",
    "Cấp HSK": "1",
    "Thuận bút": "会",
-   "Cụm từ": "会说汉语 | huì shuō Hànyǔ\n会做饭 | huì zuòfàn\n不会 | bú huì",
+   "Cụm từ": "会说汉语 | huì shuō Hànyǔ\n会做饭 | huì zuò fàn\n不会 | bú huì",
    "Đọc từ": "assets/am/tu/647477bbc5.mp3",
    "_nhom": "tuVung",
    "Câu 1": "我会说越南语和汉语。",
@@ -204,15 +204,15 @@
    "Nghĩa tiếng Việt": "nấu cơm, nấu ăn",
    "Cấp HSK": "2",
    "Thuận bút": "饭",
-   "Cụm từ": "会做饭 | huì zuòfàn\n不做饭 | bú zuòfàn\n谁做饭 | shéi zuòfàn",
+   "Cụm từ": "会做饭 | huì zuò fàn\n不做饭 | bú zuò fàn\n谁做饭 | shéi zuò fàn",
    "Đọc từ": "assets/am/tu/e69a3d7106.mp3",
    "_nhom": "tuVung",
    "Câu 1": "A：你会做饭吗？\nB：我会做。",
-   "Pinyin câu 1": "A: Nǐ huì zuòfàn ma?\nB: Wǒ huì zuò.",
+   "Pinyin câu 1": "A: Nǐ huì zuò fàn ma?\nB: Wǒ huì zuò.",
    "Nghĩa câu 1": "A: Bạn biết nấu cơm không?\nB: Tôi biết nấu.",
    "Đọc câu 1": "assets/am/nam1/8caf9727c9.mp3|assets/am/cau/ec92a68812.mp3",
    "Câu 2": "星期天谁做饭？",
-   "Pinyin câu 2": "Xīngqītiān shéi zuòfàn?",
+   "Pinyin câu 2": "Xīngqītiān shéi zuò fàn?",
    "Nghĩa câu 2": "Chủ nhật ai nấu cơm?",
    "Đọc câu 2": "assets/am/cau/1c095c5fea.mp3"
   },
@@ -330,15 +330,15 @@
    "Nghĩa tiếng Việt": "tan làm",
    "Cấp HSK": "1",
    "Thuận bút": "下班",
-   "Cụm từ": "下班了 | xiàbān le\n想下班 | xiǎng xiàbān",
+   "Cụm từ": "下班了 | xià bān le\n想下班 | xiǎng xià bān",
    "Đọc từ": "assets/am/tu/96ed60cdcb.mp3",
    "_nhom": "tuVung",
    "Câu 1": "妈妈下班了。",
-   "Pinyin câu 1": "Māma xiàbān le.",
+   "Pinyin câu 1": "Māma xià bān le.",
    "Nghĩa câu 1": "Mẹ tan làm rồi.",
    "Đọc câu 1": "assets/am/cau/68a941c731.mp3",
    "Câu 2": "A：同乐，下班吗？\nB：下班。",
-   "Pinyin câu 2": "A: Tónglè, xiàbān ma?\nB: Xiàbān.",
+   "Pinyin câu 2": "A: Tónglè, xià bān ma?\nB: Xià bān.",
    "Nghĩa câu 2": "A: Đồng Lạc, tan làm chưa?\nB: Tan làm rồi.",
    "Đọc câu 2": "assets/am/nu3/ab391baf8e.mp3|assets/am/nam3/42c8160f27.mp3"
   },
@@ -506,7 +506,7 @@
    "Nghĩa câu 1": "Hôm qua là sinh nhật của tôi.",
    "Đọc câu 1": "assets/am/cau/a94571435a.mp3",
    "Câu 2": "昨天我们不上班。",
-   "Pinyin câu 2": "Zuótiān wǒmen bú shàngbān.",
+   "Pinyin câu 2": "Zuótiān wǒmen bú shàng bān.",
    "Nghĩa câu 2": "Hôm qua chúng tôi không đi làm.",
    "Đọc câu 2": "assets/am/cau/4618721ad4.mp3"
   },
@@ -708,15 +708,15 @@
    "Nghĩa tiếng Việt": "đi làm",
    "Cấp HSK": "1",
    "Thuận bút": "上",
-   "Cụm từ": "去上班 | qù shàngbān\n不上班 | bú shàngbān\n不去上班 | bú qù shàngbān",
+   "Cụm từ": "去上班 | qù shàng bān\n不上班 | bú shàng bān\n不去上班 | bú qù shàng bān",
    "Đọc từ": "assets/am/tu/b4f0388f1e.mp3",
    "_nhom": "moRong",
    "Câu 1": "明天星期天，我们不去上班。",
-   "Pinyin câu 1": "Míngtiān xīngqītiān, wǒmen bú qù shàngbān.",
+   "Pinyin câu 1": "Míngtiān xīngqītiān, wǒmen bú qù shàng bān.",
    "Nghĩa câu 1": "Mai chủ nhật, chúng tôi không đi làm.",
    "Đọc câu 1": "assets/am/cau/ff9cacf6f7.mp3",
    "Câu 2": "你爸爸妈妈星期天上班吗？",
-   "Pinyin câu 2": "Nǐ bàba māma xīngqītiān shàngbān ma?",
+   "Pinyin câu 2": "Nǐ bàba māma xīngqītiān shàng bān ma?",
    "Nghĩa câu 2": "Bố mẹ bạn chủ nhật có đi làm không?",
    "Đọc câu 2": "assets/am/cau/84a2a48685.mp3"
   },
@@ -1698,7 +1698,7 @@
       ],
       [
        "会做饭",
-       "huì zuòfàn",
+       "huì zuò fàn",
        "",
        [
         [
@@ -1820,7 +1820,7 @@
      "cum": [
       [
        "会不会做饭",
-       "huì bu huì zuòfàn",
+       "huì bu huì zuò fàn",
        "",
        [
         [
@@ -2508,14 +2508,14 @@
    ],
    "dap": [
     "休息，星期天我不上班。",
-    "Xiūxi, xīngqītiān wǒ bú shàngbān.",
+    "Xiūxi, xīngqītiān wǒ bú shàng bān.",
     "Nghỉ, chủ nhật mình không đi làm.",
     "assets/am/cau/f979d7063c.mp3"
    ],
    "nhieu": [
     [
      "我会做饭。",
-     "Wǒ huì zuòfàn.",
+     "Wǒ huì zuò fàn.",
      "",
      "assets/am/cau/af66688e30.mp3"
     ],
@@ -2537,13 +2537,13 @@
   {
    "hoi": [
     "你们今天上班吗？",
-    "Nǐmen jīntiān shàngbān ma?",
+    "Nǐmen jīntiān shàng bān ma?",
     "Hôm nay các bạn có đi làm không?",
     "assets/am/nam1/7c64e1d968.mp3"
    ],
    "dap": [
     "不上班，今天星期日。",
-    "Bú shàngbān, jīntiān xīngqīrì.",
+    "Bú shàng bān, jīntiān xīngqīrì.",
     "Không đi làm, hôm nay chủ nhật.",
     "assets/am/cau/1e9e5613a2.mp3"
    ],
@@ -2562,7 +2562,7 @@
     ],
     [
      "我们会做饭。",
-     "Wǒmen huì zuòfàn.",
+     "Wǒmen huì zuò fàn.",
      "",
      "assets/am/cau/81c40dfe07.mp3"
     ]
@@ -2572,7 +2572,7 @@
   {
    "hoi": [
     "你会做饭吗？",
-    "Nǐ huì zuòfàn ma?",
+    "Nǐ huì zuò fàn ma?",
     "Bạn biết nấu cơm không?",
     "assets/am/nam1/8caf9727c9.mp3"
    ],
@@ -2585,13 +2585,13 @@
    "nhieu": [
     [
      "我很喜欢吃饭。",
-     "Wǒ hěn xǐhuan chīfàn.",
+     "Wǒ hěn xǐhuan chī fàn.",
      "",
      "assets/am/cau/9cf152d0bb.mp3"
     ],
     [
      "我不想吃饭。",
-     "Wǒ bù xiǎng chīfàn.",
+     "Wǒ bù xiǎng chī fàn.",
      "",
      "assets/am/cau/4300b378bb.mp3"
     ],
@@ -2737,7 +2737,7 @@
     ],
     [
      "我妈妈会做饭。",
-     "Wǒ māma huì zuòfàn.",
+     "Wǒ māma huì zuò fàn.",
      "",
      "assets/am/cau/a82ea397be.mp3"
     ]
@@ -2937,7 +2937,7 @@
     ],
     [
      "他会做饭。",
-     "Tā huì zuòfàn.",
+     "Tā huì zuò fàn.",
      "",
      "assets/am/cau/0e2e916f7f.mp3"
     ],
@@ -2967,7 +2967,7 @@
    "nhieu": [
     [
      "他星期天也做饭。",
-     "Tā xīngqītiān yě zuòfàn.",
+     "Tā xīngqītiān yě zuò fàn.",
      "",
      "assets/am/cau/dd23d50dbf.mp3"
     ],
@@ -2990,13 +2990,13 @@
   {
    "hoi": [
     "杨同乐星期天做饭吗？",
-    "Yáng Tónglè xīngqītiān zuòfàn ma?",
+    "Yáng Tónglè xīngqītiān zuò fàn ma?",
     "Chủ nhật Dương Đồng Lạc có nấu cơm không?",
     "assets/am/nam1/2b6e4e85c5.mp3"
    ],
    "dap": [
     "做，星期天他也做饭。",
-    "Zuò, xīngqītiān tā yě zuòfàn.",
+    "Zuò, xīngqītiān tā yě zuò fàn.",
     "Có, chủ nhật anh ấy cũng nấu cơm.",
     "assets/am/cau/09f5128367.mp3"
    ],
@@ -3026,13 +3026,13 @@
   {
    "hoi": [
     "他们下班吗？",
-    "Tāmen xiàbān ma?",
+    "Tāmen xià bān ma?",
     "Họ tan làm chưa?",
     "assets/am/nam1/fa1c60acfb.mp3"
    ],
    "dap": [
     "他们下班。",
-    "Tāmen xiàbān.",
+    "Tāmen xià bān.",
     "Họ tan làm.",
     "assets/am/cau/fb444f7052.mp3"
    ],
@@ -3251,7 +3251,7 @@
   },
   {
    "han": "我今天不上班。",
-   "py": "Wǒ jīntiān bú shàngbān.",
+   "py": "Wǒ jīntiān bú shàng bān.",
    "viet": "Hôm nay tôi không đi làm.",
    "tu": [
     "今天",
@@ -3262,7 +3262,7 @@
   },
   {
    "han": "爸爸星期六也上班。",
-   "py": "Bàba xīngqīliù yě shàngbān.",
+   "py": "Bàba xīngqīliù yě shàng bān.",
    "viet": "Bố thứ bảy cũng đi làm.",
    "tu": [
     "星期",
@@ -3295,7 +3295,7 @@
   },
   {
    "han": "你们星期六上班吗？",
-   "py": "Nǐmen xīngqīliù shàngbān ma?",
+   "py": "Nǐmen xīngqīliù shàng bān ma?",
    "viet": "Thứ bảy các bạn có đi làm không?",
    "tu": [
     "星期",
@@ -3339,7 +3339,7 @@
   },
   {
    "han": "我不会做饭，我姐姐会做。",
-   "py": "Wǒ bú huì zuòfàn, wǒ jiějie huì zuò.",
+   "py": "Wǒ bú huì zuò fàn, wǒ jiějie huì zuò.",
    "viet": "Tôi không biết nấu cơm, chị tôi biết nấu.",
    "tu": [
     "会",
@@ -3611,7 +3611,7 @@
   },
   {
    "han": "妈妈下班了。",
-   "py": "Māma xiàbān le.",
+   "py": "Māma xià bān le.",
    "viet": "Mẹ tan làm rồi.",
    "tu": [
     "下班"
@@ -3720,7 +3720,7 @@
   },
   {
    "han": "星期天杨同乐也做饭。",
-   "py": "Xīngqītiān Yáng Tónglè yě zuòfàn.",
+   "py": "Xīngqītiān Yáng Tónglè yě zuò fàn.",
    "viet": "Chủ nhật Dương Đồng Lạc cũng nấu cơm.",
    "tu": [
     "星期天",
@@ -3800,7 +3800,7 @@
     "2": [
      {
       "han": "我不会做饭。",
-      "py": "Wǒ bú huì zuòfàn.",
+      "py": "Wǒ bú huì zuò fàn.",
       "doc": "assets/am/nam1/686ac20fea.mp3"
      },
      {
@@ -3822,7 +3822,7 @@
    "luot": [
     {
      "han": "星期天你做饭吗？",
-     "py": "Xīngqītiān nǐ zuòfàn ma?",
+     "py": "Xīngqītiān nǐ zuò fàn ma?",
      "viet": "Chủ nhật bạn có nấu cơm không?",
      "doc": "assets/am/nam1/94c70ba508.mp3"
     },
@@ -3834,7 +3834,7 @@
     },
     {
      "han": "真好！我不会做饭。",
-     "py": "Zhēn hǎo! Wǒ bú huì zuòfàn.",
+     "py": "Zhēn hǎo! Wǒ bú huì zuò fàn.",
      "viet": "Hay thật! Mình không biết nấu cơm.",
      "doc": "assets/am/nam1/ffbf105afc.mp3"
     }
@@ -3913,7 +3913,7 @@
      },
      {
       "han": "我会做饭。",
-      "py": "Wǒ huì zuòfàn.",
+      "py": "Wǒ huì zuò fàn.",
       "doc": "assets/am/cau/af66688e30.mp3"
      }
     ],
@@ -3961,7 +3961,7 @@
     "1": [
      {
       "han": "我会做饭。",
-      "py": "Wǒ huì zuòfàn."
+      "py": "Wǒ huì zuò fàn."
      },
      {
       "han": "今天星期天。",
@@ -4043,7 +4043,7 @@
      },
      {
       "han": "我会做饭。",
-      "py": "Wǒ huì zuòfàn.",
+      "py": "Wǒ huì zuò fàn.",
       "doc": "assets/am/nu3/af66688e30.mp3"
      },
      {
@@ -4061,7 +4061,7 @@
    "luot": [
     {
      "han": "你会做饭吗？",
-     "py": "Nǐ huì zuòfàn ma?",
+     "py": "Nǐ huì zuò fàn ma?",
      "viet": "Anh biết nấu cơm không?",
      "doc": "assets/am/nu3/8caf9727c9.mp3"
     },
@@ -4088,7 +4088,7 @@
     "1": [
      {
       "han": "我喜欢吃饭。",
-      "py": "Wǒ xǐhuan chīfàn.",
+      "py": "Wǒ xǐhuan chī fàn.",
       "doc": "assets/am/nam3/77fa58e5eb.mp3"
      },
      {
@@ -4155,12 +4155,12 @@
     "1": [
      {
       "han": "我下班。",
-      "py": "Wǒ xiàbān.",
+      "py": "Wǒ xià bān.",
       "doc": "assets/am/nam3/76c71fcc39.mp3"
      },
      {
       "han": "我会做饭。",
-      "py": "Wǒ huì zuòfàn.",
+      "py": "Wǒ huì zuò fàn.",
       "doc": "assets/am/nam3/af66688e30.mp3"
      },
      {
@@ -4172,7 +4172,7 @@
     "3": [
      {
       "han": "我不会做饭。",
-      "py": "Wǒ bú huì zuòfàn.",
+      "py": "Wǒ bú huì zuò fàn.",
       "doc": "assets/am/nam3/686ac20fea.mp3"
      },
      {
@@ -4520,7 +4520,7 @@
     "dang": "chon",
     "dd": "nt-thu",
     "cau": "明天星期＿，我们不上班。",
-    "py": "Míngtiān xīngqītiān, wǒmen bú shàngbān.",
+    "py": "Míngtiān xīngqītiān, wǒmen bú shàng bān.",
     "nghia": "Mai chủ nhật, chúng tôi không đi làm.",
     "dap": "天",
     "nhieu": [
@@ -4714,7 +4714,7 @@
     "dang": "chon",
     "dd": "tn-truoc",
     "cau": "＿我们不上班。",
-    "py": "Xīngqītiān wǒmen bú shàngbān.",
+    "py": "Xīngqītiān wǒmen bú shàng bān.",
     "nghia": "Chủ nhật chúng tôi không đi làm.",
     "dap": "星期天",
     "nhieu": [
@@ -4752,7 +4752,7 @@
     "dang": "dungSai",
     "dd": "tn-sau",
     "cau": "杨同乐星期天也做饭。",
-    "py": "Yáng Tónglè xīngqītiān yě zuòfàn.",
+    "py": "Yáng Tónglè xīngqītiān yě zuò fàn.",
     "dung": true,
     "gt": "Thời gian đứng **sau chủ ngữ, trước động từ**.",
     "doc": "assets/am/cau/ae8a0fc765.mp3"
@@ -4923,7 +4923,7 @@
     "dang": "chon",
     "dd": "hui-hoi",
     "cau": "你会＿会做饭？",
-    "py": "Nǐ huì bu huì zuòfàn?",
+    "py": "Nǐ huì bu huì zuò fàn?",
     "nghia": "Bạn có biết nấu cơm không?",
     "dap": "不",
     "nhieu": [
@@ -4939,11 +4939,11 @@
     "dang": "dungSai",
     "dd": "hui-hoi",
     "cau": "你会不会做饭吗？",
-    "py": "Nǐ huì bu huì zuòfàn ma?",
+    "py": "Nǐ huì bu huì zuò fàn ma?",
     "dung": false,
     "gt": "Đã dùng **会不会** thì **không thêm 吗**.",
     "sua": "你会不会做饭？",
-    "pySua": "Nǐ huì bu huì zuòfàn?",
+    "pySua": "Nǐ huì bu huì zuò fàn?",
     "nguon": "lưu ý thẻ",
     "doc": "assets/am/cau/c18cd291cc.mp3"
    },
@@ -4955,7 +4955,7 @@
     "dap": "我会做。",
     "pyDap": "Wǒ huì zuò.",
     "hoi": "你会做饭吗？",
-    "pyHoi": "Nǐ huì zuòfàn ma?",
+    "pyHoi": "Nǐ huì zuò fàn ma?",
     "nhieu": [
      "你想吃什么？",
      "这是你的电脑吗？"

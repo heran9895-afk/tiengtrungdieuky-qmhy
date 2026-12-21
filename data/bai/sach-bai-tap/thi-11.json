@@ -48,7 +48,7 @@
       {
        "ai": "",
        "han": "开车",
-       "py": "kāichē"
+       "py": "kāi chē"
       }
      ],
      "anh": [
@@ -80,7 +80,7 @@
       {
        "ai": "",
        "han": "睡觉",
-       "py": "shuìjiào"
+       "py": "shuì jiào"
       }
      ],
      "anh": [
@@ -280,14 +280,14 @@
       {
        "ai": "",
        "han": "你早上几点起床？",
-       "py": "Nǐ zǎoshang jǐ diǎn qǐchuáng?"
+       "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?"
       }
      ],
      "pa": [
       {
        "k": "A",
        "han": "我在睡觉。",
-       "py": "Wǒ zài shuìjiào."
+       "py": "Wǒ zài shuì jiào."
       },
       {
        "k": "B",
@@ -297,7 +297,7 @@
       {
        "k": "C",
        "han": "我不起床。",
-       "py": "Wǒ bù qǐchuáng."
+       "py": "Wǒ bù qǐ chuáng."
       }
      ],
      "dap": "B",
@@ -319,7 +319,7 @@
       {
        "k": "A",
        "han": "我在读书。",
-       "py": "Wǒ zài dúshū."
+       "py": "Wǒ zài dú shū."
       },
       {
        "k": "B",
@@ -553,7 +553,7 @@
       {
        "ai": "男",
        "han": "我们去哪里吃饭？",
-       "py": "Wǒmen qù nǎlǐ chīfàn?"
+       "py": "Wǒmen qù nǎlǐ chī fàn?"
       },
       {
        "ai": "女",
@@ -620,7 +620,7 @@
       {
        "ai": "",
        "han": "爸爸开车上班，我骑车去学校。",
-       "py": "Bàba kāichē shàngbān, wǒ qí chē qù xuéxiào."
+       "py": "Bàba kāi chē shàng bān, wǒ qí chē qù xuéxiào."
       },
       {
        "ai": "问",
@@ -632,7 +632,7 @@
       {
        "k": "A",
        "han": "开车",
-       "py": "kāichē"
+       "py": "kāi chē"
       },
       {
        "k": "B",
@@ -696,12 +696,12 @@
       {
        "ai": "",
        "han": "昨天晚上我十二点睡觉，今天早上七点起床。",
-       "py": "Zuótiān wǎnshang wǒ shí’èr diǎn shuìjiào, jīntiān zǎoshang qī diǎn qǐchuáng."
+       "py": "Zuótiān wǎnshang wǒ shí’èr diǎn shuì jiào, jīntiān zǎoshang qī diǎn qǐ chuáng."
       },
       {
        "ai": "问",
        "han": "他今天几点起床？",
-       "py": "Tā jīntiān jǐ diǎn qǐchuáng?"
+       "py": "Tā jīntiān jǐ diǎn qǐ chuáng?"
       }
      ],
      "pa": [
@@ -772,24 +772,24 @@
       {
        "ai": "",
        "han": "我没开车，坐车呢，还不知道饭店在哪里。",
-       "py": "Wǒ méi kāichē, zuò chē ne, hái bù zhīdào fàndiàn zài nǎlǐ."
+       "py": "Wǒ méi kāi chē, zuò chē ne, hái bù zhīdào fàndiàn zài nǎlǐ."
       },
       {
        "ai": "问",
        "han": "说话人开车了吗？",
-       "py": "Shuōhuàrén kāichē le ma?"
+       "py": "Shuōhuàrén kāi chē le ma?"
       }
      ],
      "pa": [
       {
        "k": "A",
        "han": "开车了",
-       "py": "kāichē le"
+       "py": "kāi chē le"
       },
       {
        "k": "B",
        "han": "没开车",
-       "py": "méi kāichē"
+       "py": "méi kāi chē"
       },
       {
        "k": "C",
@@ -861,21 +861,21 @@
     {
      "ma": "d1-2",
      "han": "她正在开车呢。",
-     "py": "Tā zhèngzài kāichē ne.",
+     "py": "Tā zhèngzài kāi chē ne.",
      "dap": "C",
      "vi": ""
     },
     {
      "ma": "d1-3",
      "han": "弟弟还在睡觉，没起床。",
-     "py": "Dìdi hái zài shuìjiào, méi qǐchuáng.",
+     "py": "Dìdi hái zài shuì jiào, méi qǐ chuáng.",
      "dap": "D",
      "vi": ""
     },
     {
      "ma": "d1-4",
      "han": "起床后，我洗漱，吃早饭。",
-     "py": "Qǐchuáng hòu, wǒ xǐshù, chī zǎofàn.",
+     "py": "Qǐ chuáng hòu, wǒ xǐshù, chī zǎofàn.",
      "dap": "E",
      "vi": ""
     },
@@ -912,7 +912,7 @@
     {
      "k": "D",
      "han": "还没起床呢。",
-     "py": "Hái méi qǐchuáng ne."
+     "py": "Hái méi qǐ chuáng ne."
     },
     {
      "k": "E",
@@ -936,7 +936,7 @@
     {
      "ma": "d2-1",
      "han": "你什么时候下班？",
-     "py": "Nǐ shénme shíhou xiàbān?",
+     "py": "Nǐ shénme shíhou xià bān?",
      "dap": "B",
      "vi": ""
     },
@@ -950,7 +950,7 @@
     {
      "ma": "d2-3",
      "han": "弟弟起床没起床？",
-     "py": "Dìdi qǐchuáng méi qǐchuáng?",
+     "py": "Dìdi qǐ chuáng méi qǐ chuáng?",
      "dap": "D",
      "vi": ""
     },
@@ -1018,7 +1018,7 @@
     {
      "ma": "d3-1",
      "han": "吃饭的（　），我喜欢看电视。",
-     "py": "Chīfàn de (　), wǒ xǐhuan kàn diànshì.",
+     "py": "Chī fàn de (　), wǒ xǐhuan kàn diànshì.",
      "dap": "B",
      "vi": ""
     },
@@ -1032,7 +1032,7 @@
     {
      "ma": "d3-3",
      "han": "妈妈（　）弟弟说：“起床吧！”",
-     "py": "Māma (　) dìdi shuō: “Qǐchuáng ba!”",
+     "py": "Māma (　) dìdi shuō: “Qǐ chuáng ba!”",
      "dap": "D",
      "vi": ""
     },
@@ -1046,7 +1046,7 @@
     {
      "ma": "d3-5",
      "han": "学校后边有一家饭店，我们去（　）吃饭吧。",
-     "py": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chīfàn ba.",
+     "py": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù (　) chī fàn ba.",
      "dap": "F",
      "vi": ""
     }
@@ -1089,7 +1089,7 @@
     {
      "ma": "d4-1",
      "han": "早上八点，弟弟还在睡觉呢。妈妈问他：“你今天去不去超市？”",
-     "py": "Zǎoshang bā diǎn, dìdi hái zài shuìjiào ne. Māma wèn tā: “Nǐ jīntiān qù bu qù chāoshì?”",
+     "py": "Zǎoshang bā diǎn, dìdi hái zài shuì jiào ne. Māma wèn tā: “Nǐ jīntiān qù bu qù chāoshì?”",
      "dap": "B",
      "vi": "",
      "hoi": {
@@ -1100,12 +1100,12 @@
       {
        "k": "A",
        "han": "起床",
-       "py": "qǐchuáng"
+       "py": "qǐ chuáng"
       },
       {
        "k": "B",
        "han": "睡觉",
-       "py": "shuìjiào"
+       "py": "shuì jiào"
       },
       {
        "k": "C",
@@ -1138,14 +1138,14 @@
       {
        "k": "C",
        "han": "开车",
-       "py": "kāichē"
+       "py": "kāi chē"
       }
      ]
     },
     {
      "ma": "d4-3",
      "han": "李文没开车，他坐车呢，他正在找饭店。",
-     "py": "Lǐ Wén méi kāichē, tā zuò chē ne, tā zhèngzài zhǎo fàndiàn.",
+     "py": "Lǐ Wén méi kāi chē, tā zuò chē ne, tā zhèngzài zhǎo fàndiàn.",
      "dap": "C",
      "vi": "",
      "hoi": {
@@ -1156,12 +1156,12 @@
       {
        "k": "A",
        "han": "开车",
-       "py": "kāichē"
+       "py": "kāi chē"
       },
       {
        "k": "B",
        "han": "吃饭",
-       "py": "chīfàn"
+       "py": "chī fàn"
       },
       {
        "k": "C",
@@ -1194,14 +1194,14 @@
       {
        "k": "C",
        "han": "睡觉",
-       "py": "shuìjiào"
+       "py": "shuì jiào"
       }
      ]
     },
     {
      "ma": "d4-5",
      "han": "现在晚上九点，爸爸在看电视，妈妈在做饭，我正在读书呢。",
-     "py": "Xiànzài wǎnshang jiǔ diǎn, bàba zài kàn diànshì, māma zài zuòfàn, wǒ zhèngzài dúshū ne.",
+     "py": "Xiànzài wǎnshang jiǔ diǎn, bàba zài kàn diànshì, māma zài zuò fàn, wǒ zhèngzài dú shū ne.",
      "hoi": {
       "han": "妈妈在做什么？",
       "py": "Māma zài zuò shénme?"
@@ -1215,12 +1215,12 @@
       {
        "k": "B",
        "han": "做饭",
-       "py": "zuòfàn"
+       "py": "zuò fàn"
       },
       {
        "k": "C",
        "han": "读书",
-       "py": "dúshū"
+       "py": "dú shū"
       }
      ],
      "dap": "B",

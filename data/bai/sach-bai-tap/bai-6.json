@@ -459,7 +459,7 @@
       {
        "ai": "A",
        "han": "你怎么去上班？",
-       "py": "Nǐ zěnme qù shàngbān?"
+       "py": "Nǐ zěnme qù shàng bān?"
       },
       {
        "ai": "B",
@@ -477,7 +477,7 @@
       {
        "ai": "A",
        "han": "你喝茶吗？",
-       "py": "Nǐ hēchá ma?"
+       "py": "Nǐ hē chá ma?"
       },
       {
        "ai": "B",
@@ -687,7 +687,7 @@
     {
      "ma": "d1-1",
      "han": "他骑自行车去上班。",
-     "py": "Tā qí zìxíngchē qù shàngbān.",
+     "py": "Tā qí zìxíngchē qù shàng bān.",
      "dap": "B",
      "vi": ""
     },

@@ -82,11 +82,11 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "明天我休息，不上班。",
-   "Pinyin câu 1": "Míngtiān wǒ xiūxi, bú shàngbān.",
+   "Pinyin câu 1": "Míngtiān wǒ xiūxi, bú shàng bān.",
    "Nghĩa câu 1": "Ngày mai tôi nghỉ, không đi làm.",
    "Đọc câu 1": "",
    "Câu 2": "明天是星期六，我们不上班。",
-   "Pinyin câu 2": "Míngtiān shì xīngqīliù, wǒmen bú shàngbān.",
+   "Pinyin câu 2": "Míngtiān shì xīngqīliù, wǒmen bú shàng bān.",
    "Nghĩa câu 2": "Ngày mai là thứ bảy, chúng tôi không đi làm.",
    "Đọc câu 2": ""
   },
@@ -99,11 +99,11 @@
    "Nghĩa tiếng Việt": "đi",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "去学汉语 | qù xué Hànyǔ\n去上班 | qù shàngbān\n去做饭 | qù zuòfàn",
+   "Cụm từ": "去学汉语 | qù xué Hànyǔ\n去上班 | qù shàng bān\n去做饭 | qù zuò fàn",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "爸爸去上班了。",
-   "Pinyin câu 1": "Bàba qù shàngbān le.",
+   "Pinyin câu 1": "Bàba qù shàng bān le.",
    "Nghĩa câu 1": "Bố đi làm rồi.",
    "Đọc câu 1": "",
    "Câu 2": "我们去中国，你们呢？",
@@ -162,7 +162,7 @@
    "Nghĩa tiếng Việt": "đánh; gọi (điện thoại)",
    "Cấp HSK": "1",
    "Thuận bút": "打",
-   "Cụm từ": "打电话 | dǎ diànhuà\n打车 | dǎchē\n不打电话 | bù dǎ diànhuà",
+   "Cụm từ": "打电话 | dǎ diànhuà\n打车 | dǎ chē\n不打电话 | bù dǎ diànhuà",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我想给他打电话。",
@@ -233,7 +233,7 @@
    "Nghĩa câu 1": "A: Ngày mai các bạn đi đâu?\nB: Chúng tôi đi Trung Quốc.",
    "Đọc câu 1": "assets/am/nam1/8632543333.mp3|assets/am/cau/e7259293df.mp3",
    "Câu 2": "你想去哪里吃饭？",
-   "Pinyin câu 2": "Nǐ xiǎng qù nǎlǐ chīfàn?",
+   "Pinyin câu 2": "Nǐ xiǎng qù nǎlǐ chī fàn?",
    "Nghĩa câu 2": "Bạn muốn đi đâu ăn cơm?",
    "Đọc câu 2": ""
   },
@@ -414,11 +414,11 @@
    "Nghĩa tiếng Việt": "ăn",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "吃饭 | chīfàn\n吃什么 | chī shénme\n想吃饺子 | xiǎng chī jiǎozi",
+   "Cụm từ": "吃饭 | chī fàn\n吃什么 | chī shénme\n想吃饺子 | xiǎng chī jiǎozi",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你们去哪儿吃饭？\nB：我们去饭店吃饭。",
-   "Pinyin câu 1": "A: Nǐmen qù nǎr chīfàn?\nB: Wǒmen qù fàndiàn chīfàn.",
+   "Pinyin câu 1": "A: Nǐmen qù nǎr chī fàn?\nB: Wǒmen qù fàndiàn chī fàn.",
    "Nghĩa câu 1": "A: Các bạn đi đâu ăn cơm?\nB: Chúng tôi đến nhà hàng ăn cơm.",
    "Đọc câu 1": "assets/am/nam1/1bdb4a8401.mp3|assets/am/cau/76dcf9fa5e.mp3",
    "Câu 2": "我不想吃面包，想吃饺子。",
@@ -540,15 +540,15 @@
    "Nghĩa tiếng Việt": "trà",
    "Cấp HSK": "1",
    "Thuận bút": "茶",
-   "Cụm từ": "喝茶 | hēchá\n中国茶 | Zhōngguó chá\n买茶 | mǎi chá",
+   "Cụm từ": "喝茶 | hē chá\n中国茶 | Zhōngguó chá\n买茶 | mǎi chá",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "你喝茶吗？",
-   "Pinyin câu 1": "Nǐ hēchá ma?",
+   "Pinyin câu 1": "Nǐ hē chá ma?",
    "Nghĩa câu 1": "Bạn có uống trà không?",
    "Đọc câu 1": "",
    "Câu 2": "我不喝茶，我喝牛奶。",
-   "Pinyin câu 2": "Wǒ bù hēchá, wǒ hē niúnǎi.",
+   "Pinyin câu 2": "Wǒ bù hē chá, wǒ hē niúnǎi.",
    "Nghĩa câu 2": "Tôi không uống trà, tôi uống sữa.",
    "Đọc câu 2": ""
   },
@@ -737,7 +737,7 @@
    "Nghĩa câu 1": "Chúng tôi đi taxi đến nhà hàng Tây An.",
    "Đọc câu 1": "",
    "Câu 2": "爸爸坐出租车去上班。",
-   "Pinyin câu 2": "Bàba zuò chūzūchē qù shàngbān.",
+   "Pinyin câu 2": "Bàba zuò chūzūchē qù shàng bān.",
    "Nghĩa câu 2": "Bố đi taxi đi làm.",
    "Đọc câu 2": ""
   },
@@ -855,15 +855,15 @@
    "Nghĩa tiếng Việt": "mở; lái (xe)",
    "Cấp HSK": "1",
    "Thuận bút": "开",
-   "Cụm từ": "开车 | kāichē\n开车去 | kāichē qù\n开车去上班 | kāichē qù shàngbān",
+   "Cụm từ": "开车 | kāi chē\n开车去 | kāi chē qù\n开车去上班 | kāi chē qù shàng bān",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "他们开车去饭店吃饭。",
-   "Pinyin câu 1": "Tāmen kāichē qù fàndiàn chīfàn.",
+   "Pinyin câu 1": "Tāmen kāi chē qù fàndiàn chī fàn.",
    "Nghĩa câu 1": "Họ lái xe đến nhà hàng ăn cơm.",
    "Đọc câu 1": "",
    "Câu 2": "爸爸开车去上班。",
-   "Pinyin câu 2": "Bàba kāichē qù shàngbān.",
+   "Pinyin câu 2": "Bàba kāi chē qù shàng bān.",
    "Nghĩa câu 2": "Bố lái xe đi làm.",
    "Đọc câu 2": ""
   },
@@ -884,7 +884,7 @@
    "Nghĩa câu 1": "Chúng tôi đi tàu điện ngầm đến siêu thị.",
    "Đọc câu 1": "",
    "Câu 2": "爸爸不坐地铁，他骑自行车上班。",
-   "Pinyin câu 2": "Bàba bú zuò dìtiě, tā qí zìxíngchē shàngbān.",
+   "Pinyin câu 2": "Bàba bú zuò dìtiě, tā qí zìxíngchē shàng bān.",
    "Nghĩa câu 2": "Bố không đi tàu điện ngầm, bố đạp xe đi làm.",
    "Đọc câu 2": ""
   },
@@ -964,7 +964,7 @@
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "他骑电动车去上班。",
-   "Pinyin câu 1": "Tā qí diàndòngchē qù shàngbān.",
+   "Pinyin câu 1": "Tā qí diàndòngchē qù shàng bān.",
    "Nghĩa câu 1": "Anh ấy đi làm bằng xe điện.",
    "Đọc câu 1": "",
    "Câu 2": "我哥哥有一辆新电动车。",
@@ -3317,7 +3317,7 @@
    ],
    "dap": [
     "我不喝牛奶，我喝茶。",
-    "Wǒ bù hē niúnǎi, wǒ hēchá.",
+    "Wǒ bù hē niúnǎi, wǒ hē chá.",
     "Mình không uống sữa, mình uống trà."
    ],
    "nhieu": [
@@ -3354,7 +3354,7 @@
    "nhieu": [
     [
      "我很喜欢吃饭。",
-     "Wǒ hěn xǐhuan chīfàn.",
+     "Wǒ hěn xǐhuan chī fàn.",
      ""
     ],
     [
@@ -3483,7 +3483,7 @@
     ],
     [
      "我坐地铁去上班。",
-     "Wǒ zuò dìtiě qù shàngbān.",
+     "Wǒ zuò dìtiě qù shàng bān.",
      ""
     ],
     [
@@ -4038,7 +4038,7 @@
   },
   {
    "han": "他们坐地铁去上班。",
-   "py": "Tāmen zuò dìtiě qù shàngbān.",
+   "py": "Tāmen zuò dìtiě qù shàng bān.",
    "viet": "Họ đi tàu điện ngầm đi làm.",
    "tu": [
     "去",
@@ -4064,7 +4064,7 @@
   },
   {
    "han": "哥哥骑自行车去上班。",
-   "py": "Gēge qí zìxíngchē qù shàngbān.",
+   "py": "Gēge qí zìxíngchē qù shàng bān.",
    "viet": "Anh trai đạp xe đi làm.",
    "tu": [
     "去",
@@ -4201,7 +4201,7 @@
   },
   {
    "han": "他们开车去饭店吃饭。",
-   "py": "Tāmen kāichē qù fàndiàn chīfàn.",
+   "py": "Tāmen kāi chē qù fàndiàn chī fàn.",
    "viet": "Họ lái xe đến nhà hàng ăn cơm.",
    "tu": [
     "去",
@@ -4213,7 +4213,7 @@
   },
   {
    "han": "爸爸开车去上班，哥哥骑自行车去超市。",
-   "py": "Bàba kāichē qù shàngbān, gēge qí zìxíngchē qù chāoshì.",
+   "py": "Bàba kāi chē qù shàng bān, gēge qí zìxíngchē qù chāoshì.",
    "viet": "Bố lái xe đi làm, anh trai đạp xe đi siêu thị.",
    "tu": [
     "去",
@@ -4226,7 +4226,7 @@
   },
   {
    "han": "你会开车吗？",
-   "py": "Nǐ huì kāichē ma?",
+   "py": "Nǐ huì kāi chē ma?",
    "viet": "Bạn biết lái xe không?",
    "tu": [
     "车",
@@ -4457,7 +4457,7 @@
     },
     {
      "han": "好的，我打车。",
-     "py": "Hǎo de, wǒ dǎchē.",
+     "py": "Hǎo de, wǒ dǎ chē.",
      "viet": "Được, mình gọi xe.",
      "doc": "assets/am/nam1/07090c357b.mp3"
     }
@@ -5509,7 +5509,7 @@
     "dang": "xep",
     "dd": "ld-ct",
     "cau": "我们坐地铁去上班。",
-    "py": "Wǒmen zuò dìtiě qù shàngbān.",
+    "py": "Wǒmen zuò dìtiě qù shàng bān.",
     "nghia": "Chúng tôi đi tàu điện ngầm đi làm.",
     "khoi": [
      "我们",

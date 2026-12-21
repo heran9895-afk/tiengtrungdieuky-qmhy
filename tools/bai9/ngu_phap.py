@@ -132,7 +132,7 @@ NGU_PHAP = [
     viDu=[C('房间里有桌子[和:codinh]椅子。', 'Fángjiān li yǒu zhuōzi hé yǐzi.')]),
    dict(noiDung='S + 和 + người + ĐT: cùng với…',
     cum=[C('[和:codinh]朋友玩', 'hé péngyou wán'), C('[和:codinh]妈妈做饭', 'hé māma zuò fàn'), C('[和:codinh]小狗玩', 'hé xiǎo gǒu wán')],
-    viDu=[C('晚上我[和:codinh]朋友们去外边唱歌。', 'Wǎnshang wǒ hé péngyoumen qù wàibian chànggē.'), C('孩子们[和:codinh]小狗玩。', 'Háizimen hé xiǎo gǒu wán.')]),
+    viDu=[C('晚上我[和:codinh]朋友们去外边唱歌。', 'Wǎnshang wǒ hé péngyoumen qù wàibian chàng gē.'), C('孩子们[和:codinh]小狗玩。', 'Háizimen hé xiǎo gǒu wán.')]),
   ],
   luuY=['**和** làm giới từ đứng **trước động từ**: 我和朋友去 (tôi cùng bạn đi), khác tiếng Việt "đi cùng bạn".',
         '**和** chỉ nối **danh từ** (hoặc đại từ), không nối hai câu, hai động từ.',

@@ -25,7 +25,7 @@
    "Nghĩa câu 1": "Món ăn của nhà hàng này rất ngon.",
    "Đọc câu 1": "",
    "Câu 2": "A：我们去哪儿吃饭？\nB：去学校后边的饭店吧。",
-   "Pinyin câu 2": "A: Wǒmen qù nǎr chīfàn?\nB: Qù xuéxiào hòubian de fàndiàn ba.",
+   "Pinyin câu 2": "A: Wǒmen qù nǎr chī fàn?\nB: Qù xuéxiào hòubian de fàndiàn ba.",
    "Nghĩa câu 2": "A: Chúng ta đi đâu ăn cơm?\nB: Đến nhà hàng phía sau trường đi.",
    "Đọc câu 2": "assets/am/nam1/96590344bb.mp3|assets/am/cau/2c463c4e0d.mp3"
   },
@@ -80,15 +80,15 @@
    "Nghĩa tiếng Việt": "lúc, khi",
    "Cấp HSK": "1",
    "Thuận bút": "候",
-   "Cụm từ": "什么时候 | shénme shíhou\n那个时候 | nàge shíhou\n吃饭的时候 | chīfàn de shíhou",
+   "Cụm từ": "什么时候 | shénme shíhou\n那个时候 | nàge shíhou\n吃饭的时候 | chī fàn de shíhou",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你什么时候下班？\nB：晚上六点。",
-   "Pinyin câu 1": "A: Nǐ shénme shíhou xiàbān?\nB: Wǎnshang liù diǎn.",
+   "Pinyin câu 1": "A: Nǐ shénme shíhou xià bān?\nB: Wǎnshang liù diǎn.",
    "Nghĩa câu 1": "A: Bạn tan làm lúc nào?\nB: Sáu giờ tối.",
    "Đọc câu 1": "assets/am/nam1/a97a72bcb0.mp3|assets/am/cau/71c0a269e0.mp3",
    "Câu 2": "吃饭的时候，我喜欢看电视。",
-   "Pinyin câu 2": "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
+   "Pinyin câu 2": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
    "Nghĩa câu 2": "Lúc ăn cơm, tôi thích xem ti vi.",
    "Đọc câu 2": ""
   },
@@ -130,7 +130,7 @@
    "Nghĩa câu 1": "Bố mua cho cô ấy một chiếc xe mới.",
    "Đọc câu 1": "",
    "Câu 2": "我没开车，坐车呢。",
-   "Pinyin câu 2": "Wǒ méi kāichē, zuò chē ne.",
+   "Pinyin câu 2": "Wǒ méi kāi chē, zuò chē ne.",
    "Nghĩa câu 2": "Tôi không lái xe, tôi đang đi xe (bus, taxi).",
    "Đọc câu 2": ""
   },
@@ -143,15 +143,15 @@
    "Nghĩa tiếng Việt": "lái xe",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "开车去 | kāichē qù\n学开车 | xué kāichē\n开车上班 | kāichē shàngbān",
+   "Cụm từ": "开车去 | kāi chē qù\n学开车 | xué kāi chē\n开车上班 | kāi chē shàng bān",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你怎么去医院？\nB：我开车去。",
-   "Pinyin câu 1": "A: Nǐ zěnme qù yīyuàn?\nB: Wǒ kāichē qù.",
+   "Pinyin câu 1": "A: Nǐ zěnme qù yīyuàn?\nB: Wǒ kāi chē qù.",
    "Nghĩa câu 1": "A: Bạn đến bệnh viện bằng gì?\nB: Mình lái xe đi.",
    "Đọc câu 1": "assets/am/nam1/ca78639873.mp3|assets/am/cau/01ad91cdaa.mp3",
    "Câu 2": "爸爸开车上班，我骑车去学校。",
-   "Pinyin câu 2": "Bàba kāichē shàngbān, wǒ qí chē qù xuéxiào.",
+   "Pinyin câu 2": "Bàba kāi chē shàng bān, wǒ qí chē qù xuéxiào.",
    "Nghĩa câu 2": "Bố lái xe đi làm, tôi đạp xe đến trường.",
    "Đọc câu 2": ""
   },
@@ -164,7 +164,7 @@
    "Nghĩa tiếng Việt": "đang",
    "Cấp HSK": "1",
    "Thuận bút": "正",
-   "Cụm từ": "正在开车 | zhèngzài kāichē\n正在上课 | zhèngzài shàngkè\n正在找 | zhèngzài zhǎo",
+   "Cụm từ": "正在开车 | zhèngzài kāi chē\n正在上课 | zhèngzài shàng kè\n正在找 | zhèngzài zhǎo",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "他正在看电视呢。",
@@ -185,11 +185,11 @@
    "Nghĩa tiếng Việt": "đang (đang làm gì)",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "在吃饭 | zài chīfàn\n在工作呢 | zài gōngzuò ne\n在找 | zài zhǎo",
+   "Cụm từ": "在吃饭 | zài chī fàn\n在工作呢 | zài gōngzuò ne\n在找 | zài zhǎo",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "学生们在上课。",
-   "Pinyin câu 1": "Xuéshengmen zài shàngkè.",
+   "Pinyin câu 1": "Xuéshengmen zài shàng kè.",
    "Nghĩa câu 1": "Các bạn học sinh đang học.",
    "Đọc câu 1": "",
    "Câu 2": "A：你在看电视吗？\nB：没有，我在学习呢。",
@@ -231,7 +231,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "学校后边有一家饭店，我们去那里吃饭吧。",
-   "Pinyin câu 1": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù nàlǐ chīfàn ba.",
+   "Pinyin câu 1": "Xuéxiào hòubian yǒu yì jiā fàndiàn, wǒmen qù nàlǐ chī fàn ba.",
    "Nghĩa câu 1": "Phía sau trường có một nhà hàng, chúng ta đến đó ăn cơm nhé.",
    "Đọc câu 1": "",
    "Câu 2": "他们家那里有幼儿园、小学，也有中学。",
@@ -252,7 +252,7 @@
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "A：他在哪里？\nB：他在这里睡觉呢。",
-   "Pinyin câu 1": "A: Tā zài nǎlǐ?\nB: Tā zài zhèlǐ shuìjiào ne.",
+   "Pinyin câu 1": "A: Tā zài nǎlǐ?\nB: Tā zài zhèlǐ shuì jiào ne.",
    "Nghĩa câu 1": "A: Anh ấy ở đâu?\nB: Anh ấy đang ngủ ở đây.",
    "Đọc câu 1": "assets/am/nam1/4e6c822ba4.mp3|assets/am/cau/14a1e7c39b.mp3",
    "Câu 2": "这里的东西不太贵。",
@@ -269,7 +269,7 @@
    "Nghĩa tiếng Việt": "học (ở trường, cấp học); đọc",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "读书 | dúshū\n读大学 | dú dàxué\n读十一年级 | dú shíyī niánjí",
+   "Cụm từ": "读书 | dú shū\n读大学 | dú dàxué\n读十一年级 | dú shíyī niánjí",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "哥哥在西安读大学呢。",
@@ -290,11 +290,11 @@
    "Nghĩa tiếng Việt": "học",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "学中文 | xué Zhōngwén\n学开车 | xué kāichē\n学包饺子 | xué bāo jiǎozi",
+   "Cụm từ": "学中文 | xué Zhōngwén\n学开车 | xué kāi chē\n学包饺子 | xué bāo jiǎozi",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你想学开车吗？\nB：想，我想开车去上班。",
-   "Pinyin câu 1": "A: Nǐ xiǎng xué kāichē ma?\nB: Xiǎng, wǒ xiǎng kāichē qù shàngbān.",
+   "Pinyin câu 1": "A: Nǐ xiǎng xué kāi chē ma?\nB: Xiǎng, wǒ xiǎng kāi chē qù shàng bān.",
    "Nghĩa câu 1": "A: Bạn có muốn học lái xe không?\nB: Muốn, mình muốn lái xe đi làm.",
    "Đọc câu 1": "assets/am/nam1/ac0206e584.mp3|assets/am/cau/6dba840dbc.mp3",
    "Câu 2": "妈妈在家学包饺子。",
@@ -382,7 +382,7 @@
    "Nghĩa câu 1": "Em gái tôi là học sinh tiểu học, năm nay tám tuổi.",
    "Đọc câu 1": "",
    "Câu 2": "小学生们正在上课。",
-   "Pinyin câu 2": "Xiǎoxuéshēngmen zhèngzài shàngkè.",
+   "Pinyin câu 2": "Xiǎoxuéshēngmen zhèngzài shàng kè.",
    "Nghĩa câu 2": "Các em học sinh tiểu học đang học.",
    "Đọc câu 2": ""
   },
@@ -508,7 +508,7 @@
    "Nghĩa câu 1": "Em trai thích chơi với các bạn nhỏ.",
    "Đọc câu 1": "",
    "Câu 2": "A：弟弟起床没起床？\nB：还没起床呢。",
-   "Pinyin câu 2": "A: Dìdi qǐchuáng méi qǐchuáng?\nB: Hái méi qǐchuáng ne.",
+   "Pinyin câu 2": "A: Dìdi qǐ chuáng méi qǐ chuáng?\nB: Hái méi qǐ chuáng ne.",
    "Nghĩa câu 2": "A: Em trai đã dậy chưa?\nB: Vẫn chưa dậy.",
    "Đọc câu 2": "assets/am/nam1/b8582eaf2a.mp3|assets/am/cau/5f6496dd64.mp3"
   },
@@ -521,15 +521,15 @@
    "Nghĩa tiếng Việt": "thức dậy, ngủ dậy",
    "Cấp HSK": "1",
    "Thuận bút": "床",
-   "Cụm từ": "几点起床 | jǐ diǎn qǐchuáng\n起床后 | qǐchuáng hòu\n起床的时候 | qǐchuáng de shíhou",
+   "Cụm từ": "几点起床 | jǐ diǎn qǐ chuáng\n起床后 | qǐ chuáng hòu\n起床的时候 | qǐ chuáng de shíhou",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你早上几点起床？\nB：六点半。",
-   "Pinyin câu 1": "A: Nǐ zǎoshang jǐ diǎn qǐchuáng?\nB: Liù diǎn bàn.",
+   "Pinyin câu 1": "A: Nǐ zǎoshang jǐ diǎn qǐ chuáng?\nB: Liù diǎn bàn.",
    "Nghĩa câu 1": "A: Buổi sáng bạn dậy lúc mấy giờ?\nB: Sáu rưỡi.",
    "Đọc câu 1": "assets/am/nam1/ff0b6cef6c.mp3|assets/am/cau/cec38345a0.mp3",
    "Câu 2": "妈妈对弟弟说：“起床吧！”",
-   "Pinyin câu 2": "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+   "Pinyin câu 2": "Māma duì dìdi shuō: “Qǐ chuáng ba!”",
    "Nghĩa câu 2": "Mẹ nói với em trai: \"Dậy đi con!\"",
    "Đọc câu 2": ""
   },
@@ -542,11 +542,11 @@
    "Nghĩa tiếng Việt": "rửa mặt, đánh răng",
    "Cấp HSK": "NK",
    "Thuận bút": "洗漱",
-   "Cụm từ": "起床后洗漱 | qǐchuáng hòu xǐshù\n在洗漱 | zài xǐshù",
+   "Cụm từ": "起床后洗漱 | qǐ chuáng hòu xǐshù\n在洗漱 | zài xǐshù",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "起床后，我洗漱，吃早饭。",
-   "Pinyin câu 1": "Qǐchuáng hòu, wǒ xǐshù, chī zǎofàn.",
+   "Pinyin câu 1": "Qǐ chuáng hòu, wǒ xǐshù, chī zǎofàn.",
    "Nghĩa câu 1": "Ngủ dậy, tôi đánh răng rửa mặt rồi ăn sáng.",
    "Đọc câu 1": "",
    "Câu 2": "A：哥哥呢？\nB：他正在洗漱呢。",
@@ -563,15 +563,15 @@
    "Nghĩa tiếng Việt": "ngủ, đi ngủ",
    "Cấp HSK": "1",
    "Thuận bút": "觉",
-   "Cụm từ": "几点睡觉 | jǐ diǎn shuìjiào\n睡觉前 | shuìjiào qián\n在睡觉 | zài shuìjiào",
+   "Cụm từ": "几点睡觉 | jǐ diǎn shuì jiào\n睡觉前 | shuì jiào qián\n在睡觉 | zài shuì jiào",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "昨天晚上我十二点睡觉。",
-   "Pinyin câu 1": "Zuótiān wǎnshang wǒ shí’èr diǎn shuìjiào.",
+   "Pinyin câu 1": "Zuótiān wǎnshang wǒ shí’èr diǎn shuì jiào.",
    "Nghĩa câu 1": "Tối qua tôi ngủ lúc mười hai giờ.",
    "Đọc câu 1": "",
    "Câu 2": "睡觉前你们喜欢做什么？",
-   "Pinyin câu 2": "Shuìjiào qián nǐmen xǐhuan zuò shénme?",
+   "Pinyin câu 2": "Shuì jiào qián nǐmen xǐhuan zuò shénme?",
    "Nghĩa câu 2": "Trước khi ngủ các bạn thích làm gì?",
    "Đọc câu 2": ""
   },
@@ -588,7 +588,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：哥哥起床没起床？\nB：还没起，他在睡呢。",
-   "Pinyin câu 1": "A: Gēge qǐchuáng méi qǐchuáng?\nB: Hái méi qǐ, tā zài shuì ne.",
+   "Pinyin câu 1": "A: Gēge qǐ chuáng méi qǐ chuáng?\nB: Hái méi qǐ, tā zài shuì ne.",
    "Nghĩa câu 1": "A: Anh trai đã dậy chưa?\nB: Chưa dậy, anh ấy đang ngủ.",
    "Đọc câu 1": "assets/am/nam1/b74d17f90f.mp3|assets/am/cau/c0f9e49f4a.mp3",
    "Câu 2": "他晚上睡七个小时。",
@@ -697,7 +697,7 @@
    "Nghĩa câu 1": "A: Bạn biết nói tiếng Trung không?\nB: Biết, mình biết nói tiếng Trung và tiếng Anh.",
    "Đọc câu 1": "assets/am/nam1/0b43338439.mp3|assets/am/cau/9e1d731ef4.mp3",
    "Câu 2": "妈妈问我什么时候起床，我说七点。",
-   "Pinyin câu 2": "Māma wèn wǒ shénme shíhou qǐchuáng, wǒ shuō qī diǎn.",
+   "Pinyin câu 2": "Māma wèn wǒ shénme shíhou qǐ chuáng, wǒ shuō qī diǎn.",
    "Nghĩa câu 2": "Mẹ hỏi tôi mấy giờ dậy, tôi nói bảy giờ.",
    "Đọc câu 2": ""
   },
@@ -874,7 +874,7 @@
      "cum": [
       [
        "吃饭的时候",
-       "chīfàn de shíhou",
+       "chī fàn de shíhou",
        "",
        [
         [
@@ -889,7 +889,7 @@
       ],
       [
        "上课的时候",
-       "shàngkè de shíhou",
+       "shàng kè de shíhou",
        "",
        [
         [
@@ -921,7 +921,7 @@
      "viDu": [
       [
        "吃饭的时候，我喜欢看电视。",
-       "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
+       "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
        "Lúc ăn cơm, tôi thích xem ti vi.",
        [
         [
@@ -940,7 +940,7 @@
       ],
       [
        "妈妈做饭时我去商店买东西。",
-       "Māma zuòfàn shí wǒ qù shāngdiàn mǎi dōngxi.",
+       "Māma zuò fàn shí wǒ qù shāngdiàn mǎi dōngxi.",
        "Lúc mẹ nấu cơm, tôi đi cửa hàng mua đồ.",
        [
         [
@@ -964,7 +964,7 @@
      "cum": [
       [
        "什么时候下班",
-       "shénme shíhou xiàbān",
+       "shénme shíhou xià bān",
        "",
        [
         [
@@ -1007,7 +1007,7 @@
      "viDu": [
       [
        "你什么时候下班？",
-       "Nǐ shénme shíhou xiàbān?",
+       "Nǐ shénme shíhou xià bān?",
        "Bạn tan làm lúc nào?",
        [
         [
@@ -1127,7 +1127,7 @@
       ],
       [
        "正在开车",
-       "zhèngzài kāichē",
+       "zhèngzài kāi chē",
        "",
        [
         [
@@ -1142,7 +1142,7 @@
       ],
       [
        "正在上课",
-       "zhèngzài shàngkè",
+       "zhèngzài shàng kè",
        "",
        [
         [
@@ -1159,7 +1159,7 @@
      "viDu": [
       [
        "学生们在上课。",
-       "Xuéshengmen zài shàngkè.",
+       "Xuéshengmen zài shàng kè.",
        "Các bạn học sinh đang học.",
        [
         [
@@ -1178,7 +1178,7 @@
       ],
       [
        "爸爸正在开车。",
-       "Bàba zhèngzài kāichē.",
+       "Bàba zhèngzài kāi chē.",
        "Bố đang lái xe.",
        [
         [
@@ -1240,7 +1240,7 @@
       ],
       [
        "读书呢",
-       "dúshū ne",
+       "dú shū ne",
        "",
        [
         [
@@ -1284,7 +1284,7 @@
       ],
       [
        "我们读书呢。",
-       "Wǒmen dúshū ne.",
+       "Wǒmen dú shū ne.",
        "Chúng tôi đang học bài.",
        [
         [
@@ -1308,7 +1308,7 @@
      "cum": [
       [
        "没开车",
-       "méi kāichē",
+       "méi kāi chē",
        "",
        [
         [
@@ -1323,7 +1323,7 @@
       ],
       [
        "没有上课",
-       "méiyǒu shàngkè",
+       "méiyǒu shàng kè",
        "",
        [
         [
@@ -1383,7 +1383,7 @@
      "cum": [
       [
        "正在饭店吃饭",
-       "zhèng zài fàndiàn chīfàn",
+       "zhèng zài fàndiàn chī fàn",
        "",
        [
         [
@@ -1419,7 +1419,7 @@
      "viDu": [
       [
        "他们正在饭店吃饭。",
-       "Tāmen zhèng zài fàndiàn chīfàn.",
+       "Tāmen zhèng zài fàndiàn chī fàn.",
        "Họ đang ăn cơm ở nhà hàng.",
        [
         [
@@ -1438,7 +1438,7 @@
       ],
       [
        "姐姐在房间里唱歌呢。",
-       "Jiějie zài fángjiān li chànggē ne.",
+       "Jiějie zài fángjiān li chàng gē ne.",
        "Chị gái đang hát trong phòng.",
        [
         [
@@ -1743,7 +1743,7 @@
       ],
       [
        "开车没开车",
-       "kāichē méi kāichē",
+       "kāi chē méi kāi chē",
        "",
        [
         [
@@ -1802,7 +1802,7 @@
       ],
       [
        "弟弟起床没起床？",
-       "Dìdi qǐchuáng méi qǐchuáng?",
+       "Dìdi qǐ chuáng méi qǐ chuáng?",
        "Em trai đã dậy chưa?",
        [
         [
@@ -1927,7 +1927,7 @@
      "viDu": [
       [
        "妈妈对弟弟说：“起床吧！”",
-       "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+       "Māma duì dìdi shuō: “Qǐ chuáng ba!”",
        "Mẹ nói với em trai: \"Dậy đi con!\"",
        [
         [
@@ -2204,7 +2204,7 @@
       ],
       [
        "不想起床",
-       "bù xiǎng qǐchuáng",
+       "bù xiǎng qǐ chuáng",
        "",
        [
         [
@@ -2219,7 +2219,7 @@
       ],
       [
        "不想上班",
-       "bù xiǎng shàngbān",
+       "bù xiǎng shàng bān",
        "",
        [
         [
@@ -2255,7 +2255,7 @@
       ],
       [
        "今天星期天，我不想起床。",
-       "Jīntiān xīngqītiān, wǒ bù xiǎng qǐchuáng.",
+       "Jīntiān xīngqītiān, wǒ bù xiǎng qǐ chuáng.",
        "Hôm nay chủ nhật, tôi không muốn dậy.",
        [
         [
@@ -2407,7 +2407,7 @@
   {
    "hoi": [
     "你什么时候下班？",
-    "Nǐ shénme shíhou xiàbān?",
+    "Nǐ shénme shíhou xià bān?",
     "Bạn tan làm lúc nào?",
     "assets/am/nam1/a97a72bcb0.mp3"
    ],
@@ -2419,12 +2419,12 @@
    "nhieu": [
     [
      "我在医院上班。",
-     "Wǒ zài yīyuàn shàngbān.",
+     "Wǒ zài yīyuàn shàng bān.",
      ""
     ],
     [
      "我开车去。",
-     "Wǒ kāichē qù.",
+     "Wǒ kāi chē qù.",
      ""
     ],
     [
@@ -2444,7 +2444,7 @@
    ],
    "dap": [
     "我开车去。",
-    "Wǒ kāichē qù.",
+    "Wǒ kāi chē qù.",
     "Mình lái xe đi."
    ],
    "nhieu": [
@@ -2500,7 +2500,7 @@
   {
    "hoi": [
     "你早上几点起床？",
-    "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+    "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
     "Buổi sáng bạn dậy lúc mấy giờ?",
     "assets/am/nam1/ff0b6cef6c.mp3"
    ],
@@ -2512,12 +2512,12 @@
    "nhieu": [
     [
      "我还在睡觉。",
-     "Wǒ hái zài shuìjiào.",
+     "Wǒ hái zài shuì jiào.",
      ""
     ],
     [
      "我起床后吃早饭。",
-     "Wǒ qǐchuáng hòu chī zǎofàn.",
+     "Wǒ qǐ chuáng hòu chī zǎofàn.",
      ""
     ],
     [
@@ -2656,19 +2656,19 @@
   {
    "hoi": [
     "李文开车没开车？",
-    "Lǐ Wén kāichē méi kāichē?",
+    "Lǐ Wén kāi chē méi kāi chē?",
     "Lý Văn có lái xe không?",
     "assets/am/nam1/099ddc67bc.mp3"
    ],
    "dap": [
     "他没开车，他坐车呢。",
-    "Tā méi kāichē, tā zuò chē ne.",
+    "Tā méi kāi chē, tā zuò chē ne.",
     "Anh ấy không lái xe, anh ấy đang đi xe."
    ],
    "nhieu": [
     [
      "他会开车。",
-     "Tā huì kāichē.",
+     "Tā huì kāi chē.",
      ""
     ],
     [
@@ -2758,7 +2758,7 @@
    ],
    "dap": [
     "他正在睡觉。",
-    "Tā zhèngzài shuìjiào.",
+    "Tā zhèngzài shuì jiào.",
     "Em ấy đang ngủ."
    ],
    "nhieu": [
@@ -2796,7 +2796,7 @@
    "nhieu": [
     [
      "他还在睡觉。",
-     "Tā hái zài shuìjiào.",
+     "Tā hái zài shuì jiào.",
      ""
     ],
     [
@@ -2860,7 +2860,7 @@
   },
   {
    "han": "你什么时候下班？",
-   "py": "Nǐ shénme shíhou xiàbān?",
+   "py": "Nǐ shénme shíhou xià bān?",
    "viet": "Bạn tan làm lúc nào?",
    "tu": [
     "时候"
@@ -2879,7 +2879,7 @@
   },
   {
    "han": "上课的时候，我们不说越南语。",
-   "py": "Shàngkè de shíhou, wǒmen bù shuō Yuènányǔ.",
+   "py": "Shàng kè de shíhou, wǒmen bù shuō Yuènányǔ.",
    "viet": "Lúc học, chúng tôi không nói tiếng Việt.",
    "tu": [
     "时候",
@@ -2906,7 +2906,7 @@
   },
   {
    "han": "爸爸开车上班，我骑车去学校。",
-   "py": "Bàba kāichē shàngbān, wǒ qí chē qù xuéxiào.",
+   "py": "Bàba kāi chē shàng bān, wǒ qí chē qù xuéxiào.",
    "viet": "Bố lái xe đi làm, tôi đạp xe đến trường.",
    "tu": [
     "车",
@@ -2916,13 +2916,13 @@
   },
   {
    "han": "你们怎么去上课？",
-   "py": "Nǐmen zěnme qù shàngkè?",
+   "py": "Nǐmen zěnme qù shàng kè?",
    "viet": "Các bạn đi học bằng gì?",
    "tu": []
   },
   {
    "han": "学生们在上课。",
-   "py": "Xuéshengmen zài shàngkè.",
+   "py": "Xuéshengmen zài shàng kè.",
    "viet": "Các bạn học sinh đang học.",
    "tu": [
     "在",
@@ -2952,7 +2952,7 @@
   },
   {
    "han": "他们正在饭店吃饭。",
-   "py": "Tāmen zhèng zài fàndiàn chīfàn.",
+   "py": "Tāmen zhèng zài fàndiàn chī fàn.",
    "viet": "Họ đang ăn cơm ở nhà hàng.",
    "tu": [
     "饭店",
@@ -2981,7 +2981,7 @@
   },
   {
    "han": "我们没上课，在休息呢。",
-   "py": "Wǒmen méi shàngkè, zài xiūxi ne.",
+   "py": "Wǒmen méi shàng kè, zài xiūxi ne.",
    "viet": "Chúng mình không học, đang nghỉ.",
    "tu": [
     "在"
@@ -2990,7 +2990,7 @@
   },
   {
    "han": "王老师正在做饭。",
-   "py": "Wáng lǎoshī zhèngzài zuòfàn.",
+   "py": "Wáng lǎoshī zhèngzài zuò fàn.",
    "viet": "Cô Vương đang nấu cơm.",
    "tu": [
     "正在"
@@ -2999,7 +2999,7 @@
   },
   {
    "han": "他在饭店吃饭呢。",
-   "py": "Tā zài fàndiàn chīfàn ne.",
+   "py": "Tā zài fàndiàn chī fàn ne.",
    "viet": "Anh ấy đang ăn cơm ở nhà hàng.",
    "tu": [
     "饭店",
@@ -3009,7 +3009,7 @@
   },
   {
    "han": "姐姐在房间里唱歌呢。",
-   "py": "Jiějie zài fángjiān li chànggē ne.",
+   "py": "Jiějie zài fángjiān li chàng gē ne.",
    "viet": "Chị gái đang hát trong phòng.",
    "tu": [
     "在"
@@ -3046,14 +3046,14 @@
   },
   {
    "han": "他们没上班，休息呢。",
-   "py": "Tāmen méi shàngbān, xiūxi ne.",
+   "py": "Tāmen méi shàng bān, xiūxi ne.",
    "viet": "Họ không đi làm, đang nghỉ.",
    "tu": [],
    "np": "zhengzai"
   },
   {
    "han": "王老师在开车吗？",
-   "py": "Wáng lǎoshī zài kāichē ma?",
+   "py": "Wáng lǎoshī zài kāi chē ma?",
    "viet": "Cô Vương đang lái xe à?",
    "tu": [
     "开车",
@@ -3083,7 +3083,7 @@
   },
   {
    "han": "弟弟没睡觉，在学习呢。",
-   "py": "Dìdi méi shuìjiào, zài xuéxí ne.",
+   "py": "Dìdi méi shuì jiào, zài xuéxí ne.",
    "viet": "Em trai không ngủ, đang học bài.",
    "tu": [
     "在",
@@ -3157,7 +3157,7 @@
   },
   {
    "han": "你会不会开车？",
-   "py": "Nǐ huì bu huì kāichē?",
+   "py": "Nǐ huì bu huì kāi chē?",
    "viet": "Bạn có biết lái xe không?",
    "tu": [
     "开车"
@@ -3193,7 +3193,7 @@
   },
   {
    "han": "你早上几点起床？",
-   "py": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+   "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
    "viet": "Buổi sáng bạn dậy lúc mấy giờ?",
    "tu": [
     "起床"
@@ -3201,7 +3201,7 @@
   },
   {
    "han": "你晚上几点睡觉？",
-   "py": "Nǐ wǎnshang jǐ diǎn shuìjiào?",
+   "py": "Nǐ wǎnshang jǐ diǎn shuì jiào?",
    "viet": "Buổi tối bạn đi ngủ lúc mấy giờ?",
    "tu": [
     "睡觉"
@@ -3209,7 +3209,7 @@
   },
   {
    "han": "睡觉前你们喜欢做什么？",
-   "py": "Shuìjiào qián nǐmen xǐhuan zuò shénme?",
+   "py": "Shuì jiào qián nǐmen xǐhuan zuò shénme?",
    "viet": "Trước khi ngủ các bạn thích làm gì?",
    "tu": [
     "睡觉"
@@ -3217,7 +3217,7 @@
   },
   {
    "han": "昨天晚上我十二点睡觉。",
-   "py": "Zuótiān wǎnshang wǒ shí’èr diǎn shuìjiào.",
+   "py": "Zuótiān wǎnshang wǒ shí’èr diǎn shuì jiào.",
    "viet": "Tối qua tôi ngủ lúc mười hai giờ.",
    "tu": [
     "睡觉",
@@ -3235,7 +3235,7 @@
   },
   {
    "han": "妈妈对弟弟说：“起床吧！”",
-   "py": "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+   "py": "Māma duì dìdi shuō: “Qǐ chuáng ba!”",
    "viet": "Mẹ nói với em trai: \"Dậy đi con!\"",
    "tu": [
     "弟弟",
@@ -3292,7 +3292,7 @@
   },
   {
    "han": "他明天要上课。",
-   "py": "Tā míngtiān yào shàngkè.",
+   "py": "Tā míngtiān yào shàng kè.",
    "viet": "Ngày mai anh ấy phải đi học.",
    "tu": [
     "要"
@@ -3301,7 +3301,7 @@
   },
   {
    "han": "我不去，我要读书。",
-   "py": "Wǒ bú qù, wǒ yào dúshū.",
+   "py": "Wǒ bú qù, wǒ yào dú shū.",
    "viet": "Mình không đi, mình phải học bài.",
    "tu": [
     "读",
@@ -3362,7 +3362,7 @@
   },
   {
    "han": "是的。你开车没开车？",
-   "py": "Shì de. Nǐ kāichē méi kāichē?",
+   "py": "Shì de. Nǐ kāi chē méi kāi chē?",
    "viet": "Đúng rồi. Cậu có lái xe không?",
    "tu": [
     "开车"
@@ -3395,7 +3395,7 @@
   },
   {
    "han": "弟弟起床没起床呢？",
-   "py": "Dìdi qǐchuáng méi qǐchuáng ne?",
+   "py": "Dìdi qǐ chuáng méi qǐ chuáng ne?",
    "viet": "Em trai đã dậy chưa?",
    "tu": [
     "弟弟",
@@ -3406,7 +3406,7 @@
   },
   {
    "han": "没起床呢，还在睡觉。",
-   "py": "Méi qǐchuáng ne, hái zài shuìjiào.",
+   "py": "Méi qǐ chuáng ne, hái zài shuì jiào.",
    "viet": "Chưa dậy đâu, vẫn đang ngủ.",
    "tu": [
     "在",
@@ -3501,7 +3501,7 @@
      },
      {
       "han": "我开车去。",
-      "py": "Wǒ kāichē qù."
+      "py": "Wǒ kāi chē qù."
      },
      {
       "han": "我家很大。",
@@ -3516,18 +3516,18 @@
    "luot": [
     {
      "han": "哥哥起床没起床？",
-     "py": "Gēge qǐchuáng méi qǐchuáng?",
+     "py": "Gēge qǐ chuáng méi qǐ chuáng?",
      "viet": "Anh trai dậy chưa?",
      "doc": "assets/am/nam1/b74d17f90f.mp3"
     },
     {
      "han": "起床了，他正在洗漱呢。",
-     "py": "Qǐchuáng le, tā zhèngzài xǐshù ne.",
+     "py": "Qǐ chuáng le, tā zhèngzài xǐshù ne.",
      "viet": "Dậy rồi, anh ấy đang đánh răng rửa mặt."
     },
     {
      "han": "他今天要上课吗？",
-     "py": "Tā jīntiān yào shàngkè ma?",
+     "py": "Tā jīntiān yào shàng kè ma?",
      "viet": "Hôm nay anh ấy có phải đi học không?",
      "doc": "assets/am/nam1/73970eeed5.mp3"
     },
@@ -3541,7 +3541,7 @@
     "1": [
      {
       "han": "他六点睡觉。",
-      "py": "Tā liù diǎn shuìjiào."
+      "py": "Tā liù diǎn shuì jiào."
      },
      {
       "han": "他是大学生。",
@@ -3549,7 +3549,7 @@
      },
      {
       "han": "他喜欢唱歌。",
-      "py": "Tā xǐhuan chànggē."
+      "py": "Tā xǐhuan chàng gē."
      }
     ],
     "3": [
@@ -3644,13 +3644,13 @@
     },
     {
      "han": "是的。你开车没开车？",
-     "py": "Shì de. Nǐ kāichē méi kāichē?",
+     "py": "Shì de. Nǐ kāi chē méi kāi chē?",
      "viet": "Đúng rồi. Cậu có lái xe không?",
      "doc": "assets/am/nu2/d9e8f9dd6b.mp3"
     },
     {
      "han": "我没开车，坐车呢。",
-     "py": "Wǒ méi kāichē, zuò chē ne.",
+     "py": "Wǒ méi kāi chē, zuò chē ne.",
      "viet": "Mình không lái xe, mình đang đi xe.",
      "doc": "assets/am/nam1/9231aa6fc3.mp3"
     }
@@ -3673,7 +3673,7 @@
     "3": [
      {
       "han": "我会开车。",
-      "py": "Wǒ huì kāichē."
+      "py": "Wǒ huì kāi chē."
      },
      {
       "han": "我不知道饭店。",
@@ -3742,7 +3742,7 @@
      },
      {
       "han": "我在睡觉。",
-      "py": "Wǒ zài shuìjiào."
+      "py": "Wǒ zài shuì jiào."
      }
     ]
    },
@@ -3760,13 +3760,13 @@
     },
     {
      "han": "去超市。弟弟起床没起床呢？",
-     "py": "Qù chāoshì. Dìdi qǐchuáng méi qǐchuáng ne?",
+     "py": "Qù chāoshì. Dìdi qǐ chuáng méi qǐ chuáng ne?",
      "viet": "Đi siêu thị. Em trai đã dậy chưa?",
      "doc": "assets/am/nu2/d42756094a.mp3"
     },
     {
      "han": "没起床呢，还在睡觉。",
-     "py": "Méi qǐchuáng ne, hái zài shuìjiào.",
+     "py": "Méi qǐ chuáng ne, hái zài shuì jiào.",
      "viet": "Chưa dậy đâu, vẫn đang ngủ.",
      "doc": "assets/am/nam3/976003dbb9.mp3"
     },
@@ -3801,7 +3801,7 @@
     "4": [
      {
       "han": "他起床了。",
-      "py": "Tā qǐchuáng le."
+      "py": "Tā qǐ chuáng le."
      },
      {
       "han": "他今天很忙。",
@@ -3980,7 +3980,7 @@
     "dang": "chon",
     "dd": "sh-de",
     "cau": "吃饭的＿，我喜欢看电视。",
-    "py": "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
+    "py": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
     "nghia": "Lúc ăn cơm, tôi thích xem ti vi.",
     "dap": "时候",
     "nhieu": [
@@ -3995,7 +3995,7 @@
     "dang": "xep",
     "dd": "sh-de",
     "cau": "上课的时候我们不说越南语。",
-    "py": "Shàngkè de shíhou wǒmen bù shuō Yuènányǔ.",
+    "py": "Shàng kè de shíhou wǒmen bù shuō Yuènányǔ.",
     "nghia": "Lúc học chúng tôi không nói tiếng Việt.",
     "khoi": [
      "上课",
@@ -4017,7 +4017,7 @@
     "dang": "chon",
     "dd": "sh-de",
     "cau": "妈妈做饭＿我去商店买东西。",
-    "py": "Māma zuòfàn shí wǒ qù shāngdiàn mǎi dōngxi.",
+    "py": "Māma zuò fàn shí wǒ qù shāngdiàn mǎi dōngxi.",
     "nghia": "Lúc mẹ nấu cơm, tôi đi cửa hàng mua đồ.",
     "dap": "时",
     "nhieu": [
@@ -4032,11 +4032,11 @@
     "dang": "dungSai",
     "dd": "sh-dau",
     "cau": "的时候吃饭，我喜欢看电视。",
-    "py": "De shíhou chīfàn, wǒ xǐhuan kàn diànshì.",
+    "py": "De shíhou chī fàn, wǒ xǐhuan kàn diànshì.",
     "dung": false,
     "gt": "**的时候** đứng **sau** động từ: 吃饭的时候.",
     "sua": "吃饭的时候，我喜欢看电视。",
-    "pySua": "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
+    "pySua": "Chī fàn de shíhou, wǒ xǐhuan kàn diànshì.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -4045,7 +4045,7 @@
     "dang": "dungSai",
     "dd": "sh-dau",
     "cau": "睡觉的时候，我不看手机。",
-    "py": "Shuìjiào de shíhou, wǒ bú kàn shǒujī.",
+    "py": "Shuì jiào de shíhou, wǒ bú kàn shǒujī.",
     "dung": true,
     "gt": "**ĐT + 的时候** đứng đầu câu, sau đó là việc làm lúc ấy."
    },
@@ -4057,7 +4057,7 @@
     "dap": "晚上六点。",
     "pyDap": "Wǎnshang liù diǎn.",
     "hoi": "你什么时候下班？",
-    "pyHoi": "Nǐ shénme shíhou xiàbān?",
+    "pyHoi": "Nǐ shénme shíhou xià bān?",
     "nhieu": [
      "你在哪儿上班？",
      "你怎么去上班？"
@@ -4100,7 +4100,7 @@
     "dang": "chon",
     "dd": "zz-dt",
     "cau": "学生们＿上课。",
-    "py": "Xuéshengmen zài shàngkè.",
+    "py": "Xuéshengmen zài shàng kè.",
     "nghia": "Các bạn học sinh đang học.",
     "dap": "在",
     "nhieu": [
@@ -4115,7 +4115,7 @@
     "dang": "chon",
     "dd": "zz-dt",
     "cau": "爸爸＿开车。",
-    "py": "Bàba zhèngzài kāichē.",
+    "py": "Bàba zhèngzài kāi chē.",
     "nghia": "Bố đang lái xe.",
     "dap": "正在",
     "nhieu": [
@@ -4193,7 +4193,7 @@
     "dang": "chon",
     "dd": "zz-mei",
     "cau": "我们＿上课，在休息呢。",
-    "py": "Wǒmen méi shàngkè, zài xiūxi ne.",
+    "py": "Wǒmen méi shàng kè, zài xiūxi ne.",
     "nghia": "Chúng mình không học, đang nghỉ.",
     "dap": "没",
     "nhieu": [
@@ -4223,11 +4223,11 @@
     "dang": "dungSai",
     "dd": "zz-mei",
     "cau": "我不开车，坐车呢。",
-    "py": "Wǒ bù kāichē, zuò chē ne.",
+    "py": "Wǒ bù kāi chē, zuò chē ne.",
     "dung": false,
     "gt": "Phủ định việc **đang** làm dùng **没**, không dùng 不.",
     "sua": "我没开车，坐车呢。",
-    "pySua": "Wǒ méi kāichē, zuò chē ne.",
+    "pySua": "Wǒ méi kāi chē, zuò chē ne.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -4236,7 +4236,7 @@
     "dang": "chon",
     "dd": "zz-noi",
     "cau": "他们正＿饭店吃饭。",
-    "py": "Tāmen zhèng zài fàndiàn chīfàn.",
+    "py": "Tāmen zhèng zài fàndiàn chī fàn.",
     "nghia": "Họ đang ăn cơm ở nhà hàng.",
     "dap": "在",
     "nhieu": [
@@ -4251,7 +4251,7 @@
     "dang": "xep",
     "dd": "zz-noi",
     "cau": "姐姐在房间里唱歌呢。",
-    "py": "Jiějie zài fángjiān li chànggē ne.",
+    "py": "Jiějie zài fángjiān li chàng gē ne.",
     "nghia": "Chị gái đang hát trong phòng.",
     "khoi": [
      "姐姐",
@@ -4439,9 +4439,9 @@
     "dang": "hoi",
     "dd": "zf-mei",
     "dap": "还没起床呢。",
-    "pyDap": "Hái méi qǐchuáng ne.",
+    "pyDap": "Hái méi qǐ chuáng ne.",
     "hoi": "弟弟起床没起床？",
-    "pyHoi": "Dìdi qǐchuáng méi qǐchuáng?",
+    "pyHoi": "Dìdi qǐ chuáng méi qǐ chuáng?",
     "nhieu": [
      "弟弟几点睡觉？",
      "弟弟在哪儿？"
@@ -4480,7 +4480,7 @@
     "dang": "chon",
     "dd": "du-shuo",
     "cau": "妈妈＿弟弟说：“起床吧！”",
-    "py": "Māma duì dìdi shuō: “Qǐchuáng ba!”",
+    "py": "Māma duì dìdi shuō: “Qǐ chuáng ba!”",
     "nghia": "Mẹ nói với em trai: \"Dậy đi con!\"",
     "dap": "对",
     "nhieu": [
@@ -4572,7 +4572,7 @@
     "dang": "chon",
     "dd": "ya-dt",
     "cau": "他明天＿上课。",
-    "py": "Tā míngtiān yào shàngkè.",
+    "py": "Tā míngtiān yào shàng kè.",
     "nghia": "Ngày mai anh ấy phải đi học.",
     "dap": "要",
     "nhieu": [
@@ -4621,11 +4621,11 @@
     "dang": "dungSai",
     "dd": "ya-buxiang",
     "cau": "今天星期天，我不要起床。",
-    "py": "Jīntiān xīngqītiān, wǒ bú yào qǐchuáng.",
+    "py": "Jīntiān xīngqītiān, wǒ bú yào qǐ chuáng.",
     "dung": false,
     "gt": "\"Không muốn dậy\" dùng **不想**; 不要 + ĐT là \"đừng\".",
     "sua": "今天星期天，我不想起床。",
-    "pySua": "Jīntiān xīngqītiān, wǒ bù xiǎng qǐchuáng.",
+    "pySua": "Jīntiān xīngqītiān, wǒ bù xiǎng qǐ chuáng.",
     "nguon": "lưu ý thẻ"
    },
    {

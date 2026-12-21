@@ -193,7 +193,7 @@
    "Nghĩa câu 1": "Hôm qua tôi không đi siêu thị.",
    "Đọc câu 1": "",
    "Câu 2": "现在六点，爸爸还没下班呢。",
-   "Pinyin câu 2": "Xiànzài liù diǎn, bàba hái méi xiàbān ne.",
+   "Pinyin câu 2": "Xiànzài liù diǎn, bàba hái méi xià bān ne.",
    "Nghĩa câu 2": "Bây giờ 6 giờ, bố vẫn chưa tan làm đấy.",
    "Đọc câu 2": ""
   },
@@ -235,7 +235,7 @@
    "Nghĩa câu 1": "Bạch Gia Nguyệt đọc sách ở hiệu sách.",
    "Đọc câu 1": "",
    "Câu 2": "A：你中午在哪儿吃饭？\nB：我在学校吃午饭。",
-   "Pinyin câu 2": "A: Nǐ zhōngwǔ zài nǎr chīfàn?\nB: Wǒ zài xuéxiào chī wǔfàn.",
+   "Pinyin câu 2": "A: Nǐ zhōngwǔ zài nǎr chī fàn?\nB: Wǒ zài xuéxiào chī wǔfàn.",
    "Nghĩa câu 2": "A: Trưa bạn ăn cơm ở đâu?\nB: Tôi ăn trưa ở trường.",
    "Đọc câu 2": "assets/am/nam1/2dbfd66c6f.mp3|assets/am/cau/b2e1b0b179.mp3"
   },
@@ -319,7 +319,7 @@
    "Nghĩa câu 1": "A: Bữa trưa bạn ăn gì?\nB: Tôi ăn cơm và rau.",
    "Đọc câu 1": "assets/am/nam1/b4bd216a20.mp3|assets/am/cau/33d2b66564.mp3",
    "Câu 2": "今天妈妈没做午饭，我们去饭店吃饭吧。",
-   "Pinyin câu 2": "Jīntiān māma méi zuò wǔfàn, wǒmen qù fàndiàn chīfàn ba.",
+   "Pinyin câu 2": "Jīntiān māma méi zuò wǔfàn, wǒmen qù fàndiàn chī fàn ba.",
    "Nghĩa câu 2": "Hôm nay mẹ không nấu cơm trưa, chúng ta đến nhà hàng ăn nhé.",
    "Đọc câu 2": ""
   },
@@ -332,7 +332,7 @@
    "Nghĩa tiếng Việt": "bữa ăn, cơm",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "吃饭 | chīfàn\n做饭 | zuòfàn\n饭店 | fàndiàn",
+   "Cụm từ": "吃饭 | chī fàn\n做饭 | zuò fàn\n饭店 | fàndiàn",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "我做好早饭了，你吃吧。",
@@ -340,7 +340,7 @@
    "Nghĩa câu 1": "Tôi nấu xong bữa sáng rồi, bạn ăn đi.",
    "Đọc câu 1": "",
    "Câu 2": "妈妈在家做饭呢。",
-   "Pinyin câu 2": "Māma zài jiā zuòfàn ne.",
+   "Pinyin câu 2": "Māma zài jiā zuò fàn ne.",
    "Nghĩa câu 2": "Mẹ đang nấu cơm ở nhà đấy.",
    "Đọc câu 2": ""
   },
@@ -462,7 +462,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "胡医生在这家医院上班。",
-   "Pinyin câu 1": "Hú yīshēng zài zhè jiā yīyuàn shàngbān.",
+   "Pinyin câu 1": "Hú yīshēng zài zhè jiā yīyuàn shàng bān.",
    "Nghĩa câu 1": "Bác sĩ Hồ làm việc ở bệnh viện này.",
    "Đọc câu 1": "",
    "Câu 2": "A：你认识胡医生吗？\nB：认识，他是我的同事。",
@@ -710,15 +710,15 @@
    "Nghĩa tiếng Việt": "bị ốm, ốm",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "生病了 | shēngbìng le\n不生病 | bù shēngbìng\n生病的人 | shēngbìng de rén",
+   "Cụm từ": "生病了 | shēng bìng le\n不生病 | bù shēng bìng\n生病的人 | shēng bìng de rén",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "小明生病了，现在在医院看病。",
-   "Pinyin câu 1": "Xiǎomíng shēngbìng le, xiànzài zài yīyuàn kànbìng.",
+   "Pinyin câu 1": "Xiǎomíng shēng bìng le, xiànzài zài yīyuàn kàn bìng.",
    "Nghĩa câu 1": "Tiểu Minh bị ốm, bây giờ đang khám bệnh ở bệnh viện.",
    "Đọc câu 1": "",
    "Câu 2": "妈妈生病了，我想在家做饭。",
-   "Pinyin câu 2": "Māma shēngbìng le, wǒ xiǎng zài jiā zuòfàn.",
+   "Pinyin câu 2": "Māma shēng bìng le, wǒ xiǎng zài jiā zuò fàn.",
    "Nghĩa câu 2": "Mẹ bị ốm, tôi muốn nấu cơm ở nhà.",
    "Đọc câu 2": ""
   },
@@ -1715,7 +1715,7 @@
       ],
       [
        "还没下班呢",
-       "hái méi xiàbān ne",
+       "hái méi xià bān ne",
        "",
        [
         [
@@ -1740,7 +1740,7 @@
      "viDu": [
       [
        "今天爸爸没上班，他休息。",
-       "Jīntiān bàba méi shàngbān, tā xiūxi.",
+       "Jīntiān bàba méi shàng bān, tā xiūxi.",
        "",
        [
         [
@@ -3065,7 +3065,7 @@
     ],
     [
      "我在家吃饭。",
-     "Wǒ zài jiā chīfàn.",
+     "Wǒ zài jiā chī fàn.",
      ""
     ]
    ],
@@ -3462,7 +3462,7 @@
   },
   {
    "han": "昨天晚上我没做饭。",
-   "py": "Zuótiān wǎnshang wǒ méi zuòfàn.",
+   "py": "Zuótiān wǎnshang wǒ méi zuò fàn.",
    "viet": "Tối qua tôi không nấu cơm.",
    "tu": [
     "没",
@@ -3472,7 +3472,7 @@
   },
   {
    "han": "妈妈明天不上班。",
-   "py": "Māma míngtiān bú shàngbān.",
+   "py": "Māma míngtiān bú shàng bān.",
    "viet": "Ngày mai mẹ không đi làm.",
    "tu": [],
    "np": "mei"
@@ -3768,7 +3768,7 @@
   },
   {
    "han": "小胡，还没吃饭呢？",
-   "py": "Xiǎo Hú, hái méi chīfàn ne?",
+   "py": "Xiǎo Hú, hái méi chī fàn ne?",
    "viet": "Tiểu Hồ, vẫn chưa ăn cơm à?",
    "tu": [
     "小",
@@ -3821,7 +3821,7 @@
   },
   {
    "han": "胡医生还没吃饭。",
-   "py": "Hú yīshēng hái méi chīfàn.",
+   "py": "Hú yīshēng hái méi chī fàn.",
    "viet": "Bác sĩ Hồ vẫn chưa ăn cơm.",
    "tu": [
     "没",
@@ -4135,7 +4135,7 @@
    "luot": [
     {
      "han": "小胡，还没吃饭呢？",
-     "py": "Xiǎo Hú, hái méi chīfàn ne?",
+     "py": "Xiǎo Hú, hái méi chī fàn ne?",
      "viet": "Tiểu Hồ, vẫn chưa ăn cơm à?",
      "doc": "assets/am/nam1/955156135f.mp3"
     },
@@ -4189,7 +4189,7 @@
      },
      {
       "han": "我没吃饭。",
-      "py": "Wǒ méi chīfàn."
+      "py": "Wǒ méi chī fàn."
      },
      {
       "han": "我不工作。",
@@ -4591,7 +4591,7 @@
     "dang": "chon",
     "dd": "mei-hai",
     "cau": "现在六点，爸爸还＿下班呢。",
-    "py": "Xiànzài liù diǎn, bàba hái méi xiàbān ne.",
+    "py": "Xiànzài liù diǎn, bàba hái méi xià bān ne.",
     "nghia": "Bây giờ 6 giờ, bố vẫn chưa tan làm đấy.",
     "dap": "没",
     "nhieu": [
@@ -4928,7 +4928,7 @@
     "dang": "chon",
     "dd": "ne-hui",
     "cau": "我今天有课，不＿做饭。",
-    "py": "Wǒ jīntiān yǒu kè, bù néng zuòfàn.",
+    "py": "Wǒ jīntiān yǒu kè, bù néng zuò fàn.",
     "nghia": "Hôm nay tôi có tiết, không thể nấu cơm.",
     "dap": "能",
     "nhieu": [
@@ -4943,7 +4943,7 @@
     "dang": "dungSai",
     "dd": "ne-hui",
     "cau": "我会做饭。",
-    "py": "Wǒ huì zuòfàn.",
+    "py": "Wǒ huì zuò fàn.",
     "dung": true,
     "gt": "**会** = biết làm nhờ học."
    }

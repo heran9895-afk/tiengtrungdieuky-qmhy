@@ -280,14 +280,14 @@
       {
        "ai": "",
        "han": "你几点下班？",
-       "py": "Nǐ jǐ diǎn xiàbān?"
+       "py": "Nǐ jǐ diǎn xià bān?"
       }
      ],
      "pa": [
       {
        "k": "A",
        "han": "我六点下班。",
-       "py": "Wǒ liù diǎn xiàbān."
+       "py": "Wǒ liù diǎn xià bān."
       },
       {
        "k": "B",
@@ -324,7 +324,7 @@
       {
        "k": "B",
        "han": "我八点上课。",
-       "py": "Wǒ bā diǎn shàngkè."
+       "py": "Wǒ bā diǎn shàng kè."
       },
       {
        "k": "C",
@@ -361,7 +361,7 @@
       {
        "k": "C",
        "han": "我六点下班。",
-       "py": "Wǒ liù diǎn xiàbān."
+       "py": "Wǒ liù diǎn xià bān."
       }
      ],
      "dap": "B",
@@ -376,7 +376,7 @@
       {
        "ai": "",
        "han": "你几点上班？",
-       "py": "Nǐ jǐ diǎn shàngbān?"
+       "py": "Nǐ jǐ diǎn shàng bān?"
       }
      ],
      "pa": [
@@ -388,12 +388,12 @@
       {
        "k": "B",
        "han": "他八点下课。",
-       "py": "Tā bā diǎn xiàkè."
+       "py": "Tā bā diǎn xià kè."
       },
       {
        "k": "C",
        "han": "我早上八点上班。",
-       "py": "Wǒ zǎoshang bā diǎn shàngbān."
+       "py": "Wǒ zǎoshang bā diǎn shàng bān."
       }
      ],
      "dap": "C",
@@ -495,7 +495,7 @@
       {
        "ai": "B",
        "han": "我去医院看病。",
-       "py": "Wǒ qù yīyuàn kànbìng."
+       "py": "Wǒ qù yīyuàn kàn bìng."
       }
      ],
      "dap": "C",
@@ -553,7 +553,7 @@
       {
        "ai": "男",
        "han": "请喝茶。",
-       "py": "Qǐng hēchá."
+       "py": "Qǐng hē chá."
       },
       {
        "ai": "女",
@@ -620,12 +620,12 @@
       {
        "ai": "",
        "han": "我早上七点半上班，晚上六点下班。",
-       "py": "Wǒ zǎoshang qī diǎn bàn shàngbān, wǎnshang liù diǎn xiàbān."
+       "py": "Wǒ zǎoshang qī diǎn bàn shàng bān, wǎnshang liù diǎn xià bān."
       },
       {
        "ai": "问",
        "han": "他几点上班？",
-       "py": "Tā jǐ diǎn shàngbān?"
+       "py": "Tā jǐ diǎn shàng bān?"
       }
      ],
      "pa": [
@@ -670,7 +670,7 @@
       {
        "k": "A",
        "han": "上课",
-       "py": "shàngkè"
+       "py": "shàng kè"
       },
       {
        "k": "B",
@@ -734,7 +734,7 @@
       {
        "ai": "",
        "han": "现在差十分八点，我们八点上课。",
-       "py": "Xiànzài chà shí fēn bā diǎn, wǒmen bā diǎn shàngkè."
+       "py": "Xiànzài chà shí fēn bā diǎn, wǒmen bā diǎn shàng kè."
       },
       {
        "ai": "问",
@@ -854,7 +854,7 @@
     {
      "ma": "d1-1",
      "han": "我在医院看病。",
-     "py": "Wǒ zài yīyuàn kànbìng.",
+     "py": "Wǒ zài yīyuàn kàn bìng.",
      "dap": "B",
      "vi": ""
     },
@@ -907,7 +907,7 @@
     {
      "k": "C",
      "han": "我八点上课。",
-     "py": "Wǒ bā diǎn shàngkè."
+     "py": "Wǒ bā diǎn shàng kè."
     },
     {
      "k": "D",
@@ -943,7 +943,7 @@
     {
      "ma": "d2-2",
      "han": "你几点上课？",
-     "py": "Nǐ jǐ diǎn shàngkè?",
+     "py": "Nǐ jǐ diǎn shàng kè?",
      "dap": "C",
      "vi": ""
     },
@@ -1046,7 +1046,7 @@
     {
      "ma": "d3-5",
      "han": "现在六点（　），我们去吃饭吧。",
-     "py": "Xiànzài liù diǎn (　), wǒmen qù chīfàn ba.",
+     "py": "Xiànzài liù diǎn (　), wǒmen qù chī fàn ba.",
      "dap": "F",
      "vi": ""
     }
@@ -1089,12 +1089,12 @@
     {
      "ma": "d4-1",
      "han": "现在是下午三点，我四点下课。",
-     "py": "Xiànzài shì xiàwǔ sān diǎn, wǒ sì diǎn xiàkè.",
+     "py": "Xiànzài shì xiàwǔ sān diǎn, wǒ sì diǎn xià kè.",
      "dap": "B",
      "vi": "",
      "hoi": {
       "han": "他几点下课？",
-      "py": "Tā jǐ diǎn xiàkè?"
+      "py": "Tā jǐ diǎn xià kè?"
      },
      "pa": [
       {
@@ -1145,7 +1145,7 @@
     {
      "ma": "d4-3",
      "han": "我上午有课，下午去医院看病。",
-     "py": "Wǒ shàngwǔ yǒu kè, xiàwǔ qù yīyuàn kànbìng.",
+     "py": "Wǒ shàngwǔ yǒu kè, xiàwǔ qù yīyuàn kàn bìng.",
      "dap": "B",
      "vi": "",
      "hoi": {
@@ -1156,12 +1156,12 @@
       {
        "k": "A",
        "han": "上课",
-       "py": "shàngkè"
+       "py": "shàng kè"
       },
       {
        "k": "B",
        "han": "看病",
-       "py": "kànbìng"
+       "py": "kàn bìng"
       },
       {
        "k": "C",
@@ -1201,10 +1201,10 @@
     {
      "ma": "d4-5",
      "han": "王一飞中午十二点吃午饭，下午一点上课。",
-     "py": "Wáng Yīfēi zhōngwǔ shí’èr diǎn chī wǔfàn, xiàwǔ yì diǎn shàngkè.",
+     "py": "Wáng Yīfēi zhōngwǔ shí’èr diǎn chī wǔfàn, xiàwǔ yì diǎn shàng kè.",
      "hoi": {
       "han": "王一飞几点上课？",
-      "py": "Wáng Yīfēi jǐ diǎn shàngkè?"
+      "py": "Wáng Yīfēi jǐ diǎn shàng kè?"
      },
      "pa": [
       {

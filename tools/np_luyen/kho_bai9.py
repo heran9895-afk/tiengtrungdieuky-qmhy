@@ -77,8 +77,8 @@ CAU = {9: [
  # 和
  C('he-lc', '房间里有桌子＿椅子。', 'Fángjiān li yǒu zhuōzi hé yǐzi.', 'Trong phòng có bàn và ghế.', '和', ['在', '很'], '**和** nối hai danh từ.'),
  D('he-lc', '我家有一只猫和一只狗。', 'Wǒ jiā yǒu yì zhī māo hé yì zhī gǒu.', '**和** nối hai danh từ.'),
- C('he-gt', '晚上我＿朋友们去外边唱歌。', 'Wǎnshang wǒ hé péngyoumen qù wàibian chànggē.', 'Buổi tối tôi cùng các bạn ra ngoài hát.', '和', ['在', '很'], '**和 + người + ĐT**: cùng với.'),
+ C('he-gt', '晚上我＿朋友们去外边唱歌。', 'Wǎnshang wǒ hé péngyoumen qù wàibian chàng gē.', 'Buổi tối tôi cùng các bạn ra ngoài hát.', '和', ['在', '很'], '**和 + người + ĐT**: cùng với.'),
  X('he-gt', ['he'], '孩子们和小狗玩。', 'Háizimen hé xiǎo gǒu wán.', 'Bọn trẻ chơi với chú chó nhỏ.', ['孩子们', '和小狗', '玩']),
  D('he-pd', '我不和朋友去。', 'Wǒ bù hé péngyou qù.', '**不** đứng trước **和**.'),
- D('he-pd', '我不和妈妈在家做饭。', 'Wǒ bù hé māma zài jiā zuòfàn.', '**不** đặt trước **和**.'),
+ D('he-pd', '我不和妈妈在家做饭。', 'Wǒ bù hé māma zài jiā zuò fàn.', '**不** đặt trước **和**.'),
 ]}
