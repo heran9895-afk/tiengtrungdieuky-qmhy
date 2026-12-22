@@ -366,7 +366,8 @@ DONG_AM_GUI = [('卑鄙', '卑比'),            # bēibǐ (Gemini đọc bēibī
                ('涨', '掌')]   # các chỗ còn lại 涨 zhǎng (giá, nước, nhiệt tình dâng lên): Gemini hay đọc zhàng/zhāng → gửi 掌 (cô hỏi 21/12/2026)   # 涨 zhǎng (Gemini đọc zhàng), cô báo 21/12/2026   # 逮捕 dàibǔ: 代捕 vẫn bị đọc dái (Gemini nhận ra là 逮捕) → 待补 (từ thật, đọc dàibǔ), cô báo 20/12/2026   # 好好 háohǎo (Gemini đọc hǎohāo), cô báo 20/12/2026; cách này đã dùng cho video shadowing
 # Mục HSK 7–9 phải thu lại (thu ở ô 5 cùng các mục cô chọn): chữ cuối bị cụt mà cắt lại không cứu được, và các mục có chữ trên
 EP_79 = {'非得去', '遏制', '妒忌', '大款', '蠢事', '点子', '赏赐', '感到胆怯', '沉着冷静', '毫不胆怯', '出点子', '好点子',
-         '财政赤字', '公司董事', '担任董事', '房间布局', '敦厚老实', '模样标致'}
+         '财政赤字', '公司董事', '担任董事', '房间布局', '敦厚老实', '模样标致',
+         '激烈角逐', '经过激烈角逐，这位年轻选手最终夺魁'}   # 23/12/2026: thu trước khi có 角逐→决逐, cô nghe sai jiǎo
 EP_79_CHUA = ('卑鄙', '本分', '剥橘子', '剥花生', '剥虾')
 # lần 2 (27/11/2026 3 giờ): 本分 gửi 本份 vẫn sai; thêm 处 chǔ, 盛 chéng. Mục có các chữ này thu lại thêm một lần.
 EP_79_CHUA_2 = ('池塘', '本分', '处置', '处境', '处方', '惩处', '查处', '盛饭', '盛汤', '盛了', '盛不下')
