@@ -357,6 +357,7 @@ DONG_AM_GUI = [('卑鄙', '卑比'),            # bēibǐ (Gemini đọc bēibī
                ('好好', '毫好'),
                ('逮捕', '待补'),
                ('高涨', '高掌'),
+               ('逞', '骋'),   # 逞 chěng (逞强 Gemini đọc chéngqiáng, cô báo 23/12/2026) → 骋 (chỉ đọc chěng)
                ('脸涨', '脸丈'), ('脑涨', '脑丈'), ('涨大', '丈大'), ('涨红', '丈红'),   # 涨 zhàng (phồng, đỏ bừng): gửi 丈
                ('涨', '掌')]   # các chỗ còn lại 涨 zhǎng (giá, nước, nhiệt tình dâng lên): Gemini hay đọc zhàng/zhāng → gửi 掌 (cô hỏi 21/12/2026)   # 涨 zhǎng (Gemini đọc zhàng), cô báo 21/12/2026   # 逮捕 dàibǔ: 代捕 vẫn bị đọc dái (Gemini nhận ra là 逮捕) → 待补 (từ thật, đọc dàibǔ), cô báo 20/12/2026   # 好好 háohǎo (Gemini đọc hǎohāo), cô báo 20/12/2026; cách này đã dùng cho video shadowing
 # Mục HSK 7–9 phải thu lại (thu ở ô 5 cùng các mục cô chọn): chữ cuối bị cụt mà cắt lại không cứu được, và các mục có chữ trên
