@@ -1351,6 +1351,12 @@
         '<br>Đáp án: ' + honHop(c.dapAn) + '' + (c.dung ? ' ✓' : ' · Bạn chọn: ' + honHop(c.chon || '—') + '') + '</div>'; }).join('') + '</div>' : '') + '</div>';
     if (BAI) guiDiem();
     if (BAI && B.dayDu && window.QM_PHAN) { if (S.bo === 'moRong') { if (QM_PHAN.danhDauMR) QM_PHAN.danhDauMR(); } else QM_PHAN.danhDau('xong'); }   // làm trọn một lượt Trộn tất cả của Kiến thức chung (hoặc Tổng hợp): phần này đã xong; Mở rộng chỉ ghi dấu riêng
+    if (BAI && (!B.dayDu || S.bo === 'moRong')) {             // 22/12/2026: báo rõ lượt này không tính hoàn thành phần bài
+      var nk = khuBai.querySelector('.lt-nut-kq');
+      if (nk) nk.insertAdjacentHTML('beforebegin', '<p class="lt-chua-tinh">⚠️ ' + (B.dayDu
+        ? 'Lượt <b>Nội dung mở rộng</b> chỉ ghi riêng, <b>chưa tính hoàn thành</b> phần này. Muốn được tính <b>✓ Đã xong</b>, em chọn bộ <b>🧱 Kiến thức chung</b> hoặc <b>🔀 Tổng hợp</b>, dạng <b>🔀 Trộn tất cả</b> và làm hết một lượt nhé.'
+        : 'Lượt này <b>chưa tính hoàn thành</b> phần này (chỉ lượt <b>🔀 Trộn tất cả</b> làm hết từ đầu mới được tính). Muốn được tính <b>✓ Đã xong</b>, em chọn dạng <b>🔀 Trộn tất cả</b> rồi bấm <b>Làm lượt mới</b> nhé.') + '</p>');
+    }
     if (window.QM_NK && B.nk) QM_NK.xongLuot(B.nk, Math.round((Date.now() - B.luc) / 1000));   // nhật ký: lượt làm trọn
     giuTrongManHinh();
   }

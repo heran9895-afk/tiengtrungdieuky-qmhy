@@ -400,6 +400,14 @@
       if (PHAN === 'doc-hieu') QM_PHAN.xemTu(BAI_DOC.ma, '', P.bai.map(function (b) { return b.ma; }), []);   // Đọc hiểu: làm đủ các bài đọc
       else if (PHAN !== 'tu-vung') QM_PHAN.danhDau('xong');   // Từ vựng: tính theo lượt Trộn tất cả ở khối trên (luyen-tap.js)
     }
+    var nkq = el.querySelector('.lt-nut-kq'), nhac = '';      // 22/12/2026: báo rõ khi lượt này chưa làm phần được tính xong
+    if (PHAN === 'tu-vung') nhac = 'Phần <b>Phân loại từ</b> là luyện thêm, <b>chưa tính hoàn thành</b>. Muốn phần Từ vựng được tính <b>✓ Đã xong</b>, em làm hết một lượt <b>🔀 Trộn tất cả</b> ở khối luyện phía trên nhé.';
+    else if (PHAN === 'doc-hieu' && window.QM_PHAN && QM_PHAN.ds) {
+      var dsPh = QM_PHAN.ds(), xPh = null; Object.keys(dsPh).forEach(function (k) { if (dsPh[k].url && location.pathname.slice(-dsPh[k].url.length) === dsPh[k].url) xPh = dsPh[k]; });
+      if (xPh && xPh.tt !== 'xong') { var daLam = P.bai.filter(function (b) { return (xPh.xem || []).indexOf(b.ma) >= 0; }).length;
+        nhac = 'Em đã làm <b>' + daLam + ' / ' + P.bai.length + '</b> bài đọc. Làm đủ cả ' + P.bai.length + ' bài đọc thì phần Đọc hiểu mới được tính <b>✓ Đã xong</b> (bấm <b>Chọn bài đọc khác</b>).'; }
+    }
+    if (nkq && nhac) nkq.insertAdjacentHTML('beforebegin', '<p class="lt-chua-tinh">⚠️ ' + nhac + '</p>');
     if (window.QM_NK && L.nk) QM_NK.xongLuot(L.ma, L.giay);
     G.gui({ maLuot: L.ma, phan: PHAN + (BAI_DOC ? '-' + BAI_DOC.ma : ''), hoTen: L.hoTen, lop: L.lop, batDau: L.batDau, giay: L.giay, soCau: tong, soDung: dung,
       cau: L.kq.map(function (k) { var o = Object.assign({}, k); delete o.tenNhom; return o; }) }, el.querySelector('.ot-luu'), TEN);
