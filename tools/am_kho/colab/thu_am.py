@@ -357,6 +357,7 @@ DONG_AM_GUI = [('卑鄙', '卑比'),            # bēibǐ (Gemini đọc bēibī
                ('好好', '毫好'),
                ('逮捕', '待补'),
                ('高涨', '高掌'),
+               ('单薄', '单博'), ('薄弱', '博弱'), ('淡薄', '淡博'), ('刻薄', '刻博'), ('稀薄', '稀博'), ('浅薄', '浅博'),   # 薄 bó (单薄 Gemini đọc báo, cô báo 23/12/2026) → 博
                ('逞', '骋'),   # 逞 chěng (逞强 Gemini đọc chéngqiáng, cô báo 23/12/2026) → 骋 (chỉ đọc chěng)
                ('脸涨', '脸丈'), ('脑涨', '脑丈'), ('涨大', '丈大'), ('涨红', '丈红'),   # 涨 zhàng (phồng, đỏ bừng): gửi 丈
                ('涨', '掌')]   # các chỗ còn lại 涨 zhǎng (giá, nước, nhiệt tình dâng lên): Gemini hay đọc zhàng/zhāng → gửi 掌 (cô hỏi 21/12/2026)   # 涨 zhǎng (Gemini đọc zhàng), cô báo 21/12/2026   # 逮捕 dàibǔ: 代捕 vẫn bị đọc dái (Gemini nhận ra là 逮捕) → 待补 (từ thật, đọc dàibǔ), cô báo 20/12/2026   # 好好 háohǎo (Gemini đọc hǎohāo), cô báo 20/12/2026; cách này đã dùng cho video shadowing
