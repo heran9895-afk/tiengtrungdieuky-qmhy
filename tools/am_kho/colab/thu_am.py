@@ -164,6 +164,8 @@ def gom(cap, tu, den, ep=None):
         if o_chu and len(han(k)) == 1 and da_am(han(k)): o, typ = o or o_chu, 'chu'   # chữ đa âm một chữ: ghi thẳng ô Đọc (§8)
         id_ = (k + '|' + khong_dau(py)) if o else k
         if not o and k in B and k not in (ep or ()): return
+        # chữ đa âm một chữ khác thanh (哄 hōng/hǒng/hòng, 晃 huǎng/huàng): khóa bỏ dấu bị trùng → giữ dấu thanh để thu riêng (23/12/2026)
+        if o and id_ in seen: id_ = k + '|' + unicodedata.normalize('NFC', (py or '').replace('·', '').strip().lower())
         if not k or id_ in seen: return
         seen.add(id_)
         text = thay_am(text, py)   # 那 → 捺 (chỉ đọc nà), 挨 → 癌 (ái) / 哀 (āi); khóa file vẫn theo chữ gốc
