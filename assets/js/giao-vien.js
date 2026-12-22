@@ -153,7 +153,11 @@
             if ((d.nguPhap || []).length) b.phan.push({ p: 'ngu-phap', ten: 'Ngữ pháp', ma: '' });
             (d.chang || []).forEach(function (ch) { var s = String(ch.so).replace('.', '-'); b.phan.push({ p: 'on-tap-' + s, ten: ch.ten || 'Ôn tập từ vựng ' + ch.so, ma: maBai ? maBai + '-on-tap-tu-vung-' + s : '' }); });
             b.phan.push({ p: 'bai-tap', ten: 'Bài tập', ma: maBai ? maBai + '-bai-tap' : '' });
-            b.phan.forEach(function (p) { p.k = khoa + '/' + p.p; p.tenDu = b.ten + ' · ' + p.ten; });
+          }).then(function () {                       // 22/12/2026: phần "Luyện theo dạng sách bài tập" giao được và theo dõi được như các phần khác
+            return fetch(ROOT + CT_DATA[c.ct] + 'sach-bai-tap/' + b.slug + '.json', { method: 'HEAD' }).then(function (r) {
+              if (r.ok) b.phan.push({ p: 'sach-bai-tap', ten: 'Luyện theo dạng sách bài tập', ma: '' }); }, function () {});
+          }).then(function () {
+            b.phan.forEach(function (p) { p.k = b.khoa + '/' + p.p; p.tenDu = b.ten + ' · ' + p.ten; });
           });
         }))).then(function () { c.bai = ds; return c; });
       }).catch(function () { c.bai = []; return c; });

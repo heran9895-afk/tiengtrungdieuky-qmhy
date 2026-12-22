@@ -35,7 +35,7 @@
   // 1. TRẠNG THÁI TỪNG PHẦN CỦA BÀI
   // =====================================================================
   var PHAN = doc(K_PHAN); if (!PHAN || PHAN.v !== 1) PHAN = { v: 1, phan: {} };
-  var TEN_PHAN = { 'test-dau-gio': 'Test đầu giờ', 'tu-vung': 'Từ vựng', 'ngu-phap': 'Ngữ pháp', 'bai-tap': 'Bài tập' };
+  var TEN_PHAN = { 'test-dau-gio': 'Test đầu giờ', 'tu-vung': 'Từ vựng', 'ngu-phap': 'Ngữ pháp', 'bai-tap': 'Bài tập', 'sach-bai-tap': 'Luyện theo dạng sách bài tập' };
   // Trang thuộc phần nào: <chương trình>/<cấp>/bai-<N>/<phần>.html
   //   HSK 3.0: chuong-trinh-hsk/hsk1/bai-3/tu-vung.html    →  khoá "hsk1/bai-3/tu-vung"
   //   HSK 2.0: chuong-trinh-hsk-2/hsk1/bai-1-2/tu-vung.html →  khoá "h2/hsk1/bai-1-2/tu-vung"
@@ -113,7 +113,9 @@
         if ((d.nguPhap || []).length) ds.push('ngu-phap');
         (d.chang || []).forEach(function (c) { ds.push('on-tap-' + String(c.so).replace('.', '-')); });
         ds.push('bai-tap');
-        return { slug: slug, ten: d.tenViet || tenBai(slug), ds: ds };
+        // 22/12/2026: bài có trang "Luyện theo dạng sách bài tập" thì phần này cũng tính vào tiến độ của bài
+        return fetch(ROOT + CT_DATA[ct] + 'sach-bai-tap/' + slug + '.json', { method: 'HEAD' }).then(function (r) { if (r.ok) ds.push('sach-bai-tap'); }, function () {})
+          .then(function () { return { slug: slug, ten: d.tenViet || tenBai(slug), ds: ds }; });
       }).catch(function () { return null; }));
   }
   function demXong(baiKhoa, ds) { return ds.filter(function (p) { var x = PHAN.phan[baiKhoa + '/' + p]; return x && x.tt === 'xong'; }).length; }
@@ -438,9 +440,18 @@
     if (!TK || !TK.hoSoId) return Promise.resolve();
     ban = false;
     return goi('luuTienDo', { hoSoId: TK.hoSoId, duLieu: duLieuMay() }).then(function (d) {
-      var m = d.duLieu || {}, td = { v: 1, tu: m.tu || {}, kho: m.kho || {}, loi: m.loi || (doc(K_TD) || {}).loi || {}, capNhat: Date.now() };
+      // 22/12/2026: trong lúc chờ máy chủ trả lời, học sinh có thể vừa làm xong một phần / vừa trả lời thêm câu.
+      // Trước đây bản máy chủ (gửi đi TRƯỚC lúc đó) ghi đè thẳng lên máy → mất dấu "xong" vừa có. Nay trộn với bản đang có trên máy.
+      var m = d.duLieu || {}, tdMay = doc(K_TD) || {}, phanMay = doc(K_PHAN) || { v: 1, phan: {} };
+      var tr = tronMay({ td: { tu: m.tu || {}, kho: m.kho || {} }, phan: { phan: m.phan || {} } }, { td: tdMay, phan: phanMay });
+      var loi = Object.assign({}, m.loi || {}); Object.keys(tdMay.loi || {}).forEach(function (k) { var x = tdMay.loi[k]; if (!loi[k] || (+x.t || 0) > (+loi[k].t || 0)) loi[k] = x; });
+      var td = { v: 1, tu: tr.td.tu, kho: tr.td.kho, loi: loi, capNhat: Date.now() };
       if (window.QM_TIENDO && QM_TIENDO.nap) QM_TIENDO.nap(td); else ghi(K_TD, td);
-      PHAN = { v: 1, phan: m.phan || {} }; ghi(K_PHAN, PHAN);
+      var mp = m.phan || {}, mt = m.tu || {};
+      var khac = Object.keys(tr.phan.phan).some(function (k) { var a = tr.phan.phan[k], b = mp[k]; return !b || a.tt !== b.tt || (+a.t || 0) > (+b.t || 0) || a.mr !== b.mr; }) ||
+        Object.keys(tr.td.tu).some(function (k) { return !mt[k] || (+tr.td.tu[k].t || 0) > (+mt[k].t || 0); });
+      PHAN = { v: 1, phan: tr.phan.phan }; ghi(K_PHAN, PHAN);
+      if (khac) ban = true;                                  // có phần mới hơn bản máy chủ: lượt đồng bộ sau gửi lên
       if (m.luotDo) {                                        // máy chủ bản cũ không trả luotDo: giữ nguyên bản trên máy
         var ldMay = (doc(K_LD) || {}).ds || {}, ldMoi = Object.assign({}, m.luotDo);
         Object.keys(ldMay).forEach(function (k) { if (!ldMoi[k] || (+ldMay[k].t || 0) > (+ldMoi[k].t || 0)) ldMoi[k] = ldMay[k]; });   // vừa lưu trên máy trong lúc chờ phản hồi
