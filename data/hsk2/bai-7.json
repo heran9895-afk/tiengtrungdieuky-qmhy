@@ -47,7 +47,7 @@
    "Nghĩa câu 1": "Hôm qua là thứ mấy?",
    "Đọc câu 1": "",
    "Câu 2": "昨天是八月三十一号，星期二。",
-   "Pinyin câu 2": "Zuótiān shì bā yuè sānshíyī hào, xīngqī èr.",
+   "Pinyin câu 2": "Zuótiān shì bā yuè sānshíyī hào, Xīngqī'èr.",
    "Nghĩa câu 2": "Hôm qua là ngày 31 tháng 8, thứ Ba.",
    "Đọc câu 2": ""
   },
@@ -64,11 +64,11 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "明天星期三。",
-   "Pinyin câu 1": "Míngtiān xīngqī sān.",
+   "Pinyin câu 1": "Míngtiān Xīngqīsān.",
    "Nghĩa câu 1": "Ngày mai là thứ Tư.",
    "Đọc câu 1": "",
    "Câu 2": "明天是九月二号，星期四。",
-   "Pinyin câu 2": "Míngtiān shì jiǔ yuè èr hào, xīngqī sì.",
+   "Pinyin câu 2": "Míngtiān shì jiǔ yuè èr hào, Xīngqīsì.",
    "Nghĩa câu 2": "Ngày mai là ngày 2 tháng 9, thứ Năm.",
    "Đọc câu 2": ""
   },
@@ -123,11 +123,11 @@
    "Nghĩa tiếng Việt": "tuần; thứ",
    "Cấp HSK": "1",
    "Thuận bút": "星期",
-   "Cụm từ": "星期几 | xīngqī jǐ\n星期六 | xīngqī liù\n星期天 | xīngqītiān\n这个星期 | zhè ge xīngqī",
+   "Cụm từ": "星期几 | xīngqī jǐ\n星期六 | Xīngqīliù\n星期天 | Xīngqītiān\n这个星期 | zhè ge xīngqī",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "这个星期六我们学汉语。",
-   "Pinyin câu 1": "Zhè ge xīngqīliù wǒmen xué Hànyǔ.",
+   "Pinyin câu 1": "Zhè ge Xīngqīliù wǒmen xué Hànyǔ.",
    "Nghĩa câu 1": "Thứ Bảy tuần này chúng tôi học tiếng Trung.",
    "Đọc câu 1": "",
    "Câu 2": "星期天妈妈做中国菜。",
@@ -211,7 +211,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你去学校吗？\nB：明天星期六，我不去学校。",
-   "Pinyin câu 1": "A: Nǐ qù xuéxiào ma?\nB: Míngtiān xīngqīliù, wǒ bú qù xuéxiào.",
+   "Pinyin câu 1": "A: Nǐ qù xuéxiào ma?\nB: Míngtiān Xīngqīliù, wǒ bú qù xuéxiào.",
    "Nghĩa câu 1": "A: Bạn có đến trường không?\nB: Ngày mai thứ Bảy, mình không đến trường.",
    "Đọc câu 1": "assets/am/nam1/740efdbe44.mp3|assets/am/cau/3e95b57606.mp3",
    "Câu 2": "我的学校很大。",
@@ -646,7 +646,7 @@
       ],
       [
        "星期六",
-       "xīngqī liù",
+       "Xīngqīliù",
        "",
        [
         [
@@ -661,7 +661,7 @@
       ],
       [
        "星期天",
-       "xīngqītiān",
+       "Xīngqītiān",
        "",
        [
         [
@@ -820,7 +820,7 @@
      "cum": [
       [
        "明天星期三",
-       "míngtiān xīngqī sān",
+       "míngtiān Xīngqīsān",
        "",
        [
         [
@@ -867,7 +867,7 @@
      "viDu": [
       [
        "明天星期六。",
-       "Míngtiān xīngqīliù.",
+       "Míngtiān Xīngqīliù.",
        "",
        [
         [
@@ -891,7 +891,7 @@
      "cum": [
       [
        "不是星期三",
-       "bú shì xīngqī sān",
+       "bú shì Xīngqīsān",
        "",
        [
         [
@@ -923,7 +923,7 @@
      "viDu": [
       [
        "今天不是星期三。",
-       "Jīntiān bú shì xīngqī sān.",
+       "Jīntiān bú shì Xīngqīsān.",
        "",
        [
         [
@@ -1245,7 +1245,7 @@
    "nhieu": [
     [
      "今天星期三。",
-     "Jīntiān xīngqī sān.",
+     "Jīntiān Xīngqīsān.",
      "Hôm nay là thứ Tư."
     ],
     [
@@ -1270,7 +1270,7 @@
    ],
    "dap": [
     "今天星期三。",
-    "Jīntiān xīngqī sān.",
+    "Jīntiān Xīngqīsān.",
     "Hôm nay là thứ Tư."
    ],
    "nhieu": [
@@ -1307,7 +1307,7 @@
    "nhieu": [
     [
      "明天星期六。",
-     "Míngtiān xīngqīliù.",
+     "Míngtiān Xīngqīliù.",
      "Ngày mai là thứ Bảy."
     ],
     [
@@ -1343,7 +1343,7 @@
     ],
     [
      "今天星期六。",
-     "Jīntiān xīngqīliù.",
+     "Jīntiān Xīngqīliù.",
      "Hôm nay là thứ Bảy."
     ],
     [
@@ -1400,7 +1400,7 @@
    "nhieu": [
     [
      "昨天星期二。",
-     "Zuótiān xīngqī èr.",
+     "Zuótiān Xīngqī'èr.",
      "Hôm qua là thứ Ba."
     ],
     [
@@ -1419,7 +1419,7 @@
   {
    "hoi": [
     "明天星期六，你去学校吗？",
-    "Míngtiān xīngqīliù, nǐ qù xuéxiào ma?",
+    "Míngtiān Xīngqīliù, nǐ qù xuéxiào ma?",
     "Ngày mai thứ Bảy, bạn có đến trường không?",
     "assets/am/nam1/58d4b9d41b.mp3"
    ],
@@ -1487,7 +1487,7 @@
    ],
    "dap": [
     "三月二号星期三。",
-    "Sān yuè èr hào xīngqī sān.",
+    "Sān yuè èr hào Xīngqīsān.",
     "Ngày 2 tháng 3 là thứ Tư."
    ],
    "nhieu": [
@@ -1523,7 +1523,7 @@
   },
   {
    "han": "今天是十月五号，星期六。",
-   "py": "Jīntiān shì shí yuè wǔ hào, xīngqī liù.",
+   "py": "Jīntiān shì shí yuè wǔ hào, Xīngqīliù.",
    "viet": "Hôm nay là ngày 5 tháng 10, thứ Bảy.",
    "tu": [
     "今天",
@@ -1562,7 +1562,7 @@
   },
   {
    "han": "明天是星期日。",
-   "py": "Míngtiān shì xīngqīrì.",
+   "py": "Míngtiān shì Xīngqīrì.",
    "viet": "Ngày mai là Chủ nhật.",
    "tu": [
     "明天",
@@ -1571,7 +1571,7 @@
   },
   {
    "han": "今天不是星期三。",
-   "py": "Jīntiān bú shì xīngqī sān.",
+   "py": "Jīntiān bú shì Xīngqīsān.",
    "viet": "Hôm nay không phải thứ Tư.",
    "tu": [
     "今天",
@@ -1645,7 +1645,7 @@
   },
   {
    "han": "这个星期六我去朋友家。",
-   "py": "Zhè ge xīngqīliù wǒ qù péngyou jiā.",
+   "py": "Zhè ge Xīngqīliù wǒ qù péngyou jiā.",
    "viet": "Thứ Bảy tuần này tôi đến nhà bạn.",
    "tu": [
     "星期",
@@ -1720,7 +1720,7 @@
   },
   {
    "han": "我们星期六不去学校。",
-   "py": "Wǒmen xīngqīliù bú qù xuéxiào.",
+   "py": "Wǒmen Xīngqīliù bú qù xuéxiào.",
    "viet": "Thứ Bảy chúng tôi không đến trường.",
    "tu": [
     "星期",
@@ -1894,7 +1894,7 @@
     },
     {
      "han": "星期三。",
-     "py": "Xīngqī sān.",
+     "py": "Xīngqīsān.",
      "viet": "Thứ Tư."
     }
    ],
@@ -1906,7 +1906,7 @@
      },
      {
       "han": "今天星期三。",
-      "py": "Jīntiān xīngqī sān."
+      "py": "Jīntiān Xīngqīsān."
      },
      {
       "han": "我是学生。",
@@ -1920,11 +1920,11 @@
      },
      {
       "han": "星期六。",
-      "py": "Xīngqī liù."
+      "py": "Xīngqīliù."
      },
      {
       "han": "不是星期三。",
-      "py": "Bú shì xīngqī sān."
+      "py": "Bú shì Xīngqīsān."
      }
     ]
    },
@@ -1941,7 +1941,7 @@
     },
     {
      "han": "昨天是八月三十一号，星期二。",
-     "py": "Zuótiān shì bā yuè sānshíyī hào, xīngqī èr.",
+     "py": "Zuótiān shì bā yuè sānshíyī hào, Xīngqī'èr.",
      "viet": "Hôm qua là ngày 31 tháng 8, thứ Ba."
     },
     {
@@ -1952,7 +1952,7 @@
     },
     {
      "han": "明天是九月二号，星期四。",
-     "py": "Míngtiān shì jiǔ yuè èr hào, xīngqī sì.",
+     "py": "Míngtiān shì jiǔ yuè èr hào, Xīngqīsì.",
      "viet": "Ngày mai là ngày 2 tháng 9, thứ Năm."
     }
    ],
@@ -1960,11 +1960,11 @@
     "1": [
      {
       "han": "昨天是八月三十号，星期一。",
-      "py": "Zuótiān shì bā yuè sānshí hào, xīngqī yī."
+      "py": "Zuótiān shì bā yuè sānshí hào, Xīngqīyī."
      },
      {
       "han": "昨天是九月二号，星期四。",
-      "py": "Zuótiān shì jiǔ yuè èr hào, xīngqī sì."
+      "py": "Zuótiān shì jiǔ yuè èr hào, Xīngqīsì."
      },
      {
       "han": "昨天不去学校。",
@@ -1974,11 +1974,11 @@
     "3": [
      {
       "han": "明天是九月三号，星期五。",
-      "py": "Míngtiān shì jiǔ yuè sān hào, xīngqī wǔ."
+      "py": "Míngtiān shì jiǔ yuè sān hào, Xīngqīwǔ."
      },
      {
       "han": "明天是八月三十一号，星期二。",
-      "py": "Míngtiān shì bā yuè sānshíyī hào, xīngqī èr."
+      "py": "Míngtiān shì bā yuè sānshíyī hào, Xīngqī'èr."
      },
      {
       "han": "明天我不去学校。",
@@ -1993,7 +1993,7 @@
    "luot": [
     {
      "han": "明天星期六，你去学校吗？",
-     "py": "Míngtiān xīngqīliù, nǐ qù xuéxiào ma?",
+     "py": "Míngtiān Xīngqīliù, nǐ qù xuéxiào ma?",
      "viet": "Ngày mai thứ Bảy, bạn có đến trường không?",
      "doc": "assets/am/nam1/58d4b9d41b.mp3"
     },
@@ -2051,7 +2051,7 @@
    "luot": [
     {
      "han": "我叫小月，是学生。今天十月五号，星期六。",
-     "py": "Wǒ jiào Xiǎo Yuè, shì xué·shēng. Jīntiān shí yuè wǔ hào, xīngqī liù.",
+     "py": "Wǒ jiào Xiǎo Yuè, shì xué·shēng. Jīntiān shí yuè wǔ hào, Xīngqīliù.",
      "viet": "Tôi tên là Tiểu Nguyệt, là học sinh. Hôm nay là ngày 5 tháng 10, thứ Bảy."
     },
     {
@@ -2066,7 +2066,7 @@
     },
     {
      "han": "明天星期日，我去学校看书。",
-     "py": "Míngtiān xīngqīrì, wǒ qù xuéxiào kàn shū.",
+     "py": "Míngtiān Xīngqīrì, wǒ qù xuéxiào kàn shū.",
      "viet": "Ngày mai Chủ nhật, tôi đến trường đọc sách."
     }
    ],

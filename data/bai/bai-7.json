@@ -78,7 +78,7 @@
    "Nghĩa tiếng Việt": "buổi sáng (trước trưa)",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "上午十点 | shàngwǔ shí diǎn\n昨天上午 | zuótiān shàngwǔ\n星期天上午 | xīngqītiān shàngwǔ",
+   "Cụm từ": "上午十点 | shàngwǔ shí diǎn\n昨天上午 | zuótiān shàngwǔ\n星期天上午 | Xīngqītiān shàngwǔ",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "昨天上午我学习几个小时汉语。",
@@ -288,7 +288,7 @@
    "Nghĩa tiếng Việt": "gặp",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "见老朋友 | jiàn lǎo péngyou\n下午两点见 | xiàwǔ liǎng diǎn jiàn\n星期天见 | xīngqītiān jiàn",
+   "Cụm từ": "见老朋友 | jiàn lǎo péngyou\n下午两点见 | xiàwǔ liǎng diǎn jiàn\n星期天见 | Xīngqītiān jiàn",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：我们几点见？\nB：下午三点见。",
@@ -414,7 +414,7 @@
    "Nghĩa tiếng Việt": "trước",
    "Cấp HSK": "1",
    "Thuận bút": "前",
-   "Cụm từ": "超市前 | chāoshì qián\n吃饭前 | chī fàn qián\n星期六前 | xīngqīliù qián",
+   "Cụm từ": "超市前 | chāoshì qián\n吃饭前 | chī fàn qián\n星期六前 | Xīngqīliù qián",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "超市前是饭店。",
@@ -1562,7 +1562,7 @@
       ],
       [
        "星期六前",
-       "xīngqīliù qián",
+       "Xīngqīliù qián",
        "",
        [
         [
@@ -3173,7 +3173,7 @@
    "nhieu": [
     [
      "现在是星期六。",
-     "Xiànzài shì xīngqīliù.",
+     "Xiànzài shì Xīngqīliù.",
      ""
     ],
     [
@@ -3328,7 +3328,7 @@
    "nhieu": [
     [
      "明天星期六。",
-     "Míngtiān xīngqīliù.",
+     "Míngtiān Xīngqīliù.",
      ""
     ],
     [
@@ -4150,7 +4150,7 @@
   },
   {
    "han": "他们星期六下午去看电影。",
-   "py": "Tāmen xīngqīliù xiàwǔ qù kàn diànyǐng.",
+   "py": "Tāmen Xīngqīliù xiàwǔ qù kàn diànyǐng.",
    "viet": "Chiều thứ bảy họ đi xem phim.",
    "tu": [
     "下午",
@@ -4288,7 +4288,7 @@
      },
      {
       "han": "明天星期六。",
-      "py": "Míngtiān xīngqīliù."
+      "py": "Míngtiān Xīngqīliù."
      },
      {
       "han": "我在学校。",
@@ -4450,7 +4450,7 @@
     "1": [
      {
       "han": "现在是星期六。",
-      "py": "Xiànzài shì xīngqīliù."
+      "py": "Xiànzài shì Xīngqīliù."
      },
      {
       "han": "我现在在家。",

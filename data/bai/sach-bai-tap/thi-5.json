@@ -255,7 +255,7 @@
       {
        "k": "A",
        "han": "星期三",
-       "py": "xīngqīsān"
+       "py": "Xīngqīsān"
       },
       {
        "k": "B",
@@ -319,7 +319,7 @@
       {
        "k": "A",
        "han": "星期五",
-       "py": "xīngqīwǔ"
+       "py": "Xīngqīwǔ"
       },
       {
        "k": "B",
@@ -383,7 +383,7 @@
       {
        "k": "A",
        "han": "今天星期六。",
-       "py": "Jīntiān xīngqīliù."
+       "py": "Jīntiān Xīngqīliù."
       },
       {
        "k": "B",
@@ -620,7 +620,7 @@
       {
        "ai": "",
        "han": "今天是十月一号，星期三。",
-       "py": "Jīntiān shì shí yuè yī hào, xīngqīsān."
+       "py": "Jīntiān shì shí yuè yī hào, Xīngqīsān."
       },
       {
        "ai": "问",
@@ -632,17 +632,17 @@
       {
        "k": "A",
        "han": "星期一",
-       "py": "xīngqīyī"
+       "py": "Xīngqīyī"
       },
       {
        "k": "B",
        "han": "星期三",
-       "py": "xīngqīsān"
+       "py": "Xīngqīsān"
       },
       {
        "k": "C",
        "han": "星期天",
-       "py": "xīngqītiān"
+       "py": "Xīngqītiān"
       }
      ],
      "dap": "B",
@@ -734,7 +734,7 @@
       {
        "ai": "",
        "han": "明天是星期六，我不上班。",
-       "py": "Míngtiān shì xīngqīliù, wǒ bú shàng bān."
+       "py": "Míngtiān shì Xīngqīliù, wǒ bú shàng bān."
       },
       {
        "ai": "问",
@@ -746,17 +746,17 @@
       {
        "k": "A",
        "han": "星期五",
-       "py": "xīngqīwǔ"
+       "py": "Xīngqīwǔ"
       },
       {
        "k": "B",
        "han": "星期六",
-       "py": "xīngqīliù"
+       "py": "Xīngqīliù"
       },
       {
        "k": "C",
        "han": "星期天",
-       "py": "xīngqītiān"
+       "py": "Xīngqītiān"
       }
      ],
      "dap": "B",
@@ -912,12 +912,12 @@
     {
      "k": "D",
      "han": "我星期一上班。",
-     "py": "Wǒ xīngqīyī shàng bān."
+     "py": "Wǒ Xīngqīyī shàng bān."
     },
     {
      "k": "E",
      "han": "明天星期六。",
-     "py": "Míngtiān xīngqīliù."
+     "py": "Míngtiān Xīngqīliù."
     },
     {
      "k": "F",
@@ -1089,7 +1089,7 @@
     {
      "ma": "d4-1",
      "han": "今天星期六，我休息，明天也休息。",
-     "py": "Jīntiān xīngqīliù, wǒ xiūxi, míngtiān yě xiūxi.",
+     "py": "Jīntiān Xīngqīliù, wǒ xiūxi, míngtiān yě xiūxi.",
      "dap": "B",
      "vi": "Hôm nay thứ bảy, tôi nghỉ, ngày mai cũng nghỉ.",
      "hoi": {

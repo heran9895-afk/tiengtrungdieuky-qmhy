@@ -45,7 +45,7 @@ CAU = [
  ['我有一件事想问你。', 'Wǒ yǒu yí jiàn shì xiǎng wèn nǐ.', 'Tôi có một việc muốn hỏi bạn.', 'luongTu'],
  ['明天上午你有时间吗？', 'Míngtiān shàngwǔ nǐ yǒu shíjiān ma?', 'Sáng mai bạn có thời gian không?', ''],
  ['我中午十二点半吃午饭。', "Wǒ zhōngwǔ shí'èr diǎn bàn chī wǔfàn.", 'Trưa 12 rưỡi tôi ăn cơm trưa.', ''],
- ['他们星期六下午去看电影。', 'Tāmen xīngqīliù xiàwǔ qù kàn diànyǐng.', 'Chiều thứ bảy họ đi xem phim.', ''],
+ ['他们星期六下午去看电影。', 'Tāmen Xīngqīliù xiàwǔ qù kàn diànyǐng.', 'Chiều thứ bảy họ đi xem phim.', ''],
  ['你想去哪儿看书？', 'Nǐ xiǎng qù nǎr kàn shū?', 'Bạn muốn đến đâu đọc sách?', ''],
  ['我明天去医院看奶奶。', 'Wǒ míngtiān qù yīyuàn kàn nǎinai.', 'Ngày mai tôi đến bệnh viện thăm bà.', ''],
 ]
@@ -53,7 +53,7 @@ CAU = [
 # ---------- Hỏi – đáp (ngoài bài khóa) ----------
 HD = [
  dict(hoi=L('现在几点？', 'Xiànzài jǐ diǎn?', 'Bây giờ là mấy giờ?'), dap=L('现在八点四十分。', 'Xiànzài bā diǎn sìshí fēn.', 'Bây giờ là 8 giờ 40 phút.'),
-      nhieu=[L('现在是星期六。', 'Xiànzài shì xīngqīliù.'), L('我今年二十岁。', 'Wǒ jīnnián èrshí suì.'), L('我在家学习。', 'Wǒ zài jiā xuéxí.')]),
+      nhieu=[L('现在是星期六。', 'Xiànzài shì Xīngqīliù.'), L('我今年二十岁。', 'Wǒ jīnnián èrshí suì.'), L('我在家学习。', 'Wǒ zài jiā xuéxí.')]),
  dict(hoi=L('你几点上课？', 'Nǐ jǐ diǎn shàng kè?', 'Mấy giờ bạn vào học?'), dap=L('我上午十点上课。', 'Wǒ shàngwǔ shí diǎn shàng kè.', 'Mình vào học lúc 10 giờ sáng.'),
       nhieu=[L('我有两节课。', 'Wǒ yǒu liǎng jié kè.'), L('我很喜欢上课。', 'Wǒ hěn xǐhuan shàng kè.'), L('我是学生。', 'Wǒ shì xuésheng.')]),
  dict(hoi=L('你几点下课？', 'Nǐ jǐ diǎn xià kè?', 'Mấy giờ bạn tan học?'), dap=L('我下午四点半下课。', 'Wǒ xiàwǔ sì diǎn bàn xià kè.', 'Mình 4 rưỡi chiều tan học.'),
@@ -63,7 +63,7 @@ HD = [
  dict(hoi=L('你们几点见？', 'Nǐmen jǐ diǎn jiàn?', 'Mấy giờ các bạn gặp nhau?'), dap=L('我们下午三点见。', 'Wǒmen xiàwǔ sān diǎn jiàn.', 'Chúng mình 3 giờ chiều gặp nhau.'),
       nhieu=[L('我们是同学。', 'Wǒmen shì tóngxué.'), L('我想去看电影。', 'Wǒ xiǎng qù kàn diànyǐng.'), L('我们很忙。', 'Wǒmen hěn máng.')]),
  dict(hoi=L('明天下午你有事吗？', 'Míngtiān xiàwǔ nǐ yǒu shì ma?', 'Chiều mai bạn có việc không?'), dap=L('没有什么事。', 'Méiyǒu shénme shì.', 'Không có việc gì.'),
-      nhieu=[L('明天星期六。', 'Míngtiān xīngqīliù.'), L('我想去看电影。', 'Wǒ xiǎng qù kàn diànyǐng.'), L('我很喜欢明天。', 'Wǒ hěn xǐhuan míngtiān.')]),
+      nhieu=[L('明天星期六。', 'Míngtiān Xīngqīliù.'), L('我想去看电影。', 'Wǒ xiǎng qù kàn diànyǐng.'), L('我很喜欢明天。', 'Wǒ hěn xǐhuan míngtiān.')]),
  dict(hoi=L('你喜欢看什么电影？', 'Nǐ xǐhuan kàn shénme diànyǐng?', 'Bạn thích xem phim gì?'), dap=L('我喜欢看中国电影。', 'Wǒ xǐhuan kàn Zhōngguó diànyǐng.', 'Mình thích xem phim Trung Quốc.'),
       nhieu=[L('电影院很大。', 'Diànyǐngyuàn hěn dà.'), L('我想去电影院。', 'Wǒ xiǎng qù diànyǐngyuàn.'), L('我没有时间。', 'Wǒ méiyǒu shíjiān.')]),
  dict(hoi=L('你去哪儿？', 'Nǐ qù nǎr?', 'Bạn đi đâu?'), dap=L('我去医院看医生。', 'Wǒ qù yīyuàn kàn yīshēng.', 'Mình đến bệnh viện khám bác sĩ.'),
@@ -79,7 +79,7 @@ HT = [
  dict(ten='Hỏi giờ học', luot=[L('你明天几点上课？', 'Nǐ míngtiān jǐ diǎn shàng kè?', 'Ngày mai mấy giờ bạn vào học?'),
       L('我上午十点上课。你呢？', 'Wǒ shàngwǔ shí diǎn shàng kè. Nǐ ne?', 'Mình 10 giờ sáng vào học. Còn bạn?'),
       L('我下午两点上课。', 'Wǒ xiàwǔ liǎng diǎn shàng kè.', 'Mình 2 giờ chiều vào học.')],
-      nhieu={1: [L('我很喜欢汉语课。', 'Wǒ hěn xǐhuan Hànyǔ kè.'), L('明天星期六。', 'Míngtiān xīngqīliù.'), L('我在学校。', 'Wǒ zài xuéxiào.')],
+      nhieu={1: [L('我很喜欢汉语课。', 'Wǒ hěn xǐhuan Hànyǔ kè.'), L('明天星期六。', 'Míngtiān Xīngqīliù.'), L('我在学校。', 'Wǒ zài xuéxiào.')],
              2: [L('我想去超市。', 'Wǒ xiǎng qù chāoshì.'), L('我不想去。', 'Wǒ bù xiǎng qù.'), L('我是学生。', 'Wǒ shì xuésheng.')]}),
  dict(ten='Hẹn đi xem phim', luot=[L('下午我们去看电影吧。', 'Xiàwǔ wǒmen qù kàn diànyǐng ba.', 'Chiều chúng ta đi xem phim nhé.'),
       L('好，我们几点见？', 'Hǎo, wǒmen jǐ diǎn jiàn?', 'Được, mấy giờ chúng ta gặp nhau?'),

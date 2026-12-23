@@ -2574,7 +2574,7 @@
     ],
     [
      "明天星期六。",
-     "Míngtiān xīngqīliù.",
+     "Míngtiān Xīngqīliù.",
      ""
     ],
     [
@@ -2610,7 +2610,7 @@
     ],
     [
      "我喜欢星期六。",
-     "Wǒ xǐhuan xīngqīliù.",
+     "Wǒ xǐhuan Xīngqīliù.",
      ""
     ]
    ],
@@ -3677,11 +3677,11 @@
     "1": [
      {
       "han": "我喜欢星期六。",
-      "py": "Wǒ xǐhuan xīngqīliù."
+      "py": "Wǒ xǐhuan Xīngqīliù."
      },
      {
       "han": "我星期六很忙。",
-      "py": "Wǒ xīngqīliù hěn máng."
+      "py": "Wǒ Xīngqīliù hěn máng."
      },
      {
       "han": "我在学校。",
@@ -3916,7 +3916,7 @@
      },
      {
       "han": "我喜欢星期六。",
-      "py": "Wǒ xǐhuan xīngqīliù."
+      "py": "Wǒ xǐhuan Xīngqīliù."
      },
      {
       "han": "我在学校学习。",
@@ -3944,7 +3944,7 @@
      },
      {
       "han": "我喜欢星期六。",
-      "py": "Wǒ xǐhuan xīngqīliù."
+      "py": "Wǒ xǐhuan Xīngqīliù."
      },
      {
       "han": "我们去外边玩。",

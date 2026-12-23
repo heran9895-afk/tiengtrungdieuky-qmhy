@@ -440,7 +440,7 @@
       {
        "ai": "",
        "han": "今天是十月二十三号，星期五。",
-       "py": "Jīntiān shì shí yuè èrshísān hào, xīngqīwǔ."
+       "py": "Jīntiān shì shí yuè èrshísān hào, Xīngqīwǔ."
       },
       {
        "ai": "问",
@@ -452,17 +452,17 @@
       {
        "k": "A",
        "han": "星期四",
-       "py": "xīngqīsì"
+       "py": "Xīngqīsì"
       },
       {
        "k": "B",
        "han": "星期五",
-       "py": "xīngqīwǔ"
+       "py": "Xīngqīwǔ"
       },
       {
        "k": "C",
        "han": "星期六",
-       "py": "xīngqīliù"
+       "py": "Xīngqīliù"
       }
      ],
      "dap": "B",
@@ -475,7 +475,7 @@
       {
        "ai": "",
        "han": "明天是星期六，我去学校看书。",
-       "py": "Míngtiān shì xīngqīliù, wǒ qù xuéxiào kàn shū."
+       "py": "Míngtiān shì Xīngqīliù, wǒ qù xuéxiào kàn shū."
       },
       {
        "ai": "问",
@@ -677,7 +677,7 @@
     {
      "k": "C",
      "han": "今天星期三。",
-     "py": "Jīntiān xīngqīsān."
+     "py": "Jīntiān Xīngqīsān."
     },
     {
      "k": "D",

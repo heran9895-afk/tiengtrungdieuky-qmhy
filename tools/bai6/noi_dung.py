@@ -26,7 +26,7 @@ TU = [
  ('明天', 'míngtiān', 'danh từ', 'ngày mai', 'tuVung', 1,
   [('明天见', 'míngtiān jiàn'), ('明天星期几', 'míngtiān xīngqī jǐ'), ('明天休息', 'míngtiān xiūxi')],
   ('明天我休息，不上班。', 'Míngtiān wǒ xiūxi, bú shàng bān.', 'Ngày mai tôi nghỉ, không đi làm.', 'slide'),
-  ('明天是星期六，我们不上班。', 'Míngtiān shì xīngqīliù, wǒmen bú shàng bān.', 'Ngày mai là thứ bảy, chúng tôi không đi làm.', 'moi')),
+  ('明天是星期六，我们不上班。', 'Míngtiān shì Xīngqīliù, wǒmen bú shàng bān.', 'Ngày mai là thứ bảy, chúng tôi không đi làm.', 'moi')),
  ('去', 'qù', 'động từ', 'đi', 'tuVung', 1,
   [('去学汉语', 'qù xué Hànyǔ'), ('去上班', 'qù shàng bān'), ('去做饭', 'qù zuò fàn')],
   ('爸爸去上班了。', 'Bàba qù shàng bān le.', 'Bố đi làm rồi.', 'slide'),

@@ -121,7 +121,7 @@
    "Nghĩa tiếng Việt": "buổi chiều",
    "Cấp HSK": "1",
    "Thuận bút": "下午",
-   "Cụm từ": "今天下午 | jīntiān xiàwǔ\n明天下午 | míngtiān xiàwǔ\n星期六下午 | xīngqīliù xiàwǔ",
+   "Cụm từ": "今天下午 | jīntiān xiàwǔ\n明天下午 | míngtiān xiàwǔ\n星期六下午 | Xīngqīliù xiàwǔ",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：今天下午你去学校吗？\nB：不去，我明天下午去。",
@@ -352,7 +352,7 @@
    "Nghĩa tiếng Việt": "buổi sáng",
    "Cấp HSK": "1",
    "Thuận bút": "上",
-   "Cụm từ": "今天上午 | jīntiān shàngwǔ\n明天上午 | míngtiān shàngwǔ\n星期天上午 | xīngqītiān shàngwǔ",
+   "Cụm từ": "今天上午 | jīntiān shàngwǔ\n明天上午 | míngtiān shàngwǔ\n星期天上午 | Xīngqītiān shàngwǔ",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "明天上午我去学校。",
@@ -2572,7 +2572,7 @@
    "luot": [
     {
      "han": "今天星期六，我不去学校。下午，我想去商店买一个杯子。",
-     "py": "Jīntiān xīngqīliù, wǒ bú qù xuéxiào. Xiàwǔ, wǒ xiǎng qù shāngdiàn mǎi yí ge bēizi.",
+     "py": "Jīntiān Xīngqīliù, wǒ bú qù xuéxiào. Xiàwǔ, wǒ xiǎng qù shāngdiàn mǎi yí ge bēizi.",
      "viet": "Hôm nay thứ Bảy, tôi không đến trường. Buổi chiều, tôi muốn đến cửa hàng mua một cái cốc."
     },
     {

@@ -103,7 +103,7 @@ NGU_PHAP = [
    dict(noiDung='Phủ định: 不想 + ĐT (không muốn)',
     cum=[C('[不想:codinh]吃', 'bù xiǎng chī'), C('[不想:codinh]起床', 'bù xiǎng qǐ chuáng'), C('[不想:codinh]上班', 'bù xiǎng shàng bān')],
     viDu=[C('我[不想:codinh]吃米饭，我要吃包子。', 'Wǒ bù xiǎng chī mǐfàn, wǒ yào chī bāozi.', 'Tôi không muốn ăn cơm, tôi muốn ăn bánh bao.'),
-          C('今天星期天，我[不想:codinh]起床。', 'Jīntiān xīngqītiān, wǒ bù xiǎng qǐ chuáng.', 'Hôm nay chủ nhật, tôi không muốn dậy.')]),
+          C('今天星期天，我[不想:codinh]起床。', 'Jīntiān Xīngqītiān, wǒ bù xiǎng qǐ chuáng.', 'Hôm nay chủ nhật, tôi không muốn dậy.')]),
    dict(noiDung='不要 + DT: không cần · 不要 + ĐT: đừng…',
     cum=[C('[不要:codinh]你的钱', 'bú yào nǐ de qián'), C('[不要:codinh]买', 'bú yào mǎi'), C('[不要:codinh]和他玩', 'bú yào hé tā wán')],
     viDu=[C('他们[不要:codinh]你的钱。', 'Tāmen bú yào nǐ de qián.', 'Họ không cần tiền của bạn.'),

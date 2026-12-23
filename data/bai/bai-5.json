@@ -23,7 +23,7 @@
    "Nghĩa câu 1": "A: Hôm nay ngày mấy?\nB: Hôm nay ngày 8 tháng 9.",
    "Đọc câu 1": "assets/am/nam1/0aeb8a0ed9.mp3|assets/am/cau/415ceb7f11.mp3",
    "Câu 2": "今天星期日，我休息。",
-   "Pinyin câu 2": "Jīntiān xīngqīrì, wǒ xiūxi.",
+   "Pinyin câu 2": "Jīntiān Xīngqīrì, wǒ xiūxi.",
    "Nghĩa câu 2": "Hôm nay chủ nhật, tôi nghỉ.",
    "Đọc câu 2": "assets/am/cau/e4b2864438.mp3"
   },
@@ -99,7 +99,7 @@
    "Nghĩa tiếng Việt": "tuần; thứ (trong tuần)",
    "Cấp HSK": "1",
    "Thuận bút": "星期",
-   "Cụm từ": "星期几 | xīngqī jǐ\n这个星期 | zhè ge xīngqī\n星期一 | xīngqīyī",
+   "Cụm từ": "星期几 | xīngqī jǐ\n这个星期 | zhè ge xīngqī\n星期一 | Xīngqīyī",
    "Đọc từ": "assets/am/tu/9e71cf606e.mp3",
    "_nhom": "tuVung",
    "Câu 1": "昨天星期几？",
@@ -107,7 +107,7 @@
    "Nghĩa câu 1": "Hôm qua thứ mấy?",
    "Đọc câu 1": "assets/am/cau/cc48a3108c.mp3",
    "Câu 2": "这个星期一你忙吗？",
-   "Pinyin câu 2": "Zhè ge xīngqīyī nǐ máng ma?",
+   "Pinyin câu 2": "Zhè ge Xīngqīyī nǐ máng ma?",
    "Nghĩa câu 2": "Thứ hai tuần này bạn có bận không?",
    "Đọc câu 2": "assets/am/cau/504e6331ca.mp3"
   },
@@ -120,15 +120,15 @@
    "Nghĩa tiếng Việt": "chủ nhật",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "这个星期日 | zhè ge xīngqīrì\n星期日休息 | xīngqīrì xiūxi",
+   "Cụm từ": "这个星期日 | zhè ge Xīngqīrì\n星期日休息 | Xīngqīrì xiūxi",
    "Đọc từ": "assets/am/tu/67b19578d0.mp3",
    "_nhom": "tuVung",
    "Câu 1": "今天星期日，爸爸妈妈不工作。",
-   "Pinyin câu 1": "Jīntiān xīngqīrì, bàba māma bù gōngzuò.",
+   "Pinyin câu 1": "Jīntiān Xīngqīrì, bàba māma bù gōngzuò.",
    "Nghĩa câu 1": "Hôm nay chủ nhật, bố mẹ không làm việc.",
    "Đọc câu 1": "assets/am/cau/40f37d8157.mp3",
    "Câu 2": "这个星期日你想做什么？",
-   "Pinyin câu 2": "Zhè ge xīngqīrì nǐ xiǎng zuò shénme?",
+   "Pinyin câu 2": "Zhè ge Xīngqīrì nǐ xiǎng zuò shénme?",
    "Nghĩa câu 2": "Chủ nhật này bạn muốn làm gì?",
    "Đọc câu 2": "assets/am/cau/ea99aaa044.mp3"
   },
@@ -141,11 +141,11 @@
    "Nghĩa tiếng Việt": "chủ nhật (khẩu ngữ)",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "星期天休息 | xīngqītiān xiūxi\n这个星期天 | zhè ge xīngqītiān",
+   "Cụm từ": "星期天休息 | Xīngqītiān xiūxi\n这个星期天 | zhè ge Xīngqītiān",
    "Đọc từ": "assets/am/tu/2ff46ae697.mp3",
    "_nhom": "tuVung",
    "Câu 1": "你爸爸妈妈星期天休息吗？",
-   "Pinyin câu 1": "Nǐ bàba māma xīngqītiān xiūxi ma?",
+   "Pinyin câu 1": "Nǐ bàba māma Xīngqītiān xiūxi ma?",
    "Nghĩa câu 1": "Bố mẹ bạn chủ nhật có nghỉ không?",
    "Đọc câu 1": "assets/am/cau/61523a976c.mp3",
    "Câu 2": "星期天我也做饭。",
@@ -401,7 +401,7 @@
    "Nghĩa câu 1": "Máy tính của bạn mới thật!",
    "Đọc câu 1": "assets/am/cau/16ecf39a2d.mp3",
    "Câu 2": "今天是星期天，真高兴！",
-   "Pinyin câu 2": "Jīntiān shì xīngqītiān, zhēn gāoxìng!",
+   "Pinyin câu 2": "Jīntiān shì Xīngqītiān, zhēn gāoxìng!",
    "Nghĩa câu 2": "Hôm nay là chủ nhật, vui thật!",
    "Đọc câu 2": "assets/am/cau/9a291ba79d.mp3"
   },
@@ -523,7 +523,7 @@
    "Đọc từ": "assets/am/tu/8bcbd77d1f.mp3",
    "_nhom": "moRong",
    "Câu 1": "明天是二〇二四年八月十八号，星期天。",
-   "Pinyin câu 1": "Míngtiān shì èrlíng'èrsì nián bā yuè shíbā hào, xīngqītiān.",
+   "Pinyin câu 1": "Míngtiān shì èrlíng'èrsì nián bā yuè shíbā hào, Xīngqītiān.",
    "Nghĩa câu 1": "Ngày mai là chủ nhật, ngày 18 tháng 8 năm 2024.",
    "Đọc câu 1": "assets/am/cau/e597d90b28.mp3",
    "Câu 2": "明天我想休息。",
@@ -712,11 +712,11 @@
    "Đọc từ": "assets/am/tu/b4f0388f1e.mp3",
    "_nhom": "moRong",
    "Câu 1": "明天星期天，我们不去上班。",
-   "Pinyin câu 1": "Míngtiān xīngqītiān, wǒmen bú qù shàng bān.",
+   "Pinyin câu 1": "Míngtiān Xīngqītiān, wǒmen bú qù shàng bān.",
    "Nghĩa câu 1": "Mai chủ nhật, chúng tôi không đi làm.",
    "Đọc câu 1": "assets/am/cau/ff9cacf6f7.mp3",
    "Câu 2": "你爸爸妈妈星期天上班吗？",
-   "Pinyin câu 2": "Nǐ bàba māma xīngqītiān shàng bān ma?",
+   "Pinyin câu 2": "Nǐ bàba māma Xīngqītiān shàng bān ma?",
    "Nghĩa câu 2": "Bố mẹ bạn chủ nhật có đi làm không?",
    "Đọc câu 2": "assets/am/cau/84a2a48685.mp3"
   },
@@ -775,7 +775,7 @@
    "Đọc từ": "assets/am/tu/9302446f9b.mp3",
    "_nhom": "moRong",
    "Câu 1": "他星期六想去看老同学。",
-   "Pinyin câu 1": "Tā xīngqīliù xiǎng qù kàn lǎo tóngxué.",
+   "Pinyin câu 1": "Tā Xīngqīliù xiǎng qù kàn lǎo tóngxué.",
    "Nghĩa câu 1": "Thứ bảy anh ấy muốn đi thăm bạn học cũ.",
    "Đọc câu 1": "assets/am/cau/ee7cb07d5d.mp3",
    "Câu 2": "星期天我去看爷爷奶奶。",
@@ -1235,7 +1235,7 @@
      "viDu": [
       [
        "今天是二〇二五年五月一号，星期四。",
-       "Jīntiān shì èrlíng'èrwǔ nián wǔ yuè yī hào, xīngqīsì.",
+       "Jīntiān shì èrlíng'èrwǔ nián wǔ yuè yī hào, Xīngqīsì.",
        "",
        [
         [
@@ -1360,7 +1360,7 @@
      "cum": [
       [
        "星期一",
-       "xīngqīyī",
+       "Xīngqīyī",
        "thứ hai",
        [
         [
@@ -1375,7 +1375,7 @@
       ],
       [
        "星期三",
-       "xīngqīsān",
+       "Xīngqīsān",
        "thứ tư",
        [
         [
@@ -1390,7 +1390,7 @@
       ],
       [
        "星期六",
-       "xīngqīliù",
+       "Xīngqīliù",
        "thứ bảy",
        [
         [
@@ -1405,7 +1405,7 @@
       ],
       [
        "星期天",
-       "xīngqītiān",
+       "Xīngqītiān",
        "",
        [
         [
@@ -1482,7 +1482,7 @@
      "viDu": [
       [
        "明天星期三。",
-       "Míngtiān xīngqīsān.",
+       "Míngtiān Xīngqīsān.",
        "Ngày mai thứ tư.",
        [
         [
@@ -1507,7 +1507,7 @@
      "viDu": [
       [
        "今天不是星期日。",
-       "Jīntiān bú shì xīngqīrì.",
+       "Jīntiān bú shì Xīngqīrì.",
        "",
        [
         [
@@ -1607,7 +1607,7 @@
      "viDu": [
       [
        "我们星期天做饺子。",
-       "Wǒmen xīngqītiān zuò jiǎozi.",
+       "Wǒmen Xīngqītiān zuò jiǎozi.",
        "",
        [
         [
@@ -2410,7 +2410,7 @@
    "nhieu": [
     [
      "今天星期三。",
-     "Jīntiān xīngqīsān.",
+     "Jīntiān Xīngqīsān.",
      "",
      "assets/am/cau/a092287da0.mp3"
     ],
@@ -2438,7 +2438,7 @@
    ],
    "dap": [
     "今天星期五。",
-    "Jīntiān xīngqīwǔ.",
+    "Jīntiān Xīngqīwǔ.",
     "Hôm nay thứ sáu.",
     "assets/am/cau/87cde2bb77.mp3"
    ],
@@ -2451,7 +2451,7 @@
     ],
     [
      "我很喜欢星期五。",
-     "Wǒ hěn xǐhuan xīngqīwǔ.",
+     "Wǒ hěn xǐhuan Xīngqīwǔ.",
      "",
      "assets/am/cau/e74f64d5de.mp3"
     ],
@@ -2486,7 +2486,7 @@
     ],
     [
      "今天是星期三。",
-     "Jīntiān shì xīngqīsān.",
+     "Jīntiān shì Xīngqīsān.",
      "",
      "assets/am/cau/f888d6252c.mp3"
     ],
@@ -2502,13 +2502,13 @@
   {
    "hoi": [
     "你星期天休息吗？",
-    "Nǐ xīngqītiān xiūxi ma?",
+    "Nǐ Xīngqītiān xiūxi ma?",
     "Chủ nhật bạn có nghỉ không?",
     "assets/am/nam1/70a043e1de.mp3"
    ],
    "dap": [
     "休息，星期天我不上班。",
-    "Xiūxi, xīngqītiān wǒ bú shàng bān.",
+    "Xiūxi, Xīngqītiān wǒ bú shàng bān.",
     "Nghỉ, chủ nhật mình không đi làm.",
     "assets/am/cau/f979d7063c.mp3"
    ],
@@ -2521,7 +2521,7 @@
     ],
     [
      "今天星期天。",
-     "Jīntiān xīngqītiān.",
+     "Jīntiān Xīngqītiān.",
      "",
      "assets/am/cau/5712c0c469.mp3"
     ],
@@ -2543,7 +2543,7 @@
    ],
    "dap": [
     "不上班，今天星期日。",
-    "Bú shàng bān, jīntiān xīngqīrì.",
+    "Bú shàng bān, jīntiān Xīngqīrì.",
     "Không đi làm, hôm nay chủ nhật.",
     "assets/am/cau/1e9e5613a2.mp3"
    ],
@@ -2924,7 +2924,7 @@
    ],
    "dap": [
     "休息，今天星期日。",
-    "Xiūxi, jīntiān xīngqīrì.",
+    "Xiūxi, jīntiān Xīngqīrì.",
     "Có nghỉ, hôm nay chủ nhật.",
     "assets/am/cau/efe67b77bc.mp3"
    ],
@@ -2967,7 +2967,7 @@
    "nhieu": [
     [
      "他星期天也做饭。",
-     "Tā xīngqītiān yě zuò fàn.",
+     "Tā Xīngqītiān yě zuò fàn.",
      "",
      "assets/am/cau/dd23d50dbf.mp3"
     ],
@@ -2990,13 +2990,13 @@
   {
    "hoi": [
     "杨同乐星期天做饭吗？",
-    "Yáng Tónglè xīngqītiān zuò fàn ma?",
+    "Yáng Tónglè Xīngqītiān zuò fàn ma?",
     "Chủ nhật Dương Đồng Lạc có nấu cơm không?",
     "assets/am/nam1/2b6e4e85c5.mp3"
    ],
    "dap": [
     "做，星期天他也做饭。",
-    "Zuò, xīngqītiān tā yě zuò fàn.",
+    "Zuò, Xīngqītiān tā yě zuò fàn.",
     "Có, chủ nhật anh ấy cũng nấu cơm.",
     "assets/am/cau/09f5128367.mp3"
    ],
@@ -3009,7 +3009,7 @@
     ],
     [
      "今天星期天。",
-     "Jīntiān xīngqītiān.",
+     "Jīntiān Xīngqītiān.",
      "",
      "assets/am/cau/5712c0c469.mp3"
     ],
@@ -3135,7 +3135,7 @@
  "cauLuyen": [
   {
    "han": "今天十月二十二号，星期三。",
-   "py": "Jīntiān shí yuè èrshí'èr hào, xīngqīsān.",
+   "py": "Jīntiān shí yuè èrshí'èr hào, Xīngqīsān.",
    "viet": "Hôm nay thứ tư, ngày 22 tháng 10.",
    "tu": [
     "今天",
@@ -3195,7 +3195,7 @@
   },
   {
    "han": "昨天星期六，今天星期日。",
-   "py": "Zuótiān xīngqīliù, jīntiān xīngqīrì.",
+   "py": "Zuótiān Xīngqīliù, jīntiān Xīngqīrì.",
    "viet": "Hôm qua thứ bảy, hôm nay chủ nhật.",
    "tu": [
     "今天",
@@ -3209,7 +3209,7 @@
   },
   {
    "han": "明天不是星期天，是星期一。",
-   "py": "Míngtiān bú shì xīngqītiān, shì xīngqīyī.",
+   "py": "Míngtiān bú shì Xīngqītiān, shì Xīngqīyī.",
    "viet": "Ngày mai không phải chủ nhật, là thứ hai.",
    "tu": [
     "星期",
@@ -3262,7 +3262,7 @@
   },
   {
    "han": "爸爸星期六也上班。",
-   "py": "Bàba xīngqīliù yě shàng bān.",
+   "py": "Bàba Xīngqīliù yě shàng bān.",
    "viet": "Bố thứ bảy cũng đi làm.",
    "tu": [
     "星期",
@@ -3295,7 +3295,7 @@
   },
   {
    "han": "你们星期六上班吗？",
-   "py": "Nǐmen xīngqīliù shàng bān ma?",
+   "py": "Nǐmen Xīngqīliù shàng bān ma?",
    "viet": "Thứ bảy các bạn có đi làm không?",
    "tu": [
     "星期",
@@ -3677,7 +3677,7 @@
   },
   {
    "han": "今天星期日，刘明休息。",
-   "py": "Jīntiān xīngqīrì, Liú Míng xiūxi.",
+   "py": "Jīntiān Xīngqīrì, Liú Míng xiūxi.",
    "viet": "Hôm nay chủ nhật, Lưu Minh nghỉ.",
    "tu": [
     "今天",
@@ -3788,7 +3788,7 @@
      },
      {
       "han": "今天星期三。",
-      "py": "Jīntiān xīngqīsān.",
+      "py": "Jīntiān Xīngqīsān.",
       "doc": "assets/am/cau/a092287da0.mp3"
      },
      {
@@ -3810,7 +3810,7 @@
      },
      {
       "han": "明天星期五。",
-      "py": "Míngtiān xīngqīwǔ.",
+      "py": "Míngtiān Xīngqīwǔ.",
       "doc": "assets/am/nam1/a4cd66aebe.mp3"
      }
     ]
@@ -3848,7 +3848,7 @@
      },
      {
       "han": "今天星期天。",
-      "py": "Jīntiān xīngqītiān.",
+      "py": "Jīntiān Xīngqītiān.",
       "doc": "assets/am/cau/5712c0c469.mp3"
      },
      {
@@ -3948,7 +3948,7 @@
     },
     {
      "han": "会，我妈妈星期天包饺子，我也包。",
-     "py": "Huì, wǒ māma xīngqītiān bāo jiǎozi, wǒ yě bāo.",
+     "py": "Huì, wǒ māma Xīngqītiān bāo jiǎozi, wǒ yě bāo.",
      "viet": "Biết, chủ nhật mẹ mình gói sủi cảo, mình cũng gói."
     },
     {
@@ -3965,7 +3965,7 @@
      },
      {
       "han": "今天星期天。",
-      "py": "Jīntiān xīngqītiān."
+      "py": "Jīntiān Xīngqītiān."
      },
      {
       "han": "我是学生。",
@@ -4021,7 +4021,7 @@
     "1": [
      {
       "han": "今天星期日。",
-      "py": "Jīntiān xīngqīrì.",
+      "py": "Jīntiān Xīngqīrì.",
       "doc": "assets/am/nu3/56f627d24d.mp3"
      },
      {
@@ -4165,7 +4165,7 @@
      },
      {
       "han": "今天星期日。",
-      "py": "Jīntiān xīngqīrì.",
+      "py": "Jīntiān Xīngqīrì.",
       "doc": "assets/am/nam3/56f627d24d.mp3"
      }
     ],
@@ -4473,7 +4473,7 @@
     "dang": "hoi",
     "dd": "nt-hoi",
     "dap": "今天星期日。",
-    "pyDap": "Jīntiān xīngqīrì.",
+    "pyDap": "Jīntiān Xīngqīrì.",
     "hoi": "今天星期几？",
     "pyHoi": "Jīntiān xīngqī jǐ?",
     "nhieu": [
@@ -4490,7 +4490,7 @@
     "dang": "chon",
     "dd": "nt-thu",
     "cau": "今天星期＿。",
-    "py": "Jīntiān xīngqīyī.",
+    "py": "Jīntiān Xīngqīyī.",
     "nghia": "Hôm nay thứ hai.",
     "dap": "一",
     "nhieu": [
@@ -4510,7 +4510,7 @@
     "dung": false,
     "gt": "Chủ nhật là **星期日 / 星期天**, không nói 星期七.",
     "sua": "今天星期日。",
-    "pySua": "Jīntiān xīngqīrì.",
+    "pySua": "Jīntiān Xīngqīrì.",
     "nguon": "lưu ý thẻ",
     "doc": "assets/am/cau/56f627d24d.mp3"
    },
@@ -4520,7 +4520,7 @@
     "dang": "chon",
     "dd": "nt-thu",
     "cau": "明天星期＿，我们不上班。",
-    "py": "Míngtiān xīngqītiān, wǒmen bú shàng bān.",
+    "py": "Míngtiān Xīngqītiān, wǒmen bú shàng bān.",
     "nghia": "Mai chủ nhật, chúng tôi không đi làm.",
     "dap": "天",
     "nhieu": [
@@ -4593,7 +4593,7 @@
     "dang": "dungSai",
     "dd": "vn-kd",
     "cau": "今天星期六。",
-    "py": "Jīntiān xīngqīliù.",
+    "py": "Jīntiān Xīngqīliù.",
     "dung": true,
     "gt": "Vị ngữ là thứ: **không cần 是**.",
     "doc": "assets/am/cau/112d7422eb.mp3"
@@ -4615,7 +4615,7 @@
     "dang": "xep",
     "dd": "vn-kd",
     "cau": "今天九月八号，星期日。",
-    "py": "Jīntiān jiǔ yuè bā hào, xīngqīrì.",
+    "py": "Jīntiān jiǔ yuè bā hào, Xīngqīrì.",
     "nghia": "Hôm nay chủ nhật, ngày 8 tháng 9.",
     "khoi": [
      "今天",
@@ -4638,7 +4638,7 @@
     "dang": "chon",
     "dd": "vn-pd",
     "cau": "今天＿星期日，今天星期六。",
-    "py": "Jīntiān bú shì xīngqīrì, jīntiān xīngqīliù.",
+    "py": "Jīntiān bú shì Xīngqīrì, jīntiān Xīngqīliù.",
     "nghia": "Hôm nay không phải chủ nhật, hôm nay thứ bảy.",
     "dap": "不是",
     "nhieu": [
@@ -4654,11 +4654,11 @@
     "dang": "dungSai",
     "dd": "vn-pd",
     "cau": "明天不星期天。",
-    "py": "Míngtiān bù xīngqītiān.",
+    "py": "Míngtiān bù Xīngqītiān.",
     "dung": false,
     "gt": "Phủ định **phải có 是**: 不是星期天.",
     "sua": "明天不是星期天。",
-    "pySua": "Míngtiān bú shì xīngqītiān.",
+    "pySua": "Míngtiān bú shì Xīngqītiān.",
     "nguon": "lưu ý thẻ",
     "doc": "assets/am/cau/daa4f44bcd.mp3"
    },
@@ -4730,7 +4730,7 @@
     "dang": "xep",
     "dd": "tn-sau",
     "cau": "我们星期天做饺子。",
-    "py": "Wǒmen xīngqītiān zuò jiǎozi.",
+    "py": "Wǒmen Xīngqītiān zuò jiǎozi.",
     "nghia": "Chủ nhật chúng tôi làm sủi cảo.",
     "khoi": [
      "我们",
@@ -4752,7 +4752,7 @@
     "dang": "dungSai",
     "dd": "tn-sau",
     "cau": "杨同乐星期天也做饭。",
-    "py": "Yáng Tónglè xīngqītiān yě zuò fàn.",
+    "py": "Yáng Tónglè Xīngqītiān yě zuò fàn.",
     "dung": true,
     "gt": "Thời gian đứng **sau chủ ngữ, trước động từ**.",
     "doc": "assets/am/cau/ae8a0fc765.mp3"
@@ -4777,11 +4777,11 @@
     "dang": "dungSai",
     "dd": "tn-cuoi",
     "cau": "我们做饺子星期天。",
-    "py": "Wǒmen zuò jiǎozi xīngqītiān.",
+    "py": "Wǒmen zuò jiǎozi Xīngqītiān.",
     "dung": false,
     "gt": "Thời gian phải đứng **trước động từ**.",
     "sua": "我们星期天做饺子。",
-    "pySua": "Wǒmen xīngqītiān zuò jiǎozi.",
+    "pySua": "Wǒmen Xīngqītiān zuò jiǎozi.",
     "nguon": "lưu ý thẻ",
     "doc": "assets/am/cau/9ec79c37a0.mp3"
    },

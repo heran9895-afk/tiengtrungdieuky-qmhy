@@ -48,11 +48,11 @@ THEM = {
  'n1': [N1('n1-4', '饺子', 'jiǎozi', ['b5-banh-mi', 'b5-goi-sui-cao', 'b5-mi'], 'B', 'sủi cảo'),
         N1('n1-5', '休息', 'xiūxi', ['b5-nau-an', 'b5-may-tinh', 'b5-nghi-ngoi'], 'C', 'nghỉ ngơi')],
  'n2': [N2('n2-4', '你喜欢吃什么？', 'Nǐ xǐhuan chī shénme?', [('我喜欢吃面条儿。', 'Wǒ xǐhuan chī miàntiáor.'), ('今天星期二。', 'Jīntiān xīngqī’èr.'), ('我今天休息。', 'Wǒ jīntiān xiūxi.')], 'A', 'Bạn thích ăn gì?'),
-        N2('n2-5', '你的生日是几月几号？', 'Nǐ de shēngrì shì jǐ yuè jǐ hào?', [('今天星期六。', 'Jīntiān xīngqīliù.'), ('我的生日是五月八号。', 'Wǒ de shēngrì shì wǔyuè bā hào.'), ('我今年八岁。', 'Wǒ jīnnián bā suì.')], 'B', 'Sinh nhật bạn là ngày mấy tháng mấy?')],
+        N2('n2-5', '你的生日是几月几号？', 'Nǐ de shēngrì shì jǐ yuè jǐ hào?', [('今天星期六。', 'Jīntiān Xīngqīliù.'), ('我的生日是五月八号。', 'Wǒ de shēngrì shì wǔyuè bā hào.'), ('我今年八岁。', 'Wǒ jīnnián bā suì.')], 'B', 'Sinh nhật bạn là ngày mấy tháng mấy?')],
  'anh3': ['b5-sinh-nhat', 'b5-banh-mi'],
  'n3': [N3('n3-4', ('今天是你的生日吗？', 'Jīntiān shì nǐ de shēngrì ma?'), ('对，今天我二十岁。', 'Duì, jīntiān wǒ èrshí suì.'), 'E', 'Nam: Hôm nay là sinh nhật bạn à? — Nữ: Đúng, hôm nay mình tròn hai mươi tuổi.'),
         N3('n3-5', ('这是什么？', 'Zhè shì shénme?'), ('是面包，很好吃。', 'Shì miànbāo, hěn hǎochī.'), 'F', 'Nam: Đây là gì? — Nữ: Là bánh mì, ngon lắm.')],
- 'n4': [N4('n4-4', ('明天是星期六，我不上班。', 'Míngtiān shì xīngqīliù, wǒ bú shàng bān.'), ('明天星期几？', 'Míngtiān xīngqī jǐ?'), [('星期五', 'xīngqīwǔ'), ('星期六', 'xīngqīliù'), ('星期天', 'xīngqītiān')], 'B', 'Ngày mai là thứ Bảy, tôi không đi làm. — Hỏi: Ngày mai là thứ mấy?'),
+ 'n4': [N4('n4-4', ('明天是星期六，我不上班。', 'Míngtiān shì Xīngqīliù, wǒ bú shàng bān.'), ('明天星期几？', 'Míngtiān xīngqī jǐ?'), [('星期五', 'Xīngqīwǔ'), ('星期六', 'Xīngqīliù'), ('星期天', 'Xīngqītiān')], 'B', 'Ngày mai là thứ Bảy, tôi không đi làm. — Hỏi: Ngày mai là thứ mấy?'),
         N4('n4-5', ('这是我妈妈做的面包，很好吃。', 'Zhè shì wǒ māma zuò de miànbāo, hěn hǎochī.'), ('什么很好吃？', 'Shénme hěn hǎochī?'), [('面包', 'miànbāo'), ('包子', 'bāozi'), ('面条儿', 'miàntiáor')], 'A', 'Đây là bánh mì mẹ tôi làm, rất ngon. — Hỏi: Cái gì rất ngon?')],
  'd4': [D4('d4-5', ('王一飞今天上班，明天休息。', 'Wáng Yīfēi jīntiān shàng bān, míngtiān xiūxi.'), ('王一飞哪天休息？', 'Wáng Yīfēi nǎ tiān xiūxi?'), [('昨天', 'zuótiān'), ('今天', 'jīntiān'), ('明天', 'míngtiān')], 'C', 'Vương Nhất Phi hôm nay đi làm, ngày mai nghỉ.')]},
 6: {

@@ -119,8 +119,8 @@ BAI += [
     C('d2-3', '你会做饭吗？', 'Nǐ huì zuò fàn ma?', 'A', 'Bạn có biết nấu cơm không?'),
     C('d2-4', '这些包子好吃吗？', 'Zhèxiē bāozi hǎochī ma?', 'F', 'Mấy cái bánh bao này có ngon không?'),
     C('d2-5', '你哪天上班？', 'Nǐ nǎ tiān shàng bān?', 'C', 'Bạn đi làm vào hôm nào?')],
-    luaChon=[L('A', '会，我会做面条儿。', 'Huì, wǒ huì zuò miàntiáor.'), L('B', '今天十一月五号。', 'Jīntiān shíyī yuè wǔ hào.'), L('C', '我星期一上班。', 'Wǒ xīngqīyī shàng bān.'),
-             L('D', '明天星期六。', 'Míngtiān xīngqīliù.'), L('E', '我昨天休息。', 'Wǒ zuótiān xiūxi.'), L('F', '真好吃！', 'Zhēn hǎochī!')]),
+    luaChon=[L('A', '会，我会做面条儿。', 'Huì, wǒ huì zuò miàntiáor.'), L('B', '今天十一月五号。', 'Jīntiān shíyī yuè wǔ hào.'), L('C', '我星期一上班。', 'Wǒ Xīngqīyī shàng bān.'),
+             L('D', '明天星期六。', 'Míngtiān Xīngqīliù.'), L('E', '我昨天休息。', 'Wǒ zuótiān xiūxi.'), L('F', '真好吃！', 'Zhēn hǎochī!')]),
   phan(P_D3, 'doc-dien', [
     C('d3-1', '这（　）饺子是我妈妈做的。', 'Zhè (　) jiǎozi shì wǒ māma zuò de.', 'C', 'Mấy cái sủi cảo này là mẹ tôi làm.'),
     C('d3-2', '我有一（　）新电脑。', 'Wǒ yǒu yì (　) xīn diànnǎo.', 'E', 'Tôi có một chiếc máy tính mới.'),
@@ -129,7 +129,7 @@ BAI += [
     C('d3-5', '这个面包（　）好吃！', 'Zhè ge miànbāo (　) hǎochī!', 'B', 'Cái bánh mì này ngon thật!')],
     luaChon=[L('A', '会', 'huì'), L('B', '真', 'zhēn'), L('C', '些', 'xiē'), L('D', '号', 'hào'), L('E', '台', 'tái'), L('F', '天', 'tiān')]),
   phan(P_D4, 'doc-hoi', [
-    C('d4-1', '今天星期六，我休息，明天也休息。', 'Jīntiān xīngqīliù, wǒ xiūxi, míngtiān yě xiūxi.', 'B', 'Hôm nay thứ bảy, tôi nghỉ, ngày mai cũng nghỉ.',
+    C('d4-1', '今天星期六，我休息，明天也休息。', 'Jīntiān Xīngqīliù, wǒ xiūxi, míngtiān yě xiūxi.', 'B', 'Hôm nay thứ bảy, tôi nghỉ, ngày mai cũng nghỉ.',
       hoi={'han': '他明天：', 'py': 'Tā míngtiān:'}, pa=[L('A', '上班', 'shàng bān'), L('B', '休息', 'xiūxi'), L('C', '做饭', 'zuò fàn')]),
     C('d4-2', '我的生日是五月二十号。', 'Wǒ de shēngrì shì wǔ yuè èrshí hào.', 'B', 'Sinh nhật tôi là ngày 20 tháng 5.',
       hoi={'han': '他的生日是：', 'py': 'Tā de shēngrì shì:'}, pa=[L('A', '五月十二号', 'wǔ yuè shí\'èr hào'), L('B', '五月二十号', 'wǔ yuè èrshí hào'), L('C', '十二月五号', 'shí\'èr yuè wǔ hào')]),
@@ -181,17 +181,17 @@ NGHE = {
     N1('n1-2', '新电脑', 'xīn diànnǎo', [T('A', 'b5-sinh-nhat', 'Bánh sinh nhật'), T('B', 'b5-banh-bao', 'Bánh bao'), T('C', 'b5-may-tinh', 'Máy tính xách tay')], 'C', 'máy tính mới'),
     N1('n1-3', '做饭', 'zuò fàn', [T('A', 'b5-nau-an', 'Nấu ăn trong bếp'), T('B', 'b5-nghi-ngoi', 'Nằm nghỉ trên sofa'), T('C', 'b4-dong-nghiep', 'Làm việc ở văn phòng')], 'A', 'nấu cơm')]),
   phan(P_N2, 'nghe', [
-    N2('n2-1', '今天几号？', 'Jīntiān jǐ hào?', [L('A', '星期三', 'xīngqīsān'), L('B', '十五号', 'shíwǔ hào'), L('C', '三个', 'sān ge')], 'B', 'Hôm nay ngày mấy?'),
+    N2('n2-1', '今天几号？', 'Jīntiān jǐ hào?', [L('A', '星期三', 'Xīngqīsān'), L('B', '十五号', 'shíwǔ hào'), L('C', '三个', 'sān ge')], 'B', 'Hôm nay ngày mấy?'),
     N2('n2-2', '你会做饭吗？', 'Nǐ huì zuò fàn ma?', [L('A', '会，我会做饺子。', 'Huì, wǒ huì zuò jiǎozi.'), L('B', '我很喜欢。', 'Wǒ hěn xǐhuan.'), L('C', '今天是我的生日。', 'Jīntiān shì wǒ de shēngrì.')], 'A', 'Bạn có biết nấu cơm không?'),
-    N2('n2-3', '明天星期几？', 'Míngtiān xīngqī jǐ?', [L('A', '星期五', 'xīngqīwǔ'), L('B', '五月', 'wǔ yuè'), L('C', '五个', 'wǔ ge')], 'A', 'Ngày mai thứ mấy?')]),
+    N2('n2-3', '明天星期几？', 'Míngtiān xīngqī jǐ?', [L('A', '星期五', 'Xīngqīwǔ'), L('B', '五月', 'wǔ yuè'), L('C', '五个', 'wǔ ge')], 'A', 'Ngày mai thứ mấy?')]),
   phan(P_N3, 'tranh', [
     N3('n3-1', ('这是你的新电脑吗？', 'Zhè shì nǐ de xīn diànnǎo ma?'), ('对，是新的。', 'Duì, shì xīn de.'), 'C', 'A: Đây là máy tính mới của bạn à? — B: Đúng, máy mới.'),
     N3('n3-2', ('今天你上班吗？', 'Jīntiān nǐ shàng bān ma?'), ('不上班，我今天休息。', 'Bú shàng bān, wǒ jīntiān xiūxi.'), 'A', 'A: Hôm nay bạn có đi làm không? — B: Không, hôm nay tôi nghỉ.'),
     N3('n3-3', ('这些包子真好吃！', 'Zhèxiē bāozi zhēn hǎochī!'), ('是我做的。', 'Shì wǒ zuò de.'), 'D', 'A: Mấy cái bánh bao này ngon thật! — B: Tôi làm đấy.')],
     anh=[T('A', 'b5-nghi-ngoi', 'Nằm nghỉ trên sofa'), T('B', 'b5-sinh-nhat', 'Bánh sinh nhật'), T('C', 'b5-may-tinh', 'Máy tính xách tay'), T('D', 'b5-banh-bao', 'Bánh bao')]),
   phan(P_N4, 'nghe', [
-    N4('n4-1', ('今天是十月一号，星期三。', 'Jīntiān shì shí yuè yī hào, xīngqīsān.'), ('今天星期几？', 'Jīntiān xīngqī jǐ?'),
-       [L('A', '星期一', 'xīngqīyī'), L('B', '星期三', 'xīngqīsān'), L('C', '星期天', 'xīngqītiān')], 'B', 'Hôm nay là ngày 1 tháng 10, thứ Tư. — Hỏi: Hôm nay thứ mấy?'),
+    N4('n4-1', ('今天是十月一号，星期三。', 'Jīntiān shì shí yuè yī hào, Xīngqīsān.'), ('今天星期几？', 'Jīntiān xīngqī jǐ?'),
+       [L('A', '星期一', 'Xīngqīyī'), L('B', '星期三', 'Xīngqīsān'), L('C', '星期天', 'Xīngqītiān')], 'B', 'Hôm nay là ngày 1 tháng 10, thứ Tư. — Hỏi: Hôm nay thứ mấy?'),
     N4('n4-2', ('我妈妈会做面条儿，不会做饺子。', 'Wǒ māma huì zuò miàntiáor, bú huì zuò jiǎozi.'), ('他妈妈会做什么？', 'Tā māma huì zuò shénme?'),
        [L('A', '饺子', 'jiǎozi'), L('B', '面包', 'miànbāo'), L('C', '面条儿', 'miàntiáor')], 'C', 'Mẹ tôi biết làm mì, không biết làm sủi cảo. — Hỏi: Mẹ anh ấy biết làm gì?'),
     N4('n4-3', ('昨天是我的生日，我很高兴。', 'Zuótiān shì wǒ de shēngrì, wǒ hěn gāoxìng.'), ('他的生日是哪天？', 'Tā de shēngrì shì nǎ tiān?'),

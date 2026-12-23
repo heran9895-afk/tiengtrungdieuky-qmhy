@@ -86,7 +86,7 @@
    "Nghĩa câu 1": "Ngày mai tôi nghỉ, không đi làm.",
    "Đọc câu 1": "",
    "Câu 2": "明天是星期六，我们不上班。",
-   "Pinyin câu 2": "Míngtiān shì xīngqīliù, wǒmen bú shàng bān.",
+   "Pinyin câu 2": "Míngtiān shì Xīngqīliù, wǒmen bú shàng bān.",
    "Nghĩa câu 2": "Ngày mai là thứ bảy, chúng tôi không đi làm.",
    "Đọc câu 2": ""
   },
@@ -3230,7 +3230,7 @@
    "nhieu": [
     [
      "明天星期六。",
-     "Míngtiān xīngqīliù.",
+     "Míngtiān Xīngqīliù.",
      ""
     ],
     [
@@ -3297,7 +3297,7 @@
     ],
     [
      "我星期天去超市。",
-     "Wǒ xīngqītiān qù chāoshì.",
+     "Wǒ Xīngqītiān qù chāoshì.",
      ""
     ],
     [
@@ -3577,7 +3577,7 @@
     ],
     [
      "明天星期六。",
-     "Míngtiān xīngqīliù.",
+     "Míngtiān Xīngqīliù.",
      ""
     ],
     [
@@ -3624,7 +3624,7 @@
   {
    "hoi": [
     "他们星期天去哪儿吃晚饭？",
-    "Tāmen xīngqītiān qù nǎr chī wǎnfàn?",
+    "Tāmen Xīngqītiān qù nǎr chī wǎnfàn?",
     "Chủ nhật họ đi đâu ăn tối?",
     "assets/am/nam1/62b6c45d64.mp3"
    ],
@@ -3636,7 +3636,7 @@
    "nhieu": [
     [
      "他们星期天休息。",
-     "Tāmen xīngqītiān xiūxi.",
+     "Tāmen Xīngqītiān xiūxi.",
      ""
     ],
     [
@@ -4168,7 +4168,7 @@
   },
   {
    "han": "明天星期六，我想去超市买东西。",
-   "py": "Míngtiān xīngqīliù, wǒ xiǎng qù chāoshì mǎi dōngxi.",
+   "py": "Míngtiān Xīngqīliù, wǒ xiǎng qù chāoshì mǎi dōngxi.",
    "viet": "Ngày mai thứ bảy, tôi muốn đi siêu thị mua đồ.",
    "tu": [
     "明天",
@@ -4382,7 +4382,7 @@
      },
      {
       "han": "明天星期六。",
-      "py": "Míngtiān xīngqīliù."
+      "py": "Míngtiān Xīngqīliù."
      }
     ]
    },
@@ -4417,7 +4417,7 @@
      },
      {
       "han": "明天星期六。",
-      "py": "Míngtiān xīngqīliù."
+      "py": "Míngtiān Xīngqīliù."
      },
      {
       "han": "我是学生。",
@@ -4528,7 +4528,7 @@
      },
      {
       "han": "明天星期六。",
-      "py": "Míngtiān xīngqīliù."
+      "py": "Míngtiān Xīngqīliù."
      }
     ]
    },

@@ -2255,7 +2255,7 @@
       ],
       [
        "今天星期天，我不想起床。",
-       "Jīntiān xīngqītiān, wǒ bù xiǎng qǐ chuáng.",
+       "Jīntiān Xīngqītiān, wǒ bù xiǎng qǐ chuáng.",
        "Hôm nay chủ nhật, tôi không muốn dậy.",
        [
         [
@@ -4621,11 +4621,11 @@
     "dang": "dungSai",
     "dd": "ya-buxiang",
     "cau": "今天星期天，我不要起床。",
-    "py": "Jīntiān xīngqītiān, wǒ bú yào qǐ chuáng.",
+    "py": "Jīntiān Xīngqītiān, wǒ bú yào qǐ chuáng.",
     "dung": false,
     "gt": "\"Không muốn dậy\" dùng **不想**; 不要 + ĐT là \"đừng\".",
     "sua": "今天星期天，我不想起床。",
-    "pySua": "Jīntiān xīngqītiān, wǒ bù xiǎng qǐ chuáng.",
+    "pySua": "Jīntiān Xīngqītiān, wǒ bù xiǎng qǐ chuáng.",
     "nguon": "lưu ý thẻ"
    },
    {

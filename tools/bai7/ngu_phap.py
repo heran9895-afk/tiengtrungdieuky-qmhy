@@ -38,7 +38,7 @@ NGU_PHAP = [
   giaiThich='**前** là **"trước"**, **后** là **"sau"**, đặt **sau danh từ, thời điểm hoặc cụm động từ**: **超市前** (trước siêu thị), **下午三点后** (sau 3 giờ chiều), **吃饭前** (trước khi ăn cơm), **买东西后** (sau khi mua đồ). Khoảng thời gian + 后 nghĩa là "… nữa": **十分钟后** = 10 phút nữa.',
   y=[
    dict(noiDung='Nơi chốn / thời điểm + 前 · 后',
-    cum=[['超市前', 'chāoshì qián', '', S(('超市', 'dt'), ('前', 'codinh'))], ['饭店后', 'fàndiàn hòu', '', S(('饭店', 'dt'), ('后', 'codinh'))], ['星期六前', 'xīngqīliù qián', '', S(('星期六', 'dt'), ('前', 'codinh'))],
+    cum=[['超市前', 'chāoshì qián', '', S(('超市', 'dt'), ('前', 'codinh'))], ['饭店后', 'fàndiàn hòu', '', S(('饭店', 'dt'), ('后', 'codinh'))], ['星期六前', 'Xīngqīliù qián', '', S(('星期六', 'dt'), ('前', 'codinh'))],
          ['下午三点后', 'xiàwǔ sān diǎn hòu', '', S(('下午三点', 'dt'), ('后', 'codinh'))]],
     viDu=[['超市前是饭店。', 'Chāoshì qián shì fàndiàn.', '', S(('超市', 'dt'), ('前', 'codinh'), ('是饭店', None), ('。', None))]]),
    dict(noiDung='Cụm động từ + 前 · 后',

@@ -95,7 +95,7 @@ HT = [
  {'ten': 'Bài đọc thêm · Nhà của Tiểu Nguyệt',
   'luot': [('我叫小月。我爸爸是医生，他在医院工作。', 'Wǒ jiào Xiǎo Yuè. Wǒ bàba shì yīshēng, tā zài yīyuàn gōngzuò.', 'Tôi tên là Tiểu Nguyệt. Bố tôi là bác sĩ, bố làm việc ở bệnh viện.'),
            ('我妈妈是老师，她在学校工作。', 'Wǒ māma shì lǎoshī, tā zài xuéxiào gōngzuò.', 'Mẹ tôi là giáo viên, mẹ làm việc ở trường học.'),
-           ('今天星期六，我在家看书。我家有小狗。', 'Jīntiān xīngqīliù, wǒ zài jiā kàn shū. Wǒ jiā yǒu xiǎogǒu.', 'Hôm nay thứ Bảy, tôi ở nhà đọc sách. Nhà tôi có một con chó.'),
+           ('今天星期六，我在家看书。我家有小狗。', 'Jīntiān Xīngqīliù, wǒ zài jiā kàn shū. Wǒ jiā yǒu xiǎogǒu.', 'Hôm nay thứ Bảy, tôi ở nhà đọc sách. Nhà tôi có một con chó.'),
            ('小狗在哪儿？小狗在椅子下面。', 'Xiǎogǒu zài nǎr? Xiǎogǒu zài yǐzi xiàmiàn.', 'Con chó ở đâu? Con chó ở dưới ghế.')],
   'nhieu': {}},
 ]

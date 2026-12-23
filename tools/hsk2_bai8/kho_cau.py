@@ -92,7 +92,7 @@ HT = [
   'nhieu': {1: [('这是我的杯子。', 'Zhè shì wǒ de bēizi.'), ('这个杯子很大。', 'Zhè ge bēizi hěn dà.'), ('我想买杯子。', 'Wǒ xiǎng mǎi bēizi.')],
             3: [('我有一个杯子。', 'Wǒ yǒu yí ge bēizi.'), ('那个杯子是我的。', 'Nà ge bēizi shì wǒ de.'), ('我不想买。', 'Wǒ bù xiǎng mǎi.')]}},
  {'ten': 'Bài đọc thêm · Đi mua cốc',
-  'luot': [('今天星期六，我不去学校。下午，我想去商店买一个杯子。', 'Jīntiān xīngqīliù, wǒ bú qù xuéxiào. Xiàwǔ, wǒ xiǎng qù shāngdiàn mǎi yí ge bēizi.', 'Hôm nay thứ Bảy, tôi không đến trường. Buổi chiều, tôi muốn đến cửa hàng mua một cái cốc.'),
+  'luot': [('今天星期六，我不去学校。下午，我想去商店买一个杯子。', 'Jīntiān Xīngqīliù, wǒ bú qù xuéxiào. Xiàwǔ, wǒ xiǎng qù shāngdiàn mǎi yí ge bēizi.', 'Hôm nay thứ Bảy, tôi không đến trường. Buổi chiều, tôi muốn đến cửa hàng mua một cái cốc.'),
            ('商店的杯子很多。我问：“这个杯子多少钱？”“二十八块五。”', 'Shāngdiàn de bēizi hěn duō. Wǒ wèn: “Zhè ge bēizi duōshao qián?” “Èrshíbā kuài wǔ.”', 'Cốc ở cửa hàng rất nhiều. Tôi hỏi: "Cái cốc này bao nhiêu tiền?" "28 đồng 5."'),
            ('“那个杯子多少钱？”“十八块钱。”我想买这个杯子。', '“Nà ge bēizi duōshao qián?” “Shíbā kuài qián.” Wǒ xiǎng mǎi zhè ge bēizi.', '"Cái cốc kia bao nhiêu tiền?" "18 đồng." Tôi muốn mua cái cốc này.'),
            ('明天，我想喝中国茶。', 'Míngtiān, wǒ xiǎng hē Zhōngguó chá.', 'Ngày mai, tôi muốn uống trà Trung Quốc.')],

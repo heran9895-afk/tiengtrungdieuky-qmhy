@@ -64,7 +64,7 @@ HD = [
  dict(hoi=L('你昨天去学校了吗？', 'Nǐ zuótiān qù xuéxiào le ma?', 'Hôm qua bạn có đến trường không?'), dap=L('我昨天没去学校。', 'Wǒ zuótiān méi qù xuéxiào.', 'Hôm qua mình không đến trường.'),
       nhieu=[L('我明天不去学校。', 'Wǒ míngtiān bú qù xuéxiào.'), L('学校很大。', 'Xuéxiào hěn dà.'), L('我们学校有两千个学生。', 'Wǒmen xuéxiào yǒu liǎng qiān ge xuésheng.')]),
  dict(hoi=L('明天上午你能去书店吗？', 'Míngtiān shàngwǔ nǐ néng qù shūdiàn ma?', 'Sáng mai bạn có thể đến hiệu sách không?'), dap=L('对不起，我有课，不能去。', 'Duìbuqǐ, wǒ yǒu kè, bù néng qù.', 'Xin lỗi, mình có tiết, không đi được.'),
-      nhieu=[L('书店在学校里。', 'Shūdiàn zài xuéxiào li.'), L('我想买一本书。', 'Wǒ xiǎng mǎi yì běn shū.'), L('明天星期六。', 'Míngtiān xīngqīliù.')]),
+      nhieu=[L('书店在学校里。', 'Shūdiàn zài xuéxiào li.'), L('我想买一本书。', 'Wǒ xiǎng mǎi yì běn shū.'), L('明天星期六。', 'Míngtiān Xīngqīliù.')]),
  dict(hoi=L('你吃午饭了没有？', 'Nǐ chī wǔfàn le méiyǒu?', 'Bạn ăn trưa chưa?'), dap=L('还没吃呢。', 'Hái méi chī ne.', 'Vẫn chưa ăn đấy.'),
       nhieu=[L('午饭很好吃。', 'Wǔfàn hěn hǎochī.'), L('我想吃面条。', 'Wǒ xiǎng chī miàntiáo.'), L('我在家吃饭。', 'Wǒ zài jiā chī fàn.')]),
  dict(hoi=L('医生的工作忙吗？', 'Yīshēng de gōngzuò máng ma?', 'Công việc của bác sĩ có bận không?'), dap=L('很忙，病人非常多。', 'Hěn máng, bìngrén fēicháng duō.', 'Rất bận, bệnh nhân vô cùng đông.'),

@@ -2445,7 +2445,7 @@
 "loai": "hd",
 "i": 3
 },
-"py": "Nǐ xīngqītiān xiūxi ma?",
+"py": "Nǐ Xīngqītiān xiūxi ma?",
 "co": false
 },
 {
@@ -2588,7 +2588,7 @@
 "loai": "hd",
 "i": 16
 },
-"py": "Yáng Tónglè xīngqītiān zuò fàn ma?",
+"py": "Yáng Tónglè Xīngqītiān zuò fàn ma?",
 "co": false
 },
 {
@@ -4459,7 +4459,7 @@
 "k": 1,
 "goc": "刘明：今天几号？。王一雪：今天十一月三号，星期一。"
 },
-"py": "Jīntiān shíyī yuè sān hào, xīngqīyī.",
+"py": "Jīntiān shíyī yuè sān hào, Xīngqīyī.",
 "co": false
 },
 {
@@ -4589,7 +4589,7 @@
 "k": 1,
 "goc": "王一雪：明天你上班吗？。刘明：明天星期六，我不上班，我休息。"
 },
-"py": "Míngtiān xīngqīliù, wǒ bú shàngbān, wǒ xiūxi.",
+"py": "Míngtiān Xīngqīliù, wǒ bú shàngbān, wǒ xiūxi.",
 "co": false
 },
 {
@@ -6331,7 +6331,7 @@
 "k": "1",
 "j": 1
 },
-"py": "Jīntiān xīngqīsān.",
+"py": "Jīntiān Xīngqīsān.",
 "co": true
 },
 {
@@ -6383,7 +6383,7 @@
 "k": "2",
 "j": 2
 },
-"py": "Míngtiān xīngqīwǔ.",
+"py": "Míngtiān Xīngqīwǔ.",
 "co": false
 },
 {
@@ -6409,7 +6409,7 @@
 "k": "1",
 "j": 1
 },
-"py": "Jīntiān xīngqītiān.",
+"py": "Jīntiān Xīngqītiān.",
 "co": true
 },
 {
@@ -6552,7 +6552,7 @@
 "k": "1",
 "j": 0
 },
-"py": "Jīntiān xīngqīrì.",
+"py": "Jīntiān Xīngqīrì.",
 "co": false
 },
 {
@@ -6734,7 +6734,7 @@
 "k": "1",
 "j": 2
 },
-"py": "Jīntiān xīngqīrì.",
+"py": "Jīntiān Xīngqīrì.",
 "co": false
 },
 {
