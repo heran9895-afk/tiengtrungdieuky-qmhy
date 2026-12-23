@@ -175,7 +175,7 @@
       {
        "ai": "",
        "han": "小猫",
-       "py": "Xiǎomāo"
+       "py": "Xiǎo māo"
       }
      ],
      "anh": [
@@ -348,12 +348,12 @@
       {
        "ai": "A",
        "han": "小猫在哪儿？",
-       "py": "Xiǎomāo zài nǎr?"
+       "py": "Xiǎo māo zài nǎr?"
       },
       {
        "ai": "B",
        "han": "小猫在椅子下面。",
-       "py": "Xiǎomāo zài yǐzi xiàmiàn."
+       "py": "Xiǎo māo zài yǐzi xiàmiàn."
       }
      ],
      "dap": "B",
@@ -405,7 +405,7 @@
       {
        "ai": "B",
        "han": "有，小狗在椅子下面。",
-       "py": "Yǒu, xiǎogǒu zài yǐzi xiàmiàn."
+       "py": "Yǒu, xiǎo gǒu zài yǐzi xiàmiàn."
       }
      ],
      "dap": "E",
@@ -494,12 +494,12 @@
       {
        "ai": "",
        "han": "我家有一只小猫，它在桌子下面。",
-       "py": "Wǒ jiā yǒu yì zhǐ xiǎomāo, tā zài zhuōzi xiàmiàn."
+       "py": "Wǒ jiā yǒu yì zhǐ xiǎo māo, tā zài zhuōzi xiàmiàn."
       },
       {
        "ai": "问",
        "han": "小猫在哪儿？",
-       "py": "Xiǎomāo zài nǎr?"
+       "py": "Xiǎo māo zài nǎr?"
       }
      ],
      "pa": [
@@ -640,7 +640,7 @@
     {
      "ma": "d1-1",
      "han": "小猫在椅子下面。",
-     "py": "Xiǎomāo zài yǐzi xiàmiàn.",
+     "py": "Xiǎo māo zài yǐzi xiàmiàn.",
      "dap": "B",
      "vi": ""
     },
@@ -668,7 +668,7 @@
     {
      "ma": "d1-5",
      "han": "我家的小狗很好看。",
-     "py": "Wǒ jiā de xiǎogǒu hěn hǎokàn.",
+     "py": "Wǒ jiā de xiǎo gǒu hěn hǎokàn.",
      "dap": "F",
      "vi": ""
     }
@@ -806,7 +806,7 @@
     {
      "ma": "d3a-2",
      "han": "小狗在椅子（　）。",
-     "py": "Xiǎogǒu zài yǐzi (　).",
+     "py": "Xiǎo gǒu zài yǐzi (　).",
      "dap": "C",
      "vi": ""
     },
