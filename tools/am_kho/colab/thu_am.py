@@ -557,7 +557,7 @@ def _vet_nhieu(x):
     F=np.abs(np.fft.rfft(np.stack([x[i*h:i*h+n] for i in range(k)])*np.hanning(n),axis=1))**2+1e-12   # 100 Hz / vạch
     e=F.sum(1); den=np.maximum(F[:,1:80].mean(1),1e-12)
     ph=np.exp(np.log(F[:,1:80]).mean(1))/den                 # độ phẳng 0,1–8 kHz: nhiễu trắng ~0,56; tiếng nói < 0,2
-    ph=np.convolve(np.pad(ph,2,'edge'),np.ones(5)/5,'valid')
+    tho=ph; ph=np.convolve(np.pad(ph,2,'edge'),np.ones(5)/5,'valid')
     to=e>e.max()*1e-3; w=to&(ph>.34)
     act=np.where(to)[0]
     if not len(act): return None
@@ -570,6 +570,8 @@ def _vet_nhieu(x):
         i-=1
     if dem<6 or dau is None: return None
     if e[dau:het+1].max()<.16*e.max(): return None         # nhỏ hơn tiếng nói > 8 dB: là chữ cuối đọc nhẹ (舒服, 豆腐), không phải nhiễu
+    for j in range(dau,max(0,dau-7),-1):                     # mép nhiễu còn sót trước chỗ vừa tìm (24/12/2026)
+        if to[j] and tho[j]>.36 and e[j]>.02*e.max(): dau=j
     return max(0,(dau-1)*h)
 
 
