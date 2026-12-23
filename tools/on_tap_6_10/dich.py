@@ -28,11 +28,11 @@ CAU = [
     {'ma': 'n012', 'vi': 'Nhà tôi có hai chiếc xe đạp và một chiếc xe điện.', 'zh': ['我家有两辆自行车和一辆电动车。'], 'np': ['b6-luongTu', 'b4-stlt']},
     {'ma': 'n013', 'vi': 'Tôi muốn ăn một bát cơm.', 'zh': ['我想吃一碗米饭。'], 'np': ['b6-luongTu', 'b6-xiang']},
     {'ma': 'n014', 'vi': 'Siêu thị ở bên kia bán những gì?', 'zh': ['那边的超市卖什么东西？'], 'goiY': ['那边', '东西'], 'np': ['b6-xie', 'b10-de2']},
-    {'ma': 'n015', 'vi': 'Cái này ăn thế nào?', 'zh': ['这个怎么吃？'], 'np': ['b6-zenme']},
+    {'ma': 'n015', 'vi': 'Cái bánh bao này ăn thế nào?', 'zh': ['这个包子怎么吃？'], 'np': ['b6-zenme']},
     {'ma': 'n016', 'vi': 'Bánh bao ở đây thế nào? — Rất ngon.', 'zh': ['这儿的包子怎么样？——很好吃。'], 'goiY': ['这儿'], 'np': ['b6-zenme', 'b10-zenmeyang']},
     {'ma': 'n017', 'vi': 'Buổi sáng tôi uống sữa bò, không uống trà.', 'zh': ['早上我喝牛奶，不喝茶。', '我早上喝牛奶，不喝茶。'], 'np': ['b7-trangNgu']},
-    {'ma': 'n018', 'vi': 'Bạn muốn đi siêu thị nào?', 'zh': ['你想去哪个超市？'], 'np': ['b6-xiang', 'b9-zhishi']},
-    {'ma': 'n019', 'vi': 'Cửa hàng này bán những thứ nào?', 'zh': ['这个商店卖哪些东西？'], 'goiY': ['这个', '哪些'], 'np': ['b6-xie']},
+    {'ma': 'n018', 'vi': 'Bạn muốn đi siêu thị nào?', 'zh': ['你想去哪家超市？'], 'goiY': ['家'], 'np': ['b6-xiang', 'b9-zhishi']},
+    {'ma': 'n019', 'vi': 'Cửa hàng này bán những thứ nào?', 'zh': ['这家商店卖哪些东西？'], 'goiY': ['家', '哪些'], 'np': ['b6-xie']},
     # --- Bài 7: giờ, 前/后, 吧, 呢, 在 ---
     {'ma': 'n020', 'vi': 'Bây giờ là mấy giờ? — Bây giờ là bảy giờ rưỡi.', 'zh': ['现在几点？——现在七点半。'], 'np': ['b7-gio']},
     {'ma': 'n021', 'vi': 'Bây giờ là chín giờ kém mười lăm.', 'zh': ['现在差一刻九点。'], 'goiY': ['一刻'], 'np': ['b7-gio']},
@@ -42,7 +42,7 @@ CAU = [
     {'ma': 'n025', 'vi': 'Sau khi tan học, chúng ta đi xem phim nhé!', 'zh': ['下课后，我们去看电影吧！'], 'np': ['b7-qianhou', 'b7-ba']},
     {'ma': 'n026', 'vi': 'Trước khi đi làm, mẹ tôi ăn sáng.', 'zh': ['上班前，我妈妈吃早饭。'], 'np': ['b7-qianhou']},
     {'ma': 'n027', 'vi': 'Bạn đang làm gì đấy? — Mình đang xem ti vi.', 'zh': ['你在做什么呢？——我在看电视呢。'], 'np': ['b7-ne']},
-    {'ma': 'n028', 'vi': 'Chắc anh ấy là bác sĩ nhỉ?', 'zh': ['他是医生吧？'], 'np': ['b7-ba']},
+    {'ma': 'n028', 'vi': 'Anh ấy làm việc ở bệnh viện, chắc là bác sĩ nhỉ?', 'zh': ['他在医院工作，是医生吧？'], 'np': ['b7-ba']},
     {'ma': 'n029', 'vi': 'Bạn ở đâu? — Mình ở bệnh viện.', 'zh': ['你在哪儿？——我在医院。'], 'goiY': ['哪儿'], 'np': ['b7-zaiDong']},
     {'ma': 'n030', 'vi': 'Chị gái tôi làm việc ở một cửa hàng.', 'zh': ['我姐姐在一家商店工作。'], 'goiY': ['家', '商店'], 'np': ['b7-zaiGioi', 'b6-luongTu']},
     {'ma': 'n031', 'vi': 'Tôi có một việc muốn hỏi bạn.', 'zh': ['我有一件事想问你。'], 'np': ['b7-luongTu', 'b6-xiang']},
@@ -82,11 +82,11 @@ CAU = [
     {'ma': 'n063', 'vi': 'Đây là quyển sách tiếng Trung đầu tiên của tôi.', 'zh': ['这是我的第一本中文书。'], 'goiY': ['中文'], 'np': ['b9-di']},
     {'ma': 'n064', 'vi': 'Sáng mai tôi học ở trường.', 'zh': ['我明天上午在学校学习。', '明天上午我在学校学习。'], 'np': ['b9-zhuangyu']},
     {'ma': 'n065', 'vi': 'Ban ngày tôi đi học, buổi tối tôi xem ti vi ở nhà.', 'zh': ['白天我读书，晚上我在家看电视。'], 'goiY': ['读书'], 'np': ['b9-zhuangyu']},
-    {'ma': 'n066', 'vi': 'Cuối tuần tôi và bạn đi hát.', 'zh': ['星期六我和朋友去唱歌。'], 'goiY': ['星期六'], 'np': ['b9-he']},
+    {'ma': 'n066', 'vi': 'Thứ Bảy tôi và bạn đi hát.', 'zh': ['星期六我和朋友去唱歌。'], 'goiY': ['星期六'], 'np': ['b9-he']},
     {'ma': 'n067', 'vi': 'Bố và mẹ tôi là giáo viên.', 'zh': ['我爸爸和妈妈是老师。'], 'np': ['b9-he']},
     {'ma': 'n068', 'vi': 'Chiều nay em gái tôi chơi với chó ở bên ngoài.', 'zh': ['今天下午我妹妹在外边和狗玩。', '我妹妹今天下午在外边和狗玩。'], 'goiY': ['外边', '和狗玩'], 'np': ['b9-he', 'b9-zhuangyu']},
     {'ma': 'n069', 'vi': 'Bên trong cửa hàng có rất nhiều người.', 'zh': ['商店里边有很多人。'], 'goiY': ['里边', '很多'], 'np': ['b9-bian', 'b9-cunxian']},
-    {'ma': 'n070', 'vi': 'Bên trên là gì? — Là sách của tôi.', 'zh': ['上边是什么？——是我的书。'], 'np': ['b9-bian']},
+    {'ma': 'n070', 'vi': 'Trên ghế là cái gì vậy? — Là áo của tôi.', 'zh': ['椅子上边是什么？——是我的衣服。'], 'np': ['b9-bian']},
     # --- Bài 10: 这/那/哪, 的, tiền, hỏi giá, tính từ, 怎么样, lượng từ ---
     {'ma': 'n071', 'vi': 'Táo ở đây rẻ thật!', 'zh': ['这儿的苹果真便宜！'], 'goiY': ['这儿'], 'np': ['b10-zhina', 'b10-xingrong']},
     {'ma': 'n072', 'vi': 'Cái áo này bao nhiêu tiền?', 'zh': ['这件衣服多少钱？'], 'np': ['b10-wenjia', 'b10-liangci3']},
@@ -148,10 +148,25 @@ _BAI_NP = {'shi': 2, 'bu': 2, 'ye': 2, 'shenme': 2, 'qing': 2, 'hen': 2, 'de': 3
            'you': 4, 'so': 4, 'stlt': 4, 'di': 4, 'duoshao': 4, 'ji': 4, 'hoiTuoi': 4, 'ne': 4,
            'ngayThang': 5, 'vnDanhTu': 5, 'trangNgu': 5, 'hui': 5, 'yixie': 5, 'zhen': 5, 'haoV': 5}
 GOI_Y_THEM_15 = {'c149': ['好看']}           # từ Bài 6–10 mở thêm cách dịch (漂亮) → gợi ý để chỉ còn một đáp án
+# Câu Bài 1–5 cô Nhiên yêu cầu rà lại 23/12/2026: thêm văn cảnh cho câu cụt, đổi lượng từ (chỉ áp dụng ở Ôn tập 6–10)
+SUA_15 = {
+    'c01': ('Cảm ơn bạn nhé, bạn khách sáo quá!', ['谢谢你，你太客气了！']),
+    'c49': ('Bạn nói gì vậy? Mình không biết nói tiếng Hán.', ['你说什么？我不会说汉语。']),
+    'c53': ('Hôm nay là sinh nhật tôi, tôi rất vui.', ['今天是我的生日，我很高兴。']),
+    'c65': ('Bạn là học sinh à? Bạn học ở trường nào?', ['你是学生吗？你在哪所学校学习？'], ['所']),
+    'c73': ('Chiếc váy này đẹp thật, tôi thích quá!', ['这条裙子真漂亮，我太喜欢了！']),
+    'c81': ('Hôm nay là thứ Bảy, tôi không muốn đi làm.', ['今天星期六，我不想上班。']),
+    'c101': ('Trường đại học đó có 1 500 sinh viên Việt Nam.', ['那所大学有一千五百个越南学生。'], ['所']),
+    'c117': ('Mẹ ơi, máy tính của con đâu rồi?', ['妈妈，我的电脑呢？']),
+    'c125': ('Năm ngoái anh ấy hai mươi tuổi, năm nay hai mươi mốt tuổi.', ['去年他二十岁，今年二十一岁。']),
+}
 CAU_1_5 = []
 for c in _m.CAU[::4]:
     o = dict(c)
     o['ma'] = 'o' + c['ma'][1:]
+    if c['ma'] in SUA_15:
+        o['vi'], o['zh'] = SUA_15[c['ma']][:2]
+        if len(SUA_15[c['ma']]) > 2: o['goiY'] = SUA_15[c['ma']][2]
     o['np'] = [p if p.startswith('b1-') else f'b{_BAI_NP[p]}-{p}' for p in c.get('np', [])]
     if c['ma'] in GOI_Y_THEM_15: o['goiY'] = list(dict.fromkeys(c.get('goiY', []) + GOI_Y_THEM_15[c['ma']]))
     CAU_1_5.append(o)
