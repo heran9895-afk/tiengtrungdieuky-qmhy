@@ -143,7 +143,7 @@ TU = [
  ('那些', 'nàxiē', 'đại từ', 'những … kia, những … đó', 'moRong', 2,
   [('那些人', 'nàxiē rén'), ('那些学生', 'nàxiē xué·shēng'), ('那些电脑', 'nàxiē diànnǎo')],
   ('那些人是泰国人。', 'Nàxiē rén shì Tàiguó rén.', 'Những người kia là người Thái Lan.', 'slide'),
-  ('那些是我的同学。', 'Nàxiē shì wǒ de tóngxué.', 'Những người kia là bạn học của tôi.', 'moi')),
+  ('那些人是我的同学。', 'Nàxiē rén shì wǒ de tóngxué.', 'Những người kia là bạn học của tôi.', 'moi')),
  ('上班', 'shàng∥bān', 'động từ', 'đi làm', 'moRong', 3,
   [('去上班', 'qù shàng bān'), ('不上班', 'bú shàng bān'), ('不去上班', 'bú qù shàng bān')],
   ('明天星期天，我们不去上班。', 'Míngtiān Xīngqītiān, wǒmen bú qù shàng bān.', 'Mai chủ nhật, chúng tôi không đi làm.', 'slide'),

@@ -86,7 +86,7 @@ NGU_PHAP = [
     viDu=[['那些同学是我的朋友。', 'Nàxiē tóngxué shì wǒ de péngyou.', '', S(('那些', 'codinh'), ('同学', 'dt'), ('是我的朋友。', None))]]),
   ],
   luuY=['Sau 一些 / 这些 / 那些 **không thêm lượng từ**: nói **这些人**, không nói 这些个人.',
-        '这些 / 那些 còn **đứng một mình làm chủ ngữ**: 那些是我的同学。']),
+        '这些 / 那些 còn **đứng một mình làm chủ ngữ** khi chỉ đồ vật: 这些是饺子。 Chỉ người thì thêm 人: 那些人是我的同学。']),
 
  dict(id='zhen', ten='真 + TT / ĐT tâm lý',
   congThuc=[[['真', 'codinh'], ['TT', 'tt'], ['！', 'codinh']], [['真', 'codinh'], ['ĐT tâm lý', 'dgt']]],

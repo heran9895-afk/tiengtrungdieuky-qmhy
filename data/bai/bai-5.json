@@ -694,10 +694,10 @@
    "Pinyin câu 1": "Nàxiē rén shì Tàiguó rén.",
    "Nghĩa câu 1": "Những người kia là người Thái Lan.",
    "Đọc câu 1": "assets/am/cau/0259dfb7b9.mp3",
-   "Câu 2": "那些是我的同学。",
-   "Pinyin câu 2": "Nàxiē shì wǒ de tóngxué.",
+   "Câu 2": "那些人是我的同学。",
+   "Pinyin câu 2": "Nàxiē rén shì wǒ de tóngxué.",
    "Nghĩa câu 2": "Những người kia là bạn học của tôi.",
-   "Đọc câu 2": "assets/am/cau/3a38b677ed.mp3"
+   "Đọc câu 2": "assets/am/cau/0c2d27b9ae.mp3"
   },
   {
    "Mã": "1-0316",
@@ -2057,7 +2057,7 @@
    ],
    "luuY": [
     "Sau 一些 / 这些 / 那些 **không thêm lượng từ**: nói **这些人**, không nói 这些个人.",
-    "这些 / 那些 còn **đứng một mình làm chủ ngữ**: 那些是我的同学。"
+    "这些 / 那些 còn **đứng một mình làm chủ ngữ** khi chỉ đồ vật: 这些是饺子。 Chỉ người thì thêm 人: 那些人是我的同学。"
    ]
   },
   {
@@ -5128,11 +5128,11 @@
     "np": "yixie",
     "dang": "dungSai",
     "dd": "yx-cn",
-    "cau": "那些是我的同学。",
-    "py": "Nàxiē shì wǒ de tóngxué.",
+    "cau": "那些人是我的同学。",
+    "py": "Nàxiē rén shì wǒ de tóngxué.",
     "dung": true,
-    "gt": "那些 **đứng một mình làm chủ ngữ** được.",
-    "doc": "assets/am/cau/3a38b677ed.mp3"
+    "gt": "Nói về người thì dùng **那些 + 人** làm chủ ngữ; nói trống 那些 để chỉ người là thiếu lịch sự.",
+    "doc": "assets/am/cau/0c2d27b9ae.mp3"
    },
    {
     "ma": "b5-yx-cn-2",

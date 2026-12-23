@@ -88,7 +88,7 @@ CAU = {5: [
  H('yx-zhe', '那些人是泰国人。', 'Nàxiē rén shì Tàiguó rén.', '那些人是哪国人？', 'Nàxiē rén shì nǎ guó rén?', ['那些人有几个孩子？', '那些人会做饭吗？'], 'Đáp quốc tịch → hỏi **哪国人**.'),
  D('yx-lt', '这些个人是我的同学。', 'Zhèxiē ge rén shì wǒ de tóngxué.', 'Sau 这些 **không thêm lượng từ**.', '这些人是我的同学。', 'Zhèxiē rén shì wǒ de tóngxué.', 'luuY'),
  D('yx-lt', '这些菜很好吃。', 'Zhèxiē cài hěn hǎochī.', '这些 + DT, không có lượng từ ở giữa.'),
- D('yx-cn', '那些是我的同学。', 'Nàxiē shì wǒ de tóngxué.', '那些 **đứng một mình làm chủ ngữ** được.'),
+ D('yx-cn', '那些人是我的同学。', 'Nàxiē rén shì wǒ de tóngxué.', 'Nói về người thì dùng **那些 + 人** làm chủ ngữ; nói trống 那些 để chỉ người là thiếu lịch sự.'),
  C('yx-cn', '＿是我的新朋友。', 'Zhèxiē shì wǒ de xīn péngyou.', 'Đây là những người bạn mới của tôi.', '这些', ['一些', '几'], '这些 đứng một mình làm chủ ngữ; 一些 không đứng một mình như vậy.'),
  # 真
  C('zh-tt', '你的电脑＿新！', 'Nǐ de diànnǎo zhēn xīn!', 'Máy tính của bạn mới thật!', '真', ['太', '是'], 'Cảm thán, không có 了 ở cuối → **真 + TT**.'),
