@@ -11,7 +11,7 @@ NGU_PHAP = [
     'cum': [['小猫', 'xiǎomāo', '', [['小', 'tt'], ['猫', 'dt']]],
             ['好人', 'hǎorén', '', [['好', 'tt'], ['人', 'dt']]],
             ['大杯子', 'dà bēizi', '', [['大', 'tt'], ['杯子', 'dt']]]],
-    'viDu': [['小明是好学生。', 'Xiǎo Míng shì hǎo xué·shēng.', 'Tiểu Minh là học sinh ngoan.', [['小明是', None], ['好', 'tt'], ['学生', 'dt'], ['。', None]]]]},
+    'viDu': [['小明是好学生。', 'Xiǎomíng shì hǎo xué·shēng.', 'Tiểu Minh là học sinh ngoan.', [['小明是', None], ['好', 'tt'], ['学生', 'dt'], ['。', None]]]]},
    {'noiDung': '(Phó từ +) TT + 的 + DT',
     'cum': [['好看的小猫', 'hǎokàn de xiǎomāo', '', [['好看', 'tt'], ['的', 'codinh'], ['小猫', 'dt']]],
             ['不好的人', 'bù hǎo de rén', '', [['不', 'pho'], ['好', 'tt'], ['的', 'codinh'], ['人', 'dt']]],

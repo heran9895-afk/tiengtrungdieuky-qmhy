@@ -735,7 +735,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：这个小朋友叫什么名字？\nB：他叫小明。",
-   "Pinyin câu 1": "A: Zhè ge xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎo Míng.",
+   "Pinyin câu 1": "A: Zhè ge xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎomíng.",
    "Nghĩa câu 1": "A: Bạn nhỏ này tên là gì?\nB: Bạn ấy tên là Tiểu Minh.",
    "Đọc câu 1": "assets/am/nam1/ead364cfdf.mp3|assets/am/cau/de334a9a3b.mp3",
    "Câu 2": "他今天要和小朋友玩。",
@@ -2568,7 +2568,7 @@
    ],
    "dap": [
     "他叫小明。",
-    "Tā jiào Xiǎo Míng.",
+    "Tā jiào Xiǎomíng.",
     "Bạn ấy tên là Tiểu Minh."
    ],
    "nhieu": [

@@ -98,8 +98,8 @@ BAI += [
       hoi={'han': '刘明是王一雪的：', 'py': 'Liú Míng shì Wáng Yīxuě de:'}, pa=[L('A', '哥哥', 'gēge'), L('B', '老公', 'lǎogōng'), L('C', '儿子', 'érzi')]),
     C('d4-3', '杨同乐没有哥哥，他有一个妹妹。', 'Yáng Tónglè méi·yǒu gēge, tā yǒu yí ge mèimei.', 'C', 'Dương Đồng Lạc không có anh trai, anh ấy có một em gái.',
       hoi={'han': '杨同乐有：', 'py': 'Yáng Tónglè yǒu:'}, pa=[L('A', '哥哥', 'gēge'), L('B', '姐姐', 'jiějie'), L('C', '妹妹', 'mèimei')]),
-    C('d4-4', '小明今年五岁，他姐姐十二岁。', 'Xiǎo Míng jīnnián wǔ suì, tā jiějie shí\'èr suì.', 'C', 'Tiểu Minh năm nay năm tuổi, chị gái cậu ấy mười hai tuổi.',
-      hoi={'han': '小明的姐姐今年：', 'py': 'Xiǎo Míng de jiějie jīnnián:'}, pa=[L('A', '五岁', 'wǔ suì'), L('B', '十岁', 'shí suì'), L('C', '十二岁', 'shí\'èr suì')])])]},
+    C('d4-4', '小明今年五岁，他姐姐十二岁。', 'Xiǎomíng jīnnián wǔ suì, tā jiějie shí\'èr suì.', 'C', 'Tiểu Minh năm nay năm tuổi, chị gái cậu ấy mười hai tuổi.',
+      hoi={'han': '小明的姐姐今年：', 'py': 'Xiǎomíng de jiějie jīnnián:'}, pa=[L('A', '五岁', 'wǔ suì'), L('B', '十岁', 'shí suì'), L('C', '十二岁', 'shí\'èr suì')])])]},
  {'bai': 5, 'ten': '今天我休息', 'tenViet': 'Hôm nay anh được nghỉ', 'phienBan': '2026-11-05a', 'phan': [
   phan(P_AT, 'at', [('tian1', ['dian1', 'tiao1', 'tian2']), ('hao4', ['hou4', 'gao4', 'hao3']), ('yue4', ['ye4', 'yu4', 'yue2']), ('xiu1', ['xiao1', 'shou1', 'xiu3']),
                     ('jiao3', ['qiao3', 'zhao3', 'jiu3']), ('cai4', ['chai4', 'zai4', 'cai3']), ('nao3', ['lao3', 'nao4', 'niao3']), ('zhen1', ['zheng1', 'zen1', 'zhen3']),
@@ -475,8 +475,8 @@ BAI += [
       hoi={'han': '他买的杯子多少钱一个？', 'py': 'Tā mǎi de bēizi duōshao qián yí ge?'}, pa=[L('A', '五块', 'wǔ kuài'), L('B', '十块', 'shí kuài'), L('C', '两块', 'liǎng kuài')]),
     C('d4-3', '苹果三块五一斤，妈妈买三斤。', 'Píngguǒ sān kuài wǔ yì jīn, māma mǎi sān jīn.', 'B', '',
       hoi={'han': '妈妈买几斤苹果？', 'py': 'Māma mǎi jǐ jīn píngguǒ?'}, pa=[L('A', '两斤', 'liǎng jīn'), L('B', '三斤', 'sān jīn'), L('C', '五斤', 'wǔ jīn')]),
-    C('d4-4', '那件衣服一百元，很好看。妈妈说：“小白能穿，买一件吧！”', 'Nà jiàn yīfu yìbǎi yuán, hěn hǎokàn. Māma shuō: “Xiǎo Bái néng chuān, mǎi yí jiàn ba!”', 'B', '',
-      hoi={'han': '谁能穿那件衣服？', 'py': 'Shéi néng chuān nà jiàn yīfu?'}, pa=[L('A', '妈妈', 'māma'), L('B', '小白', 'Xiǎo Bái'), L('C', '小明', 'Xiǎo Míng')])])]},
+    C('d4-4', '那件衣服一百元，很好看。妈妈说：“小白能穿，买一件吧！”', 'Nà jiàn yīfu yìbǎi yuán, hěn hǎokàn. Māma shuō: “Xiǎobái néng chuān, mǎi yí jiàn ba!”', 'B', '',
+      hoi={'han': '谁能穿那件衣服？', 'py': 'Shéi néng chuān nà jiàn yīfu?'}, pa=[L('A', '妈妈', 'māma'), L('B', '小白', 'Xiǎobái'), L('C', '小明', 'Xiǎomíng')])])]},
 ]
 NGHE[10] = [
   phan(P_N1, 'nghe', [

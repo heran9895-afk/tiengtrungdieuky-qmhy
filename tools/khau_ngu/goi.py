@@ -210,7 +210,7 @@ G[7] = dict(
    tuGoi=['小猫','小狗','它','叫','小','真','好看','喜欢'],
    khung='我家有……，它叫……。它很……，真好看！我很喜欢它，我爸爸妈妈也很喜欢它。',
    mau=('我家有小狗，它叫小白。它很小，也很白，真好看！它今年两岁。我很喜欢它，我爸爸妈妈也很喜欢它。',
-        'Wǒ jiā yǒu xiǎogǒu, tā jiào Xiǎo Bái. Tā hěn xiǎo, yě hěn bái, zhēn hǎokàn! Tā jīnnián liǎng suì. Wǒ hěn xǐhuan tā, wǒ bàba māma yě hěn xǐhuan tā.',
+        'Wǒ jiā yǒu xiǎogǒu, tā jiào Xiǎobái. Tā hěn xiǎo, yě hěn bái, zhēn hǎokàn! Tā jīnnián liǎng suì. Wǒ hěn xǐhuan tā, wǒ bàba māma yě hěn xǐhuan tā.',
         'Nhà tôi có một con chó, nó tên là Tiểu Bạch. Nó rất nhỏ, cũng rất trắng, đẹp thật! Năm nay nó hai tuổi. Tôi rất thích nó, bố mẹ tôi cũng rất thích nó.')))
 
 G[8] = dict(

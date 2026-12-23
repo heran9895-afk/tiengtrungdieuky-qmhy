@@ -4,7 +4,7 @@ ds=json.load(open('ds.json'))
 VAI={'nam1':'a warm, friendly young man','nam2':'a clear, friendly young man (a university student)',
  'nam3':'a calm, mature man in his thirties','nu1':'a warm, slightly smiling female Mandarin teacher',
  'nu2':'a cheerful young woman (a university student)','nu3':'a warm, mature woman in her thirties','nu4':'a calm, gentle young woman'}
-TEN='Names: 李文 Lǐ Wén, 陈天中 Chén Tiānzhōng, 天中 Tiānzhōng, 安妮 Ānní, 白家月 Bái Jiāyuè, 王一飞 Wáng Yīfēi, 一飞 Yīfēi, 王一雪 Wáng Yīxuě, 刘明 Liú Míng, 杨同乐 Yáng Tónglè, 同乐 Tónglè, 小语 Xiǎoyǔ, 李月 Lǐ Yuè, 小明 Xiǎo Míng, 大卫 Dàwèi, 阮何然 Ruǎn Hérán (阮 is Ruǎn).'
+TEN='Names: 李文 Lǐ Wén, 陈天中 Chén Tiānzhōng, 天中 Tiānzhōng, 安妮 Ānní, 白家月 Bái Jiāyuè, 王一飞 Wáng Yīfēi, 一飞 Yīfēi, 王一雪 Wáng Yīxuě, 刘明 Liú Míng, 杨同乐 Yáng Tónglè, 同乐 Tónglè, 小语 Xiǎoyǔ, 李月 Lǐ Yuè, 小明 Xiǎomíng, 大卫 Dàwèi, 阮何然 Ruǎn Hérán (阮 is Ruǎn).'
 by=collections.defaultdict(dict)
 for x in ds:
     if x['co']: continue

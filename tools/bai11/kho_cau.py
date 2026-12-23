@@ -79,7 +79,7 @@ HD = [
       nhieu=[L('我还在睡觉。', 'Wǒ hái zài shuì jiào.'), L('我起床后吃早饭。', 'Wǒ qǐ chuáng hòu chī zǎofàn.'), L('我在家。', 'Wǒ zài jiā.')]),
  dict(hoi=L('你在大学学什么？', 'Nǐ zài dàxué xué shénme?', 'Bạn học ngành gì ở đại học?'), dap=L('我学医。', 'Wǒ xué yī.', 'Mình học y.'),
       nhieu=[L('我在西安读大学。', 'Wǒ zài Xī’ān dú dàxué.'), L('我是大学生。', 'Wǒ shì dàxuéshēng.'), L('我们的课很多。', 'Wǒmen de kè hěn duō.')]),
- dict(hoi=L('这个小朋友叫什么名字？', 'Zhè ge xiǎopéngyǒu jiào shénme míngzi?', 'Bạn nhỏ này tên là gì?'), dap=L('他叫小明。', 'Tā jiào Xiǎo Míng.', 'Bạn ấy tên là Tiểu Minh.'),
+ dict(hoi=L('这个小朋友叫什么名字？', 'Zhè ge xiǎopéngyǒu jiào shénme míngzi?', 'Bạn nhỏ này tên là gì?'), dap=L('他叫小明。', 'Tā jiào Xiǎomíng.', 'Bạn ấy tên là Tiểu Minh.'),
       nhieu=[L('他今年五岁。', 'Tā jīnnián wǔ suì.'), L('他在和小朋友玩。', 'Tā zài hé xiǎopéngyǒu wán.'), L('他是我弟弟。', 'Tā shì wǒ dìdi.')]),
  dict(hoi=L('他们对你怎么样？', 'Tāmen duì nǐ zěnmeyàng?', 'Họ đối xử với bạn thế nào?'), dap=L('他们对我很好。', 'Tāmen duì wǒ hěn hǎo.', 'Họ đối xử với mình rất tốt.'),
       nhieu=[L('他们是我的同学。', 'Tāmen shì wǒ de tóngxué.'), L('他们在学校。', 'Tāmen zài xuéxiào.'), L('我和他们说。', 'Wǒ hé tāmen shuō.')]),

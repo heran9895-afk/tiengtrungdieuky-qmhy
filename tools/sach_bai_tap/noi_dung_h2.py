@@ -17,7 +17,7 @@ for f in sorted(glob.glob(os.path.join(GOC, 'data/tu-vung/cap-*.json'))):
         _KHO.setdefault(x['Chữ Hán'], x['Pinyin'])
 OV = {'了': 'le', '的': 'de', '们': 'men', '吗': 'ma', '呢': 'ne', '个': 'ge', '什么': 'shénme', '谁': 'shéi', '哪': 'nǎ', '那': 'nà', '这': 'zhè',
       '两': 'liǎng', '几': 'jǐ', '不': 'bù', '一': 'yī', '好': 'hǎo', '会': 'huì', '都': 'dōu', '还': 'hái', '少': 'shǎo', '说': 'shuō', '读': 'dú',
-      '美国': 'Měiguó', '越南': 'Yuènán', '英国': 'Yīngguó', '日本': 'Rìběn', '韩国': 'Hánguó', '李月': 'Lǐ Yuè', '大卫': 'Dàwèi', '小明': 'Xiǎo Míng',
+      '美国': 'Měiguó', '越南': 'Yuènán', '英国': 'Yīngguó', '日本': 'Rìběn', '韩国': 'Hánguó', '李月': 'Lǐ Yuè', '大卫': 'Dàwèi', '小明': 'Xiǎomíng',
       '李老师': 'Lǐ lǎoshī', '多大': 'duō dà', '多少': 'duōshao', '哪儿': 'nǎr', '女儿': "nǚ'ér", '越南语': 'Yuènányǔ', '日语': 'Rìyǔ', '英语': 'Yīngyǔ',
       '中国': 'Zhōngguó', '汉语': 'Hànyǔ', '汉字': 'Hànzì', '中文': 'Zhōngwén', '韩语': 'Hányǔ', '学生': 'xué·shēng', '没有': 'méi·yǒu', '同学': 'tóngxué',
       '朋友': 'péngyou', '谢谢': 'xièxie', '没关系': 'méi guānxi', '不客气': 'bú kèqi', '对不起': 'duìbuqǐ', '客气': 'kèqi', '大学': 'dàxué',

@@ -101,7 +101,7 @@ TU = [
  ('穿', 'chuān', 'động từ', 'mặc; đi (giày)', 'tuVung', 3,
   [('穿衣服', 'chuān yīfu'), ('穿新衣服', 'chuān xīn yīfu'), ('穿鞋', 'chuān xié')],
   ('A：你今天穿什么？\nB：我穿新衣服。', 'A: Nǐ jīntiān chuān shénme?\nB: Wǒ chuān xīn yīfu.', 'A: Hôm nay bạn mặc gì?\nB: Tôi mặc quần áo mới.', 'slide'),
-  ('这件衣服很漂亮，小白能穿。', 'Zhè jiàn yīfu hěn piàoliang, Xiǎo Bái néng chuān.', 'Chiếc áo này rất đẹp, Tiểu Bạch mặc được.', 'slide')),
+  ('这件衣服很漂亮，小白能穿。', 'Zhè jiàn yīfu hěn piàoliang, Xiǎobái néng chuān.', 'Chiếc áo này rất đẹp, Tiểu Bạch mặc được.', 'slide')),
  ('女', 'nǚ', 'tính từ', 'nữ, con gái', 'tuVung', 3,
   [('女孩子', 'nǚ háizi'), ('女老师', 'nǚ lǎoshī'), ('女朋友', 'nǚ péngyou')],
   ('我们的老师是女老师。', 'Wǒmen de lǎoshī shì nǚ lǎoshī.', 'Giáo viên của chúng tôi là cô giáo.', 'slide'),

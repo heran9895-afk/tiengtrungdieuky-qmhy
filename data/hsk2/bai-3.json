@@ -29,7 +29,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "我叫李月，你是小明吗？",
-   "Pinyin câu 1": "Wǒ jiào Lǐ Yuè, nǐ shì Xiǎo Míng ma?",
+   "Pinyin câu 1": "Wǒ jiào Lǐ Yuè, nǐ shì Xiǎomíng ma?",
    "Nghĩa câu 1": "Mình tên là Lý Nguyệt, bạn là Tiểu Minh à?",
    "Đọc câu 1": "",
    "Câu 2": "李月老师叫你。",
@@ -92,7 +92,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "我叫小明。",
-   "Pinyin câu 1": "Wǒ jiào Xiǎo Míng.",
+   "Pinyin câu 1": "Wǒ jiào Xiǎomíng.",
    "Nghĩa câu 1": "Mình tên là Tiểu Minh.",
    "Đọc câu 1": "",
    "Câu 2": "我也是学生。",
@@ -1522,7 +1522,7 @@
    "nhieu": [
     [
      "我叫小明。",
-     "Wǒ jiào Xiǎo Míng.",
+     "Wǒ jiào Xiǎomíng.",
      "Mình tên là Tiểu Minh."
     ],
     [
@@ -1589,7 +1589,7 @@
     ],
     [
      "我叫小明。",
-     "Wǒ jiào Xiǎo Míng.",
+     "Wǒ jiào Xiǎomíng.",
      "Mình tên là Tiểu Minh."
     ],
     [
@@ -1656,7 +1656,7 @@
     ],
     [
      "我叫小明。",
-     "Wǒ jiào Xiǎo Míng.",
+     "Wǒ jiào Xiǎomíng.",
      "Mình tên là Tiểu Minh."
     ]
    ],
@@ -1677,7 +1677,7 @@
    "nhieu": [
     [
      "我叫小明。",
-     "Wǒ jiào Xiǎo Míng.",
+     "Wǒ jiào Xiǎomíng.",
      "Mình tên là Tiểu Minh."
     ],
     [
@@ -1883,7 +1883,7 @@
   },
   {
    "han": "小明是小学生。",
-   "py": "Xiǎo Míng shì xiǎoxué·shēng.",
+   "py": "Xiǎomíng shì xiǎoxué·shēng.",
    "viet": "Tiểu Minh là học sinh tiểu học.",
    "tu": [
     "是"
@@ -1945,7 +1945,7 @@
   },
   {
    "han": "A：你叫什么？\nB：我叫小明。",
-   "py": "A: Nǐ jiào shénme?\nB: Wǒ jiào Xiǎo Míng.",
+   "py": "A: Nǐ jiào shénme?\nB: Wǒ jiào Xiǎomíng.",
    "viet": "A: Bạn tên gì?\nB: Mình tên là Tiểu Minh.",
    "tu": [
     "叫",
@@ -2140,7 +2140,7 @@
   },
   {
    "han": "小明，老师叫你！",
-   "py": "Xiǎo Míng, lǎoshī jiào nǐ!",
+   "py": "Xiǎomíng, lǎoshī jiào nǐ!",
    "viet": "Tiểu Minh ơi, cô gọi em kìa!",
    "tu": [
     "老师",
@@ -2202,7 +2202,7 @@
    "luot": [
     {
      "han": "你好！我叫小明。你叫什么名字？",
-     "py": "Nǐ hǎo! Wǒ jiào Xiǎo Míng. Nǐ jiào shénme míngzi?",
+     "py": "Nǐ hǎo! Wǒ jiào Xiǎomíng. Nǐ jiào shénme míngzi?",
      "viet": "Chào bạn! Mình tên là Tiểu Minh. Bạn tên là gì?",
      "doc": "assets/am/nam2/a9a3d5d9fd.mp3"
     },

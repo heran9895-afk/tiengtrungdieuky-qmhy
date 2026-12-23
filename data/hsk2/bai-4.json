@@ -1021,7 +1021,7 @@
    "nhieu": [
     [
      "我叫小明。",
-     "Wǒ jiào Xiǎo Míng.",
+     "Wǒ jiào Xiǎomíng.",
      "Mình tên là Tiểu Minh."
     ],
     [
@@ -1248,7 +1248,7 @@
     ],
     [
      "他叫小明。",
-     "Tā jiào Xiǎo Míng.",
+     "Tā jiào Xiǎomíng.",
      "Anh ấy tên là Tiểu Minh."
     ]
    ],
@@ -1764,7 +1764,7 @@
      },
      {
       "han": "我叫小明。",
-      "py": "Wǒ jiào Xiǎo Míng.",
+      "py": "Wǒ jiào Xiǎomíng.",
       "doc": "assets/am/nam1/b513ddc6b4.mp3"
      },
      {
@@ -1841,7 +1841,7 @@
      },
      {
       "han": "我叫小明。",
-      "py": "Wǒ jiào Xiǎo Míng.",
+      "py": "Wǒ jiào Xiǎomíng.",
       "doc": "assets/am/nam1/b513ddc6b4.mp3"
      }
     ],

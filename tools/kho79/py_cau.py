@@ -32,7 +32,7 @@ CO_DINH = {'简朴': 'jiǎnpǔ', '朴素': 'pǔsù', '纯朴': 'chúnpǔ', '朴�
            '说教': 'shuōjiào', '都会': 'dōu huì', '之一': 'zhī yī', '局长': 'júzhǎng', '校长': 'xiàozhǎng',
            '部长': 'bùzhǎng', '市长': 'shìzhǎng', '省长': 'shěngzhǎng', '县长': 'xiànzhǎng', '班长': 'bānzhǎng',
            '队长': 'duìzhǎng', '家长': 'jiāzhǎng', '院长': 'yuànzhǎng', '厂长': 'chǎngzhǎng', '村长': 'cūnzhǎng',
-           '死海': 'Sǐhǎi', '外长': 'wàizhǎng', '他人': 'tārén', '入行': 'rùháng', '往上': 'wǎng shàng', '小明': 'Xiǎo Míng', '江南': 'Jiāngnán', '情人节': 'Qíngrén Jié', '成都': 'Chéngdū', '中秋节': 'Zhōngqiū Jié', '牛顿': 'Niúdùn', '黄河': 'Huáng Hé', '长江': 'Cháng Jiāng', '观音': 'Guānyīn', '卡住': 'qiǎzhù', '心地': 'xīndì', '地处': 'dìchǔ', '中肯': 'zhòngkěn', '颇': 'pō', '颇为': 'pōwéi', '还钱': 'huán qián', '变得': 'biàn de', '随地': 'suídì', '发展中国家': 'fāzhǎnzhōng guójiā', '北京': 'Běijīng', '上海': 'Shànghǎi', '西安': "Xī'ān", '长城': 'Chángchéng',
+           '死海': 'Sǐhǎi', '外长': 'wàizhǎng', '他人': 'tārén', '入行': 'rùháng', '往上': 'wǎng shàng', '小明': 'Xiǎomíng', '江南': 'Jiāngnán', '情人节': 'Qíngrén Jié', '成都': 'Chéngdū', '中秋节': 'Zhōngqiū Jié', '牛顿': 'Niúdùn', '黄河': 'Huáng Hé', '长江': 'Cháng Jiāng', '观音': 'Guānyīn', '卡住': 'qiǎzhù', '心地': 'xīndì', '地处': 'dìchǔ', '中肯': 'zhòngkěn', '颇': 'pō', '颇为': 'pōwéi', '还钱': 'huán qián', '变得': 'biàn de', '随地': 'suídì', '发展中国家': 'fāzhǎnzhōng guójiā', '北京': 'Běijīng', '上海': 'Shànghǎi', '西安': "Xī'ān", '长城': 'Chángchéng',
            '组长': 'zǔzhǎng', '科长': 'kēzhǎng', '处长': 'chùzhǎng', '所长': 'suǒzhǎng', '站长': 'zhànzhǎng'}
 # từ 2 chữ kho chưa có (围观, 拱手, 乌龟): lấy từ điển jieba, trừ kiểu định ngữ + danh từ mà kho viết tách
 TD_W, TD_F, TD_TAG, TD_LE = 0.3, 50, ('n', 'v', 'a'), 40
