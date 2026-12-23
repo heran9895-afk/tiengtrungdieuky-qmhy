@@ -21,9 +21,9 @@ TEN_RIENG = '小语王一飞陈天中安妮白家月李文王一雪刘明杨同�
 # ---------- Kho câu luyện: [chữ Hán, pinyin, nghĩa, np] ----------
 CAU = {
 1: [
- ['小语，你好！', 'Xiǎo Yǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!', ''],
+ ['小语，你好！', 'Xiǎoyǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!', ''],
  ['王老师，你好！', 'Wáng lǎoshī, nǐ hǎo!', 'Em chào cô Vương ạ!', ''],
- ['你好，小语！', 'Nǐ hǎo, Xiǎo Yǔ!', 'Chào Tiểu Ngữ!', ''],
+ ['你好，小语！', 'Nǐ hǎo, Xiǎoyǔ!', 'Chào Tiểu Ngữ!', ''],
  ['老师，再见！', 'Lǎoshī, zàijiàn!', 'Em chào cô ạ!', ''],
  ['你们好！', 'Nǐmen hǎo!', 'Chào các bạn!', ''],
 ],
@@ -325,10 +325,10 @@ HD = {
 # ---------- Hội thoại bài khóa: lượt [chữ, pinyin, nghĩa]; nhieu {chỉ số lượt đáp: [[chữ, pinyin]×3]} ----------
 HT = {
 1: [
- dict(ten='Bài khóa · Chào cô Vương', luot=[L('小语，你好！', 'Xiǎo Yǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!'), L('王老师，你好！', 'Wáng lǎoshī, nǐ hǎo!', 'Em chào cô Vương ạ!')],
+ dict(ten='Bài khóa · Chào cô Vương', luot=[L('小语，你好！', 'Xiǎoyǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!'), L('王老师，你好！', 'Wáng lǎoshī, nǐ hǎo!', 'Em chào cô Vương ạ!')],
       nhieu={1: [L('谢谢！', 'Xièxie!'), L('再见！', 'Zàijiàn!'), L('不客气！', 'Bú kèqi!')]}),
  dict(ten='Bài khóa · Chào cả lớp', luot=[L('大家好！', 'Dàjiā hǎo!', 'Chào mọi người!'), L('老师，您好！', 'Lǎoshī, nín hǎo!', 'Chúng em chào cô ạ!'),
-      L('你们好！', 'Nǐmen hǎo!', 'Chào các bạn!'), L('你好，小语！', 'Nǐ hǎo, Xiǎo Yǔ!', 'Chào Tiểu Ngữ!')],
+      L('你们好！', 'Nǐmen hǎo!', 'Chào các bạn!'), L('你好，小语！', 'Nǐ hǎo, Xiǎoyǔ!', 'Chào Tiểu Ngữ!')],
       nhieu={1: [L('不客气！', 'Bú kèqi!'), L('再见！', 'Zàijiàn!'), L('谢谢你们！', 'Xièxie nǐmen!')], 3: [L('谢谢！', 'Xièxie!'), L('老师，再见！', 'Lǎoshī, zàijiàn!'), L('不客气！', 'Bú kèqi!')]}),
  dict(ten='Bài khóa · Cảm ơn và tạm biệt', luot=[L('谢谢！', 'Xièxie!', 'Cảm ơn!'), L('不客气！', 'Bú kèqi!', 'Không có gì!'),
       L('同学们，再见！', 'Tóngxuémen, zàijiàn!', 'Tạm biệt các em!'), L('老师，再见！', 'Lǎoshī, zàijiàn!', 'Chúng em chào cô ạ!')],

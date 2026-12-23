@@ -45,7 +45,7 @@ CAU = {11: [
  D('zz-mei', '我不开车，坐车呢。', 'Wǒ bù kāi chē, zuò chē ne.', 'Phủ định việc **đang** làm dùng **没**, không dùng 不.', '我没开车，坐车呢。', 'Wǒ méi kāi chē, zuò chē ne.', 'luuY'),
  C('zz-noi', '他们正＿饭店吃饭。', 'Tāmen zhèng zài fàndiàn chī fàn.', 'Họ đang ăn cơm ở nhà hàng.', '在', ['是', '去'], '**正 + 在 + nơi chốn + ĐT**: đang… ở…'),
  X('zz-noi', ['zhengzai'], '姐姐在房间里唱歌呢。', 'Jiějie zài fángjiān li chàng gē ne.', 'Chị gái đang hát trong phòng.', ['姐姐', '在', '房间里', '唱歌', '呢']),
- X('zz-noi', ['zhengzai'], '小语正在超市买牛奶呢。', 'Xiǎo Yǔ zhèngzài chāoshì mǎi niúnǎi ne.', 'Tiểu Ngữ đang mua sữa ở siêu thị.', ['小语', '正在', '超市', '买牛奶', '呢']),
+ X('zz-noi', ['zhengzai'], '小语正在超市买牛奶呢。', 'Xiǎoyǔ zhèngzài chāoshì mǎi niúnǎi ne.', 'Tiểu Ngữ đang mua sữa ở siêu thị.', ['小语', '正在', '超市', '买牛奶', '呢']),
  D('zz-khong', '我正在知道他的名字。', 'Wǒ zhèngzài zhī·dào tā de míngzi.', '**知道** không mang tính động tác, không dùng với 正在.', '我知道他的名字。', 'Wǒ zhī·dào tā de míngzi.', 'luuY'),
  D('zz-khong', '他正在是医生。', 'Tā zhèngzài shì yīshēng.', '**是** không dùng với 正在.', '他是医生。', 'Tā shì yīshēng.', 'luuY'),
  # câu hỏi chính phản

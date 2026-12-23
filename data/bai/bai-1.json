@@ -2,7 +2,7 @@
  "bai": 1,
  "ten": "第一课：AI小语，你好！",
  "tenViet": "Bài 1: Xin chào AI Tiểu Ngữ!",
- "pinyinTen": "Dì yī kè: AI Xiǎo Yǔ, nǐ hǎo!",
+ "pinyinTen": "Dì yī kè: AI Xiǎoyǔ, nǐ hǎo!",
  "tenRieng": [
   "小语",
   "王一飞"
@@ -404,7 +404,7 @@
    "Nghĩa câu 1": "Các bạn uống thêm đi!",
    "Đọc câu 1": "assets/am/bai-1/cau/c37.mp3",
    "Câu 2": "小语，再吃！",
-   "Pinyin câu 2": "Xiǎo Yǔ, zài chī!",
+   "Pinyin câu 2": "Xiǎoyǔ, zài chī!",
    "Nghĩa câu 2": "Tiểu Ngữ, ăn thêm đi!",
    "Đọc câu 2": "assets/am/bai-1/cau/c38.mp3"
   },
@@ -1292,7 +1292,7 @@
   },
   {
    "han": "小语，再见！",
-   "py": "Xiǎo Yǔ, zàijiàn!",
+   "py": "Xiǎoyǔ, zàijiàn!",
    "viet": "Tiểu Ngữ, tạm biệt!",
    "tu": [
     "小",
@@ -1334,7 +1334,7 @@
   },
   {
    "han": "小语，你好！",
-   "py": "Xiǎo Yǔ, nǐ hǎo!",
+   "py": "Xiǎoyǔ, nǐ hǎo!",
    "viet": "Chào Tiểu Ngữ!",
    "tu": [
     "好",
@@ -1358,7 +1358,7 @@
   },
   {
    "han": "你好，小语！",
-   "py": "Nǐ hǎo, Xiǎo Yǔ!",
+   "py": "Nǐ hǎo, Xiǎoyǔ!",
    "viet": "Chào Tiểu Ngữ!",
    "tu": [
     "好",
@@ -1499,7 +1499,7 @@
    "luot": [
     {
      "han": "小语，你好！",
-     "py": "Xiǎo Yǔ, nǐ hǎo!",
+     "py": "Xiǎoyǔ, nǐ hǎo!",
      "viet": "Chào Tiểu Ngữ!",
      "doc": "assets/am/bai-1/cau/c77.mp3"
     },
@@ -1554,7 +1554,7 @@
     },
     {
      "han": "你好，小语！",
-     "py": "Nǐ hǎo, Xiǎo Yǔ!",
+     "py": "Nǐ hǎo, Xiǎoyǔ!",
      "viet": "Chào Tiểu Ngữ!",
      "doc": "assets/am/nam1/d197d7f15b.mp3"
     }

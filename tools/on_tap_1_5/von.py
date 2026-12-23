@@ -9,7 +9,7 @@ import json, os, re, unicodedata
 
 GOC = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-TEN_RIENG = {'小语': 'Xiǎo Yǔ', '王一飞': 'Wáng Yīfēi', '一飞': 'Yīfēi', '陈天中': 'Chén Tiānzhōng', '安妮': 'Ānnī',
+TEN_RIENG = {'小语': 'Xiǎoyǔ', '王一飞': 'Wáng Yīfēi', '一飞': 'Yīfēi', '陈天中': 'Chén Tiānzhōng', '安妮': 'Ānnī',
              '白家月': 'Bái Jiāyuè', '家月': 'Jiāyuè', '李文': 'Lǐ Wén', '王一雪': 'Wáng Yīxuě', '一雪': 'Yīxuě',
              '刘明': 'Liú Míng', '天中': 'Tiānzhōng', '杨同乐': 'Yáng Tónglè', '同乐': 'Tónglè', '王': 'Wáng'}
 SO = {'〇': 'líng', '一': 'yī', '二': 'èr', '三': 'sān', '四': 'sì', '五': 'wǔ', '六': 'liù', '七': 'qī',

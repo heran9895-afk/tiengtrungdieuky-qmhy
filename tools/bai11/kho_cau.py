@@ -30,7 +30,7 @@ CAU = [
  ['姐姐在房间里唱歌呢。', 'Jiějie zài fángjiān li chàng gē ne.', 'Chị gái đang hát trong phòng.', 'zhengzai'],
  ['你们正在吃什么？', 'Nǐmen zhèngzài chī shénme?', 'Các bạn đang ăn gì?', 'zhengzai'],
  ['王医生正在看病人。', 'Wáng yīshēng zhèngzài kàn bìngrén.', 'Bác sĩ Vương đang khám cho bệnh nhân.', 'zhengzai'],
- ['小语正在超市买牛奶呢。', 'Xiǎo Yǔ zhèngzài chāoshì mǎi niúnǎi ne.', 'Tiểu Ngữ đang mua sữa ở siêu thị.', 'zhengzai'],
+ ['小语正在超市买牛奶呢。', 'Xiǎoyǔ zhèngzài chāoshì mǎi niúnǎi ne.', 'Tiểu Ngữ đang mua sữa ở siêu thị.', 'zhengzai'],
  ['他们没上班，休息呢。', 'Tāmen méi shàng bān, xiūxi ne.', 'Họ không đi làm, đang nghỉ.', 'zhengzai'],
  ['王老师在开车吗？', 'Wáng lǎoshī zài kāi chē ma?', 'Cô Vương đang lái xe à?', 'zhengzai'],
  ['她在找东西。', 'Tā zài zhǎo dōngxi.', 'Cô ấy đang tìm đồ.', 'zhengzai'],
