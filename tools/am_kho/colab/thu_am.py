@@ -547,6 +547,30 @@ def _xep(n, m, vung, r_dong):
     return kq
 
 
+def _vet_nhieu(x):
+    """x: float mono 24 kHz. Trả về vị trí (mẫu) bắt đầu vệt nhiễu trắng ở cuối, hoặc None.
+    24/12/2026: nhiễu nằm sát chữ cuối thì _bo_nhieu_cuoi cũ không tách được (排斥, 铅, 79-0655 câu 1…, 18/2262 file đợt 2751–3250)."""
+    import numpy as np
+    n,h=240,120
+    k=(len(x)-n)//h
+    if k<20: return None
+    F=np.abs(np.fft.rfft(np.stack([x[i*h:i*h+n] for i in range(k)])*np.hanning(n),axis=1))**2+1e-12   # 100 Hz / vạch
+    e=F.sum(1); den=np.maximum(F[:,1:80].mean(1),1e-12)
+    ph=np.exp(np.log(F[:,1:80]).mean(1))/den                 # độ phẳng 0,1–8 kHz: nhiễu trắng ~0,56; tiếng nói < 0,2
+    ph=np.convolve(np.pad(ph,2,'edge'),np.ones(5)/5,'valid')
+    to=e>e.max()*1e-3; w=to&(ph>.34)
+    act=np.where(to)[0]
+    if not len(act): return None
+    het=act[-1]; i=het; dau=None; dem=0; noi=0
+    while i>max(0,het-60):                                   # lùi tối đa 0,3 s
+        if w[i]: dau=i; dem+=1; noi=0
+        elif to[i]:
+            noi+=1
+            if noi>=11: break                                # 55 ms tiếng nói liền: hết vùng nhiễu
+        i-=1
+    return None if dem<6 or dau is None else max(0,(dau-1)*h)
+
+
 def _bo_nhieu_cuoi(x, a, b):
     """Gemini hay thêm một vệt nhiễu dải rộng (~0,15 s, nghe như rè/đứt đột ngột) ngay sau câu, cách giọng chỉ 30–80 ms nên
     silencedetect (d=0.2) gộp luôn vào vùng tiếng nói. Tìm vệt đó ở cuối đoạn [a, b] giây của x và kéo b về trước nó."""
@@ -573,6 +597,8 @@ def _bo_nhieu_cuoi(x, a, b):
         sp = np.abs(np.fft.rfft(s0 * np.hanning(len(s0)))) ** 2; fr = np.fft.rfftfreq(len(s0), 1 / SR)
         if sp[fr > 4000].sum() / (sp.sum() + 1e-12) <= 0.2: break
         moi = a + max(m[-2][1] + 0.02, m[-1][0] - 0.02); m.pop()
+    v = _vet_nhieu(np.asarray(x[int(a * SR):int(moi * SR)], float))
+    if v is not None: moi = min(moi, a + v / SR)
     return moi
 
 
@@ -638,7 +664,7 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
         if b < b0 - 0.01:
             # 27/11/2026: âm xì của q/j/x/s/c… (不景气 qì) giống vệt nhiễu → bị cắt mất cuối từ. Cắt xong mà quá ngắn
             # hoặc máy nghe đoạn đã cắt kém hơn đoạn đủ thì giữ nguyên đoạn đủ.
-            if (b - a) / nc < 0.2 or r_dong(i, _nhan(seg16(a, b))) < r - 0.05: b = b0
+            if _vet_nhieu(np.asarray(x[int(a * SR):int(b0 * SR)], float)) is None and ((b - a) / nc < 0.2 or r_dong(i, _nhan(seg16(a, b))) < r - 0.05): b = b0
         d = b - a
         # 14/12/2026: ffmpeg ghi thẳng vào Google Drive đôi khi lỗi I/O (mã 251) → làm ở ổ máy Colab rồi chép sang Drive, thử lại vài lần
         tmp = '/tmp/_cat_c.wav'
