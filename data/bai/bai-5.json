@@ -3393,15 +3393,15 @@
    "doc": "assets/am/cau/3828c72900.mp3"
   },
   {
-   "han": "这些是我的新同学。",
-   "py": "Zhèxiē shì wǒ de xīn tóngxué.",
-   "viet": "Đây là những bạn học mới của tôi.",
+   "han": "这些人是我的新同学。",
+   "py": "Zhèxiē rén shì wǒ de xīn tóngxué.",
+   "viet": "Những người này là bạn học mới của tôi.",
    "tu": [
     "新",
     "这些"
    ],
    "np": "yixie",
-   "doc": "assets/am/cau/77a508001d.mp3"
+   "doc": "assets/am/cau/5b21918279.mp3"
   },
   {
    "han": "那些学生是越南人。",
@@ -5139,16 +5139,16 @@
     "np": "yixie",
     "dang": "chon",
     "dd": "yx-cn",
-    "cau": "＿是我的新朋友。",
-    "py": "Zhèxiē shì wǒ de xīn péngyou.",
-    "nghia": "Đây là những người bạn mới của tôi.",
+    "cau": "＿人是我的新朋友。",
+    "py": "Zhèxiē rén shì wǒ de xīn péngyou.",
+    "nghia": "Những người này là bạn mới của tôi.",
     "dap": "这些",
     "nhieu": [
      "吗",
-     "几"
+     "呢"
     ],
-    "gt": "这些 đứng một mình làm chủ ngữ; 一些 không đứng một mình như vậy.",
-    "doc": "assets/am/cau/39a77e07f4.mp3"
+    "gt": "Nói về người thì dùng **这些 + 人** làm chủ ngữ (không nói trống 这些); sau 这些 không cần lượng từ.",
+    "doc": "assets/am/cau/8e0185ff49.mp3"
    },
    {
     "ma": "b5-zh-tt-1",

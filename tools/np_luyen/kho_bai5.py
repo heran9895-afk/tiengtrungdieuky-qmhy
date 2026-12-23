@@ -89,7 +89,7 @@ CAU = {5: [
  D('yx-lt', '这些个人是我的同学。', 'Zhèxiē ge rén shì wǒ de tóngxué.', 'Sau 这些 **không thêm lượng từ**.', '这些人是我的同学。', 'Zhèxiē rén shì wǒ de tóngxué.', 'luuY'),
  D('yx-lt', '这些菜很好吃。', 'Zhèxiē cài hěn hǎochī.', '这些 + DT, không có lượng từ ở giữa.'),
  D('yx-cn', '那些人是我的同学。', 'Nàxiē rén shì wǒ de tóngxué.', 'Nói về người thì dùng **那些 + 人** làm chủ ngữ; nói trống 那些 để chỉ người là thiếu lịch sự.'),
- C('yx-cn', '＿是我的新朋友。', 'Zhèxiē shì wǒ de xīn péngyou.', 'Đây là những người bạn mới của tôi.', '这些', ['一些', '几'], '这些 đứng một mình làm chủ ngữ; 一些 không đứng một mình như vậy.'),
+ C('yx-cn', '＿人是我的新朋友。', 'Zhèxiē rén shì wǒ de xīn péngyou.', 'Những người này là bạn mới của tôi.', '这些', ['吗', '呢'], 'Nói về người thì dùng **这些 + 人** làm chủ ngữ (không nói trống 这些); sau 这些 không cần lượng từ.'),
  # 真
  C('zh-tt', '你的电脑＿新！', 'Nǐ de diànnǎo zhēn xīn!', 'Máy tính của bạn mới thật!', '真', ['太', '是'], 'Cảm thán, không có 了 ở cuối → **真 + TT**.'),
  X('zh-tt', ['zhen'], '这道菜真好吃！', 'Zhè dào cài zhēn hǎochī!', 'Món này ngon thật!', ['这道菜', '真', '好吃']),

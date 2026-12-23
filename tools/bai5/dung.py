@@ -39,7 +39,7 @@ CAU = [
  ['他会说英语，也会说法语。', 'Tā huì shuō Yīngyǔ, yě huì shuō Fǎyǔ.', 'Anh ấy biết nói tiếng Anh, cũng biết nói tiếng Pháp.', 'hui'],
  ['我爷爷不会说汉语。', 'Wǒ yéye bú huì shuō Hànyǔ.', 'Ông nội tôi không biết nói tiếng Trung.', 'hui'],
  ['我想吃一些包子。', 'Wǒ xiǎng chī yìxiē bāozi.', 'Tôi muốn ăn một ít bánh bao.', 'yixie'],
- ['这些是我的新同学。', 'Zhèxiē shì wǒ de xīn tóngxué.', 'Đây là những bạn học mới của tôi.', 'yixie'],
+ ['这些人是我的新同学。', 'Zhèxiē rén shì wǒ de xīn tóngxué.', 'Những người này là bạn học mới của tôi.', 'yixie'],
  ['那些学生是越南人。', 'Nàxiē xué·shēng shì Yuènán rén.', 'Những học sinh kia là người Việt Nam.', 'yixie'],
  ['这些饺子很好吃。', 'Zhèxiē jiǎozi hěn hǎochī.', 'Những cái sủi cảo này rất ngon.', 'yixie'],
  ['那些面包是你的吗？', 'Nàxiē miànbāo shì nǐ de ma?', 'Những cái bánh mì kia là của bạn à?', 'yixie'],
