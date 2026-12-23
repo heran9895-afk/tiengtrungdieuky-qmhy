@@ -424,7 +424,7 @@
    "Nghĩa câu 1": "A: Hôm nay bạn mặc gì?\nB: Tôi mặc quần áo mới.",
    "Đọc câu 1": "assets/am/nam1/fd24048d69.mp3|assets/am/cau/036d3143ea.mp3",
    "Câu 2": "这件衣服很漂亮，小白能穿。",
-   "Pinyin câu 2": "Zhè jiàn yīfu hěn piàoliang, Xiǎobái néng chuān.",
+   "Pinyin câu 2": "Zhè jiàn yīfu hěn piàoliang, Xiǎo Bái néng chuān.",
    "Nghĩa câu 2": "Chiếc áo này rất đẹp, Tiểu Bạch mặc được.",
    "Đọc câu 2": ""
   },
@@ -3782,7 +3782,7 @@
     ],
     [
      "小雪能穿。",
-     "Xiǎoxuě néng chuān.",
+     "Xiǎo Xuě néng chuān.",
      ""
     ]
    ],
@@ -3809,7 +3809,7 @@
     ],
     [
      "小明不能穿。",
-     "Xiǎomíng bù néng chuān.",
+     "Xiǎo Míng bù néng chuān.",
      ""
     ],
     [
@@ -4336,7 +4336,7 @@
   },
   {
    "han": "小雪能穿，买一件吧。",
-   "py": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+   "py": "Xiǎo Xuě néng chuān, mǎi yí jiàn ba.",
    "viet": "Tiểu Tuyết mặc được, mua một chiếc nhé.",
    "tu": [
     "件",
@@ -4726,13 +4726,13 @@
     },
     {
      "han": "小雪能穿，买一件吧。",
-     "py": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+     "py": "Xiǎo Xuě néng chuān, mǎi yí jiàn ba.",
      "viet": "Tiểu Tuyết mặc được, mua một chiếc nhé.",
      "doc": "assets/am/nu3/b9ce8d7e63.mp3"
     },
     {
      "han": "好的。小明能穿吗？",
-     "py": "Hǎo de. Xiǎomíng néng chuān ma?",
+     "py": "Hǎo de. Xiǎo Míng néng chuān ma?",
      "viet": "Được. Tiểu Minh mặc được không?",
      "doc": "assets/am/nam3/3a9443f8ba.mp3"
     },
@@ -4761,7 +4761,7 @@
     "5": [
      {
       "han": "小明喜欢穿新衣服。",
-      "py": "Xiǎomíng xǐhuan chuān xīn yīfu."
+      "py": "Xiǎo Míng xǐhuan chuān xīn yīfu."
      },
      {
       "han": "这件衣服很贵。",

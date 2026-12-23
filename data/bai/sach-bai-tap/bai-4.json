@@ -1006,12 +1006,12 @@
     {
      "ma": "d4-4",
      "han": "小明今年五岁，他姐姐十二岁。",
-     "py": "Xiǎomíng jīnnián wǔ suì, tā jiějie shí'èr suì.",
+     "py": "Xiǎo Míng jīnnián wǔ suì, tā jiějie shí'èr suì.",
      "dap": "C",
      "vi": "Tiểu Minh năm nay năm tuổi, chị gái cậu ấy mười hai tuổi.",
      "hoi": {
       "han": "小明的姐姐今年：",
-      "py": "Xiǎomíng de jiějie jīnnián:"
+      "py": "Xiǎo Míng de jiějie jīnnián:"
      },
      "pa": [
       {

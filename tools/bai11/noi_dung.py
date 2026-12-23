@@ -159,7 +159,7 @@ TU = [
   ('A：他们对你怎么样？\nB：他们对我不是很好。', 'A: Tāmen duì nǐ zěnmeyàng?\nB: Tāmen duì wǒ bú shì hěn hǎo.', 'A: Họ đối xử với bạn thế nào?\nB: Họ đối xử với mình không tốt lắm.', 'slide')),
  ('小朋友', 'xiǎopéngyǒu', 'danh từ', 'bạn nhỏ, các bé', 'tuVung', 3,
   [('小朋友们', 'xiǎopéngyǒumen'), ('三个小朋友', 'sān ge xiǎopéngyǒu'), ('和小朋友玩', 'hé xiǎopéngyǒu wán')],
-  ('A：这个小朋友叫什么名字？\nB：他叫小明。', 'A: Zhè ge xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎomíng.', 'A: Bạn nhỏ này tên là gì?\nB: Bạn ấy tên là Tiểu Minh.', 'slide'),
+  ('A：这个小朋友叫什么名字？\nB：他叫小明。', 'A: Zhè ge xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎo Míng.', 'A: Bạn nhỏ này tên là gì?\nB: Bạn ấy tên là Tiểu Minh.', 'slide'),
   ('他今天要和小朋友玩。', 'Tā jīntiān yào hé xiǎopéngyǒu wán.', 'Hôm nay em ấy muốn chơi với các bạn nhỏ.', 'bk')),
  ('要', 'yào', 'động từ năng nguyện', 'muốn; cần, phải', 'tuVung', 3,
   [('要买手机', 'yào mǎi shǒujī'), ('要对你说', 'yào duì nǐ shuō'), ('不要买', 'bú yào mǎi')],

@@ -21,9 +21,9 @@ TEN_RIENG = '小语王一飞陈天中安妮白家月李文王一雪刘明杨同�
 # ---------- Kho câu luyện: [chữ Hán, pinyin, nghĩa, np] ----------
 CAU = {
 1: [
- ['小语，你好！', 'Xiǎoyǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!', ''],
+ ['小语，你好！', 'Xiǎo Yǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!', ''],
  ['王老师，你好！', 'Wáng lǎoshī, nǐ hǎo!', 'Em chào cô Vương ạ!', ''],
- ['你好，小语！', 'Nǐ hǎo, Xiǎoyǔ!', 'Chào Tiểu Ngữ!', ''],
+ ['你好，小语！', 'Nǐ hǎo, Xiǎo Yǔ!', 'Chào Tiểu Ngữ!', ''],
  ['老师，再见！', 'Lǎoshī, zàijiàn!', 'Em chào cô ạ!', ''],
  ['你们好！', 'Nǐmen hǎo!', 'Chào các bạn!', ''],
 ],
@@ -146,7 +146,7 @@ CAU = {
  ['好的，这儿的苹果真便宜！', 'Hǎo de, zhèr de píngguǒ zhēn piányi!', 'Được, táo ở đây rẻ thật!', 'xingrong'],
  ['这件一百元，怎么样？', 'Zhè jiàn yìbǎi yuán, zěnmeyàng?', 'Chiếc này một trăm đồng, thế nào?', 'zenmeyang'],
  ['好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.', 'xingrong'],
- ['小雪能穿，买一件吧。', 'Xiǎoxuě néng chuān, mǎi yí jiàn ba.', 'Tiểu Tuyết mặc được, mua một chiếc nhé.', 'liangci3'],
+ ['小雪能穿，买一件吧。', 'Xiǎo Xuě néng chuān, mǎi yí jiàn ba.', 'Tiểu Tuyết mặc được, mua một chiếc nhé.', 'liangci3'],
  ['男孩子的衣服在那儿。', 'Nán háizi de yīfu zài nàr.', 'Quần áo con trai ở chỗ kia.', 'zhina'],
  ['王一雪在小店买杯子。', 'Wáng Yīxuě zài xiǎo diàn mǎi bēizi.', 'Vương Nhất Tuyết mua cốc ở cửa hàng nhỏ.', ''],
  ['王一雪想买两斤苹果。', 'Wáng Yīxuě xiǎng mǎi liǎng jīn píngguǒ.', 'Vương Nhất Tuyết muốn mua hai cân táo.', 'liangci3'],
@@ -300,11 +300,11 @@ HD = {
  dict(hoi=L('苹果多少钱一斤？', 'Píngguǒ duōshao qián yì jīn?', 'Táo bao nhiêu tiền một cân?'), dap=L('三块五一斤。', 'Sān kuài wǔ yì jīn.', 'Ba đồng rưỡi một cân.'),
       nhieu=[L('她买两斤。', 'Tā mǎi liǎng jīn.'), L('这儿的苹果真不少。', 'Zhèr de píngguǒ zhēn bù shǎo.'), L('苹果在那儿。', 'Píngguǒ zài nàr.')]),
  dict(hoi=L('王一雪想买几件衣服？', 'Wáng Yīxuě xiǎng mǎi jǐ jiàn yīfu?', 'Vương Nhất Tuyết muốn mua mấy chiếc áo?'), dap=L('她想买一件衣服。', 'Tā xiǎng mǎi yí jiàn yīfu.', 'Cô ấy muốn mua một chiếc áo.'),
-      nhieu=[L('这件衣服一百元。', 'Zhè jiàn yīfu yìbǎi yuán.'), L('衣服很好看。', 'Yīfu hěn hǎokàn.'), L('小雪能穿。', 'Xiǎoxuě néng chuān.')]),
+      nhieu=[L('这件衣服一百元。', 'Zhè jiàn yīfu yìbǎi yuán.'), L('衣服很好看。', 'Yīfu hěn hǎokàn.'), L('小雪能穿。', 'Xiǎo Xuě néng chuān.')]),
  dict(hoi=L('男孩子的衣服在哪儿？', 'Nán háizi de yīfu zài nǎr?', 'Quần áo con trai ở đâu?'), dap=L('在那儿。', 'Zài nàr.', 'Ở chỗ kia.'),
-      nhieu=[L('男孩子的衣服很多。', 'Nán háizi de yīfu hěn duō.'), L('小明不能穿。', 'Xiǎomíng bù néng chuān.'), L('衣服很贵。', 'Yīfu hěn guì.')]),
+      nhieu=[L('男孩子的衣服很多。', 'Nán háizi de yīfu hěn duō.'), L('小明不能穿。', 'Xiǎo Míng bù néng chuān.'), L('衣服很贵。', 'Yīfu hěn guì.')]),
  dict(hoi=L('这件衣服怎么样？', 'Zhè jiàn yīfu zěnmeyàng?', 'Chiếc áo này thế nào?'), dap=L('好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.'),
-      nhieu=[L('这件一百元。', 'Zhè jiàn yìbǎi yuán.'), L('小雪能穿。', 'Xiǎoxuě néng chuān.'), L('男孩子的衣服在那儿。', 'Nán háizi de yīfu zài nàr.')]),
+      nhieu=[L('这件一百元。', 'Zhè jiàn yìbǎi yuán.'), L('小雪能穿。', 'Xiǎo Xuě néng chuān.'), L('男孩子的衣服在那儿。', 'Nán háizi de yīfu zài nàr.')]),
 ],
 11: [
  dict(hoi=L('李文正在做什么？', 'Lǐ Wén zhèngzài zuò shénme?', 'Lý Văn đang làm gì?'), dap=L('他正在找饭店。', 'Tā zhèngzài zhǎo fàndiàn.', 'Anh ấy đang tìm nhà hàng.'),
@@ -325,10 +325,10 @@ HD = {
 # ---------- Hội thoại bài khóa: lượt [chữ, pinyin, nghĩa]; nhieu {chỉ số lượt đáp: [[chữ, pinyin]×3]} ----------
 HT = {
 1: [
- dict(ten='Bài khóa · Chào cô Vương', luot=[L('小语，你好！', 'Xiǎoyǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!'), L('王老师，你好！', 'Wáng lǎoshī, nǐ hǎo!', 'Em chào cô Vương ạ!')],
+ dict(ten='Bài khóa · Chào cô Vương', luot=[L('小语，你好！', 'Xiǎo Yǔ, nǐ hǎo!', 'Chào Tiểu Ngữ!'), L('王老师，你好！', 'Wáng lǎoshī, nǐ hǎo!', 'Em chào cô Vương ạ!')],
       nhieu={1: [L('谢谢！', 'Xièxie!'), L('再见！', 'Zàijiàn!'), L('不客气！', 'Bú kèqi!')]}),
  dict(ten='Bài khóa · Chào cả lớp', luot=[L('大家好！', 'Dàjiā hǎo!', 'Chào mọi người!'), L('老师，您好！', 'Lǎoshī, nín hǎo!', 'Chúng em chào cô ạ!'),
-      L('你们好！', 'Nǐmen hǎo!', 'Chào các bạn!'), L('你好，小语！', 'Nǐ hǎo, Xiǎoyǔ!', 'Chào Tiểu Ngữ!')],
+      L('你们好！', 'Nǐmen hǎo!', 'Chào các bạn!'), L('你好，小语！', 'Nǐ hǎo, Xiǎo Yǔ!', 'Chào Tiểu Ngữ!')],
       nhieu={1: [L('不客气！', 'Bú kèqi!'), L('再见！', 'Zàijiàn!'), L('谢谢你们！', 'Xièxie nǐmen!')], 3: [L('谢谢！', 'Xièxie!'), L('老师，再见！', 'Lǎoshī, zàijiàn!'), L('不客气！', 'Bú kèqi!')]}),
  dict(ten='Bài khóa · Cảm ơn và tạm biệt', luot=[L('谢谢！', 'Xièxie!', 'Cảm ơn!'), L('不客气！', 'Bú kèqi!', 'Không có gì!'),
       L('同学们，再见！', 'Tóngxuémen, zàijiàn!', 'Tạm biệt các em!'), L('老师，再见！', 'Lǎoshī, zàijiàn!', 'Chúng em chào cô ạ!')],
@@ -465,10 +465,10 @@ HT = {
       nhieu={2: [L('我喜欢吃苹果。', 'Wǒ xǐhuan chī píngguǒ.'), L('苹果很便宜。', 'Píngguǒ hěn piányi.'), L('苹果在哪儿？', 'Píngguǒ zài nǎr?')],
              3: [L('这儿的苹果很好吃。', 'Zhèr de píngguǒ hěn hǎochī.'), L('您买几斤？', 'Nín mǎi jǐ jīn?'), L('苹果在那边。', 'Píngguǒ zài nàbiān.')]}),
  dict(ten='Bài khóa · Mua quần áo', luot=[L('这家商店衣服真多！', 'Zhè jiā shāngdiàn yīfu zhēn duō!', 'Cửa hàng này nhiều quần áo thật!'), L('这件一百元，怎么样？', 'Zhè jiàn yìbǎi yuán, zěnmeyàng?', 'Chiếc này một trăm đồng, thế nào?'),
-      L('好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.'), L('小雪能穿，买一件吧。', 'Xiǎoxuě néng chuān, mǎi yí jiàn ba.', 'Tiểu Tuyết mặc được, mua một chiếc nhé.'),
-      L('好的。小明能穿吗？', 'Hǎo de. Xiǎomíng néng chuān ma?', 'Được. Tiểu Minh mặc được không?'), L('不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。', 'Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.', 'Không được. Đây là quần áo con gái mặc, quần áo con trai ở chỗ kia.')],
+      L('好看，也不贵。', 'Hǎokàn, yě bú guì.', 'Đẹp, cũng không đắt.'), L('小雪能穿，买一件吧。', 'Xiǎo Xuě néng chuān, mǎi yí jiàn ba.', 'Tiểu Tuyết mặc được, mua một chiếc nhé.'),
+      L('好的。小明能穿吗？', 'Hǎo de. Xiǎo Míng néng chuān ma?', 'Được. Tiểu Minh mặc được không?'), L('不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。', 'Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.', 'Không được. Đây là quần áo con gái mặc, quần áo con trai ở chỗ kia.')],
       nhieu={2: [L('我想买衣服。', 'Wǒ xiǎng mǎi yīfu.'), L('衣服在那儿。', 'Yīfu zài nàr.'), L('我有一百元。', 'Wǒ yǒu yìbǎi yuán.')],
-             5: [L('小明喜欢穿新衣服。', 'Xiǎomíng xǐhuan chuān xīn yīfu.'), L('这件衣服很贵。', 'Zhè jiàn yīfu hěn guì.'), L('我们买两件吧。', 'Wǒmen mǎi liǎng jiàn ba.')]}),
+             5: [L('小明喜欢穿新衣服。', 'Xiǎo Míng xǐhuan chuān xīn yīfu.'), L('这件衣服很贵。', 'Zhè jiàn yīfu hěn guì.'), L('我们买两件吧。', 'Wǒmen mǎi liǎng jiàn ba.')]}),
 ],
 11: [
  dict(ten='Bài khóa · Đi tìm nhà hàng', luot=[L('喂，李文，你什么时候能到饭店？', 'Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?', 'Alô, Lý Văn, khi nào cậu đến được nhà hàng?'),

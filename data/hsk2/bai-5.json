@@ -321,7 +321,7 @@
    "Nghĩa câu 1": "Họ là người nhà của tôi.",
    "Đọc câu 1": "",
    "Câu 2": "小明的家人是谁？",
-   "Pinyin câu 2": "Xiǎomíng de jiārén shì shéi?",
+   "Pinyin câu 2": "Xiǎo Míng de jiārén shì shéi?",
    "Nghĩa câu 2": "Người nhà của Tiểu Minh là ai?",
    "Đọc câu 2": ""
   },
@@ -552,7 +552,7 @@
    "Nghĩa câu 1": "Em trai tôi tám tuổi rồi.",
    "Đọc câu 1": "",
    "Câu 2": "小明有弟弟吗？",
-   "Pinyin câu 2": "Xiǎomíng yǒu dìdi ma?",
+   "Pinyin câu 2": "Xiǎo Míng yǒu dìdi ma?",
    "Nghĩa câu 2": "Tiểu Minh có em trai không?",
    "Đọc câu 2": ""
   },
@@ -2045,7 +2045,7 @@
   {
    "hoi": [
     "小明有弟弟吗？",
-    "Xiǎomíng yǒu dìdi ma?",
+    "Xiǎo Míng yǒu dìdi ma?",
     "Tiểu Minh có em trai không?",
     "assets/am/nam1/4739e08abc.mp3"
    ],
@@ -2211,7 +2211,7 @@
   },
   {
    "han": "小明家有几口人？",
-   "py": "Xiǎomíng jiā yǒu jǐ kǒu rén?",
+   "py": "Xiǎo Míng jiā yǒu jǐ kǒu rén?",
    "viet": "Nhà Tiểu Minh có mấy người?",
    "tu": [
     "家",

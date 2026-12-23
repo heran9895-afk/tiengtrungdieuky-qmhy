@@ -1173,7 +1173,7 @@
     {
      "ma": "d4-4",
      "han": "那件衣服一百元，很好看。妈妈说：“小白能穿，买一件吧！”",
-     "py": "Nà jiàn yīfu yìbǎi yuán, hěn hǎokàn. Māma shuō: “Xiǎobái néng chuān, mǎi yí jiàn ba!”",
+     "py": "Nà jiàn yīfu yìbǎi yuán, hěn hǎokàn. Māma shuō: “Xiǎo Bái néng chuān, mǎi yí jiàn ba!”",
      "dap": "B",
      "vi": "",
      "hoi": {
@@ -1189,12 +1189,12 @@
       {
        "k": "B",
        "han": "小白",
-       "py": "Xiǎobái"
+       "py": "Xiǎo Bái"
       },
       {
        "k": "C",
        "han": "小明",
-       "py": "Xiǎomíng"
+       "py": "Xiǎo Míng"
       }
      ]
     },

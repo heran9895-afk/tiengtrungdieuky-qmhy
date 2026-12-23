@@ -735,7 +735,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：这个小朋友叫什么名字？\nB：他叫小明。",
-   "Pinyin câu 1": "A: Zhè ge xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎomíng.",
+   "Pinyin câu 1": "A: Zhè ge xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎo Míng.",
    "Nghĩa câu 1": "A: Bạn nhỏ này tên là gì?\nB: Bạn ấy tên là Tiểu Minh.",
    "Đọc câu 1": "assets/am/nam1/ead364cfdf.mp3|assets/am/cau/de334a9a3b.mp3",
    "Câu 2": "他今天要和小朋友玩。",
@@ -2568,7 +2568,7 @@
    ],
    "dap": [
     "他叫小明。",
-    "Tā jiào Xiǎomíng.",
+    "Tā jiào Xiǎo Míng.",
     "Bạn ấy tên là Tiểu Minh."
    ],
    "nhieu": [
@@ -3037,7 +3037,7 @@
   },
   {
    "han": "小语正在超市买牛奶呢。",
-   "py": "Xiǎoyǔ zhèngzài chāoshì mǎi niúnǎi ne.",
+   "py": "Xiǎo Yǔ zhèngzài chāoshì mǎi niúnǎi ne.",
    "viet": "Tiểu Ngữ đang mua sữa ở siêu thị.",
    "tu": [
     "正在"
@@ -4270,7 +4270,7 @@
     "dang": "xep",
     "dd": "zz-noi",
     "cau": "小语正在超市买牛奶呢。",
-    "py": "Xiǎoyǔ zhèngzài chāoshì mǎi niúnǎi ne.",
+    "py": "Xiǎo Yǔ zhèngzài chāoshì mǎi niúnǎi ne.",
     "nghia": "Tiểu Ngữ đang mua sữa ở siêu thị.",
     "khoi": [
      "小语",

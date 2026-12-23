@@ -149,7 +149,7 @@ TU = [
   ('我想吃米饭，不想吃面条儿。', 'Wǒ xiǎng chī mǐfàn, bù xiǎng chī miàntiáor.', 'Tôi muốn ăn cơm, không muốn ăn mì.', 'moi')),
  ('生病', 'shēng∥bìng', 'động từ', 'bị ốm, ốm', 'moRong', 3,
   [('生病了', 'shēng bìng le'), ('不生病', 'bù shēng bìng'), ('生病的人', 'shēng bìng de rén')],
-  ('小明生病了，现在在医院看病。', 'Xiǎomíng shēng bìng le, xiànzài zài yīyuàn kàn bìng.', 'Tiểu Minh bị ốm, bây giờ đang khám bệnh ở bệnh viện.', 'slide'),
+  ('小明生病了，现在在医院看病。', 'Xiǎo Míng shēng bìng le, xiànzài zài yīyuàn kàn bìng.', 'Tiểu Minh bị ốm, bây giờ đang khám bệnh ở bệnh viện.', 'slide'),
   ('妈妈生病了，我想在家做饭。', 'Māma shēng bìng le, wǒ xiǎng zài jiā zuò fàn.', 'Mẹ bị ốm, tôi muốn nấu cơm ở nhà.', 'moi')),
  ('同事', 'tóngshì', 'danh từ', 'đồng nghiệp', 'moRong', 3,
   [('我的同事', 'wǒ de tóngshì'), ('老同事', 'lǎo tóngshì'), ('同事们', 'tóngshìmen')],
