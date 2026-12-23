@@ -44,8 +44,8 @@ CAU = {9: [
  D('cx-shi', '书店前边是一家超市。', 'Shūdiàn qiánbian shì yì jiā chāoshì.', 'Câu tồn hiện: nơi chốn + **是**.'),
  C('cx-you', '桌子上＿一本书和一台电脑。', 'Zhuōzi shang yǒu yì běn shū hé yì tái diànnǎo.', 'Trên bàn có một quyển sách và một cái máy tính.', '有', ['在', '很'], 'Liệt kê, có số lượng dùng **有**.'),
  D('cx-you', '一本书在桌子上。', 'Yì běn shū zài zhuōzi shang.', 'Vật chưa xác định, có số lượng: đặt nơi chốn đầu câu với **有**.', '桌子上有一本书。', 'Zhuōzi shang yǒu yì běn shū.', 'luuY'),
- C('cx-pd', '桌子上＿有手机。', 'Zhuōzi shang méiyǒu shǒujī.', 'Trên bàn không có điện thoại.', '没', ['不', '很'], 'Phủ định của **有** là **没有**.'),
- D('cx-pd', '学校后边不有医院。', 'Xuéxiào hòubian bù yǒu yīyuàn.', '**有** phủ định bằng **没有**.', '学校后边没有医院。', 'Xuéxiào hòubian méiyǒu yīyuàn.', 'luuY'),
+ C('cx-pd', '桌子上＿有手机。', 'Zhuōzi shang méi·yǒu shǒujī.', 'Trên bàn không có điện thoại.', '没', ['不', '很'], 'Phủ định của **有** là **没有**.'),
+ D('cx-pd', '学校后边不有医院。', 'Xuéxiào hòubian bù yǒu yīyuàn.', '**有** phủ định bằng **没有**.', '学校后边没有医院。', 'Xuéxiào hòubian méi·yǒu yīyuàn.', 'luuY'),
  # 量词
  C('lc2-jia', '学校前边有一＿书店。', 'Xuéxiào qiánbian yǒu yì jiā shūdiàn.', 'Phía trước trường có một hiệu sách.', '家', ['本', '把'], 'Cửa hàng dùng **家**.'),
  D('lc2-jia', '这家饭店的菜真好吃！', 'Zhè jiā fàndiàn de cài zhēn hǎochī!', 'Nhà hàng dùng **家**.'),
@@ -64,11 +64,11 @@ CAU = {9: [
  D('zs-ji', '你想去哪家饭店？', 'Nǐ xiǎng qù nǎ jiā fàndiàn?', '**哪家** = nhà hàng nào.'),
  # 第
  C('di-sh', '我是＿三个。', 'Wǒ shì dì-sān ge.', 'Tôi là người thứ ba.', '第', ['很', '不'], '**第 + Số**.'),
- D('di-sh', '他是第一个学生。', 'Tā shì dì-yī ge xuésheng.', '**第一个** = người thứ nhất.'),
+ D('di-sh', '他是第一个学生。', 'Tā shì dì-yī ge xué·shēng.', '**第一个** = người thứ nhất.'),
  C('di-lt', '这是我的第＿本中文书。', 'Zhè shì wǒ de dì-èr běn Zhōngwén shū.', 'Đây là quyển sách tiếng Trung thứ hai của tôi.', '二', ['两', '很'], 'Số thứ tự dùng **二**.'),
  X('di-lt', ['di'], '这是第三本书。', 'Zhè shì dì-sān běn shū.', 'Đây là quyển sách thứ ba.', ['这是', '第三本', '书']),
  H('di-ji', '我是第三个。', 'Wǒ shì dì-sān ge.', '你是第几个？', 'Nǐ shì dì-jǐ ge?', ['你是学生吗？', '你有几个朋友？'], 'Hỏi thứ tự: **第几**.'),
- C('di-ji', '你是第＿个学生？', 'Nǐ shì dì-jǐ ge xuésheng?', 'Bạn là học sinh thứ mấy?', '几', ['很', '不'], 'Hỏi thứ tự: **第几**.'),
+ C('di-ji', '你是第＿个学生？', 'Nǐ shì dì-jǐ ge xué·shēng?', 'Bạn là học sinh thứ mấy?', '几', ['很', '不'], 'Hỏi thứ tự: **第几**.'),
  # Thời gian + nơi chốn
  C('zy-1', '我明天上午＿学校学习。', 'Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.', 'Sáng mai tôi học ở trường.', '在', ['有', '很'], 'Thời gian + **在 + nơi chốn** + ĐT.'),
  X('zy-1', ['zhuangyu'], '我们七点在电影院外边见。', 'Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn.', 'Bảy giờ chúng ta gặp ở bên ngoài rạp phim.', ['我们', '七点', '在电影院外边', '见']),

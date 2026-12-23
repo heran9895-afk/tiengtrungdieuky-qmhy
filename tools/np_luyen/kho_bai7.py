@@ -58,7 +58,7 @@ CAU = {7: [
  C('gi-liang', '我们下午＿点见。', 'Wǒmen xiàwǔ liǎng diǎn jiàn.', 'Chúng ta 2 giờ chiều gặp nhau.', '两', ['二', '几'], '**2 giờ** nói **两点**.'),
  # 前 / 后
  C('qh-dd', '超市＿是饭店。', 'Chāoshì qián shì fàndiàn.', 'Phía trước siêu thị là nhà hàng.', '前', ['后', '里'], '**前** = trước.'),
- D('qh-dd', '下午三点后我没有事。', 'Xiàwǔ sān diǎn hòu wǒ méiyǒu shì.', 'Mốc giờ + **后** = sau giờ đó.'),
+ D('qh-dd', '下午三点后我没有事。', 'Xiàwǔ sān diǎn hòu wǒ méi·yǒu shì.', 'Mốc giờ + **后** = sau giờ đó.'),
  C('qh-dt', '吃饭＿我想喝杯水。', 'Chī fàn qián wǒ xiǎng hē bēi shuǐ.', 'Trước khi ăn cơm tôi muốn uống một cốc nước.', '前', ['后', '呢'], 'Cụm động từ + **前** = trước khi…'),
  X('qh-dt', ['qianhou'], '买东西后我们去朋友家。', 'Mǎi dōngxi hòu wǒmen qù péngyou jiā.', 'Mua đồ xong chúng tôi đến nhà bạn.', ['买东西后', '我们', '去', '朋友家']),
  C('qh-kt', '十分钟＿我去你家。', 'Shí fēnzhōng hòu wǒ qù nǐ jiā.', 'Mười phút nữa tôi đến nhà bạn.', '后', ['前', '里'], 'Khoảng thời gian + **后** = … nữa.'),

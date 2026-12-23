@@ -1240,7 +1240,7 @@
      "cum": [
       [
        "没有椅子",
-       "méiyǒu yǐzi",
+       "méi·yǒu yǐzi",
        "",
        [
         [
@@ -1272,7 +1272,7 @@
      "viDu": [
       [
        "桌子上没有书。",
-       "Zhuōzi shang méiyǒu shū.",
+       "Zhuōzi shang méi·yǒu shū.",
        "",
        [
         [
@@ -1988,7 +1988,7 @@
      "cum": [
       [
        "第一个学生",
-       "dì-yī ge xuésheng",
+       "dì-yī ge xué·shēng",
        "",
        [
         [
@@ -2724,7 +2724,7 @@
    "nhieu": [
     [
      "我是学生。",
-     "Wǒ shì xuésheng.",
+     "Wǒ shì xué·shēng.",
      ""
     ],
     [
@@ -3078,7 +3078,7 @@
   },
   {
    "han": "桌子上没有手机。",
-   "py": "Zhuōzi shang méiyǒu shǒujī.",
+   "py": "Zhuōzi shang méi·yǒu shǒujī.",
    "viet": "Trên bàn không có điện thoại.",
    "tu": [
     "上"
@@ -3108,7 +3108,7 @@
   },
   {
    "han": "学校里有一家书店，没有饭店。",
-   "py": "Xuéxiào li yǒu yì jiā shūdiàn, méiyǒu fàndiàn.",
+   "py": "Xuéxiào li yǒu yì jiā shūdiàn, méi·yǒu fàndiàn.",
    "viet": "Trong trường có một hiệu sách, không có nhà hàng.",
    "tu": [
     "家",
@@ -3188,7 +3188,7 @@
   },
   {
    "han": "那个学生是我同学。",
-   "py": "Nà ge xuésheng shì wǒ tóngxué.",
+   "py": "Nà ge xué·shēng shì wǒ tóngxué.",
    "viet": "Học sinh kia là bạn học của tôi.",
    "tu": [
     "那个"
@@ -3232,7 +3232,7 @@
   },
   {
    "han": "他是第一个学生。",
-   "py": "Tā shì dì-yī ge xuésheng.",
+   "py": "Tā shì dì-yī ge xué·shēng.",
    "viet": "Anh ấy là học sinh thứ nhất.",
    "tu": [
     "第"
@@ -3262,7 +3262,7 @@
   },
   {
    "han": "你是第几个学生？",
-   "py": "Nǐ shì dì-jǐ ge xuésheng?",
+   "py": "Nǐ shì dì-jǐ ge xué·shēng?",
    "viet": "Bạn là học sinh thứ mấy?",
    "tu": [
     "第"
@@ -4274,7 +4274,7 @@
     "dang": "chon",
     "dd": "cx-pd",
     "cau": "桌子上＿有手机。",
-    "py": "Zhuōzi shang méiyǒu shǒujī.",
+    "py": "Zhuōzi shang méi·yǒu shǒujī.",
     "nghia": "Trên bàn không có điện thoại.",
     "dap": "没",
     "nhieu": [
@@ -4293,7 +4293,7 @@
     "dung": false,
     "gt": "**有** phủ định bằng **没有**.",
     "sua": "学校后边没有医院。",
-    "pySua": "Xuéxiào hòubian méiyǒu yīyuàn.",
+    "pySua": "Xuéxiào hòubian méi·yǒu yīyuàn.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -4500,7 +4500,7 @@
     "dang": "dungSai",
     "dd": "di-sh",
     "cau": "他是第一个学生。",
-    "py": "Tā shì dì-yī ge xuésheng.",
+    "py": "Tā shì dì-yī ge xué·shēng.",
     "dung": true,
     "gt": "**第一个** = người thứ nhất."
    },
@@ -4557,7 +4557,7 @@
     "dang": "chon",
     "dd": "di-ji",
     "cau": "你是第＿个学生？",
-    "py": "Nǐ shì dì-jǐ ge xuésheng?",
+    "py": "Nǐ shì dì-jǐ ge xué·shēng?",
     "nghia": "Bạn là học sinh thứ mấy?",
     "dap": "几",
     "nhieu": [

@@ -25,7 +25,7 @@ TU = [
   ('我家有两只猫。', 'Wǒ jiā yǒu liǎng zhī māo.', 'Nhà tôi có hai con mèo.', 'moi')),
  ('狗', 'gǒu', 'danh từ', 'chó', 'tuVung', 1,
   [('两只狗', 'liǎng zhī gǒu'), ('小狗', 'xiǎogǒu'), ('我家的狗', 'wǒ jiā de gǒu')],
-  ('A：你家有狗吗？\nB：没有，我家有猫。', 'A: Nǐ jiā yǒu gǒu ma?\nB: Méiyǒu, wǒ jiā yǒu māo.', 'A: Nhà bạn có chó không?\nB: Không có, nhà mình có mèo.', 'slide'),
+  ('A：你家有狗吗？\nB：没有，我家有猫。', 'A: Nǐ jiā yǒu gǒu ma?\nB: Méi·yǒu, wǒ jiā yǒu māo.', 'A: Nhà bạn có chó không?\nB: Không có, nhà mình có mèo.', 'slide'),
   ('他们家有一只很好看的狗。', 'Tāmen jiā yǒu yì zhī hěn hǎokàn de gǒu.', 'Nhà họ có một con chó rất đẹp.', 'slide')),
  ('哪儿', 'nǎr', 'đại từ', 'đâu, chỗ nào', 'tuVung', 1,
   [('去哪儿', 'qù nǎr'), ('在哪儿', 'zài nǎr'), ('哪儿的人', 'nǎr de rén')],

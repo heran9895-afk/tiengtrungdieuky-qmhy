@@ -553,7 +553,7 @@
       {
        "ai": "男",
        "han": "我们去哪里吃饭？",
-       "py": "Wǒmen qù nǎlǐ chī fàn?"
+       "py": "Wǒmen qù nǎ·lǐ chī fàn?"
       },
       {
        "ai": "女",
@@ -585,7 +585,7 @@
      {
       "ai": "问",
       "han": "说话人下午去哪里？",
-      "py": "Shuōhuàrén xiàwǔ qù nǎlǐ?"
+      "py": "Shuōhuàrén xiàwǔ qù nǎ·lǐ?"
      }
     ],
     "pa": [
@@ -734,12 +734,12 @@
       {
        "ai": "",
        "han": "学医的学生很忙，课很多。",
-       "py": "Xué yī de xuésheng hěn máng, kè hěn duō."
+       "py": "Xué yī de xué·shēng hěn máng, kè hěn duō."
       },
       {
        "ai": "问",
        "han": "学医的学生怎么样？",
-       "py": "Xué yī de xuésheng zěnmeyàng?"
+       "py": "Xué yī de xué·shēng zěnmeyàng?"
       }
      ],
      "pa": [
@@ -772,7 +772,7 @@
       {
        "ai": "",
        "han": "我没开车，坐车呢，还不知道饭店在哪里。",
-       "py": "Wǒ méi kāi chē, zuò chē ne, hái bù zhīdào fàndiàn zài nǎlǐ."
+       "py": "Wǒ méi kāi chē, zuò chē ne, hái bù zhī·dào fàndiàn zài nǎ·lǐ."
       },
       {
        "ai": "问",
@@ -794,7 +794,7 @@
       {
        "k": "C",
        "han": "不知道",
-       "py": "bù zhīdào"
+       "py": "bù zhī·dào"
       }
      ],
      "dap": "B",
@@ -907,7 +907,7 @@
     {
      "k": "C",
      "han": "没有，我在学习呢。",
-     "py": "Méiyǒu, wǒ zài xuéxí ne."
+     "py": "Méi·yǒu, wǒ zài xuéxí ne."
     },
     {
      "k": "D",
@@ -922,7 +922,7 @@
     {
      "k": "F",
      "han": "不知道，你问老师吧。",
-     "py": "Bù zhīdào, nǐ wèn lǎoshī ba."
+     "py": "Bù zhī·dào, nǐ wèn lǎoshī ba."
     }
    ],
    "vd": {
@@ -964,7 +964,7 @@
     {
      "ma": "d2-5",
      "han": "你知道他的名字吗？",
-     "py": "Nǐ zhīdào tā de míngzi ma?",
+     "py": "Nǐ zhī·dào tā de míngzi ma?",
      "dap": "F",
      "vi": ""
     }
@@ -1004,7 +1004,7 @@
     {
      "k": "F",
      "han": "那里",
-     "py": "nàlǐ"
+     "py": "nà·lǐ"
     }
    ],
    "vd": {
@@ -1062,7 +1062,7 @@
     "py": "Qǐngwèn xiànzài jǐ diǎn le?",
     "hoi": {
      "han": "说话人想知道什么？",
-     "py": "Shuōhuàrén xiǎng zhīdào shénme?"
+     "py": "Shuōhuàrén xiǎng zhī·dào shénme?"
     },
     "pa": [
      {

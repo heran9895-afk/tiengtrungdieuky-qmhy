@@ -1,7 +1,7 @@
 // Đợt J: 79-1481 → 79-1660 (soạn 08/12/2026). Cột Đọc để trống — chờ giọng Sulafat.
 @79-1481 | nghia=① (dt) đồ hộp, thực phẩm đóng hộp ② (phương ngữ) lọ, hũ
 cum: 水果罐头; 罐头食品
-c: 罐头食品虽然保质期长，但营养不如新鲜的蔬菜水果。 || Đồ hộp tuy hạn sử dụng dài nhưng dinh dưỡng không bằng rau quả tươi. || Guàntou shípǐn suīrán bǎozhìqī cháng, dàn yíngyǎng bùrú xīnxiān de shūcài shuǐguǒ.
+c: 罐头食品虽然保质期长，但营养不如新鲜的蔬菜水果。 || Đồ hộp tuy hạn sử dụng dài nhưng dinh dưỡng không bằng rau quả tươi. || Guàntou shípǐn suīrán bǎozhìqī cháng, dàn yíngyǎng bùrú xīn·xiān de shūcài shuǐguǒ.
 c: 爷爷打开一个水果罐头，倒在碗里给生病的孙子吃。 || Ông mở một hộp trái cây đóng hộp, đổ ra bát cho đứa cháu đang ốm ăn.
 @79-1482 | nghia=① (dt) ánh sáng rực rỡ, vẻ rực rỡ ② (tt) vẻ vang, vinh dự
 cum: 光彩夺目; 不光彩
@@ -178,7 +178,7 @@ cum: 时间过半; 人数过半
 c: 比赛时间已经过半，双方的比分仍然不相上下。 || Thời gian trận đấu đã quá nửa, tỉ số hai bên vẫn ngang ngửa.
 c: 这项决议获得了过半数代表的支持，正式通过了。 || Nghị quyết này được quá nửa số đại biểu ủng hộ, đã chính thức thông qua.
 @79-1526 | nghia=① không qua được ② làm khó, gây khó dễ ③ áy náy, không yên lòng | hv=QUÁ BẤT KHỨ
-cum: 跟自己过不去=Gēn zìjǐ guòbuqù; 和别人过不去=Hé biérén guòbuqù
+cum: 跟自己过不去=Gēn zìjǐ guòbuqù; 和别人过不去=Hé bié·rén guòbuqù
 c: 前面的路被大雪堵塞了，汽车根本过不去。 || Con đường phía trước bị tuyết lớn chặn kín, ô tô hoàn toàn không qua được. || Qiánmiàn de lù bèi dàxuě dǔsè le, qìchē gēnběn guòbuqù.
 c: 失败了就重新再来，何必总跟自己过不去呢？ || Thất bại thì làm lại, hà tất cứ tự làm khó mình? || Shībài le jiù chóngxīn zài lái, hébì zǒng gēn zìjǐ guòbuqù ne?
 @79-1527 | hv=QUÁ THÁC
@@ -346,7 +346,7 @@ c: 这次夺冠是全队用汗水换来的，大家都激动地哭了。 || Ch�
 @79-1571 | nghia=① (tt) hạn, khô hạn ② (tt) trên cạn (旱路, 旱田)
 cum: 天旱; 旱季
 c: 今年天旱少雨，许多庄稼都枯死了，农民们愁眉苦脸。 || Năm nay trời hạn ít mưa, nhiều hoa màu chết khô, nông dân ai cũng mặt ủ mày chau.
-c: 这里旱季很长，几个月都不下雨，灌溉成了大难题。 || Ở đây mùa khô rất dài, mấy tháng liền không mưa, tưới tiêu trở thành vấn đề nan giải. || Zhèlǐ hànjì hěn cháng, jǐ ge yuè dōu bú xiàyǔ, guàngài chéng le dà nántí.
+c: 这里旱季很长，几个月都不下雨，灌溉成了大难题。 || Ở đây mùa khô rất dài, mấy tháng liền không mưa, tưới tiêu trở thành vấn đề nan giải. || Zhè·lǐ hànjì hěn cháng, jǐ ge yuè dōu bú xiàyǔ, guàngài chéng le dà nántí.
 @79-1572
 cum: 严重旱灾; 遭受旱灾
 c: 这个地区连续三年遭受旱灾，粮食严重短缺。 || Khu vực này ba năm liền bị hạn hán, lương thực thiếu hụt nghiêm trọng.
@@ -644,7 +644,7 @@ c: 警察在现场发现了可疑的痕迹，很快就锁定了嫌疑人。 || C
 c: 这段古城墙上留下了岁月的痕迹，见证了历史的沧桑。 || Đoạn tường thành cổ này in dấu thời gian, chứng kiến những thăng trầm của lịch sử.
 @79-1649 | nghia=hận không thể, chỉ mong sao, ước gì được
 cum: 恨不得马上=Hènbude mǎshàng; 恨不得飞回家=Hènbude fēi huíjiā
-c: 听说母亲病了，他恨不得马上飞回家乡。 || Nghe tin mẹ ốm, anh chỉ mong được bay ngay về quê. || Tīngshuō mǔqīn bìng le, tā hènbude mǎshàng fēi huíjiā xiāng.
+c: 听说母亲病了，他恨不得马上飞回家乡。 || Nghe tin mẹ ốm, anh chỉ mong được bay ngay về quê. || Tīngshuō mǔ·qīn bìng le, tā hènbude mǎshàng fēi huíjiā xiāng.
 c: 当众出了这么大的丑，她恨不得找个地缝钻进去。 || Bị bẽ mặt to như vậy trước mọi người, cô chỉ muốn tìm cái lỗ mà chui xuống. || Dāngzhòng chū le zhème dà de chǒu, tā hènbude zhǎo ge dìfèng zuān jìnqù.
 @79-1650 | nghia=① (đgt) rên, hừ ② (đgt) ngâm nga, hát khe khẽ ③ (thán) hừ (tỏ ý bất mãn, coi thường)
 cum: 哼歌; 哼小曲
@@ -659,8 +659,8 @@ c: 和同类产品横向比较，这款手机的性价比最高。 || So sánh n
 c: 各部门之间应加强横向沟通，遇到问题及时磋商。 || Các phòng ban nên tăng cường trao đổi ngang với nhau, gặp vấn đề thì kịp thời bàn bạc.
 @79-1653 | nghia=① (tt) ngang ngược, thô bạo ② (tt) bất ngờ, bất chính (横财, 横祸) | hv=HOÀNH
 cum: 蛮横无理; 发横财
-c: 那个人态度蛮横，动不动就要动手打人，邻居们都躲着他。 || Người đó thái độ ngang ngược, hơi một tí là muốn đánh người, hàng xóm ai cũng tránh mặt. || Nà ge rén tàidù mánhèng, dòngbudòng jiùyào dòngshǒu dǎrén, línjū men dōu duǒ zhe tā.
-c: 他从不指望发什么横财，只相信靠勤劳才能致富。 || Anh chưa bao giờ mong kiếm được của trời ơi, chỉ tin dựa vào cần cù mới có thể làm giàu. || Tā cóng bù zhǐwàng fā shénme hèngcái, zhǐ xiāngxìn kào qínláo cái néng zhìfù.
+c: 那个人态度蛮横，动不动就要动手打人，邻居们都躲着他。 || Người đó thái độ ngang ngược, hơi một tí là muốn đánh người, hàng xóm ai cũng tránh mặt. || Nà ge rén tài·dù mánhèng, dòngbudòng jiùyào dòngshǒu dǎrén, línjū men dōu duǒ zhe tā.
+c: 他从不指望发什么横财，只相信靠勤劳才能致富。 || Anh chưa bao giờ mong kiếm được của trời ơi, chỉ tin dựa vào cần cù mới có thể làm giàu. || Tā cóng bù zhǐ·wàng fā shénme hèngcái, zhǐ xiāngxìn kào qínláo cái néng zhìfù.
 @79-1654 | nghia=① (tượng thanh) ầm, đùng ② (đgt) nổ, bắn phá ③ (đgt) xua, đuổi
 cum: 轰走; 轰的一声
 c: 只听轰的一声，那座旧楼在爆破中倒塌了。 || Chỉ nghe ầm một tiếng, tòa nhà cũ đó đã sập trong vụ nổ phá dỡ.

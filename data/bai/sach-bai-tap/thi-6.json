@@ -585,7 +585,7 @@
      {
       "ai": "问",
       "han": "说话人下午去哪里？",
-      "py": "Shuōhuàrén xiàwǔ qù nǎlǐ?"
+      "py": "Shuōhuàrén xiàwǔ qù nǎ·lǐ?"
      }
     ],
     "pa": [
@@ -1062,7 +1062,7 @@
     "py": "Qǐngwèn xiànzài jǐ diǎn le?",
     "hoi": {
      "han": "说话人想知道什么？",
-     "py": "Shuōhuàrén xiǎng zhīdào shénme?"
+     "py": "Shuōhuàrén xiǎng zhī·dào shénme?"
     },
     "pa": [
      {
@@ -1145,7 +1145,7 @@
     {
      "ma": "d4-3",
      "han": "我没有妈妈的手机号，我给爸爸打电话。",
-     "py": "Wǒ méiyǒu māma de shǒujī hào, wǒ gěi bàba dǎ diànhuà.",
+     "py": "Wǒ méi·yǒu māma de shǒujī hào, wǒ gěi bàba dǎ diànhuà.",
      "dap": "B",
      "vi": "",
      "hoi": {

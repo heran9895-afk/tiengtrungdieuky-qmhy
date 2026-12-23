@@ -256,7 +256,7 @@
    "Nghĩa câu 1": "Sáng 7 giờ tôi đến trường.",
    "Đọc câu 1": "",
    "Câu 2": "A：你们学校有多少个学生？\nB：有两千个学生。",
-   "Pinyin câu 2": "A: Nǐmen xuéxiào yǒu duōshao ge xuésheng?\nB: Yǒu liǎng qiān ge xuésheng.",
+   "Pinyin câu 2": "A: Nǐmen xuéxiào yǒu duōshao ge xué·shēng?\nB: Yǒu liǎng qiān ge xué·shēng.",
    "Nghĩa câu 2": "A: Trường các bạn có bao nhiêu học sinh?\nB: Có hai nghìn học sinh.",
    "Đọc câu 2": "assets/am/nam1/f4ccb92fdc.mp3|assets/am/cau/8bdc8eb258.mp3"
   },
@@ -361,7 +361,7 @@
    "Nghĩa câu 1": "Ngày mai tôi có thời gian, có thể đến hiệu sách.",
    "Đọc câu 1": "",
    "Câu 2": "A：我能在这里吃午饭吗？\nB：不能。",
-   "Pinyin câu 2": "A: Wǒ néng zài zhèlǐ chī wǔfàn ma?\nB: Bù néng.",
+   "Pinyin câu 2": "A: Wǒ néng zài zhè·lǐ chī wǔfàn ma?\nB: Bù néng.",
    "Nghĩa câu 2": "A: Tôi có thể ăn trưa ở đây không?\nB: Không được.",
    "Đọc câu 2": "assets/am/nam1/f24bf5dc38.mp3|assets/am/cau/dfde44c007.mp3"
   },
@@ -424,7 +424,7 @@
    "Nghĩa câu 1": "Siêu thị này không lớn, đồ cũng không nhiều lắm.",
    "Đọc câu 1": "",
    "Câu 2": "我们学校学生不多。",
-   "Pinyin câu 2": "Wǒmen xuéxiào xuésheng bù duō.",
+   "Pinyin câu 2": "Wǒmen xuéxiào xué·shēng bù duō.",
    "Nghĩa câu 2": "Trường chúng tôi học sinh không nhiều.",
    "Đọc câu 2": ""
   },
@@ -630,7 +630,7 @@
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "这所大学很大，学生也很多。",
-   "Pinyin câu 1": "Zhè suǒ dàxué hěn dà, xuésheng yě hěn duō.",
+   "Pinyin câu 1": "Zhè suǒ dàxué hěn dà, xué·shēng yě hěn duō.",
    "Nghĩa câu 1": "Trường đại học này rất lớn, sinh viên cũng rất đông.",
    "Đọc câu 1": "",
    "Câu 2": "他在中国的大学学习汉语。",
@@ -1480,7 +1480,7 @@
      "viDu": [
       [
        "那所学校的学生很多。",
-       "Nà suǒ xuéxiào de xuésheng hěn duō.",
+       "Nà suǒ xuéxiào de xué·shēng hěn duō.",
        "",
        [
         [
@@ -1564,7 +1564,7 @@
      "cum": [
       [
        "没有狗",
-       "méiyǒu gǒu",
+       "méi·yǒu gǒu",
        "",
        [
         [
@@ -1579,7 +1579,7 @@
       ],
       [
        "没有桌子",
-       "méiyǒu zhuōzi",
+       "méi·yǒu zhuōzi",
        "",
        [
         [
@@ -1594,7 +1594,7 @@
       ],
       [
        "没有时间",
-       "méiyǒu shíjiān",
+       "méi·yǒu shíjiān",
        "",
        [
         [
@@ -1611,7 +1611,7 @@
      "viDu": [
       [
        "他们家只有猫，没有狗。",
-       "Tāmen jiā zhǐ yǒu māo, méiyǒu gǒu.",
+       "Tāmen jiā zhǐ yǒu māo, méi·yǒu gǒu.",
        "",
        [
         [
@@ -1634,7 +1634,7 @@
       ],
       [
        "我没有手机。",
-       "Wǒ méiyǒu shǒujī.",
+       "Wǒ méi·yǒu shǒujī.",
        "",
        [
         [
@@ -2403,7 +2403,7 @@
       ],
       [
        "看见了没有",
-       "kànjiàn le méiyǒu",
+       "kànjiàn le méi·yǒu",
        "",
        [
         [
@@ -2447,7 +2447,7 @@
       ],
       [
        "你们看见我的手机了没有？",
-       "Nǐmen kànjiàn wǒ de shǒujī le méiyǒu?",
+       "Nǐmen kànjiàn wǒ de shǒujī le méi·yǒu?",
        "",
        [
         [
@@ -2752,7 +2752,7 @@
      "viDu": [
       [
        "A：我能在这里吃午饭吗？\nB：不能。",
-       "A: Wǒ néng zài zhèlǐ chī wǔfàn ma?\nB: Bù néng.",
+       "A: Wǒ néng zài zhè·lǐ chī wǔfàn ma?\nB: Bù néng.",
        "",
        [
         [
@@ -3003,7 +3003,7 @@
     ],
     [
      "我们学校有两千个学生。",
-     "Wǒmen xuéxiào yǒu liǎng qiān ge xuésheng.",
+     "Wǒmen xuéxiào yǒu liǎng qiān ge xué·shēng.",
      ""
     ]
    ],
@@ -3043,7 +3043,7 @@
   {
    "hoi": [
     "你吃午饭了没有？",
-    "Nǐ chī wǔfàn le méiyǒu?",
+    "Nǐ chī wǔfàn le méi·yǒu?",
     "Bạn ăn trưa chưa?",
     "assets/am/nam1/5ff8444f2a.mp3"
    ],
@@ -3250,7 +3250,7 @@
     ],
     [
      "我没有小猫。",
-     "Wǒ méiyǒu xiǎo māo.",
+     "Wǒ méi·yǒu xiǎo māo.",
      ""
     ],
     [
@@ -3433,7 +3433,7 @@
   },
   {
    "han": "我家没有狗。",
-   "py": "Wǒ jiā méiyǒu gǒu.",
+   "py": "Wǒ jiā méi·yǒu gǒu.",
    "viet": "Nhà tôi không có chó.",
    "tu": [
     "没"
@@ -3498,7 +3498,7 @@
   },
   {
    "han": "你吃午饭了没有？",
-   "py": "Nǐ chī wǔfàn le méiyǒu?",
+   "py": "Nǐ chī wǔfàn le méi·yǒu?",
    "viet": "Bạn ăn trưa chưa?",
    "tu": [
     "没",
@@ -3560,7 +3560,7 @@
   },
   {
    "han": "你看见我的新电脑了没有？",
-   "py": "Nǐ kànjiàn wǒ de xīn diànnǎo le méiyǒu?",
+   "py": "Nǐ kànjiàn wǒ de xīn diànnǎo le méi·yǒu?",
    "viet": "Bạn có nhìn thấy máy tính mới của tôi không?",
    "tu": [
     "没",
@@ -3610,7 +3610,7 @@
   },
   {
    "han": "这里不能打电话。",
-   "py": "Zhèlǐ bù néng dǎ diànhuà.",
+   "py": "Zhè·lǐ bù néng dǎ diànhuà.",
    "viet": "Ở đây không được gọi điện thoại.",
    "tu": [
     "能"
@@ -3939,7 +3939,7 @@
      },
      {
       "han": "我没有手机。",
-      "py": "Wǒ méiyǒu shǒujī."
+      "py": "Wǒ méi·yǒu shǒujī."
      }
     ],
     "2": [
@@ -4115,7 +4115,7 @@
     "3": [
      {
       "han": "我下午没有时间。",
-      "py": "Wǒ xiàwǔ méiyǒu shíjiān."
+      "py": "Wǒ xiàwǔ méi·yǒu shíjiān."
      },
      {
       "han": "我有一张新桌子。",
@@ -4510,7 +4510,7 @@
     "dang": "chon",
     "dd": "lc-suo",
     "cau": "那＿学校的学生很多。",
-    "py": "Nà suǒ xuéxiào de xuésheng hěn duō.",
+    "py": "Nà suǒ xuéxiào de xué·shēng hěn duō.",
     "nghia": "Trường kia có rất nhiều học sinh.",
     "dap": "所",
     "nhieu": [
@@ -4563,7 +4563,7 @@
     "dang": "chon",
     "dd": "mei-you",
     "cau": "他们家只有猫，＿有狗。",
-    "py": "Tāmen jiā zhǐ yǒu māo, méiyǒu gǒu.",
+    "py": "Tāmen jiā zhǐ yǒu māo, méi·yǒu gǒu.",
     "nghia": "Nhà họ chỉ có mèo, không có chó.",
     "dap": "没",
     "nhieu": [
@@ -4582,7 +4582,7 @@
     "dung": false,
     "gt": "**有** phủ định bằng **没有**.",
     "sua": "我没有手机。",
-    "pySua": "Wǒ méiyǒu shǒujī.",
+    "pySua": "Wǒ méi·yǒu shǒujī.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -4627,7 +4627,7 @@
     "dap": "还没吃呢。",
     "pyDap": "Hái méi chī ne.",
     "hoi": "你吃午饭了没有？",
-    "pyHoi": "Nǐ chī wǔfàn le méiyǒu?",
+    "pyHoi": "Nǐ chī wǔfàn le méi·yǒu?",
     "nhieu": [
      "你想吃什么？",
      "你在哪儿吃午饭？"
@@ -4830,7 +4830,7 @@
     "dang": "chon",
     "dd": "jg-hoi",
     "cau": "你看见我的新电脑了＿？",
-    "py": "Nǐ kànjiàn wǒ de xīn diànnǎo le méiyǒu?",
+    "py": "Nǐ kànjiàn wǒ de xīn diànnǎo le méi·yǒu?",
     "nghia": "Bạn có nhìn thấy máy tính mới của tôi không?",
     "dap": "没有",
     "nhieu": [
@@ -4897,7 +4897,7 @@
     "dap": "不能。",
     "pyDap": "Bù néng.",
     "hoi": "我能在这里吃午饭吗？",
-    "pyHoi": "Wǒ néng zài zhèlǐ chī wǔfàn ma?",
+    "pyHoi": "Wǒ néng zài zhè·lǐ chī wǔfàn ma?",
     "nhieu": [
      "你想吃什么？",
      "你在哪儿吃午饭？"

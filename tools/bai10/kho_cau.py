@@ -28,7 +28,7 @@ CAU = [
  ['这个杯子多少钱？', 'Zhè ge bēizi duōshao qián?', 'Cái cốc này bao nhiêu tiền?', 'wenjia'],
  ['香蕉多少钱一斤？', 'Xiāngjiāo duōshao qián yì jīn?', 'Chuối bao nhiêu tiền một cân?', 'wenjia'],
  ['包子两块五一个。', 'Bāozi liǎng kuài wǔ yí ge.', 'Bánh bao hai đồng rưỡi một cái.', 'wenjia'],
- ['西瓜两块钱一斤。', 'Xīguā liǎng kuài qián yì jīn.', 'Dưa hấu hai đồng một cân.', 'wenjia'],
+ ['西瓜两块钱一斤。', 'Xī·guā liǎng kuài qián yì jīn.', 'Dưa hấu hai đồng một cân.', 'wenjia'],
  ['这些椅子一百二十块一把。', 'Zhèxiē yǐzi yìbǎi èrshí kuài yì bǎ.', 'Những chiếc ghế này một trăm hai mươi đồng một chiếc.', 'wenjia'],
  ['这家商店的东西真便宜！', 'Zhè jiā shāngdiàn de dōngxi zhēn piányi!', 'Đồ của cửa hàng này rẻ thật!', 'xingrong'],
  ['我的房间不大。', 'Wǒ de fángjiān bú dà.', 'Phòng của tôi không rộng.', 'xingrong'],

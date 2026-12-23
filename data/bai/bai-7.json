@@ -212,7 +212,7 @@
    "Nghĩa câu 1": "Mua đồ xong chúng tôi đến nhà bạn.",
    "Đọc câu 1": "",
    "Câu 2": "下午三点后我没有事。",
-   "Pinyin câu 2": "Xiàwǔ sān diǎn hòu wǒ méiyǒu shì.",
+   "Pinyin câu 2": "Xiàwǔ sān diǎn hòu wǒ méi·yǒu shì.",
    "Nghĩa câu 2": "Sau 3 giờ chiều tôi không có việc gì.",
    "Đọc câu 2": ""
   },
@@ -225,7 +225,7 @@
    "Nghĩa tiếng Việt": "tiết học, môn học",
    "Cấp HSK": "1",
    "Thuận bút": "课",
-   "Cụm từ": "有课 | yǒu kè\n没有课 | méiyǒu kè\n汉语课 | Hànyǔ kè",
+   "Cụm từ": "有课 | yǒu kè\n没有课 | méi·yǒu kè\n汉语课 | Hànyǔ kè",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：明天你有课吗？\nB：我明天上午十点有课。",
@@ -477,7 +477,7 @@
    "Nghĩa tiếng Việt": "thời gian",
    "Cấp HSK": "1",
    "Thuận bút": "间",
-   "Cụm từ": "有时间 | yǒu shíjiān\n没有时间 | méiyǒu shíjiān\n时间不早了 | shíjiān bù zǎo le",
+   "Cụm từ": "有时间 | yǒu shíjiān\n没有时间 | méi·yǒu shíjiān\n时间不早了 | shíjiān bù zǎo le",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "你明天下午有时间吗？",
@@ -485,7 +485,7 @@
    "Nghĩa câu 1": "Chiều mai bạn có thời gian không?",
    "Đọc câu 1": "",
    "Câu 2": "我现在没有时间。",
-   "Pinyin câu 2": "Wǒ xiànzài méiyǒu shíjiān.",
+   "Pinyin câu 2": "Wǒ xiànzài méi·yǒu shíjiān.",
    "Nghĩa câu 2": "Bây giờ tôi không có thời gian.",
    "Đọc câu 2": ""
   },
@@ -582,11 +582,11 @@
    "Nghĩa tiếng Việt": "việc, chuyện",
    "Cấp HSK": "1",
    "Thuận bút": "",
-   "Cụm từ": "有事 | yǒu shì\n没有事 | méiyǒu shì\n这件事 | zhè jiàn shì",
+   "Cụm từ": "有事 | yǒu shì\n没有事 | méi·yǒu shì\n这件事 | zhè jiàn shì",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：明天下午你有事吗？\nB：没有什么事。",
-   "Pinyin câu 1": "A: Míngtiān xiàwǔ nǐ yǒu shì ma?\nB: Méiyǒu shénme shì.",
+   "Pinyin câu 1": "A: Míngtiān xiàwǔ nǐ yǒu shì ma?\nB: Méi·yǒu shénme shì.",
    "Nghĩa câu 1": "A: Chiều mai bạn có việc không?\nB: Không có việc gì.",
    "Đọc câu 1": "assets/am/nam1/ce30c3adba.mp3|assets/am/cau/005f9bbd7d.mp3",
    "Câu 2": "我不想去，下午还有事。",
@@ -876,15 +876,15 @@
    "Nghĩa tiếng Việt": "bên ngoài",
    "Cấp HSK": "3",
    "Thuận bút": "外",
-   "Cụm từ": "在外面 | zài wàimiàn\n饭店外面 | fàndiàn wàimiàn\n外面有人 | wàimiàn yǒu rén",
+   "Cụm từ": "在外面 | zài wài·miàn\n饭店外面 | fàndiàn wài·miàn\n外面有人 | wài·miàn yǒu rén",
    "Đọc từ": "",
    "_nhom": "moRong",
    "Câu 1": "我在饭店外面。",
-   "Pinyin câu 1": "Wǒ zài fàndiàn wàimiàn.",
+   "Pinyin câu 1": "Wǒ zài fàndiàn wài·miàn.",
    "Nghĩa câu 1": "Tôi ở bên ngoài nhà hàng.",
    "Đọc câu 1": "",
    "Câu 2": "爸爸在外面做什么？",
-   "Pinyin câu 2": "Bàba zài wàimiàn zuò shénme?",
+   "Pinyin câu 2": "Bàba zài wài·miàn zuò shénme?",
    "Nghĩa câu 2": "Bố đang làm gì ở bên ngoài?",
    "Đọc câu 2": ""
   },
@@ -2540,7 +2540,7 @@
       ],
       [
        "外面",
-       "wàimiàn",
+       "wài·miàn",
        "",
        [
         [
@@ -3214,7 +3214,7 @@
     ],
     [
      "我是学生。",
-     "Wǒ shì xuésheng.",
+     "Wǒ shì xué·shēng.",
      ""
     ]
    ],
@@ -3322,7 +3322,7 @@
    ],
    "dap": [
     "没有什么事。",
-    "Méiyǒu shénme shì.",
+    "Méi·yǒu shénme shì.",
     "Không có việc gì."
    ],
    "nhieu": [
@@ -3369,7 +3369,7 @@
     ],
     [
      "我没有时间。",
-     "Wǒ méiyǒu shíjiān.",
+     "Wǒ méi·yǒu shíjiān.",
      ""
     ]
    ],
@@ -3390,7 +3390,7 @@
    "nhieu": [
     [
      "我是学生。",
-     "Wǒ shì xuésheng.",
+     "Wǒ shì xué·shēng.",
      ""
     ],
     [
@@ -3457,7 +3457,7 @@
     ],
     [
      "我们是学生。",
-     "Wǒmen shì xuésheng.",
+     "Wǒmen shì xué·shēng.",
      ""
     ],
     [
@@ -3589,7 +3589,7 @@
     ],
     [
      "她是学生。",
-     "Tā shì xuésheng.",
+     "Tā shì xué·shēng.",
      ""
     ]
    ],
@@ -4306,7 +4306,7 @@
      },
      {
       "han": "我是学生。",
-      "py": "Wǒ shì xuésheng."
+      "py": "Wǒ shì xué·shēng."
      }
     ]
    },
@@ -4337,7 +4337,7 @@
     "1": [
      {
       "han": "我是学生。",
-      "py": "Wǒ shì xuésheng."
+      "py": "Wǒ shì xué·shēng."
      },
      {
       "han": "我在学校。",
@@ -4404,7 +4404,7 @@
     "2": [
      {
       "han": "我是学生。",
-      "py": "Wǒ shì xuésheng."
+      "py": "Wǒ shì xué·shēng."
      },
      {
       "han": "明天我有课。",
@@ -4511,7 +4511,7 @@
     "1": [
      {
       "han": "我是学生。",
-      "py": "Wǒ shì xuésheng."
+      "py": "Wǒ shì xué·shēng."
      },
      {
       "han": "电影院很大。",
@@ -4525,7 +4525,7 @@
     "3": [
      {
       "han": "我是学生。",
-      "py": "Wǒ shì xuésheng."
+      "py": "Wǒ shì xué·shēng."
      },
      {
       "han": "我在学校。",
@@ -4578,7 +4578,7 @@
     "1": [
      {
       "han": "我是学生。",
-      "py": "Wǒ shì xuésheng."
+      "py": "Wǒ shì xué·shēng."
      },
      {
       "han": "我很忙。",
@@ -5082,7 +5082,7 @@
     "dang": "dungSai",
     "dd": "qh-dd",
     "cau": "下午三点后我没有事。",
-    "py": "Xiàwǔ sān diǎn hòu wǒ méiyǒu shì.",
+    "py": "Xiàwǔ sān diǎn hòu wǒ méi·yǒu shì.",
     "dung": true,
     "gt": "Mốc giờ + **后** = sau giờ đó."
    },

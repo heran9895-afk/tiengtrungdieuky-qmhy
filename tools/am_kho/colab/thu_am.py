@@ -232,7 +232,7 @@ LUAT = ("Tone sandhi: two third tones -> the first becomes second tone; 一 is y
         "不 is bú before a 4th tone, bù otherwise. "
         "Neutral tones: 的 了 吗 呢 吧 们 子 个(ge) 着(zhe) are light and short; reduplicated kinship words have a neutral second syllable "
         "(妈妈 māma, 哥哥 gēge); also 什么 shénme, 名字 míngzi, 朋友 péngyou, 认识 rènshi, 喜欢 xǐhuan, 休息 xiūxi, 没关系 méi guānxi, "
-        "头发 tóufa (发 is a short light neutral tone, NEVER fà); 头 after 里/外/前/后/上/下 is neutral tou; 对不起 duìbuqǐ, 客气 kèqi, 谢谢 xièxie, 东西 dōngxi (thing), 地方 dìfang, 衣服 yīfu, 知道 zhīdao, 告诉 gàosu. "
+        "头发 tóufa (发 is a short light neutral tone, NEVER fà); 头 after 里/外/前/后/上/下 is neutral tou; 对不起 duìbuqǐ, 客气 kèqi, 谢谢 xièxie, 东西 dōngxi (thing), 地方 dìfang, 衣服 yīfu, 知道 zhī·dào, 告诉 gàosu. "
         "常常 is chángcháng (both full second tones, never neutral). 多 in 多大 / 多高 / 多长 / 多久 is FIRST tone duō, never duó. "
         "编辑 is biānjí (辑 is a full second tone jí, NEVER jī). 一只 / 一支 with 只 as a measure word is yì zhī (first tone), never zhǐ. "
         "那 (as in 那家, 那个, 那天, 那种, 那样) is always nà (4th tone), NEVER nèi. 广 is guǎng (3rd tone); 强迫 is qiǎngpò (强 is 3rd tone qiǎng, 迫 is pò, never bō).")

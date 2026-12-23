@@ -363,7 +363,7 @@
       {
        "ai": "",
        "han": "你有没有妹妹？",
-       "py": "Nǐ yǒu méiyǒu mèimei?"
+       "py": "Nǐ yǒu méi·yǒu mèimei?"
       }
      ],
      "pa": [
@@ -506,7 +506,7 @@
      {
       "ai": "问",
       "han": "说话人下午去哪里？",
-      "py": "Shuōhuàrén xiàwǔ qù nǎlǐ?"
+      "py": "Shuōhuàrén xiàwǔ qù nǎ·lǐ?"
      }
     ],
     "pa": [
@@ -538,7 +538,7 @@
       {
        "ai": "",
        "han": "我有两个哥哥，没有姐姐。",
-       "py": "Wǒ yǒu liǎng ge gēge, méiyǒu jiějie."
+       "py": "Wǒ yǒu liǎng ge gēge, méi·yǒu jiějie."
       },
       {
        "ai": "问",
@@ -750,7 +750,7 @@
     {
      "k": "E",
      "han": "没有，我有两个妹妹。",
-     "py": "Méiyǒu, wǒ yǒu liǎng ge mèimei."
+     "py": "Méi·yǒu, wǒ yǒu liǎng ge mèimei."
     },
     {
      "k": "F",
@@ -895,7 +895,7 @@
     "py": "Qǐngwèn xiànzài jǐ diǎn le?",
     "hoi": {
      "han": "说话人想知道什么？",
-     "py": "Shuōhuàrén xiǎng zhīdào shénme?"
+     "py": "Shuōhuàrén xiǎng zhī·dào shénme?"
     },
     "pa": [
      {
@@ -978,7 +978,7 @@
     {
      "ma": "d4-3",
      "han": "杨同乐没有哥哥，他有一个妹妹。",
-     "py": "Yáng Tónglè méiyǒu gēge, tā yǒu yí ge mèimei.",
+     "py": "Yáng Tónglè méi·yǒu gēge, tā yǒu yí ge mèimei.",
      "dap": "C",
      "vi": "Dương Đồng Lạc không có anh trai, anh ấy có một em gái.",
      "hoi": {

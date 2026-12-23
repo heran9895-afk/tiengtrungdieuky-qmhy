@@ -41,7 +41,7 @@ THEM = {
  'anh3': ['b4-be-trai', 'b4-vo-chong'],
  'n3': [N3('n3-4', ('你有儿子吗？', 'Nǐ yǒu érzi ma?'), ('有，我儿子今年两岁。', 'Yǒu, wǒ érzi jīnnián liǎng suì.'), 'E', 'Nam: Chị có con trai không? — Nữ: Có, con trai tôi năm nay hai tuổi.'),
         N3('n3-5', ('这是谁？', 'Zhè shì shéi?'), ('这是我和我老公。', 'Zhè shì wǒ hé wǒ lǎogōng.'), 'F', 'Nam: Đây là ai? — Nữ: Đây là tôi và chồng tôi.')],
- 'n4': [N4('n4-4', ('我姐姐是老师，我是学生。', 'Wǒ jiějie shì lǎoshī, wǒ shì xué·shēng.'), ('他姐姐做什么工作？', 'Tā jiějie zuò shénme gōngzuò?'), [('老师', 'lǎoshī'), ('学生', 'xué·shēng'), ('没有工作', 'méiyǒu gōngzuò')], 'A', 'Chị gái tôi là giáo viên, tôi là học sinh. — Hỏi: Chị gái anh ấy làm nghề gì?'),
+ 'n4': [N4('n4-4', ('我姐姐是老师，我是学生。', 'Wǒ jiějie shì lǎoshī, wǒ shì xué·shēng.'), ('他姐姐做什么工作？', 'Tā jiějie zuò shénme gōngzuò?'), [('老师', 'lǎoshī'), ('学生', 'xué·shēng'), ('没有工作', 'méi·yǒu gōngzuò')], 'A', 'Chị gái tôi là giáo viên, tôi là học sinh. — Hỏi: Chị gái anh ấy làm nghề gì?'),
         N4('n4-5', ('我儿子今年九岁，明年他十岁。', 'Wǒ érzi jīnnián jiǔ suì, míngnián tā shí suì.'), ('他儿子明年几岁？', 'Tā érzi míngnián jǐ suì?'), [('九岁', 'jiǔ suì'), ('十岁', 'shí suì'), ('十九岁', 'shíjiǔ suì')], 'B', 'Con trai tôi năm nay chín tuổi, sang năm cháu mười tuổi. — Hỏi: Sang năm con trai anh ấy mấy tuổi?')],
  'd4': [D4('d4-5', ('李文的妈妈今年四十五岁，爸爸今年四十七岁。', 'Lǐ Wén de māma jīnnián sìshíwǔ suì, bàba jīnnián sìshíqī suì.'), ('李文的妈妈今年：', 'Lǐ Wén de māma jīnnián:'), [('四十五岁', 'sìshíwǔ suì'), ('四十七岁', 'sìshíqī suì'), ('五十七岁', 'wǔshíqī suì')], 'A', 'Mẹ Lý Văn năm nay 45 tuổi, bố năm nay 47 tuổi.')]},
 5: {
@@ -117,8 +117,8 @@ THEM = {
         N2('n2-5', '他们对你怎么样？', 'Tāmen duì nǐ zěnmeyàng?', [('他们在学校。', 'Tāmen zài xuéxiào.'), ('他们是我的同学。', 'Tāmen shì wǒ de tóngxué.'), ('他们对我很好。', 'Tāmen duì wǒ hěn hǎo.')], 'C', 'Họ đối xử với bạn thế nào?')],
  'anh3': ['b11-tre-choi', 'b11-nha-hang'],
  'n3': [N3('n3-4', ('你弟弟今天要做什么？', 'Nǐ dìdi jīntiān yào zuò shénme?'), ('他要和小朋友玩。', 'Tā yào hé xiǎopéngyǒu wán.'), 'E', 'Nam: Hôm nay em trai bạn muốn làm gì? — Nữ: Em ấy muốn chơi với các bạn nhỏ.'),
-        N3('n3-5', ('我们去哪里吃饭？', 'Wǒmen qù nǎlǐ chī fàn?'), ('去学校后边的饭店吧。', 'Qù xuéxiào hòubian de fàndiàn ba.'), 'F', 'Nam: Chúng ta đi đâu ăn cơm? — Nữ: Đến nhà hàng phía sau trường đi.')],
- 'n4': [N4('n4-4', ('学医的学生很忙，课很多。', 'Xué yī de xuésheng hěn máng, kè hěn duō.'), ('学医的学生怎么样？', 'Xué yī de xuésheng zěnmeyàng?'), [('很忙', 'hěn máng'), ('不忙', 'bù máng'), ('课很少', 'kè hěn shǎo')], 'A', 'Sinh viên học y rất bận, có nhiều tiết. — Hỏi: Sinh viên học y thế nào? — rất bận'),
-        N4('n4-5', ('我没开车，坐车呢，还不知道饭店在哪里。', 'Wǒ méi kāi chē, zuò chē ne, hái bù zhīdào fàndiàn zài nǎlǐ.'), ('说话人开车了吗？', 'Shuōhuàrén kāi chē le ma?'), [('开车了', 'kāi chē le'), ('没开车', 'méi kāi chē'), ('不知道', 'bù zhīdào')], 'B', 'Tôi không lái xe, tôi đang đi xe, vẫn chưa biết nhà hàng ở đâu. — Hỏi: Người nói có lái xe không? — không lái xe')],
+        N3('n3-5', ('我们去哪里吃饭？', 'Wǒmen qù nǎ·lǐ chī fàn?'), ('去学校后边的饭店吧。', 'Qù xuéxiào hòubian de fàndiàn ba.'), 'F', 'Nam: Chúng ta đi đâu ăn cơm? — Nữ: Đến nhà hàng phía sau trường đi.')],
+ 'n4': [N4('n4-4', ('学医的学生很忙，课很多。', 'Xué yī de xué·shēng hěn máng, kè hěn duō.'), ('学医的学生怎么样？', 'Xué yī de xué·shēng zěnmeyàng?'), [('很忙', 'hěn máng'), ('不忙', 'bù máng'), ('课很少', 'kè hěn shǎo')], 'A', 'Sinh viên học y rất bận, có nhiều tiết. — Hỏi: Sinh viên học y thế nào? — rất bận'),
+        N4('n4-5', ('我没开车，坐车呢，还不知道饭店在哪里。', 'Wǒ méi kāi chē, zuò chē ne, hái bù zhī·dào fàndiàn zài nǎ·lǐ.'), ('说话人开车了吗？', 'Shuōhuàrén kāi chē le ma?'), [('开车了', 'kāi chē le'), ('没开车', 'méi kāi chē'), ('不知道', 'bù zhī·dào')], 'B', 'Tôi không lái xe, tôi đang đi xe, vẫn chưa biết nhà hàng ở đâu. — Hỏi: Người nói có lái xe không? — không lái xe')],
  'd4': [D4('d4-5', ('现在晚上九点，爸爸在看电视，妈妈在做饭，我正在读书呢。', 'Xiànzài wǎnshang jiǔ diǎn, bàba zài kàn diànshì, māma zài zuò fàn, wǒ zhèngzài dú shū ne.'), ('妈妈在做什么？', 'Māma zài zuò shénme?'), [('看电视', 'kàn diànshì'), ('做饭', 'zuò fàn'), ('读书', 'dú shū')], 'B', 'Bây giờ là chín giờ tối, bố đang xem ti vi, mẹ đang nấu cơm, tôi đang học bài. — Hỏi: Mẹ đang làm gì? — nấu cơm')]},
 }

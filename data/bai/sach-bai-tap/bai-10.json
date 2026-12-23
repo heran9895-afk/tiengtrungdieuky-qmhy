@@ -506,7 +506,7 @@
      {
       "ai": "问",
       "han": "说话人下午去哪里？",
-      "py": "Shuōhuàrén xiàwǔ qù nǎlǐ?"
+      "py": "Shuōhuàrén xiàwǔ qù nǎ·lǐ?"
      }
     ],
     "pa": [
@@ -895,7 +895,7 @@
     "py": "Qǐngwèn xiànzài jǐ diǎn le?",
     "hoi": {
      "han": "说话人想知道什么？",
-     "py": "Shuōhuàrén xiǎng zhīdào shénme?"
+     "py": "Shuōhuàrén xiǎng zhī·dào shénme?"
     },
     "pa": [
      {

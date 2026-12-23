@@ -3963,7 +3963,7 @@
    },
    {
     "han": "清新的空气、安静的环境以及相对简单的人际关系，能够让人们暂时远离城市的喧嚣。",
-    "py": "Qīngxīn de kōngqì, ānjìng de huánjìng yǐjí xiāngduì jiǎndān de rénjì guānxi, nénggòu ràng rénmen zànshí yuǎnlí chéngshì de xuānxiāo.",
+    "py": "Qīngxīn de kōngqì, ānjìng de huánjìng yǐjí xiāngduì jiǎndān de rénjì guān·xì, nénggòu ràng rénmen zànshí yuǎnlí chéngshì de xuānxiāo.",
     "vi": "Không khí trong lành, môi trường yên tĩnh và các mối quan hệ tương đối đơn giản giúp con người tạm thời rời xa sự ồn ào, náo nhiệt của thành phố.",
     "a": 81.25,
     "b": 90.77,
@@ -4332,7 +4332,7 @@
    },
    {
     "han": "就业机会",
-    "py": "jiù yè jīhuì",
+    "py": "jiù yè jī·huì",
     "vi": "cơ hội việc làm",
     "cap": "MR",
     "ma": "MR-0478"
@@ -5352,7 +5352,7 @@
    },
    {
     "han": "过去，人们购买商品时往往更加重视价格和实用性，而如今，越来越多的年轻人开始关注消费所带来的情感体验和精神满足。",
-    "py": "Guòqù, rénmen gòumǎi shāngpǐn shí wǎngwǎng gèngjiā zhòngshì jiàgé hé shíyòngxìng, ér rújīn, yuè lái yuè duō de niánqīng rén kāishǐ guānzhù xiāofèi suǒ dàilái de qínggǎn tǐyàn hé jīngshén mǎnzú.",
+    "py": "Guò·qù, rénmen gòumǎi shāngpǐn shí wǎngwǎng gèngjiā zhòngshì jiàgé hé shíyòngxìng, ér rújīn, yuè lái yuè duō de niánqīng rén kāishǐ guānzhù xiāofèi suǒ dài·lái de qínggǎn tǐyàn hé jīngshén mǎnzú.",
     "vi": "Trước đây, khi mua hàng hóa, mọi người thường coi trọng giá cả và tính thiết thực. Ngày nay, ngày càng có nhiều người trẻ bắt đầu quan tâm đến những trải nghiệm cảm xúc và sự thỏa mãn về tinh thần mà việc tiêu dùng mang lại.",
     "a": 9.0,
     "b": 22.27,
@@ -5413,7 +5413,7 @@
    },
    {
     "han": "对于许多年轻人来说，消费不仅是为了满足基本的生活需求，也是一种表达个人兴趣和生活态度的方式。",
-    "py": "Duìyú xǔduō niánqīng rén lái shuō, xiāofèi bùjǐn shì wèile mǎnzú jīběn de shēnghuó xūqiú, yě shì yì zhǒng biǎodá gèrén xìngqù hé shēnghuó tàidù de fāngshì.",
+    "py": "Duìyú xǔduō niánqīng rén lái shuō, xiāofèi bùjǐn shì wèile mǎnzú jīběn de shēnghuó xūqiú, yě shì yì zhǒng biǎodá gèrén xìngqù hé shēnghuó tài·dù de fāngshì.",
     "vi": "Đối với nhiều người trẻ, tiêu dùng không chỉ nhằm đáp ứng nhu cầu sinh hoạt cơ bản mà còn là một phương thức thể hiện sở thích cá nhân và thái độ sống.",
     "a": 22.97,
     "b": 32.95,
@@ -5466,7 +5466,7 @@
    },
    {
     "han": "例如，有些人愿意花钱参加音乐会、观看展览或者外出旅行，因为这些经历能够丰富他们的生活，留下美好的回忆。",
-    "py": "Lìrú, yǒuxiē rén yuànyì huā qián cānjiā yīnyuèhuì, guānkàn zhǎnlǎn huòzhě wàichū lǚxíng, yīnwèi zhèxiē jīnglì nénggòu fēngfù tāmen de shēnghuó, liúxia měihǎo de huíyì.",
+    "py": "Lìrú, yǒuxiē rén yuànyì huā qián cānjiā yīnyuèhuì, guānkàn zhǎnlǎn huòzhě wàichū lǚxíng, yīn·wèi zhèxiē jīnglì nénggòu fēngfù tāmen de shēnghuó, liúxia měihǎo de huíyì.",
     "vi": "Chẳng hạn, một số người sẵn sàng chi tiền để tham dự các buổi hòa nhạc, xem triển lãm hoặc đi du lịch, bởi những trải nghiệm này có thể làm phong phú cuộc sống và để lại những kỷ niệm đẹp.",
     "a": 33.65,
     "b": 45.62,
@@ -5719,7 +5719,7 @@
    },
    {
     "han": "网络上的广告和商品推荐容易激发人们的购买欲望，使一些人在没有充分考虑的情况下进行冲动消费。",
-    "py": "Wǎngluò shang de guǎnggào hé shāngpǐn tuījiàn róngyì jīfā rénmen de gòumǎi yùwàng, shǐ yìxiē rén zài méiyǒu chōngfèn kǎolǜ de qíngkuàng xià jìnxíng chōngdòng xiāofèi.",
+    "py": "Wǎngluò shang de guǎnggào hé shāngpǐn tuījiàn róngyì jīfā rénmen de gòumǎi yùwàng, shǐ yìxiē rén zài méi·yǒu chōngfèn kǎolǜ de qíngkuàng xià jìnxíng chōngdòng xiāofèi.",
     "vi": "Quảng cáo và các đề xuất sản phẩm trên mạng dễ kích thích ham muốn mua sắm, khiến một số người chi tiêu bốc đồng khi chưa cân nhắc đầy đủ.",
     "a": 85.59,
     "b": 95.94,
@@ -5772,7 +5772,7 @@
    },
    {
     "han": "如果长期缺乏合理的财务规划，就可能给个人生活带来经济压力。",
-    "py": "Rúguǒ chángqī quēfá hélǐ de cáiwù guīhuà, jiù kěnéng gěi gèrén shēnghuó dàilái jīngjì yālì.",
+    "py": "Rúguǒ chángqī quēfá hélǐ de cáiwù guīhuà, jiù kěnéng gěi gèrén shēnghuó dài·lái jīngjì yālì.",
     "vi": "Nếu thiếu kế hoạch tài chính hợp lý trong thời gian dài, điều này có thể tạo ra áp lực kinh tế đối với cuộc sống cá nhân.",
     "a": 96.64,
     "b": 103.32,
@@ -5842,7 +5842,7 @@
    },
    {
     "han": "消费本身并没有对错，关键在于是否符合个人的经济能力和实际需要。",
-    "py": "Xiāofèi běnshēn bìng méiyǒu duì cuò, guānjiàn zàiyú shìfǒu fúhé gèrén de jīngjì nénglì hé shíjì xūyào.",
+    "py": "Xiāofèi běnshēn bìng méi·yǒu duì cuò, guānjiàn zàiyú shìfǒu fúhé gèrén de jīngjì nénglì hé shíjì xūyào.",
     "vi": "Bản thân việc tiêu dùng không có đúng hay sai, điều quan trọng là có phù hợp với khả năng tài chính và nhu cầu thực tế của mỗi người hay không.",
     "a": 111.05,
     "b": 118.37,
@@ -6355,7 +6355,7 @@
    },
    {
     "han": "传统文化的传承并不意味着完全保留过去的生活方式。",
-    "py": "Chuántǒng wénhuà de chuánchéng bìng bú yìwèizhe wánquán bǎoliú guòqù de shēnghuó fāngshì.",
+    "py": "Chuántǒng wénhuà de chuánchéng bìng bú yìwèizhe wánquán bǎoliú guò·qù de shēnghuó fāngshì.",
     "vi": "Kế thừa văn hóa truyền thống không có nghĩa là giữ nguyên hoàn toàn lối sống trong quá khứ.",
     "a": 58.64,
     "b": 63.77,
@@ -6615,7 +6615,7 @@
    },
    {
     "han": "传统文化并不是停留在过去的历史遗产，而是可以不断发展的文化资源。",
-    "py": "Chuántǒng wénhuà bìng búshì tíngliú zài guòqù de lìshǐ yíchǎn, ér shì kěyǐ búduàn fāzhǎn de wénhuà zīyuán.",
+    "py": "Chuántǒng wénhuà bìng búshì tíngliú zài guò·qù de lìshǐ yíchǎn, ér shì kěyǐ búduàn fāzhǎn de wénhuà zīyuán.",
     "vi": "Văn hóa truyền thống không phải là di sản lịch sử chỉ dừng lại ở quá khứ, mà là nguồn tài nguyên văn hóa có thể không ngừng phát triển.",
     "a": 110.93,
     "b": 117.99,
@@ -6911,7 +6911,7 @@
    },
    {
     "han": "过去，人们通常认为与家人共同生活是一种理想的生活状态，而如今，越来越多的年轻人愿意拥有属于自己的独立空间，按照自己的节奏安排生活。",
-    "py": "Guòqù, rénmen tōngcháng rènwéi yǔ jiārén gòngtóng shēnghuó shì yì zhǒng lǐxiǎng de shēnghuó zhuàngtài, ér rújīn, yuè lái yuè duō de niánqīng rén yuànyì yōngyǒu shǔyú zìjǐ de dúlì kōngjiān, ànzhào zìjǐ de jiézòu ānpái shēnghuó.",
+    "py": "Guò·qù, rénmen tōngcháng rènwéi yǔ jiārén gòngtóng shēnghuó shì yì zhǒng lǐxiǎng de shēnghuó zhuàngtài, ér rújīn, yuè lái yuè duō de niánqīng rén yuànyì yōngyǒu shǔyú zìjǐ de dúlì kōngjiān, ànzhào zìjǐ de jiézòu ānpái shēnghuó.",
     "vi": "Trước đây, mọi người thường cho rằng sống cùng gia đình là một trạng thái sống lý tưởng. Ngày nay, ngày càng có nhiều người trẻ mong muốn sở hữu không gian riêng và sắp xếp cuộc sống theo nhịp điệu của bản thân.",
     "a": 9.34,
     "b": 24.12,
@@ -7071,7 +7071,7 @@
    },
    {
     "han": "其次，随着个人意识的增强，人们更加重视隐私和生活自由。",
-    "py": "Qícì, suízhe gèrén yìshí de zēngqiáng, rénmen gèngjiā zhòngshì yǐnsī hé shēnghuó zìyóu.",
+    "py": "Qícì, suízhe gèrén yì·shí de zēngqiáng, rénmen gèngjiā zhòngshì yǐnsī hé shēnghuó zìyóu.",
     "vi": "Thứ hai, cùng với sự gia tăng ý thức cá nhân, con người ngày càng coi trọng quyền riêng tư và sự tự do trong cuộc sống.",
     "a": 41.8,
     "b": 47.77,
@@ -7105,7 +7105,7 @@
    },
    {
     "han": "独居意味着可以自主安排时间，不必过多考虑他人的生活习惯，也能够拥有更多独处和思考的机会。",
-    "py": "Dújū yìwèizhe kěyǐ zìzhǔ ānpái shíjiān, búbì guò duō kǎolǜ tārén de shēnghuó xíguàn, yě nénggòu yōngyǒu gèng duō dúchǔ hé sīkǎo de jīhuì.",
+    "py": "Dújū yìwèizhe kěyǐ zìzhǔ ānpái shíjiān, búbì guò duō kǎolǜ tārén de shēnghuó xíguàn, yě nénggòu yōngyǒu gèng duō dúchǔ hé sīkǎo de jī·huì.",
     "vi": "Sống một mình đồng nghĩa với việc có thể chủ động sắp xếp thời gian, không cần quá bận tâm đến thói quen sinh hoạt của người khác, đồng thời có nhiều cơ hội ở một mình và suy ngẫm hơn.",
     "a": 48.47,
     "b": 58.08,
@@ -7336,7 +7336,7 @@
    },
    {
     "han": "一个人的生活质量在很大程度上取决于其生活态度和人际关系。",
-    "py": "Yí gè rén de shēnghuó zhìliàng zài hěndà chéngdù shàng qǔjué yú qí shēnghuó tàidù hé rénjì guānxì.",
+    "py": "Yí gè rén de shēnghuó zhìliàng zài hěndà chéngdù shàng qǔjué yú qí shēnghuó tài·dù hé rénjì guān·xì.",
     "vi": "Chất lượng cuộc sống của một người phần lớn phụ thuộc vào thái độ sống và các mối quan hệ của họ.",
     "a": 94.04,
     "b": 100.17,
@@ -7423,7 +7423,7 @@
    },
    {
     "han": "实际上，无论是独居还是与他人共同生活，都没有绝对的好坏之分。",
-    "py": "Shíjì shang, wúlùnshì dújū háishi yǔ tārén gòngtóng shēnghuó, dōu méiyǒu juéduì de hǎohuài zhī fēn.",
+    "py": "Shíjì shang, wúlùnshì dújū háishi yǔ tārén gòngtóng shēnghuó, dōu méi·yǒu juéduì de hǎohuài zhī fēn.",
     "vi": "Trên thực tế, dù sống một mình hay sống cùng người khác, không có hình thức nào tốt hay xấu một cách tuyệt đối.",
     "a": 111.37,
     "b": 117.65,
@@ -7590,7 +7590,7 @@
    },
    {
     "han": "个人意识",
-    "py": "gèrén yìshi",
+    "py": "gèrén yì·shí",
     "vi": "ý thức cá nhân",
     "cap": "MR",
     "ma": "MR-0505"
@@ -7733,7 +7733,7 @@
    },
    {
     "han": "过去，人们需要亲自开关电灯、调节空调温度或者检查门窗是否关好。",
-    "py": "Guòqù, rénmen xūyào qīnzì kāiguān diàndēng, tiáojié kōngtiáo wēndù huòzhě jiǎnchá ménchuāng shìfǒu guān hǎo.",
+    "py": "Guò·qù, rénmen xūyào qīnzì kāiguān diàndēng, tiáojié kōngtiáo wēndù huòzhě jiǎnchá ménchuāng shìfǒu guān hǎo.",
     "vi": "Trước đây, con người phải trực tiếp bật tắt đèn, điều chỉnh nhiệt độ điều hòa hoặc kiểm tra xem cửa đã được đóng kỹ hay chưa.",
     "a": 8.25,
     "b": 17.02,
@@ -7806,7 +7806,7 @@
    },
    {
     "han": "这种生活方式不仅给人们带来了便利，也改变了传统的家庭生活模式。",
-    "py": "Zhè zhǒng shēnghuó fāngshì bùjǐn gěi rénmen dàilái le biànlì, yě gǎibiàn le chuántǒng de jiātíng shēnghuó móshì.",
+    "py": "Zhè zhǒng shēnghuó fāngshì bùjǐn gěi rénmen dài·lái le biànlì, yě gǎibiàn le chuántǒng de jiātíng shēnghuó móshì.",
     "vi": "Phương thức sinh hoạt này không chỉ mang lại sự tiện lợi mà còn thay đổi mô hình sinh hoạt gia đình truyền thống.",
     "a": 25.36,
     "b": 33.19,
@@ -8048,7 +8048,7 @@
    },
    {
     "han": "当房间里没有人时，智能系统可以自动关闭照明设备，减少不必要的电力消耗。",
-    "py": "Dàng fángjiān lǐ méiyǒu rén shí, zhìnéng xìtǒng kěyǐ zìdòng guānbì zhàomíng shèbèi, jiǎnshǎo bú bìyào de diànlì xiāohào.",
+    "py": "Dàng fángjiān lǐ méi·yǒu rén shí, zhìnéng xìtǒng kěyǐ zìdòng guānbì zhàomíng shèbèi, jiǎnshǎo bú bìyào de diànlì xiāohào.",
     "vi": "Khi trong phòng không có người, hệ thống thông minh có thể tự động tắt các thiết bị chiếu sáng, giảm lượng điện năng tiêu thụ không cần thiết.",
     "a": 80.09,
     "b": 88.69,
@@ -8208,7 +8208,7 @@
    },
    {
     "han": "此外，不同品牌的设备有时难以相互连接，给用户带来一定的不便。",
-    "py": "Cǐwài, bù tóng pǐnpái de shèbèi yǒushí nányǐ xiānghù liánjiē, gěi yònghù dàilái yídìng de búbiàn.",
+    "py": "Cǐwài, bù tóng pǐnpái de shèbèi yǒushí nányǐ xiānghù liánjiē, gěi yònghù dài·lái yídìng de búbiàn.",
     "vi": "Ngoài ra, các thiết bị thuộc những thương hiệu khác nhau đôi khi khó kết nối với nhau, gây ra một số bất tiện cho người sử dụng.",
     "a": 115.26,
     "b": 122.01,
@@ -8524,7 +8524,7 @@
    },
    {
     "han": "过去，无人机主要用于一些特殊领域，而如今，它已经逐渐进入农业、物流、交通管理和日常生活等多个领域，成为一种具有广泛用途的科技产品。",
-    "py": "Guòqù, wúrénjī zhǔyào yòngyú yìxiē tèshū lǐngyù, ér rújīn, tā yǐjīng zhújiàn jìnrù nóngyè, wùliú, jiāotōng guǎnlǐ hé rìcháng shēnghuó děng duō gè lǐngyù, chéngwéi yì zhǒng jùyǒu guǎngfàn yòngtú de kējì chǎnpǐn.",
+    "py": "Guò·qù, wúrénjī zhǔyào yòngyú yìxiē tèshū lǐngyù, ér rújīn, tā yǐjīng zhújiàn jìnrù nóngyè, wùliú, jiāotōng guǎnlǐ hé rìcháng shēnghuó děng duō gè lǐngyù, chéngwéi yì zhǒng jùyǒu guǎngfàn yòngtú de kējì chǎnpǐn.",
     "vi": "Trước đây, máy bay không người lái chủ yếu được sử dụng trong một số lĩnh vực đặc biệt. Ngày nay, thiết bị này đã dần hiện diện trong nhiều lĩnh vực như nông nghiệp, logistics, quản lý giao thông và đời sống hằng ngày, trở thành một sản phẩm công nghệ có nhiều công dụng.",
     "a": 7.15,
     "b": 22.42,
@@ -8956,7 +8956,7 @@
    },
    {
     "han": "当然，无人机的普及也带来了一些新的问题。",
-    "py": "Dāngrán, wúrénjī de pǔjí yě dàilái le yìxiē xīn de wèntí.",
+    "py": "Dāngrán, wúrénjī de pǔjí yě dài·lái le yìxiē xīn de wèntí.",
     "vi": "Tất nhiên, sự phổ biến của máy bay không người lái cũng làm nảy sinh một số vấn đề mới.",
     "a": 98.22,
     "b": 102.14,
@@ -10144,7 +10144,7 @@
    },
    {
     "han": "然而，令人深思的是，越来越多的人虽然拥有了更加舒适的生活，却没有感受到更多的幸福，甚至产生了焦虑和不满的情绪。",
-    "py": "Rán'ér, lìngrén shēnsī de shì, yuè lái yuè duō de rén suīrán yōngyǒu le gèngjiā shūshì de shēnghuó, què méiyǒu gǎnshòu dào gèng duō de xìngfú, shènzhì chǎnshēng le jiāolǜ hé bùmǎn de qíngxù.",
+    "py": "Rán'ér, lìngrén shēnsī de shì, yuè lái yuè duō de rén suīrán yōngyǒu le gèngjiā shūshì de shēnghuó, què méi·yǒu gǎnshòu dào gèng duō de xìngfú, shènzhì chǎnshēng le jiāolǜ hé bùmǎn de qíngxù.",
     "vi": "Tuy nhiên, điều đáng suy ngẫm là ngày càng có nhiều người dù sở hữu cuộc sống tiện nghi hơn nhưng lại không cảm nhận được nhiều hạnh phúc hơn, thậm chí còn nảy sinh cảm giác lo âu và bất mãn.",
     "a": 8.76,
     "b": 22.14,
@@ -10351,7 +10351,7 @@
    },
    {
     "han": "当看到别人拥有更高的收入、更好的工作或者更加精彩的生活时，一些人就会对自己的现状产生不满，从而降低幸福感。",
-    "py": "Dàng kàndào biérén yōngyǒu gèng gāo de shōurù, gènghǎo de gōngzuò huòzhě gèngjiā jīngcǎi de shēnghuó shí, yìxiē rén jiù huì duì zìjǐ de xiànzhuàng chǎnshēng bùmǎn, cóng'ér jiàngdī xìngfúgǎn.",
+    "py": "Dàng kàndào bié·rén yōngyǒu gèng gāo de shōurù, gènghǎo de gōngzuò huòzhě gèngjiā jīngcǎi de shēnghuó shí, yìxiē rén jiù huì duì zìjǐ de xiànzhuàng chǎnshēng bùmǎn, cóng'ér jiàngdī xìngfúgǎn.",
     "vi": "Khi thấy người khác có thu nhập cao hơn, công việc tốt hơn hoặc cuộc sống thú vị hơn, một số người sẽ cảm thấy không hài lòng với hoàn cảnh hiện tại của bản thân, từ đó làm suy giảm cảm nhận về hạnh phúc.",
     "a": 52.83,
     "b": 64.99,
@@ -10533,7 +10533,7 @@
    },
    {
     "han": "真正的幸福不仅来自物质上的满足，还来自内心的充实、和谐的人际关系以及对生活的积极态度。",
-    "py": "Zhēnzhèng de xìngfú bùjǐn láizì wùzhì shàng de mǎnzú, hái láizì nèixīn de chōngshí, héxié de rénjì guānxì yǐjí duì shēnghuó de jījí tàidù.",
+    "py": "Zhēnzhèng de xìngfú bùjǐn láizì wùzhì shàng de mǎnzú, hái láizì nèixīn de chōngshí, héxié de rénjì guān·xì yǐjí duì shēnghuó de jījí tài·dù.",
     "vi": "Hạnh phúc thực sự không chỉ đến từ sự thỏa mãn về vật chất mà còn đến từ sự phong phú trong đời sống nội tâm, các mối quan hệ hài hòa và thái độ tích cực đối với cuộc sống.",
     "a": 91.04,
     "b": 101.16,
@@ -10912,7 +10912,7 @@
    },
    {
     "han": "适当地听取别人的意见，不仅能够帮助我们发现自身的不足，还能促进个人成长。",
-    "py": "Shìdàng de tīngqǔ biérén de yìjiàn, bùjǐn nénggòu bāngzhù wǒmen fāxiàn zìshēn de bùzú, hái néng cùjìn gèrén chéngzhǎng.",
+    "py": "Shìdàng de tīngqǔ bié·rén de yì·jiàn, bùjǐn nénggòu bāngzhù wǒmen fāxiàn zìshēn de bùzú, hái néng cùjìn gèrén chéngzhǎng.",
     "vi": "Việc lắng nghe ý kiến của người khác một cách hợp lý không chỉ giúp chúng ta nhận ra những thiếu sót của bản thân mà còn giúp chúng ta trưởng thành hơn.",
     "a": 6.39,
     "b": 13.89,
@@ -10998,7 +10998,7 @@
    },
    {
     "han": "首先，过度关注他人的看法会给自己带来沉重的心理负担。",
-    "py": "Shǒuxiān, guòdù guānzhù tārén de kànfǎ huì gěi zìjǐ dàilái chénzhòng de xīnlǐ fùdān.",
+    "py": "Shǒuxiān, guòdù guānzhù tārén de kàn·fǎ huì gěi zìjǐ dài·lái chénzhòng de xīnlǐ fùdān.",
     "vi": "Trước hết, việc quá quan tâm đến cách nhìn nhận của người khác sẽ tạo ra gánh nặng tâm lý lớn cho bản thân.",
     "a": 23.28,
     "b": 28.69,
@@ -11032,7 +11032,7 @@
    },
    {
     "han": "有些人为了获得别人的认可，总是刻意迎合他人的喜好，甚至放弃自己的原则和真正感兴趣的事物。",
-    "py": "Yǒuxiē rén wèile huòdé biérén de rènkě, zǒngshì kèyì yínghé tārén de xǐhào, shènzhì fàngqì zìjǐ de yuánzé hé zhēnzhèng gǎn xìngqù de shìwù.",
+    "py": "Yǒuxiē rén wèile huòdé bié·rén de rènkě, zǒngshì kèyì yínghé tārén de xǐhào, shènzhì fàngqì zìjǐ de yuánzé hé zhēnzhèng gǎn xìngqù de shìwù.",
     "vi": "Để nhận được sự công nhận, một số người luôn cố tình chiều theo sở thích của người khác, thậm chí từ bỏ nguyên tắc và những điều mình thực sự yêu thích.",
     "a": 29.39,
     "b": 38.51,
@@ -11163,7 +11163,7 @@
    },
    {
     "han": "如果总是根据别人的评价来调整自己的行为，就很容易陷入自我怀疑，逐渐失去自信。",
-    "py": "Rúguǒ zǒngshì gēnjù biérén de píngjià lái tiáozhěng zìjǐ de xíngwéi, jiù hěn róngyì xiànrù zìwǒ huáiyí, zhújiàn shīqù zìxìn.",
+    "py": "Rúguǒ zǒngshì gēnjù bié·rén de píngjià lái tiáozhěng zìjǐ de xíngwéi, jiù hěn róngyì xiànrù zìwǒ huáiyí, zhújiàn shīqù zìxìn.",
     "vi": "Nếu luôn điều chỉnh hành vi của mình dựa trên đánh giá của người khác, chúng ta sẽ dễ rơi vào trạng thái hoài nghi bản thân và dần mất đi sự tự tin.",
     "a": 55.23,
     "b": 63.19,
@@ -11267,7 +11267,7 @@
    },
    {
     "han": "当然，不在意别人的评价并不意味着拒绝接受任何批评。",
-    "py": "Dāngrán, bú zài yì biérén de píngjià bìng bú yìwèizhe jùjué jiēshòu rènhé pīpíng.",
+    "py": "Dāngrán, bú zài yì bié·rén de píngjià bìng bú yìwèizhe jùjué jiēshòu rènhé pīpíng.",
     "vi": "Tất nhiên, không quá để tâm đến đánh giá của người khác không có nghĩa là từ chối tiếp nhận mọi lời phê bình.",
     "a": 76.14,
     "b": 81.53,
@@ -11300,7 +11300,7 @@
    },
    {
     "han": "面对外界的意见，我们应该保持理性，学会分辨哪些建议具有建设性，哪些只是他人的主观判断。",
-    "py": "Miànduì wàijiè de yìjiàn, wǒmen yīnggāi bǎochí lǐxìng, xuéhuì fēnbiàn nǎxiē jiànyì jùyǒu jiànshèxìng, nǎxiē zhǐshì tārén de zhǔguān pànduàn.",
+    "py": "Miànduì wàijiè de yì·jiàn, wǒmen yīnggāi bǎochí lǐxìng, xuéhuì fēnbiàn nǎxiē jiànyì jùyǒu jiànshèxìng, nǎxiē zhǐshì tārén de zhǔguān pànduàn.",
     "vi": "Trước những ý kiến từ bên ngoài, chúng ta nên giữ lý trí, học cách phân biệt đâu là những lời góp ý mang tính xây dựng, đâu chỉ là nhận định chủ quan của người khác.",
     "a": 82.23,
     "b": 91.83,
@@ -11349,7 +11349,7 @@
    },
    {
     "han": "对于合理的建议，我们应该虚心接受；对于缺乏依据的评价，则没有必要过分在意。",
-    "py": "Duìyú hélǐ de jiànyì, wǒmen yīnggāi xūxīn jiēshòu; duìyú quēfá yījù de píngjià, zé méiyǒu bìyào guò fèn zài yì.",
+    "py": "Duìyú hélǐ de jiànyì, wǒmen yīnggāi xūxīn jiēshòu; duìyú quēfá yījù de píngjià, zé méi·yǒu bìyào guò fèn zài yì.",
     "vi": "Đối với những lời góp ý hợp lý, chúng ta nên khiêm tốn tiếp thu; còn đối với những đánh giá thiếu căn cứ, chúng ta không cần quá bận tâm.",
     "a": 92.53,
     "b": 99.84,
@@ -11434,7 +11434,7 @@
    },
    {
     "han": "我们应该建立独立的价值判断标准，而不是把自己的幸福和价值建立在别人的认可之上。",
-    "py": "Wǒmen yīnggāi jiànlì dúlì de jiàzhí pànduàn biāozhǔn, ér búshì bǎ zìjǐ de xìngfú hé jiàzhí jiànlì zài biérén de rènkě zhīshàng.",
+    "py": "Wǒmen yīnggāi jiànlì dúlì de jiàzhí pànduàn biāozhǔn, ér búshì bǎ zìjǐ de xìngfú hé jiàzhí jiànlì zài bié·rén de rènkě zhīshàng.",
     "vi": "Chúng ta nên xây dựng tiêu chuẩn đánh giá giá trị một cách độc lập, thay vì đặt hạnh phúc và giá trị của mình trên sự công nhận của người khác.",
     "a": 108.44,
     "b": 116.55,
@@ -11684,7 +11684,7 @@
   "cau": [
    {
     "han": "在现代社会中，个人能力和人际关系都是影响一个人能否取得成功的重要因素。",
-    "py": "Zài xiàndài shèhuì zhōng, gèrén nénglì hé rénjì guānxì dōu shì yǐngxiǎng yí gè rén néngfǒu qǔdé chénggōng de zhòngyào yīnsù.",
+    "py": "Zài xiàndài shèhuì zhōng, gèrén nénglì hé rénjì guān·xì dōu shì yǐngxiǎng yí gè rén néngfǒu qǔdé chénggōng de zhòngyào yīnsù.",
     "vi": "Trong xã hội hiện đại, năng lực cá nhân và các mối quan hệ đều là những yếu tố quan trọng ảnh hưởng đến việc một người có thể đạt được thành công hay không.",
     "a": 0.3,
     "b": 9.15,
@@ -11727,7 +11727,7 @@
    },
    {
     "han": "有人认为，只要具备出色的专业能力，就能够在激烈的竞争中脱颖而出；也有人认为，良好的人际关系能够带来更多的发展机会。",
-    "py": "Yǒu rén rènwéi, zhǐyào jùbèi chūsè de zhuānyè nénglì, jiù nénggòu zài jīliè de jìngzhēng zhōng tuōyǐng'érchū; yě yǒu rén rènwéi, liánghǎo de rénjì guānxì nénggòu dàilái gèng duō de fāzhǎn jīhuì.",
+    "py": "Yǒu rén rènwéi, zhǐyào jùbèi chūsè de zhuānyè nénglì, jiù nénggòu zài jīliè de jìngzhēng zhōng tuōyǐng'érchū; yě yǒu rén rènwéi, liánghǎo de rénjì guān·xì nénggòu dài·lái gèng duō de fāzhǎn jī·huì.",
     "vi": "Có người cho rằng chỉ cần sở hữu năng lực chuyên môn xuất sắc thì có thể trở nên nổi bật trong môi trường cạnh tranh gay gắt; cũng có người cho rằng các mối quan hệ tốt đẹp có thể mang lại nhiều cơ hội phát triển hơn.",
     "a": 9.85,
     "b": 22.46,
@@ -11907,7 +11907,7 @@
    },
    {
     "han": "即使一个人拥有广泛的人脉资源，如果缺乏实际能力，也很难把握机会，更难取得持久的成功。",
-    "py": "Jíshǐ yí gè rén yōngyǒu guǎngfàn de rénmài zīyuán, rúguǒ quēfá shíjì nénglì, yě hěn nán bǎwò jīhuì, gèng nán qǔdé chíjiǔ de chénggōng.",
+    "py": "Jíshǐ yí gè rén yōngyǒu guǎngfàn de rénmài zīyuán, rúguǒ quēfá shíjì nénglì, yě hěn nán bǎwò jī·huì, gèng nán qǔdé chíjiǔ de chénggōng.",
     "vi": "Ngay cả khi một người có mạng lưới quan hệ rộng rãi, nếu thiếu năng lực thực tế thì cũng khó nắm bắt cơ hội, càng khó đạt được thành công lâu dài.",
     "a": 47.0,
     "b": 56.2,
@@ -12004,7 +12004,7 @@
    },
    {
     "han": "其次，人际关系同样具有不可忽视的作用。",
-    "py": "Qícì, rénjì guānxì tóngyàng jùyǒu bùkě hūshì de zuòyòng.",
+    "py": "Qícì, rénjì guān·xì tóngyàng jùyǒu bùkě hūshì de zuòyòng.",
     "vi": "Thứ hai, các mối quan hệ cũng đóng vai trò không thể xem nhẹ.",
     "a": 66.95,
     "b": 71.15,
@@ -12031,7 +12031,7 @@
    },
    {
     "han": "在现代社会，许多工作都需要团队合作，仅仅依靠个人的力量往往难以实现更大的目标。",
-    "py": "Zài xiàndài shèhuì, xǔduō gōngzuò dōu xūyào tuánduì hézuò, jǐnjǐn yīkào gèrén de lìliàng wǎngwǎng nányǐ shíxiàn gèng dà de mùbiāo.",
+    "py": "Zài xiàndài shèhuì, xǔduō gōngzuò dōu xūyào tuánduì hézuò, jǐnjǐn yīkào gèrén de lì·liàng wǎngwǎng nányǐ shíxiàn gèng dà de mùbiāo.",
     "vi": "Trong xã hội hiện đại, nhiều công việc đòi hỏi sự hợp tác giữa các thành viên trong một tập thể. Nếu chỉ dựa vào sức lực cá nhân, chúng ta thường khó đạt được những mục tiêu lớn hơn.",
     "a": 71.85,
     "b": 80.39,
@@ -12077,7 +12077,7 @@
    },
    {
     "han": "良好的人际关系不仅能够帮助我们获取信息、拓展视野，还能让我们在遇到困难时获得必要的支持。",
-    "py": "Liánghǎo de rénjì guānxì bùjǐn nénggòu bāngzhù wǒmen huòqǔ xìnxī, tuòzhǎn shìyě, hái néng ràng wǒmen zài yùdào kùnnan shí huòdé bìyào de zhīchí.",
+    "py": "Liánghǎo de rénjì guān·xì bùjǐn nénggòu bāngzhù wǒmen huòqǔ xìnxī, tuòzhǎn shìyě, hái néng ràng wǒmen zài yùdào kùnnan shí huòdé bìyào de zhīchí.",
     "vi": "Các mối quan hệ tốt đẹp không chỉ giúp chúng ta tiếp cận thông tin, mở rộng tầm nhìn mà còn giúp chúng ta nhận được sự hỗ trợ cần thiết khi gặp khó khăn.",
     "a": 81.09,
     "b": 91.98,
@@ -12128,7 +12128,7 @@
    },
    {
     "han": "然而，人际关系的建立应该以真诚、尊重和相互信任为基础，而不是单纯地为了获取个人利益。",
-    "py": "Rán'ér, rénjì guānxì de jiànlì yīnggāi yǐ zhēnchéng, zūnzhòng hé xiānghù xìnrèn wéi jīchǔ, ér búshì dānchún de wèile huòqǔ gèrén lìyì.",
+    "py": "Rán'ér, rénjì guān·xì de jiànlì yīnggāi yǐ zhēnchéng, zūnzhòng hé xiānghù xìnrèn wéi jīchǔ, ér búshì dānchún de wèile huòqǔ gèrén lìyì.",
     "vi": "Tuy nhiên, việc xây dựng các mối quan hệ cần dựa trên sự chân thành, tôn trọng và tin tưởng lẫn nhau, chứ không đơn thuần nhằm đạt được lợi ích cá nhân.",
     "a": 92.68,
     "b": 101.85,
@@ -12176,7 +12176,7 @@
    },
    {
     "han": "实际上，个人能力与人际关系并不是相互对立的。",
-    "py": "Shíjì shang, gèrén nénglì yǔ rénjì guānxì bìng búshì xiānghù duìlì de.",
+    "py": "Shíjì shang, gèrén nénglì yǔ rénjì guān·xì bìng búshì xiānghù duìlì de.",
     "vi": "Trên thực tế, năng lực cá nhân và các mối quan hệ không phải là hai yếu tố đối lập nhau.",
     "a": 102.55,
     "b": 107.49,
@@ -12206,7 +12206,7 @@
    },
    {
     "han": "优秀的个人能力有助于建立高质量的人际关系，而良好的人际关系也能够为个人能力的发挥创造更多条件。",
-    "py": "Yōuxiù de gèrén nénglì yǒuzhùyú jiànlì gāozhìliàng de rénjì guānxì, ér liánghǎo de rénjì guānxì yě nénggòu wèi gèrén nénglì de fāhuī chuàngzào gèng duō tiáojiàn.",
+    "py": "Yōuxiù de gèrén nénglì yǒuzhùyú jiànlì gāozhìliàng de rénjì guān·xì, ér liánghǎo de rénjì guān·xì yě nénggòu wèi gèrén nénglì de fāhuī chuàngzào gèng duō tiáojiàn.",
     "vi": "Năng lực cá nhân xuất sắc giúp xây dựng những mối quan hệ chất lượng, trong khi các mối quan hệ tốt đẹp cũng tạo thêm điều kiện để phát huy năng lực cá nhân.",
     "a": 108.19,
     "b": 118.18,
@@ -12303,7 +12303,7 @@
    },
    {
     "han": "总而言之，人际关系可以为成功创造机会，但个人能力决定了我们能否把握这些机会。",
-    "py": "Zǒng'éryánzhī, rénjì guānxì kěyǐ wèi chénggōng chuàngzào jīhuì, dàn gèrén nénglì juédìng le wǒmen néngfǒu bǎwò zhèxiē jīhuì.",
+    "py": "Zǒng'éryánzhī, rénjì guān·xì kěyǐ wèi chénggōng chuàngzào jī·huì, dàn gèrén nénglì juédìng le wǒmen néngfǒu bǎwò zhèxiē jī·huì.",
     "vi": "Tóm lại, các mối quan hệ có thể tạo ra cơ hội dẫn đến thành công, nhưng năng lực cá nhân quyết định liệu chúng ta có thể nắm bắt những cơ hội đó hay không.",
     "a": 127.14,
     "b": 135.59,
@@ -12348,7 +12348,7 @@
    },
    {
     "han": "只有不断提升自身能力，同时建立健康、稳定的人际关系，才能在竞争激烈的社会中实现可持续发展。",
-    "py": "Zhǐyǒu búduàn tíshēng zìshēn nénglì, tóngshí jiànlì jiànkāng, wěndìng de rénjì guānxì, cáinéng zài jìngzhēng jīliè de shèhuì zhōng shíxiàn kě chíxù fāzhǎn.",
+    "py": "Zhǐyǒu búduàn tíshēng zìshēn nénglì, tóngshí jiànlì jiànkāng, wěndìng de rénjì guān·xì, cáinéng zài jìngzhēng jīliè de shèhuì zhōng shíxiàn kě chíxù fāzhǎn.",
     "vi": "Chỉ khi không ngừng nâng cao năng lực bản thân, đồng thời xây dựng các mối quan hệ lành mạnh và ổn định, chúng ta mới có thể phát triển bền vững trong một xã hội có tính cạnh tranh cao.",
     "a": 136.29,
     "b": 148.76,
@@ -12401,7 +12401,7 @@
   "tu": [
    {
     "han": "人际关系",
-    "py": "rénjì guānxì",
+    "py": "rénjì guān·xì",
     "vi": "mối quan hệ giữa người với người",
     "cap": "MR",
     "ma": "MR-0531"
@@ -12594,7 +12594,7 @@
    },
    {
     "han": "有些人认为，既然存在风险，就应该尽量避免；也有人认为，只有敢于冒险，才能抓住更多机会。",
-    "py": "Yǒuxiē rén rènwéi, jìrán cúnzài fēngxiǎn, jiù yīnggāi jǐnliàng bìmiǎn; yě yǒu rén rènwéi, zhǐyǒu gǎnyú mào xiǎn, cáinéng zhuāzhù gèng duō jīhuì.",
+    "py": "Yǒuxiē rén rènwéi, jìrán cúnzài fēngxiǎn, jiù yīnggāi jǐnliàng bìmiǎn; yě yǒu rén rènwéi, zhǐyǒu gǎnyú mào xiǎn, cáinéng zhuāzhù gèng duō jī·huì.",
     "vi": "Có người cho rằng đã có rủi ro thì nên tránh càng xa càng tốt. Có người lại cho rằng phải dám liều mới nắm được nhiều cơ hội hơn.",
     "a": 9.37,
     "b": 18.94,
@@ -12641,7 +12641,7 @@
    },
    {
     "han": "对于这个问题，我的态度是：既不盲目冒险，也不一味逃避。",
-    "py": "Duìyú zhè ge wèntí, wǒ de tàidù shì: jì bù mángmù mào xiǎn, yě bù yíwèi táobì.",
+    "py": "Duìyú zhè ge wèntí, wǒ de tài·dù shì: jì bù mángmù mào xiǎn, yě bù yíwèi táobì.",
     "vi": "Về chuyện này, tôi không liều lĩnh một cách mù quáng, nhưng cũng không phải chỉ biết né tránh.",
     "a": 19.64,
     "b": 25.42,
@@ -12750,7 +12750,7 @@
    },
    {
     "han": "例如，一名年轻员工有机会负责重要项目，虽然可能失败，但只要认真准备，即使结果不理想，也能从中学到很多东西。",
-    "py": "Lìrú, yì míng niánqīng yuángōng yǒu jīhuì fùzé zhòngyào xiàngmù, suīrán kěnéng shībài, dàn zhǐyào rènzhēn zhǔnbèi, jíshǐ jiē guǒ bù lǐxiǎng, yě néng cóngzhōng xuédào hěnduō dōngxi.",
+    "py": "Lìrú, yì míng niánqīng yuángōng yǒu jī·huì fùzé zhòngyào xiàngmù, suīrán kěnéng shībài, dàn zhǐyào rènzhēn zhǔnbèi, jíshǐ jiē guǒ bù lǐxiǎng, yě néng cóngzhōng xuédào hěnduō dōngxi.",
     "vi": "Chẳng hạn, một nhân viên trẻ được giao phụ trách dự án quan trọng. Dự án có thể thất bại, nhưng nếu chuẩn bị nghiêm túc thì dù kết quả không như ý, họ vẫn học được nhiều điều.",
     "a": 41.48,
     "b": 52.96,
@@ -12926,7 +12926,7 @@
    },
    {
     "han": "总而言之，风险并不一定意味着危险，有时也代表着成长的机会。",
-    "py": "Zǒng'éryánzhī, fēngxiǎn bìngbù yídìng yìwèizhe wēixiǎn, yǒushí yě dàibiǎozhe chéngzhǎng de jīhuì.",
+    "py": "Zǒng'éryánzhī, fēngxiǎn bìngbù yídìng yìwèizhe wēixiǎn, yǒushí yě dàibiǎozhe chéngzhǎng de jī·huì.",
     "vi": "Tóm lại, rủi ro không nhất thiết là nguy hiểm, nhiều khi nó còn là cơ hội để mình trưởng thành.",
     "a": 77.26,
     "b": 83.77,
@@ -13163,7 +13163,7 @@
   "cau": [
    {
     "han": "在现代社会，一提到投资，很多人首先想到的就是股票、房地产或者其他能够带来经济收益的项目。",
-    "py": "Zài xiàndài shèhuì, yì tídào tóuzī, hěnduō rén shǒuxiān xiǎngdào de jiùshì gǔpiào, fángdìchǎn huòzhě qítā nénggòu dàilái jīngjì shōuyì de xiàngmù.",
+    "py": "Zài xiàndài shèhuì, yì tídào tóuzī, hěnduō rén shǒuxiān xiǎngdào de jiùshì gǔpiào, fángdìchǎn huòzhě qítā nénggòu dài·lái jīngjì shōuyì de xiàngmù.",
     "vi": "Trong xã hội ngày nay, nhắc đến đầu tư, nhiều người nghĩ ngay đến cổ phiếu, nhà đất hay những khoản khác có thể sinh lời.",
     "a": 0.3,
     "b": 12.16,
@@ -13352,7 +13352,7 @@
    },
    {
     "han": "如果我们满足于现有的知识，不愿意学习新事物，就很容易失去发展机会。",
-    "py": "Rúguǒ wǒmen mǎnzú yú xiànyǒu de zhīshi, bú yuànyì xuéxí xīn shìwù, jiù hěn róngyì shīqù fāzhǎn jīhuì.",
+    "py": "Rúguǒ wǒmen mǎnzú yú xiànyǒu de zhīshi, bú yuànyì xuéxí xīn shìwù, jiù hěn róngyì shīqù fāzhǎn jī·huì.",
     "vi": "Nếu ta bằng lòng với những gì đã biết và không chịu học điều mới, rất dễ mất cơ hội tiến lên.",
     "a": 42.14,
     "b": 49.34,
@@ -13392,7 +13392,7 @@
    },
    {
     "han": "例如，一个人利用业余时间学习外语或者新的专业技能，虽然短期内需要付出很多努力，但将来可能因此获得更好的工作机会。",
-    "py": "Lìrú, yí gè rén lìyòng yèyú shíjiān xuéxí wàiyǔ huòzhě xīn de zhuānyè jìnéng, suīrán duǎnqī nèi xūyào fùchū hěnduō nǔlì, dàn jiānglái kěnéng yīncǐ huòdé gènghǎo de gōngzuò jīhuì.",
+    "py": "Lìrú, yí gè rén lìyòng yèyú shíjiān xuéxí wàiyǔ huòzhě xīn de zhuānyè jìnéng, suīrán duǎnqī nèi xūyào fùchū hěnduō nǔlì, dàn jiānglái kěnéng yīncǐ huòdé gènghǎo de gōngzuò jī·huì.",
     "vi": "Chẳng hạn, một người tranh thủ lúc rảnh để học ngoại ngữ hoặc một nghề mới. Trước mắt họ phải bỏ ra nhiều công sức, nhưng về sau có thể nhờ đó mà kiếm được việc tốt hơn.",
     "a": 50.04,
     "b": 63.18,
@@ -13881,7 +13881,7 @@
    },
    {
     "han": "有人认为，赞美比批评更重要，因为它能够增强自信心；也有人认为，批评才是促使人进步的关键。",
-    "py": "Yǒu rén rènwéi, zànměi bǐ pīpíng gèng zhòngyào, yīnwèi tā nénggòu zēngqiáng zìxìnxīn; yě yǒu rén rènwéi, pīpíng cái shì cùshǐ rén jìnbù de guānjiàn.",
+    "py": "Yǒu rén rènwéi, zànměi bǐ pīpíng gèng zhòngyào, yīn·wèi tā nénggòu zēngqiáng zìxìnxīn; yě yǒu rén rènwéi, pīpíng cái shì cùshǐ rén jìnbù de guānjiàn.",
     "vi": "Có người cho rằng khen quan trọng hơn chê vì nó giúp mình thêm tự tin. Có người lại cho rằng chê mới là thứ thúc đẩy ta tiến bộ.",
     "a": 7.56,
     "b": 18.54,
@@ -14076,7 +14076,7 @@
    },
    {
     "han": "例如，一名学生学习外语时，发音存在明显的问题。",
-    "py": "Lìrú, yì míng xuéshēng xuéxí wàiyǔ shí, fāyīn cúnzài míngxiǎn de wèntí.",
+    "py": "Lìrú, yì míng xué·shēng xuéxí wàiyǔ shí, fāyīn cúnzài míngxiǎn de wèntí.",
     "vi": "Chẳng hạn, một học sinh học ngoại ngữ mà phát âm còn sai rõ.",
     "a": 47.65,
     "b": 52.62,
@@ -14106,7 +14106,7 @@
    },
    {
     "han": "如果老师只是不断表扬他的学习态度，却不纠正错误，那么学生可能会一直重复同样的问题。",
-    "py": "Rúguǒ lǎoshī zhǐshì búduàn biǎoyáng tā de xuéxí tàidù, què bù jiūzhèng cuòwù, nàme xuéshēng kěnéng huì yìzhí chóngfù tóngyàng de wèntí.",
+    "py": "Rúguǒ lǎoshī zhǐshì búduàn biǎoyáng tā de xuéxí tài·dù, què bù jiūzhèng cuòwù, nàme xué·shēng kěnéng huì yìzhí chóngfù tóngyàng de wèntí.",
     "vi": "Nếu thầy cô chỉ khen mãi thái độ học mà không sửa lỗi, học sinh có thể cứ lặp đi lặp lại cái sai ấy.",
     "a": 53.32,
     "b": 62.48,
@@ -14321,7 +14321,7 @@
    },
    {
     "han": "批评时要尊重对方，针对具体行为提出意见，而不是随意否定一个人的价值；赞美时也应该实事求是，避免过度夸奖。",
-    "py": "Pīpíng shí yào zūnzhòng duìfāng, zhēnduì jùtǐ xíngwéi tíchū yìjiàn, ér búshì suí yì fǒudìng yí gè rén de jiàzhí; zànměi shí yě yīnggāi shíshìqiúshì, bìmiǎn guòdù kuājiǎng.",
+    "py": "Pīpíng shí yào zūnzhòng duìfāng, zhēnduì jùtǐ xíngwéi tíchū yì·jiàn, ér búshì suí yì fǒudìng yí gè rén de jiàzhí; zànměi shí yě yīnggāi shíshìqiúshì, bìmiǎn guòdù kuājiǎng.",
     "vi": "Khi chê, ta phải tôn trọng người nghe, chỉ nói về việc họ đã làm chứ không phủ nhận cả con người họ. Khi khen, ta phải nói đúng sự thật, đừng tâng bốc quá đà.",
     "a": 93.89,
     "b": 106.21,
@@ -14639,7 +14639,7 @@
    },
    {
     "han": "过去，人们养猫、养狗主要是为了看家或者捕捉老鼠，而如今，宠物更多地扮演着家庭成员和情感伙伴的角色。",
-    "py": "Guòqù, rénmen yǎng māo, yǎng gǒu zhǔyào shì wèile kānjiā huòzhě bǔzhuō lǎoshǔ, ér rújīn, chǒngwù gèng duō de bànyǎnzhe jiātíng chéngyuán hé qínggǎn huǒbàn de juésè.",
+    "py": "Guò·qù, rénmen yǎng māo, yǎng gǒu zhǔyào shì wèile kānjiā huòzhě bǔzhuō lǎoshǔ, ér rújīn, chǒngwù gèng duō de bànyǎnzhe jiātíng chéngyuán hé qínggǎn huǒbàn de juésè.",
     "vi": "Ngày xưa, người ta nuôi chó, nuôi mèo chủ yếu để giữ nhà hoặc bắt chuột. Nay chúng thường được coi như một người nhà, một người bạn tâm tình.",
     "a": 6.49,
     "b": 19.66,
@@ -14693,7 +14693,7 @@
    },
    {
     "han": "对于这一现象，我总体上持支持态度。",
-    "py": "Duìyú zhè yí xiànxiàng, wǒ zǒngtǐ shàng chí zhīchí tàidù.",
+    "py": "Duìyú zhè yí xiànxiàng, wǒ zǒngtǐ shàng chí zhīchí tài·dù.",
     "vi": "Về chuyện này, nhìn chung thì tôi ủng hộ.",
     "a": 20.36,
     "b": 24.46,
@@ -14750,7 +14750,7 @@
    },
    {
     "han": "现代社会生活节奏快，许多人因为工作繁忙而缺少与家人、朋友交流的时间。",
-    "py": "Xiàndài shèhuì shēnghuó jiézòu kuài, xǔduō rén yīnwèi gōngzuò fánmáng ér quēshǎo yǔ jiārén, péngyou jiāoliú de shíjiān.",
+    "py": "Xiàndài shèhuì shēnghuó jiézòu kuài, xǔduō rén yīn·wèi gōngzuò fánmáng ér quēshǎo yǔ jiārén, péngyou jiāoliú de shíjiān.",
     "vi": "Nhịp sống bây giờ nhanh, nhiều người bận công việc nên ít có thời gian trò chuyện với người thân, bạn bè.",
     "a": 32.12,
     "b": 41.24,
@@ -14931,7 +14931,7 @@
    },
    {
     "han": "不过，饲养宠物也可能带来一些问题。",
-    "py": "Búguò, sìyǎng chǒngwù yě kěnéng dàilái yìxiē wèntí.",
+    "py": "Búguò, sìyǎng chǒngwù yě kěnéng dài·lái yìxiē wèntí.",
     "vi": "Nhưng nuôi thú cưng cũng kéo theo một số chuyện phiền phức.",
     "a": 71.24,
     "b": 74.9,
@@ -14995,7 +14995,7 @@
    },
    {
     "han": "如果主人缺乏责任意识，就可能出现遗弃动物的现象。",
-    "py": "Rúguǒ zhǔrén quēfá zérèn yìshí, jiù kěnéng chūxiàn yíqì dòngwù de xiànxiàng.",
+    "py": "Rúguǒ zhǔ·rén quēfá zérèn yì·shí, jiù kěnéng chūxiàn yíqì dòngwù de xiànxiàng.",
     "vi": "Nếu người chủ thiếu trách nhiệm, rất dễ xảy ra chuyện bỏ rơi chúng.",
     "a": 84.0,
     "b": 89.36,
@@ -15027,7 +15027,7 @@
    },
    {
     "han": "另外，部分宠物主人在公共场所不遵守规定，也容易给他人造成困扰。",
-    "py": "Lìngwài, bùfen chǒngwù zhǔrén zài gōnggòng chǎngsuǒ bù zūnshǒu guīdìng, yě róngyì gěi tārén zàochéng kùnrǎo.",
+    "py": "Lìngwài, bùfen chǒngwù zhǔ·rén zài gōnggòng chǎngsuǒ bù zūnshǒu guīdìng, yě róngyì gěi tārén zàochéng kùnrǎo.",
     "vi": "Ngoài ra, có người nuôi không giữ nề nếp ở chỗ đông người, làm phiền những người xung quanh.",
     "a": 90.06,
     "b": 97.33,
@@ -15065,7 +15065,7 @@
    },
    {
     "han": "因此，在决定养宠物之前，我们应该认真考虑自己的经济条件和生活环境，而不是因为一时喜欢就冲动地做出决定。",
-    "py": "Yīncǐ, zài juédìng yǎng chǒngwù zhīqián, wǒmen yīnggāi rènzhēn kǎolǜ zìjǐ de jīngjì tiáojiàn hé shēnghuó huánjìng, ér búshì yīnwèi yìshí xǐhuan jiù chōngdòng de zuòchū juédìng.",
+    "py": "Yīncǐ, zài juédìng yǎng chǒngwù zhīqián, wǒmen yīnggāi rènzhēn kǎolǜ zìjǐ de jīngjì tiáojiàn hé shēnghuó huánjìng, ér búshì yīn·wèi yìshí xǐhuan jiù chōngdòng de zuòchū juédìng.",
     "vi": "Vì vậy, trước khi quyết định nuôi, ta nên tính kỹ điều kiện tiền bạc và chỗ ở của mình, đừng vì thích nhất thời mà quyết định bồng bột.",
     "a": 98.03,
     "b": 110.02,

@@ -500,7 +500,7 @@
      {
       "ai": "问",
       "han": "说话人下午去哪里？",
-      "py": "Shuōhuàrén xiàwǔ qù nǎlǐ?"
+      "py": "Shuōhuàrén xiàwǔ qù nǎ·lǐ?"
      }
     ],
     "pa": [
@@ -731,7 +731,7 @@
     {
      "k": "C",
      "han": "没有，我在学习呢。",
-     "py": "Méiyǒu, wǒ zài xuéxí ne."
+     "py": "Méi·yǒu, wǒ zài xuéxí ne."
     },
     {
      "k": "D",
@@ -746,7 +746,7 @@
     {
      "k": "F",
      "han": "不知道，你问老师吧。",
-     "py": "Bù zhīdào, nǐ wèn lǎoshī ba."
+     "py": "Bù zhī·dào, nǐ wèn lǎoshī ba."
     }
    ],
    "vd": {
@@ -788,7 +788,7 @@
     {
      "ma": "d2-5",
      "han": "你知道他的名字吗？",
-     "py": "Nǐ zhīdào tā de míngzi ma?",
+     "py": "Nǐ zhī·dào tā de míngzi ma?",
      "dap": "F",
      "vi": ""
     }
@@ -828,7 +828,7 @@
     {
      "k": "F",
      "han": "那里",
-     "py": "nàlǐ"
+     "py": "nà·lǐ"
     }
    ],
    "vd": {
@@ -886,7 +886,7 @@
     "py": "Qǐngwèn xiànzài jǐ diǎn le?",
     "hoi": {
      "han": "说话人想知道什么？",
-     "py": "Shuōhuàrén xiǎng zhīdào shénme?"
+     "py": "Shuōhuàrén xiǎng zhī·dào shénme?"
     },
     "pa": [
      {

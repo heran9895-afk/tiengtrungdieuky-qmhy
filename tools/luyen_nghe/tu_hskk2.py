@@ -135,7 +135,7 @@ T2 = {
   ],
   [
    "个人意识",
-   "gèrén yìshi",
+   "gèrén yì·shí",
    "ý thức cá nhân"
   ],
   [
@@ -717,7 +717,7 @@ T2 = {
  "nang-luc-quan-he": [
   [
    "人际关系",
-   "rénjì guānxì",
+   "rénjì guān·xì",
    "mối quan hệ giữa người với người"
   ],
   [
