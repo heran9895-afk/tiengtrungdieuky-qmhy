@@ -36,7 +36,7 @@ TU = [
   ('一年有十二个月。', 'Yì nián yǒu shí\'èr ge yuè.', 'Một năm có mười hai tháng.', 'slide'),
   ('他去中国七个月。', 'Tā qù Zhōngguó qī ge yuè.', 'Anh ấy đi Trung Quốc bảy tháng.', 'slide')),
  ('星期', 'xīngqī', 'danh từ', 'tuần; thứ', 'tuVung', 1,
-  [('星期几', 'xīngqī jǐ'), ('星期六', 'xīngqī liù'), ('星期天', 'xīngqītiān'), ('这个星期', 'zhè ge xīngqī')],
+  [('星期几', 'xīngqī jǐ'), ('星期六', 'xīngqī liù'), ('星期天', 'Xīngqītiān'), ('这个星期', 'zhè ge xīngqī')],
   ('这个星期六我们学汉语。', 'Zhè ge Xīngqīliù wǒmen xué Hànyǔ.', 'Thứ Bảy tuần này chúng tôi học tiếng Trung.', 'slide'),
   ('星期天妈妈做中国菜。', 'Xīngqītiān māma zuò Zhōngguó cài.', 'Chủ nhật mẹ nấu món Trung Quốc.', 'slide')),
  ('请', 'qǐng', 'động từ', 'mời; xin', 'tuVung', 2,

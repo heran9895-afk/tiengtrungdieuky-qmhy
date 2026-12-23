@@ -17,7 +17,7 @@ NGU_PHAP = [
    {'noiDung': 'Hỏi thứ: 星期几？',
     'cum': [['星期几', 'xīngqī jǐ', '', [['星期', 'codinh'], ['几', 'codinh']]],
             ['星期六', 'xīngqī liù', '', [['星期', 'codinh'], ['六', 'st']]],
-            ['星期天', 'xīngqītiān', '', [['星期', 'codinh'], ['天', 'st']]]],
+            ['星期天', 'Xīngqītiān', '', [['星期', 'codinh'], ['天', 'st']]]],
     'viDu': [['昨天星期几？', 'Zuótiān xīngqī jǐ?', '', [['昨天', 'dt'], ['星期', 'codinh'], ['几', 'codinh'], ['？', 'codinh']]]]},
    {'noiDung': 'Khoảng thời gian: số + 年 / 个月 / 天 (đứng sau động từ)',
     'cum': [['两年', 'liǎng nián', '', [['两', 'st'], ['年', 'codinh']]],
