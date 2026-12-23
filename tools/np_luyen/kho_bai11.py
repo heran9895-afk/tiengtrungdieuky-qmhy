@@ -32,7 +32,7 @@ CAU = {11: [
  D('sh-dau', '睡觉的时候，我不看手机。', 'Shuì jiào de shíhou, wǒ bú kàn shǒujī.', '**ĐT + 的时候** đứng đầu câu, sau đó là việc làm lúc ấy.'),
  H('sh-hoi', '晚上六点。', 'Wǎnshang liù diǎn.', '你什么时候下班？', 'Nǐ shénme shíhou xià bān?', ['你在哪儿上班？', '你怎么去上班？'], 'Trả lời bằng thời gian → hỏi **什么时候**.'),
  C('sh-hoi', '你＿＿＿＿去饭店？'.replace('＿＿＿＿', '＿'), 'Nǐ shénme shíhou qù fàndiàn?', 'Khi nào bạn đến nhà hàng?', '什么时候', ['什么', '几个'], 'Hỏi khi nào: **什么时候 + ĐT**.'),
- C('sh-hoi', '那个＿＿他们不在家。'.replace('＿＿', '＿'), 'Nàge shíhou tāmen bú zài jiā.', 'Lúc đó họ không có ở nhà.', '时候', ['小时', '时间'], '**那个时候**: lúc đó.'),
+ C('sh-hoi', '那个＿＿他们不在家。'.replace('＿＿', '＿'), 'Nà ge shíhou tāmen bú zài jiā.', 'Lúc đó họ không có ở nhà.', '时候', ['小时', '时间'], '**那个时候**: lúc đó.'),
  # (正)在
  C('zz-dt', '学生们＿上课。', 'Xuéshengmen zài shàng kè.', 'Các bạn học sinh đang học.', '在', ['是', '有'], 'Đang làm gì: **在 + ĐT**.'),
  C('zz-dt', '爸爸＿＿开车。'.replace('＿＿', '＿'), 'Bàba zhèngzài kāi chē.', 'Bố đang lái xe.', '正在', ['还是', '没有'], '**正在 + ĐT**: đang… (nhấn mạnh đúng lúc này).'),
@@ -69,10 +69,10 @@ CAU = {11: [
  # 要
  C('ya-dt', '他今天＿和小朋友玩。', 'Tā jīntiān yào hé xiǎopéngyǒu wán.', 'Hôm nay em ấy muốn chơi với các bạn nhỏ.', '要', ['在', '对'], 'Muốn làm gì (dứt khoát): **要 + ĐT**.'),
  C('ya-dt', '他明天＿上课。', 'Tā míngtiān yào shàng kè.', 'Ngày mai anh ấy phải đi học.', '要', ['在', '没'], '**要 + ĐT**: cần, phải.'),
- X('ya-dt', ['yao'], '这个小朋友说要买新手机。', 'Zhège xiǎopéngyǒu shuō yào mǎi xīn shǒujī.', 'Bạn nhỏ này nói muốn mua điện thoại mới.', ['这个小朋友', '说', '要', '买', '新手机']),
+ X('ya-dt', ['yao'], '这个小朋友说要买新手机。', 'Zhè ge xiǎopéngyǒu shuō yào mǎi xīn shǒujī.', 'Bạn nhỏ này nói muốn mua điện thoại mới.', ['这个小朋友', '说', '要', '买', '新手机']),
  C('ya-buxiang', '我＿＿吃米饭，我要吃包子。'.replace('＿＿', '＿'), 'Wǒ bù xiǎng chī mǐfàn, wǒ yào chī bāozi.', 'Tôi không muốn ăn cơm, tôi muốn ăn bánh bao.', '不想', ['不要', '没要'], '"Không muốn" nói **不想**.'),
  D('ya-buxiang', '今天星期天，我不要起床。', 'Jīntiān xīngqītiān, wǒ bú yào qǐ chuáng.', '"Không muốn dậy" dùng **不想**; 不要 + ĐT là "đừng".', '今天星期天，我不想起床。', 'Jīntiān xīngqītiān, wǒ bù xiǎng qǐ chuáng.', 'luuY'),
  C('ya-buyao', '这件衣服太贵了，＿＿买！'.replace('＿＿', '＿'), 'Zhè jiàn yīfu tài guì le, bú yào mǎi!', 'Chiếc áo này đắt quá, đừng mua!', '不要', ['不想', '没有'], 'Khuyên ngăn: **不要 + ĐT** = đừng.'),
  C('ya-buyao', '他们＿＿你的钱。'.replace('＿＿', '＿'), 'Tāmen bú yào nǐ de qián.', 'Họ không cần tiền của bạn.', '不要', ['不想', '没在'], '**不要 + DT**: không cần, không lấy.'),
- D('ya-buyao', '这个小朋友对你不好，你不要和他玩。', 'Zhège xiǎopéngyǒu duì nǐ bù hǎo, nǐ bú yào hé tā wán.', '**不要 + ĐT**: đừng làm gì.'),
+ D('ya-buyao', '这个小朋友对你不好，你不要和他玩。', 'Zhè ge xiǎopéngyǒu duì nǐ bù hǎo, nǐ bú yào hé tā wán.', '**不要 + ĐT**: đừng làm gì.'),
 ]}

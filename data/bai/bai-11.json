@@ -80,7 +80,7 @@
    "Nghĩa tiếng Việt": "lúc, khi",
    "Cấp HSK": "1",
    "Thuận bút": "候",
-   "Cụm từ": "什么时候 | shénme shíhou\n那个时候 | nàge shíhou\n吃饭的时候 | chī fàn de shíhou",
+   "Cụm từ": "什么时候 | shénme shíhou\n那个时候 | nà ge shíhou\n吃饭的时候 | chī fàn de shíhou",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：你什么时候下班？\nB：晚上六点。",
@@ -735,7 +735,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：这个小朋友叫什么名字？\nB：他叫小明。",
-   "Pinyin câu 1": "A: Zhège xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎomíng.",
+   "Pinyin câu 1": "A: Zhè ge xiǎopéngyǒu jiào shénme míngzi?\nB: Tā jiào Xiǎomíng.",
    "Nghĩa câu 1": "A: Bạn nhỏ này tên là gì?\nB: Bạn ấy tên là Tiểu Minh.",
    "Đọc câu 1": "assets/am/nam1/ead364cfdf.mp3|assets/am/cau/de334a9a3b.mp3",
    "Câu 2": "他今天要和小朋友玩。",
@@ -994,7 +994,7 @@
       ],
       [
        "那个时候",
-       "nàge shíhou",
+       "nà ge shíhou",
        "",
        [
         [
@@ -1026,7 +1026,7 @@
       ],
       [
        "那个时候他们不在家。",
-       "Nàge shíhou tāmen bú zài jiā.",
+       "Nà ge shíhou tāmen bú zài jiā.",
        "Lúc đó họ không có ở nhà.",
        [
         [
@@ -2165,7 +2165,7 @@
       ],
       [
        "这个小朋友说要买新手机。",
-       "Zhège xiǎopéngyǒu shuō yào mǎi xīn shǒujī.",
+       "Zhè ge xiǎopéngyǒu shuō yào mǎi xīn shǒujī.",
        "Bạn nhỏ này nói muốn mua điện thoại mới.",
        [
         [
@@ -2562,7 +2562,7 @@
   {
    "hoi": [
     "这个小朋友叫什么名字？",
-    "Zhège xiǎopéngyǒu jiào shénme míngzi?",
+    "Zhè ge xiǎopéngyǒu jiào shénme míngzi?",
     "Bạn nhỏ này tên là gì?",
     "assets/am/nam1/ead364cfdf.mp3"
    ],
@@ -2869,7 +2869,7 @@
   },
   {
    "han": "那个时候他们不在家。",
-   "py": "Nàge shíhou tāmen bú zài jiā.",
+   "py": "Nà ge shíhou tāmen bú zài jiā.",
    "viet": "Lúc đó họ không có ở nhà.",
    "tu": [
     "时候",
@@ -3483,7 +3483,7 @@
     "1": [
      {
       "han": "我喜欢这个超市。",
-      "py": "Wǒ xǐhuan zhège chāoshì."
+      "py": "Wǒ xǐhuan zhè ge chāoshì."
      },
      {
       "han": "超市在那里。",
@@ -4085,7 +4085,7 @@
     "dang": "chon",
     "dd": "sh-hoi",
     "cau": "那个＿他们不在家。",
-    "py": "Nàge shíhou tāmen bú zài jiā.",
+    "py": "Nà ge shíhou tāmen bú zài jiā.",
     "nghia": "Lúc đó họ không có ở nhà.",
     "dap": "时候",
     "nhieu": [
@@ -4587,7 +4587,7 @@
     "dang": "xep",
     "dd": "ya-dt",
     "cau": "这个小朋友说要买新手机。",
-    "py": "Zhège xiǎopéngyǒu shuō yào mǎi xīn shǒujī.",
+    "py": "Zhè ge xiǎopéngyǒu shuō yào mǎi xīn shǒujī.",
     "nghia": "Bạn nhỏ này nói muốn mua điện thoại mới.",
     "khoi": [
      "这个小朋友",
@@ -4664,7 +4664,7 @@
     "dang": "dungSai",
     "dd": "ya-buyao",
     "cau": "这个小朋友对你不好，你不要和他玩。",
-    "py": "Zhège xiǎopéngyǒu duì nǐ bù hǎo, nǐ bú yào hé tā wán.",
+    "py": "Zhè ge xiǎopéngyǒu duì nǐ bù hǎo, nǐ bú yào hé tā wán.",
     "dung": true,
     "gt": "**不要 + ĐT**: đừng làm gì."
    }

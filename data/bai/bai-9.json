@@ -72,21 +72,21 @@
   {
    "Mã": "bai9-那个",
    "Chữ Hán": "那个",
-   "Pinyin": "nàge",
+   "Pinyin": "nà ge",
    "Âm Hán Việt": "NA CÁ",
    "Từ loại": "đại từ",
    "Nghĩa tiếng Việt": "cái kia, cái đó, người kia",
    "Cấp HSK": "NK",
    "Thuận bút": "",
-   "Cụm từ": "那个人 | nàge rén\n那个老师 | nàge lǎoshī\n那个医生 | nàge yīshēng",
+   "Cụm từ": "那个人 | nà ge rén\n那个老师 | nà ge lǎoshī\n那个医生 | nà ge yīshēng",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：那个人是谁？\nB：是我们的老师。",
-   "Pinyin câu 1": "A: Nàge rén shì shéi?\nB: Shì wǒmen de lǎoshī.",
+   "Pinyin câu 1": "A: Nà ge rén shì shéi?\nB: Shì wǒmen de lǎoshī.",
    "Nghĩa câu 1": "A: Người kia là ai?\nB: Là thầy cô của chúng tôi.",
    "Đọc câu 1": "assets/am/nam1/9a55ea5eae.mp3|assets/am/cau/0c69df0246.mp3",
    "Câu 2": "那个医生是我的同事。",
-   "Pinyin câu 2": "Nàge yīshēng shì wǒ de tóngshì.",
+   "Pinyin câu 2": "Nà ge yīshēng shì wǒ de tóngshì.",
    "Nghĩa câu 2": "Bác sĩ kia là đồng nghiệp của tôi.",
    "Đọc câu 2": ""
   },
@@ -1688,7 +1688,7 @@
      "cum": [
       [
        "那个人",
-       "nàge rén",
+       "nà ge rén",
        "",
        [
         [
@@ -1735,7 +1735,7 @@
      "viDu": [
       [
        "那个老师是中国人。",
-       "Nàge lǎoshī shì Zhōngguó rén.",
+       "Nà ge lǎoshī shì Zhōngguó rén.",
        "",
        [
         [
@@ -1774,7 +1774,7 @@
      "cum": [
       [
        "这个人",
-       "zhège rén",
+       "zhè ge rén",
        "",
        [
         [
@@ -1826,7 +1826,7 @@
      "cum": [
       [
        "哪个人",
-       "nǎge rén",
+       "nǎ ge rén",
        "",
        [
         [
@@ -1894,7 +1894,7 @@
     }
    ],
    "luuY": [
-    "**这个** đọc zhège, **那个** đọc nàge, **哪个** đọc nǎge (khi nói nhanh còn đọc zhèi, nèi, něi).",
+    "**这个** đọc zhè ge, **那个** đọc nà ge, **哪个** đọc nǎ ge (khi nói nhanh còn đọc zhèi, nèi, něi).",
     "**这 / 那 / 哪 + lượng từ + danh từ**; không nói 这书, mà nói 这本书.",
     "**哪** hỏi chọn lựa, đứng trước lượng từ: 哪本书？ (quyển sách nào?)."
    ]
@@ -3188,7 +3188,7 @@
   },
   {
    "han": "那个学生是我同学。",
-   "py": "Nàge xuésheng shì wǒ tóngxué.",
+   "py": "Nà ge xuésheng shì wǒ tóngxué.",
    "viet": "Học sinh kia là bạn học của tôi.",
    "tu": [
     "那个"
@@ -3424,7 +3424,7 @@
   },
   {
    "han": "我们晚上去那个电影院看电影吧。",
-   "py": "Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.",
+   "py": "Wǒmen wǎnshang qù nà ge diànyǐngyuàn kàn diànyǐng ba.",
    "viet": "Tối nay chúng ta đến rạp chiếu phim đó xem phim nhé.",
    "tu": [
     "那个",
@@ -3769,7 +3769,7 @@
     },
     {
      "han": "对。我们晚上去那个电影院看电影吧。",
-     "py": "Duì. Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.",
+     "py": "Duì. Wǒmen wǎnshang qù nà ge diànyǐngyuàn kàn diànyǐng ba.",
      "viet": "Đúng. Tối nay chúng ta đến rạp đó xem phim nhé."
     },
     {
@@ -4422,7 +4422,7 @@
     "dap": "是我们的老师。",
     "pyDap": "Shì wǒmen de lǎoshī.",
     "hoi": "那个人是谁？",
-    "pyHoi": "Nàge rén shì shéi?",
+    "pyHoi": "Nà ge rén shì shéi?",
     "nhieu": [
      "你是老师吗？",
      "这个人有几个孩子？"

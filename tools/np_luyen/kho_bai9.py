@@ -57,7 +57,7 @@ CAU = {9: [
  D('lc2-shou', '这首歌很好听。', 'Zhè shǒu gē hěn hǎotīng.', 'Bài hát dùng **首**.'),
  # 这 / 那 / 哪
  C('zs-na', '我想去＿家书店买书。', 'Wǒ xiǎng qù nà jiā shūdiàn mǎi shū.', 'Tôi muốn đến hiệu sách kia mua sách.', '那', ['很', '第'], '**那 + 家 + DT** = hiệu sách kia.'),
- H('zs-na', '是我们的老师。', 'Shì wǒmen de lǎoshī.', '那个人是谁？', 'Nàge rén shì shéi?', ['你是老师吗？', '这个人有几个孩子？'], 'Hỏi người kia dùng **那个**.'),
+ H('zs-na', '是我们的老师。', 'Shì wǒmen de lǎoshī.', '那个人是谁？', 'Nà ge rén shì shéi?', ['你是老师吗？', '这个人有几个孩子？'], 'Hỏi người kia dùng **那个**.'),
  C('zs-zhe', '＿本书是我的。', 'Zhè běn shū shì wǒ de.', 'Quyển sách này là của tôi.', '这', ['很', '第'], '**这 + 本 + 书**.'),
  D('zs-zhe', '这个人是我同学。', 'Zhè ge rén shì wǒ tóngxué.', '**这个** = người này.'),
  C('zs-ji', '你喜欢＿本书？', 'Nǐ xǐhuan nǎ běn shū?', 'Bạn thích quyển sách nào?', '哪', ['第', '很'], 'Hỏi "… nào" dùng **哪 + LT + DT**.'),

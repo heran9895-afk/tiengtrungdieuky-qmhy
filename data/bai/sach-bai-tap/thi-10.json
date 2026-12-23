@@ -248,7 +248,7 @@
       {
        "ai": "",
        "han": "这个杯子多少钱？",
-       "py": "Zhège bēizi duōshao qián?"
+       "py": "Zhè ge bēizi duōshao qián?"
       }
      ],
      "pa": [
@@ -854,7 +854,7 @@
     {
      "ma": "d1-1",
      "han": "这个杯子很漂亮。",
-     "py": "Zhège bēizi hěn piàoliang.",
+     "py": "Zhè ge bēizi hěn piàoliang.",
      "dap": "B",
      "vi": ""
     },
@@ -936,7 +936,7 @@
     {
      "ma": "d2-1",
      "han": "这个杯子多少钱？",
-     "py": "Zhège bēizi duōshao qián?",
+     "py": "Zhè ge bēizi duōshao qián?",
      "dap": "B",
      "vi": ""
     },
@@ -1039,7 +1039,7 @@
     {
      "ma": "d3-4",
      "han": "这个杯子（　）钱？",
-     "py": "Zhège bēizi (　) qián?",
+     "py": "Zhè ge bēizi (　) qián?",
      "dap": "E",
      "vi": ""
     },

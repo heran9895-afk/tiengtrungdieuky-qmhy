@@ -24,7 +24,7 @@ THEM = {'星期一': 'xīngqīyī', '星期二': 'xīngqī\'èr', '星期三': '
         }
 # pinyin trong câu khác pinyin từ mục (quy chuẩn 03)
 TRONG_CAU = {'个': 'ge', '谁': 'shéi', '做饭': 'zuò fàn', '下班': 'xià bān', '上班': 'shàng bān',
-             '这个': 'zhège', '哪个': 'nǎge', '哪些': 'nǎxiē', '看看': 'kànkan'}
+             '这个': 'zhè ge', '哪个': 'nǎ ge', '哪些': 'nǎxiē', '看看': 'kànkan'}
 
 
 def nap_bai():

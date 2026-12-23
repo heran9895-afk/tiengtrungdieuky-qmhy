@@ -92,7 +92,7 @@ THEM = {
  'n1': [N1('n1-4', '很多书', 'hěn duō shū', ['b9-ghe', 'b7-sach', 'b9-tv'], 'B', 'rất nhiều sách'),
         N1('n1-5', '唱歌', 'chàng gē', ['b9-tv', 'b9-ghe', 'b9-hat'], 'C', 'hát')],
  'n2': [N2('n2-4', '桌子上有什么？', 'Zhuōzi shang yǒu shénme?', [('在桌子左边。', 'Zài zhuōzi zuǒbian.'), ('我喜欢读书。', 'Wǒ xǐhuan dú shū.'), ('有两本书。', 'Yǒu liǎng běn shū.')], 'C', 'Trên bàn có gì?'),
-        N2('n2-5', '那个人是谁？', 'Nàge rén shì shéi?', [('他在外边。', 'Tā zài wàibian.'), ('他是我朋友。', 'Tā shì wǒ péngyou.'), ('他喜欢唱歌。', 'Tā xǐhuan chàng gē.')], 'B', 'Người kia là ai?')],
+        N2('n2-5', '那个人是谁？', 'Nà ge rén shì shéi?', [('他在外边。', 'Tā zài wàibian.'), ('他是我朋友。', 'Tā shì wǒ péngyou.'), ('他喜欢唱歌。', 'Tā xǐhuan chàng gē.')], 'B', 'Người kia là ai?')],
  'anh3': ['b9-ghe', 'b7-sach'],
  'n3': [N3('n3-4', ('这把椅子是新的吗？', 'Zhè bǎ yǐzi shì xīn de ma?'), ('对，是新的。', 'Duì, shì xīn de.'), 'E', 'Nam: Cái ghế này mới à? — Nữ: Đúng, ghế mới.'),
         N3('n3-5', ('这些书是你的吗？', 'Zhèxiē shū shì nǐ de ma?'), ('对，我很喜欢读书。', 'Duì, wǒ hěn xǐhuan dú shū.'), 'F', 'Nam: Mấy quyển sách này của bạn à? — Nữ: Đúng, mình rất thích đọc sách.')],

@@ -21,7 +21,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "这个杯子很漂亮。",
-   "Pinyin câu 1": "Zhège bēizi hěn piàoliang.",
+   "Pinyin câu 1": "Zhè ge bēizi hěn piàoliang.",
    "Nghĩa câu 1": "Cái cốc này rất đẹp.",
    "Đọc câu 1": "",
    "Câu 2": "A：我的杯子在哪儿？\nB：在桌子上。",
@@ -164,7 +164,7 @@
    "Nghĩa tiếng Việt": "nhân viên bán hàng",
    "Cấp HSK": "4",
    "Thuận bút": "售货员",
-   "Cụm từ": "商店的售货员 | shāngdiàn de shòuhuòyuán\n这个售货员 | zhège shòuhuòyuán\n女售货员 | nǚ shòuhuòyuán",
+   "Cụm từ": "商店的售货员 | shāngdiàn de shòuhuòyuán\n这个售货员 | zhè ge shòuhuòyuán\n女售货员 | nǚ shòuhuòyuán",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "她是这家商店的售货员。",
@@ -189,7 +189,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：这个杯子多少钱？\nB：五块钱。",
-   "Pinyin câu 1": "A: Zhège bēizi duōshao qián?\nB: Wǔ kuài qián.",
+   "Pinyin câu 1": "A: Zhè ge bēizi duōshao qián?\nB: Wǔ kuài qián.",
    "Nghĩa câu 1": "A: Cái cốc này bao nhiêu tiền?\nB: Năm đồng.",
    "Đọc câu 1": "assets/am/nam1/7efd10309f.mp3|assets/am/cau/14e3054b62.mp3",
    "Câu 2": "买东西的钱是妈妈给我的。",
@@ -357,7 +357,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：这个电视贵吗？\nB：不贵，八百块。",
-   "Pinyin câu 1": "A: Zhège diànshì guì ma?\nB: Bú guì, bābǎi kuài.",
+   "Pinyin câu 1": "A: Zhè ge diànshì guì ma?\nB: Bú guì, bābǎi kuài.",
    "Nghĩa câu 1": "A: Cái ti vi này có đắt không?\nB: Không đắt, tám trăm đồng.",
    "Đọc câu 1": "assets/am/nam1/e8cf4dd0fc.mp3|assets/am/cau/35d7fbe6d5.mp3",
    "Câu 2": "那家饭店的菜很好吃，也不贵。",
@@ -462,7 +462,7 @@
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "这个男孩子是我女儿的男朋友。",
-   "Pinyin câu 1": "Zhège nán háizi shì wǒ nǚ'ér de nán péngyou.",
+   "Pinyin câu 1": "Zhè ge nán háizi shì wǒ nǚ'ér de nán péngyou.",
    "Nghĩa câu 1": "Cậu con trai này là bạn trai của con gái tôi.",
    "Đọc câu 1": "",
    "Câu 2": "男孩子的衣服在那儿。",
@@ -479,11 +479,11 @@
    "Nghĩa tiếng Việt": "thế nào, như thế nào",
    "Cấp HSK": "2",
    "Thuận bút": "",
-   "Cụm từ": "这个怎么样 | zhège zěnmeyàng\n你怎么样 | nǐ zěnmeyàng\n衣服怎么样 | yīfu zěnmeyàng",
+   "Cụm từ": "这个怎么样 | zhè ge zěnmeyàng\n你怎么样 | nǐ zěnmeyàng\n衣服怎么样 | yīfu zěnmeyàng",
    "Đọc từ": "",
    "_nhom": "tuVung",
    "Câu 1": "A：这个杯子怎么样？\nB：我很喜欢，也不贵。",
-   "Pinyin câu 1": "A: Zhège bēizi zěnmeyàng?\nB: Wǒ hěn xǐhuan, yě bú guì.",
+   "Pinyin câu 1": "A: Zhè ge bēizi zěnmeyàng?\nB: Wǒ hěn xǐhuan, yě bú guì.",
    "Nghĩa câu 1": "A: Cái cốc này thế nào?\nB: Tôi rất thích, cũng không đắt.",
    "Đọc câu 1": "assets/am/nam1/1003223bd7.mp3|assets/am/cau/d7d8db5a05.mp3",
    "Câu 2": "A：你的新房间怎么样？\nB：很大，也很漂亮。",
@@ -529,7 +529,7 @@
    "Nghĩa câu 1": "Một đồng là mười hào.",
    "Đọc câu 1": "",
    "Câu 2": "这个包子两元五角。",
-   "Pinyin câu 2": "Zhège bāozi liǎng yuán wǔ jiǎo.",
+   "Pinyin câu 2": "Zhè ge bāozi liǎng yuán wǔ jiǎo.",
    "Nghĩa câu 2": "Cái bánh bao này hai đồng năm hào.",
    "Đọc câu 2": ""
   },
@@ -1238,7 +1238,7 @@
      "cum": [
       [
        "这个杯子",
-       "zhège bēizi",
+       "zhè ge bēizi",
        "",
        [
         [
@@ -1268,7 +1268,7 @@
       ],
       [
        "哪个人",
-       "nǎge rén",
+       "nǎ ge rén",
        "",
        [
         [
@@ -1285,7 +1285,7 @@
      "viDu": [
       [
        "这个杯子很漂亮。",
-       "Zhège bēizi hěn piàoliang.",
+       "Zhè ge bēizi hěn piàoliang.",
        "Cái cốc này rất đẹp.",
        [
         [
@@ -2211,7 +2211,7 @@
       ],
       [
        "这个多少钱",
-       "zhège duōshao qián",
+       "zhè ge duōshao qián",
        "",
        [
         [
@@ -2228,7 +2228,7 @@
      "viDu": [
       [
        "A：这个杯子多少钱？\nB：五块钱。",
-       "A: Zhège bēizi duōshao qián?\nB: Wǔ kuài qián.",
+       "A: Zhè ge bēizi duōshao qián?\nB: Wǔ kuài qián.",
        "A: Cái cốc này bao nhiêu tiền?\nB: Năm đồng.",
        [
         [
@@ -2613,7 +2613,7 @@
       ],
       [
        "这个电视不太贵。",
-       "Zhège diànshì bú tài guì.",
+       "Zhè ge diànshì bú tài guì.",
        "Cái ti vi này không đắt lắm.",
        [
         [
@@ -2669,7 +2669,7 @@
      "viDu": [
       [
        "A：这个杯子贵吗？\nB：不贵。",
-       "A: Zhège bēizi guì ma?\nB: Bú guì.",
+       "A: Zhè ge bēizi guì ma?\nB: Bú guì.",
        "A: Cái cốc này có đắt không?\nB: Không đắt.",
        [
         [
@@ -2758,7 +2758,7 @@
      "cum": [
       [
        "这个杯子怎么样",
-       "zhège bēizi zěnmeyàng",
+       "zhè ge bēizi zěnmeyàng",
        "",
        [
         [
@@ -2790,7 +2790,7 @@
      "viDu": [
       [
        "A：这个杯子怎么样？\nB：我很喜欢，也不贵。",
-       "A: Zhège bēizi zěnmeyàng?\nB: Wǒ hěn xǐhuan, yě bú guì.",
+       "A: Zhè ge bēizi zěnmeyàng?\nB: Wǒ hěn xǐhuan, yě bú guì.",
        "A: Cái cốc này thế nào?\nB: Tôi rất thích, cũng không đắt.",
        [
         [
@@ -3354,7 +3354,7 @@
   {
    "hoi": [
     "这个杯子多少钱？",
-    "Zhège bēizi duōshao qián?",
+    "Zhè ge bēizi duōshao qián?",
     "Cái cốc này bao nhiêu tiền?",
     "assets/am/nam1/7efd10309f.mp3"
    ],
@@ -3376,7 +3376,7 @@
     ],
     [
      "这个杯子很漂亮。",
-     "Zhège bēizi hěn piàoliang.",
+     "Zhè ge bēizi hěn piàoliang.",
      ""
     ]
    ],
@@ -3540,7 +3540,7 @@
   {
    "hoi": [
     "这个电视贵吗？",
-    "Zhège diànshì guì ma?",
+    "Zhè ge diànshì guì ma?",
     "Cái ti vi này có đắt không?",
     "assets/am/nam1/e8cf4dd0fc.mp3"
    ],
@@ -3718,7 +3718,7 @@
     ],
     [
      "她买这个。",
-     "Tā mǎi zhège.",
+     "Tā mǎi zhè ge.",
      ""
     ]
    ],
@@ -3825,7 +3825,7 @@
  "cauLuyen": [
   {
    "han": "这个杯子是我的。",
-   "py": "Zhège bēizi shì wǒ de.",
+   "py": "Zhè ge bēizi shì wǒ de.",
    "viet": "Cái cốc này là của tôi.",
    "tu": [
     "杯子"
@@ -3844,7 +3844,7 @@
   },
   {
    "han": "你喜欢哪个杯子？",
-   "py": "Nǐ xǐhuan nǎge bēizi?",
+   "py": "Nǐ xǐhuan nǎ ge bēizi?",
    "viet": "Bạn thích cái cốc nào?",
    "tu": [
     "杯子"
@@ -4003,7 +4003,7 @@
   },
   {
    "han": "这个电视九百零八块。",
-   "py": "Zhège diànshì jiǔbǎi líng bā kuài.",
+   "py": "Zhè ge diànshì jiǔbǎi líng bā kuài.",
    "viet": "Cái ti vi này chín trăm linh tám đồng.",
    "tu": [
     "块"
@@ -4012,7 +4012,7 @@
   },
   {
    "han": "这个杯子多少钱？",
-   "py": "Zhège bēizi duōshao qián?",
+   "py": "Zhè ge bēizi duōshao qián?",
    "viet": "Cái cốc này bao nhiêu tiền?",
    "tu": [
     "杯子",
@@ -4287,7 +4287,7 @@
   },
   {
    "han": "我买这个吧。",
-   "py": "Wǒ mǎi zhège ba.",
+   "py": "Wǒ mǎi zhè ge ba.",
    "viet": "Tôi lấy cái này nhé.",
    "tu": [],
    "nguon": "baiKhoa",
@@ -4455,7 +4455,7 @@
     },
     {
      "han": "这个多少钱？",
-     "py": "Zhège duōshao qián?",
+     "py": "Zhè ge duōshao qián?",
      "viet": "Cái này bao nhiêu tiền?",
      "doc": "assets/am/nam1/612807ab92.mp3"
     },
@@ -4483,7 +4483,7 @@
     "3": [
      {
       "han": "这个很漂亮。",
-      "py": "Zhège hěn piàoliang."
+      "py": "Zhè ge hěn piàoliang."
      },
      {
       "han": "杯子在这边。",
@@ -4491,7 +4491,7 @@
      },
      {
       "han": "我买这个吧。",
-      "py": "Wǒ mǎi zhège ba."
+      "py": "Wǒ mǎi zhè ge ba."
      }
     ]
    },
@@ -4598,7 +4598,7 @@
     },
     {
      "han": "我买这个吧。",
-     "py": "Wǒ mǎi zhège ba.",
+     "py": "Wǒ mǎi zhè ge ba.",
      "viet": "Tôi lấy cái này nhé.",
      "doc": "assets/am/nu3/c2d052a25b.mp3"
     }
@@ -4938,7 +4938,7 @@
     "dang": "chon",
     "dd": "zn-it",
     "cau": "＿个杯子很漂亮。",
-    "py": "Zhège bēizi hěn piàoliang.",
+    "py": "Zhè ge bēizi hěn piàoliang.",
     "nghia": "Cái cốc này rất đẹp.",
     "dap": "这",
     "nhieu": [
@@ -5199,11 +5199,11 @@
     "dang": "dungSai",
     "dd": "qi-le",
     "cau": "这个电视九百八块。",
-    "py": "Zhège diànshì jiǔbǎi bā kuài.",
+    "py": "Zhè ge diànshì jiǔbǎi bā kuài.",
     "dung": false,
     "gt": "Số 0 ở giữa phải đọc **零**: 九百零八.",
     "sua": "这个电视九百零八块。",
-    "pySua": "Zhège diànshì jiǔbǎi líng bā kuài.",
+    "pySua": "Zhè ge diànshì jiǔbǎi líng bā kuài.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -5247,7 +5247,7 @@
     "dang": "chon",
     "dd": "wj-hoi",
     "cau": "这个杯子多少＿？",
-    "py": "Zhège bēizi duōshao qián?",
+    "py": "Zhè ge bēizi duōshao qián?",
     "nghia": "Cái cốc này bao nhiêu tiền?",
     "dap": "钱",
     "nhieu": [
@@ -5264,7 +5264,7 @@
     "dap": "五块钱。",
     "pyDap": "Wǔ kuài qián.",
     "hoi": "这个杯子多少钱？",
-    "pyHoi": "Zhège bēizi duōshao qián?",
+    "pyHoi": "Zhè ge bēizi duōshao qián?",
     "nhieu": [
      "这个杯子怎么样？",
      "你有几个杯子？"
@@ -5442,11 +5442,11 @@
     "dang": "dungSai",
     "dd": "xr-shi",
     "cau": "这个杯子是很漂亮。",
-    "py": "Zhège bēizi shì hěn piàoliang.",
+    "py": "Zhè ge bēizi shì hěn piàoliang.",
     "dung": false,
     "gt": "Tính từ làm vị ngữ, **không cần 是**.",
     "sua": "这个杯子很漂亮。",
-    "pySua": "Zhège bēizi hěn piàoliang.",
+    "pySua": "Zhè ge bēizi hěn piàoliang.",
     "nguon": "lưu ý thẻ"
    },
    {
@@ -5455,7 +5455,7 @@
     "dang": "chon",
     "dd": "zm-hoi",
     "cau": "这个杯子怎么＿？",
-    "py": "Zhège bēizi zěnmeyàng?",
+    "py": "Zhè ge bēizi zěnmeyàng?",
     "nghia": "Cái cốc này thế nào?",
     "dap": "样",
     "nhieu": [

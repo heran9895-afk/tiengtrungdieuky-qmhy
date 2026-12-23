@@ -5,9 +5,9 @@ def L(h, p, v=''): return [h, p, v]
 
 # ---------- Kho câu luyện (ngoài bài khóa): [chữ, pinyin, nghĩa, np, (đọc)] ----------
 CAU = [
- ['这个杯子是我的。', 'Zhège bēizi shì wǒ de.', 'Cái cốc này là của tôi.', 'zhina'],
+ ['这个杯子是我的。', 'Zhè ge bēizi shì wǒ de.', 'Cái cốc này là của tôi.', 'zhina'],
  ['那件衣服很漂亮。', 'Nà jiàn yīfu hěn piàoliang.', 'Chiếc áo kia rất đẹp.', 'zhina'],
- ['你喜欢哪个杯子？', 'Nǐ xǐhuan nǎge bēizi?', 'Bạn thích cái cốc nào?', 'zhina'],
+ ['你喜欢哪个杯子？', 'Nǐ xǐhuan nǎ ge bēizi?', 'Bạn thích cái cốc nào?', 'zhina'],
  ['这些苹果是妈妈买的。', 'Zhèxiē píngguǒ shì māma mǎi de.', 'Những quả táo này là mẹ mua.', 'zhina'],
  ['那些人是我的同学。', 'Nàxiē rén shì wǒ de tóngxué.', 'Những người kia là bạn học của tôi.', 'zhina'],
  ['你想买哪些水果？', 'Nǐ xiǎng mǎi nǎxiē shuǐguǒ?', 'Bạn muốn mua những loại hoa quả nào?', 'zhina'],
@@ -24,8 +24,8 @@ CAU = [
  ['这本书三十五块。', 'Zhè běn shū sānshíwǔ kuài.', 'Quyển sách này ba mươi lăm đồng.', 'qian'],
  ['我有一百元。', 'Wǒ yǒu yìbǎi yuán.', 'Tôi có một trăm đồng.', 'qian'],
  ['牛奶六块八。', 'Niúnǎi liù kuài bā.', 'Sữa sáu đồng tám.', 'qian'],
- ['这个电视九百零八块。', 'Zhège diànshì jiǔbǎi líng bā kuài.', 'Cái ti vi này chín trăm linh tám đồng.', 'qian'],
- ['这个杯子多少钱？', 'Zhège bēizi duōshao qián?', 'Cái cốc này bao nhiêu tiền?', 'wenjia'],
+ ['这个电视九百零八块。', 'Zhè ge diànshì jiǔbǎi líng bā kuài.', 'Cái ti vi này chín trăm linh tám đồng.', 'qian'],
+ ['这个杯子多少钱？', 'Zhè ge bēizi duōshao qián?', 'Cái cốc này bao nhiêu tiền?', 'wenjia'],
  ['香蕉多少钱一斤？', 'Xiāngjiāo duōshao qián yì jīn?', 'Chuối bao nhiêu tiền một cân?', 'wenjia'],
  ['包子两块五一个。', 'Bāozi liǎng kuài wǔ yí ge.', 'Bánh bao hai đồng rưỡi một cái.', 'wenjia'],
  ['西瓜两块钱一斤。', 'Xīguā liǎng kuài qián yì jīn.', 'Dưa hấu hai đồng một cân.', 'wenjia'],
@@ -53,8 +53,8 @@ CAU = [
 
 # ---------- Hỏi – đáp (ngoài bài khóa) ----------
 HD = [
- dict(hoi=L('这个杯子多少钱？', 'Zhège bēizi duōshao qián?', 'Cái cốc này bao nhiêu tiền?'), dap=L('十二块。', 'Shí\'èr kuài.', 'Mười hai đồng.'),
-      nhieu=[L('我想买杯子。', 'Wǒ xiǎng mǎi bēizi.'), L('杯子在这边。', 'Bēizi zài zhèbiān.'), L('这个杯子很漂亮。', 'Zhège bēizi hěn piàoliang.')]),
+ dict(hoi=L('这个杯子多少钱？', 'Zhè ge bēizi duōshao qián?', 'Cái cốc này bao nhiêu tiền?'), dap=L('十二块。', 'Shí\'èr kuài.', 'Mười hai đồng.'),
+      nhieu=[L('我想买杯子。', 'Wǒ xiǎng mǎi bēizi.'), L('杯子在这边。', 'Bēizi zài zhèbiān.'), L('这个杯子很漂亮。', 'Zhè ge bēizi hěn piàoliang.')]),
  dict(hoi=L('苹果多少钱一斤？', 'Píngguǒ duōshao qián yì jīn?', 'Táo bao nhiêu tiền một cân?'), dap=L('三块五一斤。', 'Sān kuài wǔ yì jīn.', 'Ba đồng rưỡi một cân.'),
       nhieu=[L('我想买两斤。', 'Wǒ xiǎng mǎi liǎng jīn.'), L('苹果很好吃。', 'Píngguǒ hěn hǎochī.'), L('我喜欢吃苹果。', 'Wǒ xǐhuan chī píngguǒ.')]),
  dict(hoi=L('你想买什么？', 'Nǐ xiǎng mǎi shénme?', 'Bạn muốn mua gì?'), dap=L('我想买一些水果。', 'Wǒ xiǎng mǎi yìxiē shuǐguǒ.', 'Mình muốn mua một ít hoa quả.'),
@@ -65,7 +65,7 @@ HD = [
       nhieu=[L('她是售货员。', 'Tā shì shòuhuòyuán.'), L('售货员很忙。', 'Shòuhuòyuán hěn máng.'), L('我不认识她。', 'Wǒ bú rènshi tā.')]),
  dict(hoi=L('你今天穿什么？', 'Nǐ jīntiān chuān shénme?', 'Hôm nay bạn mặc gì?'), dap=L('我穿新衣服。', 'Wǒ chuān xīn yīfu.', 'Mình mặc quần áo mới.'),
       nhieu=[L('我今天很忙。', 'Wǒ jīntiān hěn máng.'), L('我想买衣服。', 'Wǒ xiǎng mǎi yīfu.'), L('衣服很便宜。', 'Yīfu hěn piányi.')]),
- dict(hoi=L('这个电视贵吗？', 'Zhège diànshì guì ma?', 'Cái ti vi này có đắt không?'), dap=L('不贵，八百块。', 'Bú guì, bābǎi kuài.', 'Không đắt, tám trăm đồng.'),
+ dict(hoi=L('这个电视贵吗？', 'Zhè ge diànshì guì ma?', 'Cái ti vi này có đắt không?'), dap=L('不贵，八百块。', 'Bú guì, bābǎi kuài.', 'Không đắt, tám trăm đồng.'),
       nhieu=[L('我想看电视。', 'Wǒ xiǎng kàn diànshì.'), L('电视在房间里。', 'Diànshì zài fángjiān li.'), L('这是新电视。', 'Zhè shì xīn diànshì.')]),
  dict(hoi=L('你有多少中文书？', 'Nǐ yǒu duōshao Zhōngwén shū?', 'Bạn có bao nhiêu sách tiếng Trung?'), dap=L('不少，有十几本。', 'Bù shǎo, yǒu shí jǐ běn.', 'Không ít, có mười mấy quyển.'),
       nhieu=[L('我喜欢中文书。', 'Wǒ xǐhuan Zhōngwén shū.'), L('书在桌子上。', 'Shū zài zhuōzi shang.'), L('这本书二十五元。', 'Zhè běn shū èrshíwǔ yuán.')]),
@@ -86,10 +86,10 @@ HT = [
              3: [L('我不喜欢香蕉。', 'Wǒ bù xǐhuan xiāngjiāo.'), L('香蕉在哪儿？', 'Xiāngjiāo zài nǎr?'), L('这是什么水果？', 'Zhè shì shénme shuǐguǒ?')]}),
  dict(ten='Hỏi giá chiếc cốc', luot=[L('请问，有杯子吗？', 'Qǐngwèn, yǒu bēizi ma?', 'Xin hỏi, có cốc không?'),
       L('有，杯子在这边。', 'Yǒu, bēizi zài zhèbiān.', 'Có, cốc ở bên này.'),
-      L('这个多少钱？', 'Zhège duōshao qián?', 'Cái này bao nhiêu tiền?'),
+      L('这个多少钱？', 'Zhè ge duōshao qián?', 'Cái này bao nhiêu tiền?'),
       L('十二块。', 'Shí\'èr kuài.', 'Mười hai đồng.')],
       nhieu={1: [L('我想买杯子。', 'Wǒ xiǎng mǎi bēizi.'), L('杯子很漂亮。', 'Bēizi hěn piàoliang.'), L('我有两个杯子。', 'Wǒ yǒu liǎng ge bēizi.')],
-             3: [L('这个很漂亮。', 'Zhège hěn piàoliang.'), L('杯子在这边。', 'Bēizi zài zhèbiān.'), L('我买这个吧。', 'Wǒ mǎi zhège ba.')]}),
+             3: [L('这个很漂亮。', 'Zhè ge hěn piàoliang.'), L('杯子在这边。', 'Bēizi zài zhèbiān.'), L('我买这个吧。', 'Wǒ mǎi zhè ge ba.')]}),
  dict(ten='Mua giày', luot=[L('这双鞋子怎么样？', 'Zhè shuāng xiézi zěnmeyàng?', 'Đôi giày này thế nào?'),
       L('很好看。多少钱？', 'Hěn hǎokàn. Duōshao qián?', 'Rất đẹp. Bao nhiêu tiền?'),
       L('一百二十块。', 'Yìbǎi èrshí kuài.', 'Một trăm hai mươi đồng.'),

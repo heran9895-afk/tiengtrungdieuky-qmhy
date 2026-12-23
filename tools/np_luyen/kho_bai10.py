@@ -33,7 +33,7 @@ DD = {10: [
 
 CAU = {10: [
  # 这 / 那 / 哪
- C('zn-it', '＿个杯子很漂亮。', 'Zhège bēizi hěn piàoliang.', 'Cái cốc này rất đẹp.', '这', ['些', '儿'], '**这 + 个 + DT**: một vật ở gần.'),
+ C('zn-it', '＿个杯子很漂亮。', 'Zhè ge bēizi hěn piàoliang.', 'Cái cốc này rất đẹp.', '这', ['些', '儿'], '**这 + 个 + DT**: một vật ở gần.'),
  C('zn-it', '你喜欢＿件衣服？', 'Nǐ xǐhuan nǎ jiàn yīfu?', 'Bạn thích chiếc áo nào?', '哪', ['些', '儿'], 'Hỏi "… nào": **哪 + LT + DT**.'),
  C('zn-nhieu', '这＿书是我的。', 'Zhèxiē shū shì wǒ de.', 'Những quyển sách này là của tôi.', '些', ['儿', '边'], 'Số nhiều: **这些 + DT**.'),
  D('zn-nhieu', '这些本书是我的。', 'Zhèxiē běn shū shì wǒ de.', '**这些** đứng thẳng trước danh từ, không thêm lượng từ.', '这些书是我的。', 'Zhèxiē shū shì wǒ de.', 'luuY'),
@@ -53,13 +53,13 @@ CAU = {10: [
  C('qi-don', '一块是十＿。', 'Yí kuài shì shí máo.', 'Một đồng là mười hào.', '毛', ['斤', '件'], 'Nói: **块 → 毛 → 分**; 1 块 = 10 毛.'),
  C('qi-don', '这本书二十五＿。', 'Zhè běn shū èrshíwǔ yuán.', 'Quyển sách này hai mươi lăm đồng.', '元', ['斤', '件'], 'Viết dùng **元**.'),
  C('qi-le', '包子＿块五一个。', 'Bāozi liǎng kuài wǔ yí ge.', 'Bánh bao hai đồng rưỡi một cái.', '两', ['二', '几'], 'Số 2 trước đơn vị tiền đọc **两**.'),
- D('qi-le', '这个电视九百八块。', 'Zhège diànshì jiǔbǎi bā kuài.', 'Số 0 ở giữa phải đọc **零**: 九百零八.', '这个电视九百零八块。', 'Zhège diànshì jiǔbǎi líng bā kuài.', 'luuY'),
+ D('qi-le', '这个电视九百八块。', 'Zhè ge diànshì jiǔbǎi bā kuài.', 'Số 0 ở giữa phải đọc **零**: 九百零八.', '这个电视九百零八块。', 'Zhè ge diànshì jiǔbǎi líng bā kuài.', 'luuY'),
  D('qi-le', '牛奶六块八。', 'Niúnǎi liù kuài bā.', '**六块八** = 6,8 đồng (lược 毛).'),
  C('qi-luoc', '苹果三块＿一斤。', 'Píngguǒ sān kuài wǔ yì jīn.', 'Táo ba đồng rưỡi một cân.', '五', ['斤', '个'], 'Lược đơn vị cuối: **三块五** = 三块五毛.'),
  D('qi-luoc', '这些七块二，七块钱吧。', 'Zhèxiē qī kuài èr, qī kuài qián ba.', 'Cuối có thể thêm **钱**: 七块钱.'),
  # 多少钱
- C('wj-hoi', '这个杯子多少＿？', 'Zhège bēizi duōshao qián?', 'Cái cốc này bao nhiêu tiền?', '钱', ['斤', '块'], 'Hỏi giá: **多少钱**.'),
- H('wj-hoi', '五块钱。', 'Wǔ kuài qián.', '这个杯子多少钱？', 'Zhège bēizi duōshao qián?', ['这个杯子怎么样？', '你有几个杯子？'], 'Hỏi giá: **N + 多少钱？**'),
+ C('wj-hoi', '这个杯子多少＿？', 'Zhè ge bēizi duōshao qián?', 'Cái cốc này bao nhiêu tiền?', '钱', ['斤', '块'], 'Hỏi giá: **多少钱**.'),
+ H('wj-hoi', '五块钱。', 'Wǔ kuài qián.', '这个杯子多少钱？', 'Zhè ge bēizi duōshao qián?', ['这个杯子怎么样？', '你有几个杯子？'], 'Hỏi giá: **N + 多少钱？**'),
  C('wj-don', '香蕉多少钱一＿？', 'Xiāngjiāo duōshao qián yì jīn?', 'Chuối bao nhiêu tiền một cân?', '斤', ['件', '双'], 'Hỏi đơn giá: **多少钱 + 一 + LT**; hoa quả dùng **斤**.'),
  X('wj-don', ['wenjia'], '苹果多少钱一斤？', 'Píngguǒ duōshao qián yì jīn?', 'Táo bao nhiêu tiền một cân?', ['苹果', '多少钱', '一斤']),
  C('wj-dap', '那些杯子十块钱一＿。', 'Nàxiē bēizi shí kuài qián yí ge.', 'Những cái cốc kia mười đồng một cái.', '个', ['斤', '双'], 'Trả lời: **giá + 一 + LT**.'),
@@ -72,9 +72,9 @@ CAU = {10: [
  C('xr-hoi', '这儿的水果贵＿？', 'Zhèr de shuǐguǒ guì ma?', 'Hoa quả ở đây có đắt không?', '吗', ['吧', '的'], 'Câu hỏi: **tính từ + 吗**.'),
  H('xr-hoi', '很大，也很漂亮。', 'Hěn dà, yě hěn piàoliang.', '你的新房间大不大？', 'Nǐ de xīn fángjiān dà bu dà?', ['你的新房间在哪儿？', '你有几个房间？'], 'Hỏi **A 不 A**: 大不大？'),
  D('xr-shi', '苹果是便宜。', 'Píngguǒ shì piányi.', '**Không dùng 是** trước tính từ.', '苹果很便宜。', 'Píngguǒ hěn piányi.', 'luuY'),
- D('xr-shi', '这个杯子是很漂亮。', 'Zhège bēizi shì hěn piàoliang.', 'Tính từ làm vị ngữ, **không cần 是**.', '这个杯子很漂亮。', 'Zhège bēizi hěn piàoliang.', 'luuY'),
+ D('xr-shi', '这个杯子是很漂亮。', 'Zhè ge bēizi shì hěn piàoliang.', 'Tính từ làm vị ngữ, **không cần 是**.', '这个杯子很漂亮。', 'Zhè ge bēizi hěn piàoliang.', 'luuY'),
  # 怎么样
- C('zm-hoi', '这个杯子怎么＿？', 'Zhège bēizi zěnmeyàng?', 'Cái cốc này thế nào?', '样', ['些', '儿'], 'Hỏi ý kiến: **怎么样**.'),
+ C('zm-hoi', '这个杯子怎么＿？', 'Zhè ge bēizi zěnmeyàng?', 'Cái cốc này thế nào?', '样', ['些', '儿'], 'Hỏi ý kiến: **怎么样**.'),
  H('zm-hoi', '很好看，也不贵。', 'Hěn hǎokàn, yě bú guì.', '这件衣服怎么样？', 'Zhè jiàn yīfu zěnmeyàng?', ['这件衣服多少钱？', '你买几件衣服？'], 'Trả lời **怎么样** bằng tính từ.'),
  C('zm-de', '我们去那家商店，＿？', 'Wǒmen qù nà jiā shāngdiàn, zěnmeyàng?', 'Chúng ta đến cửa hàng kia, thế nào?', '怎么样', ['怎么', '多少'], 'Đề nghị: **……，怎么样？**'),
  D('zm-de', '这件一百元，怎么样？', 'Zhè jiàn yìbǎi yuán, zěnmeyàng?', '**……，怎么样？** hỏi ý người nghe.'),

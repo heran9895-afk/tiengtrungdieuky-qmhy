@@ -126,7 +126,7 @@ BAI += [
     C('d3-2', '我有一（　）新电脑。', 'Wǒ yǒu yì (　) xīn diànnǎo.', 'E', 'Tôi có một chiếc máy tính mới.'),
     C('d3-3', '今天十月一（　）。', 'Jīntiān shí yuè yī (　).', 'D', 'Hôm nay là ngày mùng một tháng mười.'),
     C('d3-4', '你（　）做饭吗？', 'Nǐ (　) zuò fàn ma?', 'A', 'Bạn có biết nấu cơm không?'),
-    C('d3-5', '这个面包（　）好吃！', 'Zhège miànbāo (　) hǎochī!', 'B', 'Cái bánh mì này ngon thật!')],
+    C('d3-5', '这个面包（　）好吃！', 'Zhè ge miànbāo (　) hǎochī!', 'B', 'Cái bánh mì này ngon thật!')],
     luaChon=[L('A', '会', 'huì'), L('B', '真', 'zhēn'), L('C', '些', 'xiē'), L('D', '号', 'hào'), L('E', '台', 'tái'), L('F', '天', 'tiān')]),
   phan(P_D4, 'doc-hoi', [
     C('d4-1', '今天星期六，我休息，明天也休息。', 'Jīntiān xīngqīliù, wǒ xiūxi, míngtiān yě xiūxi.', 'B', 'Hôm nay thứ bảy, tôi nghỉ, ngày mai cũng nghỉ.',
@@ -224,7 +224,7 @@ BAI += [
     C('d3-1', '我（　）去超市买东西。', 'Wǒ (　) qù chāoshì mǎi dōngxi.', 'A', ''),
     C('d3-2', '他（　）我打电话。', 'Tā (　) wǒ dǎ diànhuà.', 'B', ''),
     C('d3-3', '我有一（　）自行车。', 'Wǒ yǒu yí (　) zìxíngchē.', 'C', ''),
-    C('d3-4', '这个包子（　）好吃！', 'Zhège bāozi (　) hǎochī!', 'D', ''),
+    C('d3-4', '这个包子（　）好吃！', 'Zhè ge bāozi (　) hǎochī!', 'D', ''),
     C('d3-5', '你想买哪（　）东西？', 'Nǐ xiǎng mǎi nǎ (　) dōngxi?', 'E', '')],
     luaChon=[L('A', '想', 'xiǎng'), L('B', '给', 'gěi'), L('C', '辆', 'liàng'), L('D', '非常', 'fēicháng'), L('E', '些', 'xiē'), L('F', '碗', 'wǎn')]),
   phan(P_D4, 'doc-hoi', [
@@ -445,7 +445,7 @@ BAI += [
                     ('jin1', ['jing1', 'qin1', 'jin3']), ('shao3', ['shao4', 'sao3', 'zhao3']), ('pian2', ['pin2', 'pian4', 'tian2']), ('gui4', ['kui4', 'gu4', 'hui4']),
                     ('chuan1', ['chuang1', 'zhuan1', 'chuan2']), ('nan2', ['lan2', 'nang2', 'nan3'])]),
   phan(P_D1, 'doc-tranh', [
-    C('d1-1', '这个杯子很漂亮。', 'Zhège bēizi hěn piàoliang.', 'A', ''),
+    C('d1-1', '这个杯子很漂亮。', 'Zhè ge bēizi hěn piàoliang.', 'A', ''),
     C('d1-2', '我想买两斤苹果。', 'Wǒ xiǎng mǎi liǎng jīn píngguǒ.', 'B', ''),
     C('d1-3', '这双鞋子是新的。', 'Zhè shuāng xiézi shì xīn de.', 'C', ''),
     C('d1-4', '这件衣服很好看，也不贵。', 'Zhè jiàn yīfu hěn hǎokàn, yě bú guì.', 'D', ''),
@@ -454,7 +454,7 @@ BAI += [
          {'k': 'C', 'src': A + 'b10-giay.webp', 'alt': 'Một đôi giày'}, {'k': 'D', 'src': A + 'b10-ao.webp', 'alt': 'Quần áo treo trên giá'},
          {'k': 'E', 'src': A + 'b10-cua-hang.webp', 'alt': 'Một cửa hàng nhỏ'}, {'k': 'F', 'src': A + 'b10-chuoi.webp', 'alt': 'Một nải chuối'}]),
   phan(P_D2, 'doc-ghep', [
-    C('d2-1', '这个杯子多少钱？', 'Zhège bēizi duōshao qián?', 'A', ''),
+    C('d2-1', '这个杯子多少钱？', 'Zhè ge bēizi duōshao qián?', 'A', ''),
     C('d2-2', '苹果多少钱一斤？', 'Píngguǒ duōshao qián yì jīn?', 'B', ''),
     C('d2-3', '这件衣服怎么样？', 'Zhè jiàn yīfu zěnmeyàng?', 'C', ''),
     C('d2-4', '售货员在哪儿？', 'Shòuhuòyuán zài nǎr?', 'D', ''),
@@ -465,7 +465,7 @@ BAI += [
     C('d3-1', '这些苹果三块五一（　）。', 'Zhèxiē píngguǒ sān kuài wǔ yì (　).', 'A', ''),
     C('d3-2', '这（　）衣服一百元。', 'Zhè (　) yīfu yìbǎi yuán.', 'B', ''),
     C('d3-3', '我想买一（　）运动鞋。', 'Wǒ xiǎng mǎi yì (　) yùndòngxié.', 'C', ''),
-    C('d3-4', '这个杯子（　）钱？', 'Zhège bēizi (　) qián?', 'D', ''),
+    C('d3-4', '这个杯子（　）钱？', 'Zhè ge bēizi (　) qián?', 'D', ''),
     C('d3-5', '这家商店的东西真（　）！', 'Zhè jiā shāngdiàn de dōngxi zhēn (　)!', 'E', '')],
     luaChon=[L('A', '斤', 'jīn'), L('B', '件', 'jiàn'), L('C', '双', 'shuāng'), L('D', '多少', 'duōshao'), L('E', '便宜', 'piányi'), L('F', '怎么样', 'zěnmeyàng')]),
   phan(P_D4, 'doc-hoi', [
@@ -484,7 +484,7 @@ NGHE[10] = [
     N1('n1-2', '买衣服', 'mǎi yīfu', [T('A', 'b10-chuoi', 'Một nải chuối'), T('B', 'b10-ao', 'Quần áo treo trên giá'), T('C', 'b10-cua-hang', 'Một cửa hàng nhỏ')], 'B', 'mua quần áo'),
     N1('n1-3', '一双鞋', 'yì shuāng xié', [T('A', 'b10-mu', 'Một chiếc mũ'), T('B', 'b10-coc', 'Một cái cốc'), T('C', 'b10-giay', 'Một đôi giày')], 'C', 'một đôi giày')]),
   phan(P_N2, 'nghe', [
-    N2('n2-1', '这个杯子多少钱？', 'Zhège bēizi duōshao qián?', [L('A', '五块钱。', 'Wǔ kuài qián.'), L('B', '杯子在这边。', 'Bēizi zài zhèbiān.'), L('C', '我很喜欢。', 'Wǒ hěn xǐhuan.')], 'A', 'Cái cốc này bao nhiêu tiền? — Năm đồng.'),
+    N2('n2-1', '这个杯子多少钱？', 'Zhè ge bēizi duōshao qián?', [L('A', '五块钱。', 'Wǔ kuài qián.'), L('B', '杯子在这边。', 'Bēizi zài zhèbiān.'), L('C', '我很喜欢。', 'Wǒ hěn xǐhuan.')], 'A', 'Cái cốc này bao nhiêu tiền? — Năm đồng.'),
     N2('n2-2', '苹果多少钱一斤？', 'Píngguǒ duōshao qián yì jīn?', [L('A', '我买两斤。', 'Wǒ mǎi liǎng jīn.'), L('B', '三块五一斤。', 'Sān kuài wǔ yì jīn.'), L('C', '苹果很好吃。', 'Píngguǒ hěn hǎochī.')], 'B', 'Táo bao nhiêu tiền một cân? — Ba đồng rưỡi một cân.'),
     N2('n2-3', '你今天穿什么？', 'Nǐ jīntiān chuān shénme?', [L('A', '我今天很忙。', 'Wǒ jīntiān hěn máng.'), L('B', '衣服在那儿。', 'Yīfu zài nàr.'), L('C', '我穿新衣服。', 'Wǒ chuān xīn yīfu.')], 'C', 'Hôm nay bạn mặc gì? — Tôi mặc quần áo mới.')]),
   phan(P_N3, 'tranh', [

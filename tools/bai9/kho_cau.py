@@ -24,7 +24,7 @@ CAU = [
  ['这家超市非常大。', 'Zhè jiā chāoshì fēicháng dà.', 'Siêu thị này vô cùng lớn.', 'liangci2'],
  ['他买了一把新椅子。', 'Tā mǎi le yì bǎ xīn yǐzi.', 'Anh ấy đã mua một chiếc ghế mới.', 'liangci2'],
  ['我会唱三首中文歌。', 'Wǒ huì chàng sān shǒu Zhōngwén gē.', 'Tôi biết hát ba bài hát tiếng Trung.', 'liangci2'],
- ['那个学生是我同学。', 'Nàge xuésheng shì wǒ tóngxué.', 'Học sinh kia là bạn học của tôi.', 'zhishi'],
+ ['那个学生是我同学。', 'Nà ge xuésheng shì wǒ tóngxué.', 'Học sinh kia là bạn học của tôi.', 'zhishi'],
  ['这个人是谁？', 'Zhè ge rén shì shéi?', 'Người này là ai?', 'zhishi'],
  ['你喜欢哪本书？', 'Nǐ xǐhuan nǎ běn shū?', 'Bạn thích quyển sách nào?', 'zhishi'],
  ['哪个医生是你爸爸？', 'Nǎ ge yīshēng shì nǐ bàba?', 'Bác sĩ nào là bố bạn?', 'zhishi'],
