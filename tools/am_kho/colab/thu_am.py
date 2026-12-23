@@ -361,6 +361,7 @@ DONG_AM_GUI = [('卑鄙', '卑比'),            # bēibǐ (Gemini đọc bēibī
                ('高涨', '高掌'),
                ('单薄', '单博'), ('薄弱', '博弱'), ('淡薄', '淡博'), ('刻薄', '刻博'), ('稀薄', '稀博'), ('浅薄', '浅博'),   # 薄 bó (单薄 Gemini đọc báo, cô báo 23/12/2026) → 博
                ('角逐', '决逐'),   # 角逐 juézhú (Gemini đọc jiǎozhú, cô báo 23/12/2026) → 决 (chỉ đọc jué)
+               ('宁愿', '泞愿'), ('宁可', '泞可'), ('宁肯', '泞肯'), ('宁死', '泞死'),   # 宁 nìng (Gemini hay đọc níng, cô báo 24/12/2026) → 泞 (chỉ đọc nìng)
                ('逞', '骋'),   # 逞 chěng (逞强 Gemini đọc chéngqiáng, cô báo 23/12/2026) → 骋 (chỉ đọc chěng)
                ('脸涨', '脸丈'), ('脑涨', '脑丈'), ('涨大', '丈大'), ('涨红', '丈红'),   # 涨 zhàng (phồng, đỏ bừng): gửi 丈
                ('涨', '掌')]   # các chỗ còn lại 涨 zhǎng (giá, nước, nhiệt tình dâng lên): Gemini hay đọc zhàng/zhāng → gửi 掌 (cô hỏi 21/12/2026)   # 涨 zhǎng (Gemini đọc zhàng), cô báo 21/12/2026   # 逮捕 dàibǔ: 代捕 vẫn bị đọc dái (Gemini nhận ra là 逮捕) → 待补 (từ thật, đọc dàibǔ), cô báo 20/12/2026   # 好好 háohǎo (Gemini đọc hǎohāo), cô báo 20/12/2026; cách này đã dùng cho video shadowing
@@ -1055,6 +1056,17 @@ def bao_het_han_muc(e):
           '   Mục máy thấy lỗi mà chưa kịp tự thu lại nằm ở nhóm riêng trong ô 4: đừng nghe vội, chạy lại ô 3 cho máy thu lại trước.' % e)
 
 
+# 24/12/2026: bên soạn đã ghép / nắn tay và đẩy thẳng lên web (卡 qiǎ: Gemini luôn đọc kǎ, thu lại không được; 宁愿; 受尽 shòujìn).
+# Bản trong Drive của các mục này là bản SAI → coi như đã Đạt + đã đẩy, không thu lại, không đẩy đè.
+DA_NAN = {'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
+
+
+def bo_da_nan(ds):
+    for it in ds:
+        if it.get('ten') in DA_NAN and it.get('typ') != 'chu':
+            it['quyet'] = 'dat'; it['da_day'] = True; it['ghi_chu'] = ''; it['nan_tay'] = True
+
+
 def can_nghe(it): return (it.get('co') or it.get('loi')) and it.get('quyet') != 'dat'
 
 
@@ -1084,7 +1096,7 @@ def bang_nghe(cap, tu, den, tat_ca=False):
     """Bảng nghe trong Colab: chỉ các mục cần cô nghe. Tick Đạt / Thu lại (lưu ngay vào Drive)."""
     import ipywidgets as W
     from IPython.display import display, Audio, HTML
-    D = thu_muc(cap, tu, den); ds = _doc(D + 'ds.json')
+    D = thu_muc(cap, tu, den); ds = _doc(D + 'ds.json'); bo_da_nan(ds)
     co_file = [it for it in ds if it.get('file')]
     # 27/11/2026: chia nhóm cố định để danh sách không "mọc thêm" giữa chừng (Nhiên thấy khó chịu)
     moi_nhat = max((it.get('dot_thu', '') for it in co_file), default='')
@@ -1234,7 +1246,8 @@ def thu_lai_da_chon(cap, tu, den):
             if it.get('ep79', 0) >= can_v: continue
             it['ep79'] = can_v; it['quyet'] = 'thu_lai'; it['ghi_chu'] = ''   # ghi chú cũ không có tác dụng; chữ cùng âm đã đổi ở khâu gửi
             if 'cô báo sai / cụt: nghe lại' not in (it.get('co') or []): it['co'] = (it.get('co') or []) + ['cô báo sai / cụt: nghe lại']
-    can = [it for it in ds if it.get('quyet') == 'thu_lai']
+    bo_da_nan(ds)
+    can = [it for it in ds if it.get('quyet') == 'thu_lai' and not it.get('nan_tay')]
     lan_thu = time.strftime('%Y-%m-%d %H:%M:%S')
     for it in can: it['dot_thu'] = lan_thu   # ô 4 gom các mục của lần thu lại này vào nhóm "Bản mới vừa thu lại"
     nh = _nhom(can, 8)
@@ -1264,7 +1277,7 @@ def day_len(cap, tu, den, token, ten='Nhiên (Colab)', email='heran9895@gmail.co
     if 'bai' in str(cap):
         import importlib, thu_am_bai; importlib.reload(thu_am_bai); return thu_am_bai.day_len_bai(sys.modules[__name__], cap, tu, den, token, ten, email)
     D = thu_muc(cap, tu, den); ds = _doc(D + 'ds.json')
-    R = CFG['repo']
+    R = CFG['repo']; bo_da_nan(ds)
     di = [it for it in ds if it.get('file') and not it.get('da_day') and not can_nghe(it) and it.get('quyet') != 'thu_lai']
     cho = [it for it in ds if not it.get('da_day') and it not in di]
     dem = collections.Counter(it['nhom'] for it in di if it.get('nhom'))
