@@ -562,13 +562,15 @@ def _vet_nhieu(x):
     act=np.where(to)[0]
     if not len(act): return None
     het=act[-1]; i=het; dau=None; dem=0; noi=0
-    while i>max(0,het-60):                                   # lùi tối đa 0,3 s
+    while i>max(0,het-84):                                   # lùi tối đa 0,42 s
         if w[i]: dau=i; dem+=1; noi=0
         elif to[i]:
             noi+=1
             if noi>=11: break                                # 55 ms tiếng nói liền: hết vùng nhiễu
         i-=1
-    return None if dem<6 or dau is None else max(0,(dau-1)*h)
+    if dem<6 or dau is None: return None
+    if e[dau:het+1].max()<.16*e.max(): return None         # nhỏ hơn tiếng nói > 8 dB: là chữ cuối đọc nhẹ (舒服, 豆腐), không phải nhiễu
+    return max(0,(dau-1)*h)
 
 
 def _bo_nhieu_cuoi(x, a, b):
