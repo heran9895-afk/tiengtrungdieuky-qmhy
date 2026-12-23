@@ -344,6 +344,27 @@
    "Pinyin câu 2": "Xiǎoxué de lǎoshī shì wǒ māma.",
    "Nghĩa câu 2": "Cô giáo trường tiểu học là mẹ tôi.",
    "Đọc câu 2": ""
+  },
+  {
+   "Mã": "1-0252",
+   "Chữ Hán": "哪儿",
+   "Pinyin": "nǎr",
+   "Âm Hán Việt": "NA NHI",
+   "Từ loại": "đại từ",
+   "Nghĩa tiếng Việt": "đâu, chỗ nào (học kỹ ở Bài 9)",
+   "Cấp HSK": "1",
+   "Thuận bút": "",
+   "Cụm từ": "去哪儿 | qù nǎr\n你去哪儿 | nǐ qù nǎr",
+   "Đọc từ": "assets/am/tu/92c5455654.mp3",
+   "_nhom": "moRong",
+   "Câu 1": "A：星期天你去哪儿？\nB：我去学校看书。",
+   "Pinyin câu 1": "A: Xīngqītiān nǐ qù nǎr?\nB: Wǒ qù xuéxiào kàn shū.",
+   "Nghĩa câu 1": "A: Chủ nhật bạn đi đâu?\nB: Mình đến trường đọc sách.",
+   "Đọc câu 1": "",
+   "Câu 2": "A：你去哪儿？\nB：我去朋友家看书。",
+   "Pinyin câu 2": "A: Nǐ qù nǎr?\nB: Wǒ qù péngyou jiā kàn shū.",
+   "Nghĩa câu 2": "A: Bạn đi đâu?\nB: Mình đến nhà bạn đọc sách.",
+   "Đọc câu 2": ""
   }
  ],
  "boThu": [
@@ -443,7 +464,8 @@
     "请",
     "问",
     "去",
-    "学校"
+    "学校",
+    "哪儿"
    ],
    "ghepChu": [
     "去",
@@ -1659,7 +1681,8 @@
    "tu": [
     "星期",
     "去",
-    "天"
+    "天",
+    "哪儿"
    ]
   },
   {
@@ -1743,7 +1766,8 @@
    "tu": [
     "请",
     "问",
-    "去"
+    "去",
+    "哪儿"
    ]
   },
   {

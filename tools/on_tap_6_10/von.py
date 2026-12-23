@@ -16,7 +16,7 @@ TEN_RIENG = {'小语': 'Xiǎoyǔ', '王一飞': 'Wáng Yīfēi', '一飞': 'Yīf
 SO = {'〇': 'líng', '一': 'yī', '二': 'èr', '三': 'sān', '四': 'sì', '五': 'wǔ', '六': 'liù', '七': 'qī',
       '八': 'bā', '九': 'jiǔ', '十': 'shí', '百': 'bǎi', '千': 'qiān', '万': 'wàn', '零': 'líng', '两': 'liǎng'}
 # dạy trong thẻ ngữ pháp (không có thẻ từ riêng) — nguồn ghi bên cạnh
-THEM = {'星期一': 'Xīngqīyī', '星期二': 'xīngqī\'èr', '星期三': 'Xīngqīsān', '星期四': 'Xīngqīsì',
+THEM = {'星期一': 'Xīngqīyī', '星期二': 'Xīngqī\'èr', '星期三': 'Xīngqīsān', '星期四': 'Xīngqīsì',
         '星期五': 'Xīngqīwǔ', '星期六': 'Xīngqīliù',          # Bài 5 · thẻ ngayThang
         '好喝': 'hǎohē',                                        # Bài 5 · thẻ haoV
         '没': 'méi',                                            # Bài 4 · thẻ you: 没(有)

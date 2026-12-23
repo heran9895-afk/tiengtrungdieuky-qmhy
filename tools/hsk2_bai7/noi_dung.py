@@ -36,7 +36,7 @@ TU = [
   ('一年有十二个月。', 'Yì nián yǒu shí\'èr ge yuè.', 'Một năm có mười hai tháng.', 'slide'),
   ('他去中国七个月。', 'Tā qù Zhōngguó qī ge yuè.', 'Anh ấy đi Trung Quốc bảy tháng.', 'slide')),
  ('星期', 'xīngqī', 'danh từ', 'tuần; thứ', 'tuVung', 1,
-  [('星期几', 'xīngqī jǐ'), ('星期六', 'xīngqī liù'), ('星期天', 'Xīngqītiān'), ('这个星期', 'zhè ge xīngqī')],
+  [('星期几', 'xīngqī jǐ'), ('星期六', 'Xīngqīliù'), ('星期天', 'Xīngqītiān'), ('这个星期', 'zhè ge xīngqī')],
   ('这个星期六我们学汉语。', 'Zhè ge Xīngqīliù wǒmen xué Hànyǔ.', 'Thứ Bảy tuần này chúng tôi học tiếng Trung.', 'slide'),
   ('星期天妈妈做中国菜。', 'Xīngqītiān māma zuò Zhōngguó cài.', 'Chủ nhật mẹ nấu món Trung Quốc.', 'slide')),
  ('请', 'qǐng', 'động từ', 'mời; xin', 'tuVung', 2,
@@ -63,7 +63,7 @@ TU = [
   [('汉语书', 'Hànyǔ shū'), ('中国书', 'Zhōngguó shū'), ('一本书', 'yì běn shū')],
   ('我有三本汉语书。', 'Wǒ yǒu sān běn Hànyǔ shū.', 'Tôi có ba quyển sách tiếng Trung.', 'slide'),
   ('这本书很好。', 'Zhè běn shū hěn hǎo.', 'Quyển sách này rất hay.', 'moi')),
- # ===== Mở rộng (slide 4–6: 天 · slide 13: 大学 · 中学 · 小学) =====
+ # ===== Mở rộng (slide 4–6: 天 · slide 13: 大学 · 中学 · 小学 · slide 12: 哪儿) =====
  ('天', 'tiān', 'danh từ, lượng từ', 'ngày (khoảng thời gian); trời', 'moRong', 1,
   [('一天', 'yì tiān'), ('几天', 'jǐ tiān'), ('十五天', 'shíwǔ tiān')],
   ('一个月有多少天？', 'Yí ge yuè yǒu duōshao tiān?', 'Một tháng có bao nhiêu ngày?', 'slide'),
@@ -80,6 +80,11 @@ TU = [
   [('小学生', 'xiǎoxué·shēng'), ('我的小学', 'wǒ de xiǎoxué'), ('去小学', 'qù xiǎoxué')],
   ('我弟弟是小学生。', 'Wǒ dìdi shì xiǎoxué·shēng.', 'Em trai tôi là học sinh tiểu học.', 'moi'),
   ('小学的老师是我妈妈。', 'Xiǎoxué de lǎoshī shì wǒ māma.', 'Cô giáo trường tiểu học là mẹ tôi.', 'moi')),
+ # 哪儿: từ mới của Bài 9, cô giới thiệu sớm ở Bài 7 vì slide 12, 15, 16, 20, 21 dùng 去哪儿 (cô chốt 23/12/2026)
+ ('哪儿', 'nǎr', 'đại từ', 'đâu, chỗ nào (học kỹ ở Bài 9)', 'moRong', 2,
+  [('去哪儿', 'qù nǎr'), ('你去哪儿', 'nǐ qù nǎr')],
+  ('A：星期天你去哪儿？\nB：我去学校看书。', 'A: Xīngqītiān nǐ qù nǎr?\nB: Wǒ qù xuéxiào kàn shū.', 'A: Chủ nhật bạn đi đâu?\nB: Mình đến trường đọc sách.', 'moi'),
+  ('A：你去哪儿？\nB：我去朋友家看书。', 'A: Nǐ qù nǎr?\nB: Wǒ qù péngyou jiā kàn shū.', 'A: Bạn đi đâu?\nB: Mình đến nhà bạn đọc sách.', 'slide')),
 ]
 
 # ---------- Bộ thủ mới của bài (bộ đã có thẻ ở Bài 1–6: 讠 门 口 日 木 手) ----------
