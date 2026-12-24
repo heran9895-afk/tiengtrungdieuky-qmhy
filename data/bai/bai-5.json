@@ -2391,6 +2391,363 @@
     "**好吃** dùng cho **đồ ăn**, **好喝** dùng cho **đồ uống**: nói 菜很好吃, không nói 菜很好喝.",
     "**好看** dùng cho người, vật đẹp; phim, sách **hay** cũng dùng 好看."
    ]
+  },
+  {
+   "id": "dinhNgu",
+   "ten": "Định ngữ là tính từ: TT (+ 的) + DT",
+   "congThuc": [
+    [
+     [
+      "TT 1 âm tiết",
+      "tt"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "TT 2 âm tiết",
+      "tt"
+     ],
+     [
+      "的",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ],
+    [
+     [
+      "PT",
+      "pho"
+     ],
+     [
+      "TT",
+      "tt"
+     ],
+     [
+      "的",
+      "codinh"
+     ],
+     [
+      "DT",
+      "dt"
+     ]
+    ]
+   ],
+   "giaiThich": "Tính từ làm định ngữ đứng **trước** danh từ (ngược với tiếng Việt: 新朋友 = bạn **mới**). **Tính từ một âm tiết** (新, 旧, 大, 小, 好…) thường ghép thẳng với danh từ, **không cần 的**. **Tính từ hai âm tiết** (好看, 好吃, 好听…) phải thêm **的**. Trước tính từ có **phó từ** (很, 不, 真, 太…) thì cũng phải thêm **的**.",
+   "y": [
+    {
+     "noiDung": "TT 1 âm tiết + DT (không dùng 的)",
+     "cum": [
+      [
+       "新同学",
+       "xīn tóngxué",
+       "",
+       [
+        [
+         "新",
+         "tt"
+        ],
+        [
+         "同学",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "新朋友",
+       "xīn péngyou",
+       "",
+       [
+        [
+         "新",
+         "tt"
+        ],
+        [
+         "朋友",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "好人",
+       "hǎorén",
+       "người tốt",
+       [
+        [
+         "好",
+         "tt"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "好学生",
+       "hǎo xué·shēng",
+       "học sinh ngoan",
+       [
+        [
+         "好",
+         "tt"
+        ],
+        [
+         "学生",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "这是安妮，她是我的新朋友。",
+       "Zhè shì Ānnī, tā shì wǒ de xīn péngyou.",
+       "",
+       [
+        [
+         "这是安妮，她是我的",
+         null
+        ],
+        [
+         "新",
+         "tt"
+        ],
+        [
+         "朋友",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ],
+       "assets/am/cau/84e5117bce.mp3"
+      ],
+      [
+       "那些新老师是法国人。",
+       "Nàxiē xīn lǎoshī shì Fǎguó rén.",
+       "",
+       [
+        [
+         "那些",
+         null
+        ],
+        [
+         "新",
+         "tt"
+        ],
+        [
+         "老师",
+         "dt"
+        ],
+        [
+         "是法国人。",
+         null
+        ]
+       ],
+       "assets/am/cau/0bd27c2178.mp3"
+      ]
+     ]
+    },
+    {
+     "noiDung": "TT 2 âm tiết + 的 + DT",
+     "cum": [
+      [
+       "好看的小猫",
+       "hǎokàn de xiǎo māo",
+       "",
+       [
+        [
+         "好看",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "小猫",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "好吃的菜",
+       "hǎochī de cài",
+       "",
+       [
+        [
+         "好吃",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "菜",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "我们只吃好吃的菜。",
+       "Wǒmen zhǐ chī hǎochī de cài.",
+       "Chúng tôi chỉ ăn đồ ăn ngon.",
+       [
+        [
+         "我们只吃",
+         null
+        ],
+        [
+         "好吃",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "菜",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ],
+       "assets/am/cau/533534507f.mp3"
+      ],
+      [
+       "他们有一个好看的女儿。",
+       "Tāmen yǒu yí ge hǎokàn de nǚ'ér.",
+       "",
+       [
+        [
+         "他们有一个",
+         null
+        ],
+        [
+         "好看",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "女儿",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ],
+       "assets/am/cau/07ae449142.mp3"
+      ]
+     ]
+    },
+    {
+     "noiDung": "PT + TT + 的 + DT",
+     "cum": [
+      [
+       "很好看的人",
+       "hěn hǎokàn de rén",
+       "",
+       [
+        [
+         "很",
+         "pho"
+        ],
+        [
+         "好看",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ],
+      [
+       "不好的人",
+       "bù hǎo de rén",
+       "",
+       [
+        [
+         "不",
+         "pho"
+        ],
+        [
+         "好",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "人",
+         "dt"
+        ]
+       ]
+      ]
+     ],
+     "viDu": [
+      [
+       "中国是一个很大的国家。",
+       "Zhōngguó shì yí ge hěn dà de guójiā.",
+       "",
+       [
+        [
+         "中国是一个",
+         null
+        ],
+        [
+         "很",
+         "pho"
+        ],
+        [
+         "大",
+         "tt"
+        ],
+        [
+         "的",
+         "codinh"
+        ],
+        [
+         "国家",
+         "dt"
+        ],
+        [
+         "。",
+         null
+        ]
+       ],
+       "assets/am/cau/dd75130f31.mp3"
+      ]
+     ]
+    }
+   ],
+   "luuY": [
+    "Tính từ một âm tiết mà có **phó từ** đứng trước thì vẫn phải thêm **的**: 新电脑 → **很新的**电脑 (không nói 很新电脑); 好人 → **不好的**人.",
+    "Trật tự ngược tiếng Việt: **新同学** = bạn học **mới**, **好吃的菜** = món ăn **ngon**.",
+    "**好人** là một từ, viết liền: hǎorén; **好学生** là cụm từ: hǎo xué·shēng."
+   ]
   }
  ],
  "hoiDap": [
