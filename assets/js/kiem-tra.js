@@ -155,7 +155,14 @@
   function vePhan(p) {
     var diem = p.cau.reduce(function (s, c) { return s + (+c.diem || 0); }, 0);
     return '<section class="kt-phan" id="kt-' + p.ma + '"><div class="kt-phan-dau"><h3>' + esc(p.ten) + '</h3><span>' + p.cau.length + ' câu · ' + so(diem) + ' điểm</span></div>' +
-      (p.huongDan ? '<p class="kt-hd">' + esc(p.huongDan) + '</p>' : '') + p.cau.map(veCau).join('') + '</section>';
+      (p.huongDan ? '<p class="kt-hd">' + esc(p.huongDan) + '</p>' : '') + veBang(p) + p.cau.map(function (c) { c._bang = p.bang; return veCau(c); }).join('') + '</section>';
+  }
+  function anhSrc(s) { return /^(https?:)?\//.test(s) ? s : QM_TV.ROOT + s; }
+  function veBang(p) {                                     // bảng lựa chọn dùng chung của cả phần (đề dạng HSK, 2026-12-24): tranh A–F hoặc câu / từ A–F
+    var b = p.bang; if (!b || !b.o) return '';
+    return '<div class="kt-bang ' + (b.kieu === 'anh' ? 'anh' : 'chu') + '">' + b.o.map(function (o) {
+      return '<div class="kt-bang-o"><b>' + esc(o.k) + '</b>' + (o.src ? '<img src="' + anhSrc(o.src) + '" alt="' + esc(o.alt || '') + '" loading="lazy">' : chuTq(o.han || '')) + '</div>';
+    }).join('') + '</div>';
   }
   function chuTq(s) { return '<span class="kt-cn">' + esc(s) + '</span>'; }
   function coHan(s) { return /[一-鿿]/.test(s); }
@@ -173,7 +180,9 @@
   }
   function veTraLoi(c) {
     var hat = hatCau(c);
-    if (c.dang === 'chon') return '<div class="kt-pa' + (c.pa.some(function (x) { return x.length > 14; }) ? ' doc' : '') + '">' + tron(c.pa.map(function (_, i) { return i; }), hat).map(function (i) {
+    if (c.dang === 'chon' && c.anh) return '<div class="kt-pa kt-pa-anh">' + (c.giuThuTu ? c.pa.map(function (_, i) { return i; }) : tron(c.pa.map(function (_, i) { return i; }), hat)).map(function (i) {
+      return '<button type="button" class="kt-chon kt-anh" data-c="' + c.id + '" data-v="' + i + '"><b>' + esc(c.pa[i]) + '</b><img src="' + anhSrc(c.anh[i].src) + '" alt="' + esc(c.anh[i].alt || '') + '" loading="lazy"></button>'; }).join('') + '</div>';
+    if (c.dang === 'chon') return '<div class="kt-pa' + (c.pa.some(function (x) { return x.length > 14; }) ? ' doc' : '') + '">' + (c.giuThuTu ? c.pa.map(function (_, i) { return i; }) : tron(c.pa.map(function (_, i) { return i; }), hat)).map(function (i) {
       return '<button type="button" class="kt-chon" data-c="' + c.id + '" data-v="' + i + '">' + (coHan(c.pa[i]) ? chuTq(c.pa[i]) : esc(c.pa[i])) + '</button>'; }).join('') + '</div>';
     if (c.dang === 'dungsai') return '<div class="kt-pa"><button type="button" class="kt-chon" data-c="' + c.id + '" data-v="1">✓ Đúng</button><button type="button" class="kt-chon" data-c="' + c.id + '" data-v="0">✗ Sai</button></div>';
     if (c.dang === 'ghep') {
@@ -204,7 +213,11 @@
   function dapAnHtml(c) {                                  // giáo viên xem thử / học sinh xem lại khi đã công bố
     var d = c.dapAn; if (d == null) return '';
     var t;
-    if (c.dang === 'chon') t = c.pa[d];
+    if (c.dang === 'chon') {
+      t = c.pa[d];
+      var bo = c.anh ? c.anh[d] : (c._bang && c._bang.o || []).filter(function (o) { return o.k === c.pa[d]; })[0];
+      if (bo) t += ' · ' + (bo.han || bo.alt || '');
+    }
     else if (c.dang === 'dungsai') t = d ? 'Đúng' : 'Sai';
     else if (c.dang === 'ghep') t = c.trai.map(function (x, i) { return x + ' – ' + c.phai[d[i]]; }).join(' · ');
     else if (c.dang === 'nhom') t = c.nhom.map(function (n, g) { return n + ': ' + c.tu.filter(function (_, i) { return d[i] === g; }).join(' '); }).join(' · ');

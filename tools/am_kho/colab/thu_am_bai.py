@@ -72,7 +72,7 @@ def gom_thi(T):
 
 
 def gom_kt(T):
-    """CAP = 'baikt610': lời nghe của đề Kiểm tra Bài 6–10 (đề nằm trên máy chủ, không ở repo) — danh sách
+    """CAP = 'baikt610': lời nghe của 2 đề Kiểm tra Bài 6–10 (đề thường + đề mô phỏng HSK; đề nằm trên máy chủ, không ở repo) — danh sách
     tools/am_kho/colab/kt-6-10.json: [{han, py, giong, f}], f là đường dẫn file đề đang trỏ tới (assets/am/kt/…)."""
     R = T.CFG['repo']; out, by = [], {}
     for l in json.load(open(R + 'tools/am_kho/colab/kt-6-10.json')):

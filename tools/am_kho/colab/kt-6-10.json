@@ -76,5 +76,125 @@
   "py": "Wǒ bàba yě zài yīyuàn gōngzuò.",
   "giong": "Sulafat",
   "f": "assets/am/kt/444bc44727.mp3"
+ },
+ {
+  "han": "你明天怎么去学校？",
+  "py": "Nǐ míngtiān zěnme qù xuéxiào?",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/17952994a9.mp3"
+ },
+ {
+  "han": "明天上午你能去书店吗？",
+  "py": "Míngtiān shàngwǔ nǐ néng qù shūdiàn ma?",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/e7772cecc2.mp3"
+ },
+ {
+  "han": "能，我们九点在书店前见吧。",
+  "py": "Néng, wǒmen jiǔ diǎn zài shūdiàn qián jiàn ba.",
+  "giong": "Achird",
+  "f": "assets/am/kt/f2f822578e.mp3"
+ },
+ {
+  "han": "喂，你在哪儿呢？",
+  "py": "Wèi, nǐ zài nǎr ne?",
+  "giong": "Achird",
+  "f": "assets/am/kt/4b066145fa.mp3"
+ },
+ {
+  "han": "我在医院呢，我妈妈生病了。",
+  "py": "Wǒ zài yīyuàn ne, wǒ māma shēng bìng le.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/8556fc27d1.mp3"
+ },
+ {
+  "han": "我明天给你打电话，好吗？",
+  "py": "Wǒ míngtiān gěi nǐ dǎ diànhuà, hǎo ma?",
+  "giong": "Achird",
+  "f": "assets/am/kt/01697aab53.mp3"
+ },
+ {
+  "han": "好的，我的手机号是九八七六五四三二。",
+  "py": "Hǎo de, wǒ de shǒujī hào shì jiǔ bā qī liù wǔ sì sān èr.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/776b3ffac4.mp3"
+ },
+ {
+  "han": "星期六晚上你做什么？",
+  "py": "Xīngqīliù wǎnshang nǐ zuò shénme?",
+  "giong": "Achird",
+  "f": "assets/am/kt/ce31807fc5.mp3"
+ },
+ {
+  "han": "我和朋友们去外边唱歌。",
+  "py": "Wǒ hé péngyoumen qù wàibian chàng gē.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/26ebfb4f4c.mp3"
+ },
+ {
+  "han": "四块五一斤，很便宜。",
+  "py": "Sì kuài wǔ yì jīn, hěn piányi.",
+  "giong": "Achird",
+  "f": "assets/am/kt/a8b40fcbff.mp3"
+ },
+ {
+  "han": "我上午八点上课，十一点半下课。",
+  "py": "Wǒ shàngwǔ bā diǎn shàng kè, shíyī diǎn bàn xià kè.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/441e5f9c7e.mp3"
+ },
+ {
+  "han": "他几点下课？",
+  "py": "Tā jǐ diǎn xià kè?",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/a94d1e18d0.mp3"
+ },
+ {
+  "han": "我家后边有一家饭店，那儿的包子非常好吃。",
+  "py": "Wǒ jiā hòubian yǒu yì jiā fàndiàn, nàr de bāozi fēicháng hǎochī.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/becd8fb633.mp3"
+ },
+ {
+  "han": "饭店在哪儿？",
+  "py": "Fàndiàn zài nǎr?",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/4db913bd77.mp3"
+ },
+ {
+  "han": "这件毛衣一百二十块，那件八十块，我买那件吧。",
+  "py": "Zhè jiàn máoyī yìbǎi èrshí kuài, nà jiàn bāshí kuài, wǒ mǎi nà jiàn ba.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/2126dd277a.mp3"
+ },
+ {
+  "han": "他买的毛衣多少钱？",
+  "py": "Tā mǎi de máoyī duōshao qián?",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/def1696bb9.mp3"
+ },
+ {
+  "han": "我哥哥是医生，他在大医院工作，病人很多，他非常忙。",
+  "py": "Wǒ gēge shì yīshēng, tā zài dà yīyuàn gōngzuò, bìngrén hěn duō, tā fēicháng máng.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/190c787b28.mp3"
+ },
+ {
+  "han": "他哥哥做什么工作？",
+  "py": "Tā gēge zuò shénme gōngzuò?",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/825ac4f3b7.mp3"
+ },
+ {
+  "han": "椅子上有两本书，一本是中文书，一本是我朋友的。",
+  "py": "Yǐzi shang yǒu liǎng běn shū, yì běn shì Zhōngwén shū, yì běn shì wǒ péngyou de.",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/c44fed2100.mp3"
+ },
+ {
+  "han": "椅子上有几本书？",
+  "py": "Yǐzi shang yǒu jǐ běn shū?",
+  "giong": "Sulafat",
+  "f": "assets/am/kt/f045150a12.mp3"
  }
 ]

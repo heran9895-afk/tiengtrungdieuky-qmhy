@@ -112,3 +112,17 @@
   .kt-cau{padding:10px 11px}
   .kt-ghep-dong{gap:8px}.kt-ghep select{min-width:0;flex:1}
 }
+
+/* Đề dạng HSK (2026-12-24): tranh lựa chọn và bảng chung A–F */
+.kt-pa-anh{gap:10px}
+.kt-chon.kt-anh{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px;width:150px}
+.kt-chon.kt-anh img{width:130px;height:100px;object-fit:cover;border-radius:8px;display:block}
+.kt-bang{display:grid;gap:10px;margin:6px 0 14px;padding:12px;background:#fffaf0;border:1px dashed var(--line);border-radius:12px}
+.kt-bang.anh{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.kt-bang.chu{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.kt-bang-o{display:flex;align-items:center;gap:8px}
+.kt-bang.anh .kt-bang-o{flex-direction:column}
+.kt-bang-o img{width:100%;max-width:150px;height:100px;object-fit:cover;border-radius:8px}
+.kt-bang-o b{color:var(--brand);min-width:1.2em}
+.kt-bang-o .kt-cn{font-size:1.15em}
+@media (max-width:520px){.kt-chon.kt-anh{width:calc(50% - 6px)}.kt-chon.kt-anh img{width:100%}}
