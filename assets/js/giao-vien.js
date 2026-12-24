@@ -1069,7 +1069,7 @@
       '<div class="gv-kt-de"><p class="gv-trong">⏳ Đang tải…</p></div>' +
       '<div class="gv-lop-nut"><label class="gv-nut nho">⬆ Nạp tệp đề (.json)<input type="file" accept=".json,application/json" class="gv-kt-tep" hidden></label>' +
       '<a class="gv-nut nho" href="' + ROOT + b.ct + '/' + b.cap + '/' + b.slug + '/" target="_blank" rel="noopener">👁 Xem thử như học sinh</a>' +
-      '<button type="button" class="gv-nut nho" data-kt="tai">↻ Làm mới bảng điểm</button><button type="button" class="gv-nut nho nhe" data-kt="csv">⬇ Tải bảng điểm (Excel)</button></div>' +
+      '<button type="button" class="gv-nut nho" data-kt="tai">↻ Làm mới bảng điểm</button><button type="button" class="gv-nut nho nhe" data-kt="csv">⬇ Tải bảng điểm (Excel)</button><button type="button" class="gv-nut nho nhe" data-kt="tai-de">⬇ Tải tệp đề đang dùng (.json)</button></div>' +
       '<p class="gv-trong">Giao bài ở tab <button type="button" class="gv-lk" data-di="giao-bai">📋 Giao bài</button> (chọn “' + esc(b.tenNgan) + ' · Bài kiểm tra”, đặt giờ bắt đầu và hạn nộp). Học sinh chỉ thấy bài từ giờ bắt đầu; mỗi em làm một lượt ' +
       '(đồng hồ tính từ lúc em bấm Bắt đầu, không quá hạn nộp).</p></div>' +
       '<div class="gv-kt-noi"></div>';
@@ -1081,6 +1081,7 @@
       var l = k.dataset.kt;
       if (l === 'tai') taiKt(noi);
       else if (l === 'csv') csvKt(b);
+      else if (l === 'tai-de') taiDeKt();
       else if (l === 'xem') { KT.mo[k.dataset.hs] = !KT.mo[k.dataset.hs]; veBangKt(noi); }
       else if (l === 'lai') {
         var r = (KT.dl.bai || []).filter(function (x) { return x.hoSoId === k.dataset.hs; })[0];
@@ -1202,6 +1203,12 @@
           ' <button type="button" class="gv-nut nho chinh" data-kt="cham" data-hs="' + esc(r.hoSoId) + '" data-id="' + c.id + '" data-so="' + c.so + '">Lưu</button>' + (r.chamTay[c.id] != null ? ' <small class="gv-phu">để trống + Lưu: về điểm máy chấm</small>' : '') + '</div>' : '') +
         '</div>';
     }).join('') + '</div>';
+  }
+  function taiDeKt() {                      // tải đề đang dùng trên máy chủ về máy (để sửa rồi nạp lại)
+    if (!KT.dl || !KT.dl.de) return bao('⚠️ Chưa tải được đề, cô bấm ↻ Làm mới bảng điểm rồi thử lại', true);
+    var s = JSON.stringify(KT.dl.de, function (k, v) { return k === '_p' ? undefined : v; }, 1);
+    var blob = new Blob([s], { type: 'application/json;charset=utf-8' });
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'de-' + KT.ma + '.json'; document.body.appendChild(a); a.click(); a.remove();
   }
   function csvKt(b) {
     if (!KT.dl || !KT.dl.de) return bao('⚠️ Chưa có dữ liệu', true);
