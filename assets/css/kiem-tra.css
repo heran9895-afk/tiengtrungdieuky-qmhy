@@ -126,3 +126,17 @@
 .kt-bang-o b{color:var(--brand);min-width:1.2em}
 .kt-bang-o .kt-cn{font-size:1.15em}
 @media (max-width:520px){.kt-chon.kt-anh{width:calc(50% - 6px)}.kt-chon.kt-anh img{width:100%}}
+
+/* Phiếu trả lời bên phải (đề dạng HSK, như thi máy) */
+.kt-phieu{display:none}
+@media (min-width:1100px){
+  .kt-co-phieu{padding-right:250px}
+  .kt-co-phieu .kt-phieu{display:block;position:fixed;right:16px;top:calc(var(--kt-dinh,0px) + 70px);bottom:16px;width:226px;overflow:auto;z-index:20;
+    background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+}
+.kt-phieu-dau{font-weight:800;color:var(--brand);margin-bottom:6px}
+.kt-phieu-phan{margin:8px 0}
+.kt-phieu-phan>b{display:block;font-size:.82em;color:var(--muted,#666);margin-bottom:4px}
+.kt-phieu-dong{display:flex;align-items:center;gap:4px;margin:3px 0}
+.kt-phieu-so{font:inherit;font-size:.85em;font-weight:700;width:30px;border:0;background:none;color:var(--ink);cursor:pointer;text-align:right;padding:0 4px 0 0}
+.kt-chon.kt-phieu-nut{min-height:28px;width:28px;padding:0;text-align:center;font-size:.85em;border-radius:50%}

@@ -139,7 +139,7 @@
         '<button type="button" class="kt-nut nho" data-l="thu-phut">⏩ Thử 1 phút cuối</button></div>' : '') +
       '<div class="kt-dau-de"><h2>' + esc(DE.ten) + '</h2><p>' + CAU.length + ' câu · ' + so(tongDiem) + ' điểm · ' + DE.phut + ' phút</p>' +
         '<nav class="kt-muc">' + DE.phan.map(function (p) { return '<a href="#kt-' + p.ma + '">' + esc(p.ten) + '</a>'; }).join('') + '</nav></div>' +
-      DE.phan.map(vePhan).join('') +
+      DE.phan.map(vePhan).join('') + vePhieu() +
       '<div class="kt-cuoi"><button type="button" class="kt-nut chinh to" data-l="nop">' + (GV ? 'Xem kết quả thử' : '📤 Nộp bài') + '</button><p>Trước khi nộp, bạn có thể kéo lên sửa bất kỳ câu nào.</p></div>';
     CAU.forEach(function (c) { capNhatCau(c); });
     app.addEventListener('click', bamApp);
@@ -151,6 +151,16 @@
     demDa(); chayDongHo(); datDinh();
     window.addEventListener('resize', datDinh);
     window.scrollTo({ top: app.offsetTop - 10 });
+  }
+  function vePhieu() {                                     // phiếu trả lời bên phải như thi máy HSK (đề có "phieu": true, 2026-12-24)
+    if (!DE.phieu) return '';
+    app.classList.add('kt-co-phieu');
+    return '<aside class="kt-phieu" aria-label="Phiếu trả lời"><div class="kt-phieu-dau">🗒️ Phiếu trả lời</div>' + DE.phan.map(function (p) {
+      return '<div class="kt-phieu-phan"><b>' + esc(p.ten) + '</b>' + p.cau.filter(function (c) { return c.dang === 'chon'; }).map(function (c) {
+        return '<div class="kt-phieu-dong"><button type="button" class="kt-phieu-so" data-toi="' + c.id + '">' + c.so + '</button>' + c.pa.map(function (_, i) {
+          return '<button type="button" class="kt-chon kt-phieu-nut" data-c="' + c.id + '" data-v="' + i + '">' + 'ABCDEF'.charAt(i) + '</button>'; }).join('') + '</div>';
+      }).join('') + '</div>';
+    }).join('') + '</aside>';
   }
   function vePhan(p) {
     var diem = p.cau.reduce(function (s, c) { return s + (+c.diem || 0); }, 0);
@@ -240,7 +250,8 @@
   function capNhatCau(c) {
     var o = document.getElementById('kt-' + c.id); if (!o) return;
     var x = TL[c.id];
-    if (c.dang === 'chon') o.querySelectorAll('.kt-chon').forEach(function (b) { b.classList.toggle('on', x === +b.dataset.v); });
+    if (c.dang === 'chon') { o.querySelectorAll('.kt-chon').forEach(function (b) { b.classList.toggle('on', x === +b.dataset.v); });
+      app.querySelectorAll('.kt-phieu-nut[data-c="' + c.id + '"]').forEach(function (b) { b.classList.toggle('on', x === +b.dataset.v); }); }
     else if (c.dang === 'dungsai') o.querySelectorAll('.kt-chon').forEach(function (b) { b.classList.toggle('on', x != null && x === (b.dataset.v === '1')); });
     else if (c.dang === 'ghep') o.querySelectorAll('select').forEach(function (s) { var v = (x || [])[+s.dataset.i]; s.value = v == null ? '' : String(v); s.classList.toggle('on', v != null); });
     else if (c.dang === 'nhom') o.querySelectorAll('.kt-chon').forEach(function (b) { b.classList.toggle('on', (x || [])[+b.dataset.i] === +b.dataset.v); });
