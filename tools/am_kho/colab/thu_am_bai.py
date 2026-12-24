@@ -41,6 +41,7 @@ def da_that(T, c):
 
 def so_bai(cap):   # 'baithisbt' (thi thử trên máy, gom Bài 4–10 một lượt) tính là Bài 4 cho bước đẩy
     if str(cap) == 'baithisbt': return 4
+    if str(cap) == 'baikt610': return 10              # đề Kiểm tra Bài 6–10 (bước đẩy không sửa tệp bài)
     if 'ontap' in str(cap): return 10                 # 'baiontap610': Ôn tập tổng hợp Bài 6–10 (bước đẩy không sửa tệp bài)
     return int(re.search(r'bai(\d+)', str(cap)).group(1))
 
@@ -67,6 +68,21 @@ def gom_thi(T):
                     it = dict(id=id_, k=k, text=T.gon(l['han']), py=(l.get('py') or '').replace('·', '').strip(), typ='cau', thu=thu,
                               src='Thi thử Bài %d · %s' % (n, p['ten']), ten=ten, o=None, trang='cho', giong=giong, tg=[], co=[], alt='')
                     by[id_] = it; out.append(it)
+    return out, []
+
+
+def gom_kt(T):
+    """CAP = 'baikt610': lời nghe của đề Kiểm tra Bài 6–10 (đề nằm trên máy chủ, không ở repo) — danh sách
+    tools/am_kho/colab/kt-6-10.json: [{han, py, giong, f}], f là đường dẫn file đề đang trỏ tới (assets/am/kt/…)."""
+    R = T.CFG['repo']; out, by = [], {}
+    for l in json.load(open(R + 'tools/am_kho/colab/kt-6-10.json')):
+        f = l['f']
+        if os.path.isfile(R + f): continue
+        k = T.chuan(l['han']); id_ = k + '|' + l['giong']
+        if id_ in by: continue
+        it = dict(id=id_, k=k, text=T.gon(l['han']), py=(l.get('py') or '').replace('·', '').strip(), typ='cau', thu='kt',
+                  src='Kiểm tra Bài 6–10', ten=f.split('/')[-1][:-4], o=None, trang='cho', giong=l['giong'], tg=[], co=[], alt='')
+        by[id_] = it; out.append(it)
     return out, []
 
 
@@ -169,6 +185,7 @@ def ghep_hoi_thoai_ontap(T):
 def gom_bai(T, cap):
     if 'ontap' in str(cap): return gom_ontap(T, cap)
     if str(cap) == 'baithisbt': return gom_thi(T)
+    if str(cap) == 'baikt610': return gom_kt(T)
     if str(cap).endswith('sbt'): return gom_sbt(T, cap)
     n = so_bai(cap); R = T.CFG['repo']
     d = json.load(open(R + tep_bai(cap)))
@@ -363,7 +380,7 @@ def day_len_bai(T, cap, tu, den, token, ten, email):
         for k, g in enumerate(nhom, 1):
             T._git('add', *g)
             if k == len(nhom): T._git('add', 'assets/am/ban-do.json', tep_bai(cap))
-            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài 6–10: %d file' % len(di) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
+            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài 6–10: %d file' % len(di) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Kiểm tra Bài 6–10: %d file' % len(di) if str(cap) == 'baikt610' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
         try:
             T._git('push', url, 'HEAD:' + nhanh, an=token); break
         except RuntimeError as e:
