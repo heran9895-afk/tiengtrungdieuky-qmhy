@@ -2,7 +2,8 @@
    TRANG CHỦ CỦA HỌC SINH + HÀNH TRÌNH HỌC — Tiếng Trung Diệu Kỳ (25/12/2026)
    Trang chủ: học sinh đã đăng nhập và chọn hồ sơ thì thấy <div id="ht-chu">: chào tên, Học tiếp, bài cô giao, việc nên làm.
    hanh-trinh/: số liệu, mục tiêu, lộ trình từng cấp, 12 tuần gần đây, huy hiệu (<div id="ht-trang">).
-   Dữ liệu: qm-phan-v1 (phần bài), qm-tien-do-v1 (từ, sổ lỗi) đồng bộ theo tài khoản; ngày học và mục tiêu lưu trên máy theo hồ sơ.
+   Dữ liệu: qm-phan-v1 (phần bài), qm-tien-do-v1 (từ, sổ lỗi) đồng bộ theo tài khoản; mục tiêu và ngày học cũng đồng bộ (tai-khoan.js: htGui / htNhan).
+   Điểm thưởng: +1 mỗi câu trả lời đúng, +20 mỗi phần bài làm xong, +10 mỗi ngày có học. Tính từ dữ liệu đã đồng bộ nên máy nào cũng ra cùng số.
    ========================================================= */
 (function () {
   var src = document.currentScript.src, ROOT = src.substring(0, src.indexOf('assets/js/hanh-trinh.js'));
@@ -18,21 +19,24 @@
 
   function tinh() {
     var id = QM_TK.hoSoId(), td = doc('qm-tien-do-v1') || {}, tu = td.tu || {}, phan = (doc('qm-phan-v1') || {}).phan || {}, loi = td.loi || {}, bay = Date.now();
-    var S = { id: id, cap: {}, thuoc: 0, dang: 0, canOn: 0, phanXong: 0, loi: 0, ngay: {}, phan: phan };
+    var S = { id: id, cap: {}, thuoc: 0, dang: 0, dung: 0, canOn: 0, phanXong: 0, loi: 0, ngay: {}, phan: phan };
     var them = function (t, n) { if (t) { var k = khNgay(t); S.ngay[k] = (S.ngay[k] || 0) + n; } };
     Object.keys(tu).forEach(function (m) {
       var x = tu[m], c = String(x.c || '').replace('79', '7-9'), t = x.h >= 3;
       if (t) { S.thuoc++; S.cap[c] = (S.cap[c] || 0) + 1; } else S.dang++;
       if (!t && bay - (x.t || 0) > 2 * 864e5) S.canOn++;
-      them(x.t, 1);
+      S.dung += +x.d || 0; them(x.t, 1);
     });
     Object.keys(phan).forEach(function (k) { if (phan[k].tt === 'xong') S.phanXong++; them(phan[k].t, 3); });
     Object.keys(loi).forEach(function (k) { if (!loi[k].x) S.loi++; });
-    var may = doc('qm-ngay@' + id) || {}; Object.keys(may).forEach(function (k) { S.ngay[k] = Math.max(S.ngay[k] || 0, may[k]); });
+    var may = doc('qm-ngay@' + id) || {}, khac = doc('qm-ngay-khac@' + id) || {}, tong = {}, moiCo = false;
+    Object.keys(S.ngay).forEach(function (k) { if (!may[k]) { may[k] = S.ngay[k]; moiCo = true; } }); if (moiCo) ghi('qm-ngay@' + id, may);   // ngày suy ra từ bài cũ: giữ lại, học lại từ đó cũng không mất
+    [may].concat(Object.keys(khac).map(function (m) { return khac[m]; })).forEach(function (o) { Object.keys(o).forEach(function (k) { tong[k] = Math.max(tong[k] || 0, o[k]); }); });
+    S.ngay = tong;
     S.homNay = !!S.ngay[lui(0)]; S.chuoi = 0; for (var i = S.homNay ? 0 : 1; S.ngay[lui(i)]; i++) S.chuoi++;
     var ds = Object.keys(S.ngay).sort(), dai = 0, r = 0, truoc = 0;
     ds.forEach(function (k) { var t = Math.round(new Date(k + 'T12:00:00').getTime() / 864e5); r = t - truoc === 1 ? r + 1 : 1; truoc = t; dai = Math.max(dai, r); });
-    S.dai = dai; S.soNgay = ds.length; S.moi = !ds.length;
+    S.dai = dai; S.soNgay = ds.length; S.moi = !ds.length; S.diem = S.dung + S.phanXong * 20 + S.soNgay * 10;
     return S;
   }
   function chaoGio() { var g = new Date().getHours(); return g < 11 ? 'Chào buổi sáng' : g < 14 ? 'Chào buổi trưa' : g < 18 ? 'Chào buổi chiều' : 'Chào buổi tối'; }
@@ -70,7 +74,7 @@
     document.body.classList.add('ht-co'); window.QM_HT_TRANG = true;
     var S = tinh(), giao = document.querySelector('.tk-giao');
     var cau = S.chuoi ? 'Bạn đã học <b>' + S.chuoi + ' ngày liền</b>' + (S.homNay ? ', hôm nay cũng xong rồi. Giỏi lắm!' : '. Học một chút hôm nay để giữ chuỗi nhé.') : S.moi ? 'Rất vui được học cùng bạn. Mình bắt đầu nhé!' : 'Lâu rồi mới gặp lại. Học một chút hôm nay nhé!';
-    CHU.innerHTML = '<div class="wrap"><div class="ht-chao"><div><div class="sec-kicker">你好！</div><h1>' + chaoGio() + ', <span class="hl-hsk">' + esc(tenGoi(h)) + '</span>!</h1><p>' + cau + '</p></div>' + (S.moi ? '' : tuan(S)) + '</div>' +
+    CHU.innerHTML = '<div class="wrap"><div class="ht-chao"><div><div class="sec-kicker">你好！</div><h1>' + chaoGio() + ', <span class="hl-hsk">' + esc(tenGoi(h)) + '</span>!</h1><p>' + cau + '</p></div>' + (S.moi ? '' : '<div class="ht-phai"><a class="ht-diem" href="' + ROOT + 'hanh-trinh/">⭐ ' + so(S.diem) + ' điểm</a>' + tuan(S) + '</div>') + '</div>' +
       '<div id="ht-tiep"></div><div id="ht-giao"></div><div id="ht-goi"></div></div>';
     if (giao) document.getElementById('ht-giao').appendChild(giao);
     var cu = document.querySelector('.tk-hoc-tiep'); if (cu) cu.remove();
@@ -96,7 +100,7 @@
       document.getElementById('ht-dn').onclick = function () { QM_TK.moTaiKhoan(); }; return;
     }
     var S = tinh(), KM = 'qm-muctieu@' + S.id, M = doc(KM);
-    var so4 = [['火', S.chuoi, 'ngày liền', 'dài nhất ' + S.dai], ['词', so(S.thuoc), 'từ đã thuộc', S.dang + ' từ đang học'], ['课', S.phanXong, 'phần bài đã xong', 'từ vựng, ngữ pháp, bài tập…'], ['日', S.soNgay, 'ngày có học', S.homNay ? 'hôm nay đã học ✓' : 'hôm nay chưa học']];
+    var so4 = [['奖', so(S.diem), 'điểm thưởng', 'câu đúng +1, phần bài +20, ngày học +10'], ['火', S.chuoi, 'ngày liền', 'dài nhất ' + S.dai], ['词', so(S.thuoc), 'từ đã thuộc', S.dang + ' từ đang học'], ['课', S.phanXong, 'phần bài đã xong', 'từ vựng, ngữ pháp, bài tập…'], ['日', S.soNgay, 'ngày có học', S.homNay ? 'hôm nay đã học ✓' : 'hôm nay chưa học']];
     TRANG.innerHTML = '<div class="ht-chao"><div><div class="sec-kicker">我的学习之路</div><h1>Hành trình học của <span class="hl-hsk">' + esc(tenGoi(h)) + '</span></h1></div>' + tuan(S) + '</div>' +
       '<div class="ht-so">' + so4.map(function (x) { return '<div class="card"><span class="ico-big ico-han">' + x[0] + '</span><div><b>' + x[1] + '</b><span>' + x[2] + '</span><small>' + x[3] + '</small></div></div>'; }).join('') + '</div>' +
       '<div class="ht-hai"><div class="card" id="ht-mt"></div><div class="card"><div class="ht-dau"><h2>Việc nên làm tiếp</h2></div><div id="ht-viec"></div></div></div>' +
@@ -120,7 +124,8 @@
     } else form();
     function form() {
       o.innerHTML = '<div class="ht-dau"><h2>Đặt mục tiêu</h2></div><form><label>Muốn đạt cấp<select name="c">' + CAP.map(function (c) { return '<option value="' + c[0] + '"' + (M && M.cap === c[0] ? ' selected' : '') + '>' + c[1] + '</option>'; }).join('') + '</select></label><label>Ngày thi dự kiến <small>(không bắt buộc)</small><input type="date" name="n" min="' + lui(-1) + '" value="' + (M && M.ngay || '') + '"></label><button class="btn solid">Lưu mục tiêu</button></form>';
-      o.querySelector('form').onsubmit = function (e) { e.preventDefault(); ghi(KM, { cap: this.c.value, ngay: this.n.value }); veTrang(); };
+      o.querySelector('form').onsubmit = function (e) { e.preventDefault(); ghi(KM, { cap: this.c.value, ngay: this.n.value, t: Date.now() }); veTrang(); QM_TK.dongBo(); };
+      o.querySelector('form').oninput = function () { this.dataset.dang = 1; };
     }
   }
   function luoi(S) {
@@ -133,7 +138,7 @@
       .map(function (x) { var c = x[3] >= x[4]; return '<div class="' + (c ? 'co' : '') + '" title="' + x[2] + '"><span class="ico-han">' + x[0] + '</span><b>' + x[1] + '</b><small>' + (c ? 'Đã đạt ✓' : x[2] + '<br>' + Math.min(x[3], x[4]) + '/' + x[4]) + '</small></div>'; }).join('') + '</div>';
   }
 
-  var hen; function ve() { clearTimeout(hen); hen = setTimeout(function () { if (!window.QM_TK) return; CHU ? veChu() : veTrang(); }, 30); }
+  var hen; function ve() { clearTimeout(hen); hen = setTimeout(function () { if (!window.QM_TK || document.querySelector('#ht-mt form[data-dang]')) return; CHU ? veChu() : veTrang(); }, 30); }
   if (TRANG) window.QM_HT_TRANG = true;
   document.addEventListener('qm-tk-ve', ve);
   var lan = 0, doi = setInterval(function () { if (window.QM_TK && QM_TK.hocTiep) { clearInterval(doi); ve(); } else if (++lan > 80) { clearInterval(doi); document.body.classList.remove('ht-co'); } }, 100);

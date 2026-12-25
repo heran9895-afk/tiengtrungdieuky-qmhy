@@ -454,16 +454,37 @@
   document.addEventListener('qm-tien-do', function (e) { if (!(e.detail && e.detail.nap)) ban = true; });
   document.addEventListener('qm-phan', function () { ban = true; });
   document.addEventListener('qm-luot-do', function () { ban = true; });
-  function duLieuMay() { var td = doc(K_TD) || {}; return { tu: td.tu || {}, kho: td.kho || {}, loi: td.loi || {}, phan: (doc(K_PHAN) || {}).phan || {}, luotDo: (doc(K_LD) || {}).ds || {} }; }
+  // MỤC TIÊU + NGÀY HỌC (trang Hành trình) đi theo tài khoản: gửi nhờ trong khối "loi" (máy chủ giữ bản có t mới hơn theo từng khoá), nên không phải cài lại máy chủ.
+  // Khoá '~mt' = mục tiêu; '~ng|<mã máy>' = ngày học của từng máy, nhờ vậy hai máy không đè nhau. Có x:1 để Sổ lỗi không bao giờ hiện chúng.
+  function maMayNay() { var m = doc('qmhy:maMay'); if (!m) { m = 'm-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8); ghi('qmhy:maMay', m); } return m; }
+  function htGui() {
+    var id = TK && TK.hoSoId, o = {}, mt = doc('qm-muctieu@' + id), ng = doc('qm-ngay@' + id);
+    if (mt) o['~mt'] = { t: mt.t || 1, x: 1, cap: mt.cap, ngay: mt.ngay || '' };
+    if (ng) { var d = {}; Object.keys(ng).sort().slice(-400).forEach(function (k) { d[k] = ng[k]; }); o['~ng|' + maMayNay()] = { t: Date.now(), x: 1, d: d }; }
+    return o;
+  }
+  function htNhan(loi, id) {                                 // lấy ra khỏi khối "loi" máy chủ trả về, trả lại phần Sổ lỗi thật
+    var that = {}, khac = doc('qm-ngay-khac@' + id) || {}, nay = '~ng|' + maMayNay();
+    Object.keys(loi).forEach(function (k) {
+      var x = loi[k];
+      if (k === '~mt') { var cu = doc('qm-muctieu@' + id); if (!cu || (+x.t || 0) > (+cu.t || 0)) ghi('qm-muctieu@' + id, { cap: x.cap, ngay: x.ngay || '', t: x.t }); }
+      else if (k === nay) { var m = doc('qm-ngay@' + id) || {}; Object.keys(x.d || {}).forEach(function (n) { m[n] = Math.max(m[n] || 0, x.d[n]); }); ghi('qm-ngay@' + id, m); }
+      else if (k.indexOf('~ng|') === 0) khac[k.slice(4)] = x.d || {};
+      else if (k.charAt(0) !== '~') that[k] = x;
+    });
+    ghi('qm-ngay-khac@' + id, khac);
+    return that;
+  }
+  function duLieuMay() { var td = doc(K_TD) || {}; return { tu: td.tu || {}, kho: td.kho || {}, loi: Object.assign({}, td.loi || {}, htGui()), phan: (doc(K_PHAN) || {}).phan || {}, luotDo: (doc(K_LD) || {}).ds || {} }; }
   function dongBo() {                                        // gửi bản trên máy, máy chủ trộn với bản đã lưu rồi trả về bản chung
     if (!TK || !TK.hoSoId) return Promise.resolve();
-    ban = false;
-    return goi('luuTienDo', { hoSoId: TK.hoSoId, duLieu: duLieuMay() }).then(function (d) {
+    ban = false; var idGui = TK.hoSoId;
+    return goi('luuTienDo', { hoSoId: idGui, duLieu: duLieuMay() }).then(function (d) {
       // 22/12/2026: trong lúc chờ máy chủ trả lời, học sinh có thể vừa làm xong một phần / vừa trả lời thêm câu.
       // Trước đây bản máy chủ (gửi đi TRƯỚC lúc đó) ghi đè thẳng lên máy → mất dấu "xong" vừa có. Nay trộn với bản đang có trên máy.
       var m = d.duLieu || {}, tdMay = doc(K_TD) || {}, phanMay = doc(K_PHAN) || { v: 1, phan: {} };
       var tr = tronMay({ td: { tu: m.tu || {}, kho: m.kho || {} }, phan: { phan: m.phan || {} } }, { td: tdMay, phan: phanMay });
-      var loi = Object.assign({}, m.loi || {}); Object.keys(tdMay.loi || {}).forEach(function (k) { var x = tdMay.loi[k]; if (!loi[k] || (+x.t || 0) > (+loi[k].t || 0)) loi[k] = x; });
+      var loi = htNhan(m.loi || {}, idGui); Object.keys(tdMay.loi || {}).forEach(function (k) { if (k.charAt(0) === '~') return; var x = tdMay.loi[k]; if (!loi[k] || (+x.t || 0) > (+loi[k].t || 0)) loi[k] = x; });
       var td = { v: 1, tu: tr.td.tu, kho: tr.td.kho, loi: loi, capNhat: Date.now() };
       if (window.QM_TIENDO && QM_TIENDO.nap) QM_TIENDO.nap(td); else ghi(K_TD, td);
       var mp = m.phan || {}, mt = m.tu || {};
