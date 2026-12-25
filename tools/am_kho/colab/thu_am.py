@@ -1088,7 +1088,7 @@ def bao_het_han_muc(e):
 
 # 24/12/2026: bên soạn đã ghép / nắn tay và đẩy thẳng lên web (卡 qiǎ: Gemini luôn đọc kǎ, thu lại không được; 宁愿; 受尽 shòujìn).
 # Bản trong Drive của các mục này là bản SAI → coi như đã Đạt + đã đẩy, không thu lại, không đẩy đè.
-DA_NAN = {'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
+DA_NAN = {'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
 
 
 def bo_da_nan(ds):
