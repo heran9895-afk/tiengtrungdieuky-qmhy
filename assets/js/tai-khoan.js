@@ -288,7 +288,7 @@
     return pop.querySelector('.tk-pop-in');
   }
   function dongBang() { if (pop) pop.classList.remove('on'); document.body.classList.remove('tk-mo'); }
-  var DU_LIEU = '<p class="tk-nho">Web lưu: tên, email, ảnh đại diện Google; họ tên và lớp bạn điền; điểm, tiến độ học; lượt mở trang. Không lấy danh bạ, thư hay bất cứ thứ gì khác trong tài khoản Google. <a href="' + ROOT + 'index.html#du-lieu">Xem chi tiết</a></p>';
+  var DU_LIEU = '<p class="tk-nho">Bạn đăng nhập trên cửa sổ của Google, web không nhận được mật khẩu của bạn. Xem <a href="' + ROOT + 'dieu-khoan/#dieu-khoan" target="_blank" rel="noopener">Điều khoản sử dụng</a> và <a href="' + ROOT + 'dieu-khoan/#bao-mat" target="_blank" rel="noopener">Chính sách bảo mật</a>.</p>';
 
   function manDangNhap(loiMoi) {
     var b = moBang('<div class="tk-ico">🎓</div><h3>Đăng nhập</h3><p class="tk-loi-moi">' + esc(loiMoi || 'Đăng nhập để lưu điểm và tiến độ học. Đổi máy, đổi điện thoại vẫn học tiếp được.') + '</p>' +
@@ -334,8 +334,8 @@
       '<label>Mã lớp <span class="tk-phu">(cô đưa trên lớp)</span><input name="maLop" maxlength="16" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="VD: K3HN7Q" value="' + esc(h ? h.maLop || '' : moi ? moi.maLop : '') + '"></label>' +
       '<details class="tk-tu-hoc"' + (h && !h.maLop && h.lop ? ' open' : '') + '><summary>Tự học, không có mã lớp?</summary>' +
         '<label>Lớp / nơi học <span class="tk-phu">(tự ghi)</span><input name="lop" maxlength="40" placeholder="VD: Tự học" value="' + esc(h && !h.maLop ? h.lop : '') + '"></label></details>' +
-      (sua ? '' : '<label class="tk-dong-y"><input type="checkbox" name="dongY" required><span>Mình đồng ý để web lưu họ tên, lớp, điểm và tiến độ học của mình để phục vụ việc học. Dữ liệu học tập của mình (kết quả làm bài, thời gian học) được giáo viên dùng để theo dõi tiến độ, cải thiện bài giảng và có thể dùng cho nghiên cứu giáo dục.</span></label>') +
-      '<button class="tk-btn chinh" type="submit">' + (sua ? 'Lưu' : 'Tạo hồ sơ') + '</button><p class="tk-bao" aria-live="polite"></p></form>' + (sua ? '' : DU_LIEU));
+      (sua ? '' : '<label class="tk-dong-y"><input type="checkbox" name="dongY" required><span>Mình đã đọc và đồng ý với <a href="' + ROOT + 'dieu-khoan/#dieu-khoan" target="_blank" rel="noopener">Điều khoản sử dụng</a> và <a href="' + ROOT + 'dieu-khoan/#bao-mat" target="_blank" rel="noopener">Chính sách bảo mật</a> của Tiếng Trung Diệu Kỳ.</span></label><p class="tk-nho" style="margin:0">Web lưu họ tên, lớp, điểm và tiến độ để phục vụ việc học. Kết quả làm bài và thời gian học có thể dùng cho nghiên cứu giáo dục.</p>') +
+      '<button class="tk-btn chinh" type="submit">' + (sua ? 'Lưu' : 'Tạo hồ sơ') + '</button><p class="tk-bao" aria-live="polite"></p></form>' + '');
     b.querySelector('form').addEventListener('submit', function (e) {
       e.preventDefault();
       var f = e.target, bao = b.querySelector('.tk-bao'), nutL = f.querySelector('button.chinh');
