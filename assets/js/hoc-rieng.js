@@ -7,9 +7,9 @@ const SVG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><p
 
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const kho={doc(){for(const s of[localStorage,sessionStorage])try{const x=s.getItem(KK);if(x)return x}catch(e){}return''},ghi(x,lau){try{(lau?localStorage:sessionStorage).setItem(KK,x)}catch(e){}},xoa(){for(const s of[localStorage,sessionStorage])try{s.removeItem(KK)}catch(e){}}};
-const tai=f=>fetch(DL+f+'?v=20261225d').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
+const tai=f=>fetch(DL+f+'?v=20261225e').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
 async function giai_ma(f){const o=await tai(f),k=await crypto.subtle.importKey('raw',khoa,'AES-GCM',false,['decrypt']);return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(o.n)},k,b64(o.d))))}
-async function tao_khoa(mk){const o=await tai('muc-luc.json'),g=await crypto.subtle.importKey('raw',new TextEncoder().encode(mk.trim()),'PBKDF2',false,['deriveBits']);return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(o.s),iterations:o.i},g,256))}
+async function tao_khoa(mk){const o=await tai('muc-luc.json'),g=await crypto.subtle.importKey('raw',new TextEncoder().encode(mk.toLowerCase().replace(/[^a-z0-9]/g,'')),'PBKDF2',false,['deriveBits']);return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(o.s),iterations:o.i},g,256))}
 const dau=(k,t,s)=>`<div class="sec-head"><div class="sec-kicker">${k}</div><h1 class="sec-title">${t}</h1>${s?`<p class="sec-sub">${s}</p>`:''}<div class="sec-orn"><i></i><b></b><i></i></div></div>`;
 function manKhoa(loi){O.innerHTML=dau('高级汉语综合教程','<span class="hanzi">顶石中文</span>')+`<form class="card hr-khoa"><div class="ico-big" style="margin:auto">🔒</div><h3>Nhập mã để vào học</h3><input type="password" id="mk" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-label="Mã vào học"><label><input type="checkbox" id="nhomay" checked> Nhớ trên máy này</label><button class="btn solid">Vào học</button><p class="hr-loi" role="alert">${loi||''}</p></form>`;
  $('.hr-khoa').onsubmit=async e=>{e.preventDefault();const b=$('.hr-khoa button'),l=$('.hr-loi');if(!$('#mk').value.trim())return;b.disabled=true;b.textContent='Đang mở…';l.textContent='';const lau=$('#nhomay').checked;
