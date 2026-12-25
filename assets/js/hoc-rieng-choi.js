@@ -12,7 +12,7 @@ addEventListener('hashchange',()=>location.reload());
 if(!khoa||!TRO[tro]||!/^\d-\d$/.test(bai))return location.replace('./');
 const js=f=>new Promise((ok,hong)=>{const x=document.createElement('script');x.src=G+'assets/js/'+f;x.onload=ok;x.onerror=hong;document.head.appendChild(x)});
 let L;
-try{const o=await fetch(G+'data/hoc-rieng/'+bai+'.json?v=20261226b').then(r=>{if(!r.ok)throw 0;return r.json()}),k=await crypto.subtle.importKey('raw',b64(khoa),'AES-GCM',false,['decrypt']);
+try{const o=await fetch(G+'data/hoc-rieng/'+bai+'.json?v=20261226e').then(r=>{if(!r.ok)throw 0;return r.json()}),k=await crypto.subtle.importKey('raw',b64(khoa),'AES-GCM',false,['decrypt']);
  L=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(o.n)},k,b64(o.d)))).LT}
 catch(e){if(e&&e.name=='OperationError')return location.replace('./');O.innerHTML='<p style="text-align:center">Chưa tải được, kiểm tra mạng rồi tải lại trang nhé.</p>';return}
 const[ico,ten,zh,mo,tep]=TRO[tro];document.title=ten+' · '+L.ten+' · Tiếng Trung Diệu Kỳ';
