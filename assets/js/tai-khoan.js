@@ -152,41 +152,59 @@
   }
   // Trang chủ, trang chương trình, trang cấp: nút "Học tiếp" — phần đang dở gần nhất; xong rồi thì phần kế tiếp của bài, hết bài thì sang bài sau
   function veHocTiep() {
+    if (window.QM_HT_TRANG) return;                          // trang chủ của học sinh đã đăng nhập, trang Hành trình: hanh-trinh.js tự vẽ
     var laChu = !!document.querySelector('.hero-btns') && !!document.getElementById('lo-trinh-hsk');
     var mCt = location.pathname.match(/(chuong-trinh-hsk(?:-2)?)\/(?:(hsk[^\/]+)\/)?(index\.html)?$/);
     if (!laChu && !mCt) return;
+    timHocTiep(mCt).then(function (k) {
+      if (!k || window.QM_HT_TRANG) return;
+      var cu = document.querySelector('.tk-hoc-tiep'); if (cu) cu.remove();
+      var o = document.createElement('a'); o.className = 'tk-hoc-tiep'; o.href = ROOT + k.url;
+      o.innerHTML = '<span class="tk-ht-ico">📌</span><span class="tk-ht-chu"><small>' + esc(k.ghiChu) + '</small><b>' + esc(k.ten) + '</b></span><span class="tk-ht-go">Học tiếp →</span>';
+      var cho = laChu ? document.querySelector('.hero-btns') : document.querySelector('.sec-head');
+      if (cho) cho.parentNode.insertBefore(o, cho.nextSibling);
+    });
+  }
+  // → Promise({ url, ten, ghiChu, dang, bai: { ten, url, ds: [{ phan, ten, url, tt }] } }) hoặc null. mCt: chỉ tìm trong một chương trình / cấp
+  function timHocTiep(mCt) {
     var loc = function (k) {
       if (!mCt) return true;
       var h2 = k.indexOf('h2/') === 0;
       if ((mCt[1] === 'chuong-trinh-hsk-2') !== h2) return false;
       return !mCt[2] || (h2 ? k.slice(3) : k).indexOf(mCt[2] + '/') === 0;
     };
-    var ds = Object.keys(PHAN.phan).filter(loc).map(function (k) { return { k: k, x: PHAN.phan[k] }; })
-      .sort(function (a, b) { return (b.x.t || 0) - (a.x.t || 0); });
-    if (!ds.length) return;
-    var moi = ds[0], k = khoaTuDuongDan(urlTuKhoa(moi.k)); if (!k) return;
-    var hien = function (url, ten, ghiChu) {
-      var cu = document.querySelector('.tk-hoc-tiep'); if (cu) cu.remove();
-      var o = document.createElement('a'); o.className = 'tk-hoc-tiep'; o.href = ROOT + url;
-      o.innerHTML = '<span class="tk-ht-ico">📌</span><span class="tk-ht-chu"><small>' + esc(ghiChu) + '</small><b>' + esc(ten) + '</b></span><span class="tk-ht-go">Học tiếp →</span>';
-      var cho = laChu ? document.querySelector('.hero-btns') : document.querySelector('.sec-head');
-      if (cho) cho.parentNode.insertBefore(o, cho.nextSibling);
-    };
-    if (moi.x.tt !== 'xong') return hien(moi.x.url, moi.x.ten || tenPhan(k.phan), 'Đang học dở');
-    if (laOnTap(k.slug)) return hien(k.ct + '/' + k.cap + '/' + k.slug + '/', tenCap(k.ct, k.cap) + ' · ' + tenBai(k.slug), 'Đang ôn tập');   // chọn phần khác để ôn tiếp
-    taiBai(k.ct, k.cap, k.slug).then(function (b) {
-      if (!b) return;
+    var moi = null, k = null;
+    Object.keys(PHAN.phan).filter(loc).map(function (q) { return { k: q, x: PHAN.phan[q] }; })
+      .sort(function (a, b) { return (b.x.t || 0) - (a.x.t || 0); }).some(function (o) { k = khoaTuDuongDan(urlTuKhoa(o.k)); if (k) moi = o; return !!k; });
+    if (!moi) return Promise.resolve(null);
+    var goc = k.ct + '/' + k.cap + '/', dauBai = tenCap(k.ct, k.cap) + ' · ';
+    if (laOnTap(k.slug)) return Promise.resolve(moi.x.tt !== 'xong' ? { url: moi.x.url || k.url, ten: moi.x.ten || tenPhan(k.phan), ghiChu: 'Đang học dở', dang: true }
+      : { url: goc + k.slug + '/', ten: dauBai + tenBai(k.slug), ghiChu: 'Đang ôn tập' });   // chọn phần khác để ôn tiếp
+    function goi1(b, slug) {
+      return b && { ten: b.ten, so: tenBai(slug), url: goc + slug + '/', ds: b.ds.map(function (p) { var x = PHAN.phan[k.bai.replace(k.slug, slug) + '/' + p]; return { phan: p, ten: tenPhan(p), url: goc + slug + '/' + p + '.html', tt: x ? x.tt : '' }; }) };
+    }
+    return taiBai(k.ct, k.cap, k.slug).then(function (b) {
+      if (moi.x.tt !== 'xong') return { url: moi.x.url || k.url, ten: moi.x.ten || tenPhan(k.phan), ghiChu: 'Đang học dở', dang: true, phan: tenPhan(k.phan), bai: goi1(b, k.slug) };
+      if (!b) return null;
       var con = b.ds.filter(function (p) { var x = PHAN.phan[k.bai + '/' + p]; return !x || x.tt !== 'xong'; })[0];
-      if (con) return hien(k.ct + '/' + k.cap + '/' + k.slug + '/' + con + '.html', tenCap(k.ct, k.cap) + ' · ' + tenBai(k.slug) + ' · ' + tenPhan(con), 'Phần tiếp theo');
+      if (con) return { url: goc + k.slug + '/' + con + '.html', ten: dauBai + tenBai(k.slug) + ' · ' + tenPhan(con), ghiChu: 'Phần tiếp theo', phan: tenPhan(con), bai: goi1(b, k.slug) };
       var sau = 'bai-' + (soBai(k.slug, true) + 1);
-      taiBai(k.ct, k.cap, sau).then(function (b2) {
-        if (b2) hien(k.ct + '/' + k.cap + '/' + sau + '/', tenCap(k.ct, k.cap) + ' · ' + tenBai(sau), 'Xong ' + tenBai(k.slug) + ' rồi 🎉 Sang bài mới');
+      return taiBai(k.ct, k.cap, sau).then(function (b2) {
+        return b2 ? { url: goc + sau + '/', ten: dauBai + tenBai(sau), ghiChu: 'Xong ' + tenBai(k.slug) + ' rồi 🎉 Sang bài mới', bai: goi1(b2, sau) } : null;
       });
     });
   }
   function veTienDo() { veDauTich(); veTienDoCap(); veHocTiep(); if (window.QM_TK && QM_TK.veLop) QM_TK.veLop(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', veTienDo); else veTienDo();
   window.addEventListener('pageshow', function (e) { if (e.persisted) { PHAN = doc(K_PHAN) || PHAN; veTienDo(); } });   // bấm "quay lại": vẽ lại dấu
+
+  // Ngày có học (cho chuỗi ngày ở trang Hành trình): đếm việc học thật trong ngày, lưu trên máy theo hồ sơ
+  function ghiNgay() {
+    var d = new Date(), k = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2), kh = 'qm-ngay@' + ((TK && TK.hoSoId) || ''), o = doc(kh) || {};
+    o[k] = (o[k] || 0) + 1; ghi(kh, o);
+  }
+  document.addEventListener('qm-tien-do', function (e) { if (!(e.detail && e.detail.nap)) ghiNgay(); });
+  document.addEventListener('qm-phan', ghiNgay);
 
   // =====================================================================
   // 3. LƯỢT TRUY CẬP — mỗi lần mở trang một dòng (không cần đăng nhập)
@@ -349,6 +367,7 @@
       '<div class="tk-dang-hs"><small>Đang học</small><b>' + esc(h.hoTen) + '</b><span>' + esc(lopDu(h.lop)) + (h.maLop ? ' · mã ' + esc(h.maLop) : '') + '</span></div>' +
       (TK.giaoVien ? '<div class="tk-menu"><a class="tk-btn chinh" href="' + ROOT + 'giao-vien/">🧑‍🏫 Vào trang giáo viên</a></div>' : '') +
       '<p class="tk-nho tk-dong-bo">' + (TK.dongBoLuc ? 'Tiến độ đã đồng bộ lúc ' + new Date(TK.dongBoLuc).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) : 'Tiến độ đang được đồng bộ…') + '</p>' +
+      '<div class="tk-menu"><a class="tk-btn chinh" href="' + ROOT + 'hanh-trinh/">🧭 Hành trình học của tôi</a></div>' +
       '<div class="tk-menu">' + (TK.hoSo.length > 1 ? '<button type="button" class="tk-btn" data-l="doi">🔄 Đổi hồ sơ</button>' : '') +
       '<button type="button" class="tk-btn" data-l="tin">💬 Tin nhắn với cô' + (TK.tinMoi ? ' <span class="tk-cham">' + TK.tinMoi + ' mới</span>' : '') + '</button><button type="button" class="tk-btn" data-l="them">➕ Thêm hồ sơ</button><button type="button" class="tk-btn" data-l="sua">✏️ Sửa họ tên, mã lớp</button>' +
       '<button type="button" class="tk-btn" data-l="ra">↪ Đăng xuất</button><button type="button" class="tk-btn nhe" data-l="xoa">🗑 Xoá dữ liệu của tôi</button></div>');
@@ -652,12 +671,12 @@
   function veGiao() {
     var cu = document.querySelector('.tk-giao'), L = lopDang();
     var laChu = !!document.querySelector('.hero-btns') && !!document.getElementById('lo-trinh-hsk');
-    var laCt = /chuong-trinh-hsk(?:-2)?\/(?:hsk[^\/]+\/)?(index\.html)?$/.test(location.pathname);
+    var laCt = /chuong-trinh-hsk(?:-2)?\/(?:hsk[^\/]+\/)?(index\.html)?$/.test(location.pathname), oGiao = document.getElementById('ht-giao');
     var bayGio = Date.now();
     var theoPhan = {};                                       // cùng một phần giao nhiều lần: giữ lượt có hạn muộn nhất
     (L ? L.giaoBai || [] : []).forEach(function (g) { if ((!g.batDau || g.batDau <= bayGio) && (!theoPhan[g.phan] || g.hanNop > theoPhan[g.phan].hanNop)) theoPhan[g.phan] = g; });
     var ds = Object.keys(theoPhan).map(function (k) { return theoPhan[k]; });
-    if (!(laChu || laCt) || !ds.length) { if (cu) cu.remove(); return; }
+    if (!(laChu || laCt || oGiao) || !ds.length) { if (cu) cu.remove(); return; }
     ds = ds.map(function (g) {
       var x = PHAN.phan[g.phan], xong = !!(x && x.tt === 'xong');
       return { g: g, xong: xong, dang: !!x && !xong, qua: !xong && g.hanNop < bayGio };
@@ -672,7 +691,9 @@
         return '<li' + (i >= 5 ? ' class="tk-an"' : '') + '><a href="' + ROOT + urlTuKhoa(g.phan) + '"><span class="tk-gt"><b>' + esc(g.tenPhan || g.phan) + '</b>' +
           '<small>Hạn: ' + ngayGio(g.hanNop) + (g.ghiChu ? ' · ' + esc(g.ghiChu) : '') + '</small></span>' + nhan + '</a></li>';
       }).join('') + '</ul>' + (ds.length > 5 ? '<button type="button" class="tk-giao-them">Xem cả ' + ds.length + ' bài</button>' : '');
+    if (oGiao && o.parentNode !== oGiao) oGiao.appendChild(o);
     if (!cu) {
+      if (oGiao) return o.addEventListener('click', function (e) { if (e.target.closest('.tk-giao-them')) { o.classList.add('tk-mo-het'); e.target.remove(); } });
       var cho = document.querySelector('.tk-hoc-tiep') || (laChu ? document.querySelector('.hero-btns') : document.querySelector('.sec-head'));
       if (!cho) return;
       cho.parentNode.insertBefore(o, cho.nextSibling);
@@ -715,7 +736,7 @@
     d.querySelector('.tk-giuc-thu').onclick = function () { try { sessionStorage.setItem('qmhy:giucNho', nho ? '0' : '1'); } catch (e) {} thongBaoGiuc(); };
     if (!cu) document.body.appendChild(d);
   }
-  function veLop() { veKhoa(); if (TK) { veGiao(); thongBaoGiuc(); thongBaoGiao(); } }
+  function veLop() { veKhoa(); if (TK) { veGiao(); thongBaoGiuc(); thongBaoGiao(); } document.dispatchEvent(new CustomEvent('qm-tk-ve')); }
   // Thông tin lớp từ máy chủ là chuẩn: cô có thể vừa xếp / chuyển / bỏ lớp cho hồ sơ này (bản hồ sơ trên máy có từ lúc đăng nhập)
   function apLop(L) {
     TK.lop = L || null; TK.lopLuc = Date.now(); DA_HOI_LOP = true;
@@ -734,7 +755,7 @@
   }
 
   window.QM_TK = { hoSoId: function () { return TK && TK.hoSoId || ''; }, hoSoDang: hoSoDang, dangNhap: manDangNhap,
-    dongBo: function () { return dongBo().catch(function () {}); }, veLop: veLop,
+    dongBo: function () { return dongBo().catch(function () {}); }, veLop: veLop, hocTiep: timHocTiep, lop: lopDang, duocVao: function (url) { var m = mucTuDuongDan(url); return !m || !lyDoKhoa(m.muc); },
     // trang giáo viên dùng chung phiên đăng nhập
     giaoVien: function () { return !!(TK && TK.giaoVien) && !/[?&]xemhs=1/.test(location.search) && window.name !== 'qm-day-hs'; }, nguoiDung: function () { return TK && TK.nguoiDung || null; },
     goi: function (a, d, k) { return goi(a, d, k); }, moTaiKhoan: moNut, phien: function () { return TK && TK.phien || ''; },
