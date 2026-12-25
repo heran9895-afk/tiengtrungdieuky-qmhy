@@ -336,6 +336,8 @@
         '<label>Lớp / nơi học <span class="tk-phu">(tự ghi)</span><input name="lop" maxlength="40" placeholder="VD: Tự học" value="' + esc(h && !h.maLop ? h.lop : '') + '"></label></details>' +
       (sua ? '' : '<label class="tk-dong-y"><input type="checkbox" name="dongY" required><span>Mình đã đọc và đồng ý với <a href="' + ROOT + 'dieu-khoan/#dieu-khoan" target="_blank" rel="noopener">Điều khoản sử dụng</a> và <a href="' + ROOT + 'dieu-khoan/#bao-mat" target="_blank" rel="noopener">Chính sách bảo mật</a> của Tiếng Trung Diệu Kỳ.</span></label><p class="tk-nho" style="margin:0">Web lưu họ tên, lớp, điểm và tiến độ để phục vụ việc học. Kết quả làm bài và thời gian học có thể dùng cho nghiên cứu giáo dục.</p>') +
       '<button class="tk-btn chinh" type="submit">' + (sua ? 'Lưu' : 'Tạo hồ sơ') + '</button><p class="tk-bao" aria-live="polite"></p></form>' + '');
+    var oDY = b.querySelector('[name=dongY]');               // câu nhắc của trình duyệt bằng tiếng Việt
+    if (oDY) { oDY.addEventListener('invalid', function () { oDY.setCustomValidity('Bạn tích vào ô này để đồng ý rồi mới tạo hồ sơ được nhé.'); }); oDY.addEventListener('change', function () { oDY.setCustomValidity(''); }); }
     b.querySelector('form').addEventListener('submit', function (e) {
       e.preventDefault();
       var f = e.target, bao = b.querySelector('.tk-bao'), nutL = f.querySelector('button.chinh');
