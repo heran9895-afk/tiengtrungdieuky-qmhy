@@ -127,7 +127,7 @@
       { ten: 'HSK 4',   link: 'chuong-trinh-hsk/hsk4/',   ico: '4',   sapCo: true },
       { ten: 'HSK 5',   link: 'chuong-trinh-hsk/hsk5/',   ico: '5',   sapCo: true },
       { ten: 'HSK 6',   link: 'chuong-trinh-hsk/hsk6/',   ico: '6',   sapCo: true },
-      { ten: 'HSK 7–9', link: 'chuong-trinh-hsk/hsk7-9/', ico: '7–9', sapCo: true }
+      { ten: 'HSK 7–9', link: 'chuong-trinh-hsk/hsk7-9/', ico: '7–9' }
     ]},
     // HSK 2.0: giáo trình HSK 标准教程, cho các lớp còn học theo khung 2.0. Cấp nào có bài thì xoá "sapCo: true".
     { ten: 'Chương trình HSK 2.0', link: 'chuong-trinh-hsk-2/', con: [

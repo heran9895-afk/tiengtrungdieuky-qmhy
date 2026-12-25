@@ -514,7 +514,7 @@
   // MỞ CHO MỌI NGƯỜI (Nhiên chốt 04/11/2026): Thư viện, Nhập môn (không thuộc cấp nào) và các mục dưới đây.
   // Mọi mục khác của chương trình: chỉ vào được khi cô đã mở cho lớp của hồ sơ đang chọn (tài khoản giáo viên: mở hết).
   var DA_HOI_LOP = false;                                   // trang này đã hỏi máy chủ lớp của hồ sơ chưa
-  var MO_TU_DO = window.QM_MO_TU_DO = ['hsk1/bai-1', 'hsk1/bai-2', 'h2/hsk1/bai-1-2'];
+  var MO_TU_DO = window.QM_MO_TU_DO = ['hsk1/bai-1', 'hsk1/bai-2', 'h2/hsk1/bai-1-2', 'hsk7-9/dingshi'];
   var RE_MUC = /(chuong-trinh-hsk(?:-2)?)\/(hsk[^\/]+)\/([a-z0-9-]+)(?:\/|$)/;
   function mucTuDuongDan(p) { var m = String(p || '').match(RE_MUC); return m ? { muc: CT_KHOA[m[1]] + m[2] + '/' + m[3], cap: m[1] + '/' + m[2] + '/' } : null; }
   function lyDoKhoa(muc) {                                   // null = được vào; 'khach' · 'chua-lop' · 'cho' (đang tải thông tin lớp) · 'chua-mo'
