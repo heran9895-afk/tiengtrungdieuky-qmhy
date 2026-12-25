@@ -334,7 +334,8 @@
       '<label>Mã lớp <span class="tk-phu">(cô đưa trên lớp)</span><input name="maLop" maxlength="16" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="VD: K3HN7Q" value="' + esc(h ? h.maLop || '' : moi ? moi.maLop : '') + '"></label>' +
       '<details class="tk-tu-hoc"' + (h && !h.maLop && h.lop ? ' open' : '') + '><summary>Tự học, không có mã lớp?</summary>' +
         '<label>Lớp / nơi học <span class="tk-phu">(tự ghi)</span><input name="lop" maxlength="40" placeholder="VD: Tự học" value="' + esc(h && !h.maLop ? h.lop : '') + '"></label></details>' +
-      (sua ? '' : '<label class="tk-dong-y"><input type="checkbox" name="dongY" required><span>Mình đã đọc và đồng ý với <a href="' + ROOT + 'dieu-khoan/#dieu-khoan" target="_blank" rel="noopener">Điều khoản sử dụng</a> và <a href="' + ROOT + 'dieu-khoan/#bao-mat" target="_blank" rel="noopener">Chính sách bảo mật</a> của Tiếng Trung Diệu Kỳ.</span></label><p class="tk-nho" style="margin:0">Web lưu họ tên, lớp, điểm và tiến độ để phục vụ việc học. Kết quả làm bài và thời gian học có thể dùng cho nghiên cứu giáo dục.</p>') +
+      (sua ? '' : '<label class="tk-dong-y"><input type="checkbox" name="dongY" required><span>Mình đã đọc và đồng ý với <a href="' + ROOT + 'dieu-khoan/#dieu-khoan" target="_blank" rel="noopener">Điều khoản sử dụng</a> và <a href="' + ROOT + 'dieu-khoan/#bao-mat" target="_blank" rel="noopener">Chính sách bảo mật</a> của Tiếng Trung Diệu Kỳ. <em>Bạn dưới 16 tuổi thì nhờ bố mẹ hoặc người giám hộ đọc và tích giúp nhé.</em></span></label>') +
+      '<label class="tk-dong-y tk-dong-y2"><input type="checkbox" name="nghienCuu"' + (h && (doc('qm-nc@' + h.hoSoId) || {}).dy ? ' checked' : '') + '><span><b>Không bắt buộc:</b> Mình đồng ý cho cô dùng kết quả làm bài và thời gian học của mình trong nghiên cứu giáo dục, không nêu tên mình. Đổi ý lúc nào cũng được ở mục Sửa hồ sơ.</span></label>' +
       '<button class="tk-btn chinh" type="submit">' + (sua ? 'Lưu' : 'Tạo hồ sơ') + '</button><p class="tk-bao" aria-live="polite"></p></form>' + '');
     var oDY = b.querySelector('[name=dongY]');               // câu nhắc của trình duyệt bằng tiếng Việt
     if (oDY) { oDY.addEventListener('invalid', function () { oDY.setCustomValidity('Bạn tích vào ô này để đồng ý rồi mới tạo hồ sơ được nhé.'); }); oDY.addEventListener('change', function () { oDY.setCustomValidity(''); }); }
@@ -346,6 +347,8 @@
       nutL.disabled = true; bao.textContent = '⏳ Đang lưu…';
       goi(sua ? 'suaHoSo' : 'taoHoSo', { hoSoId: sua ? h.hoSoId : undefined, hoTen: f.hoTen.value, maLop: maLop, lop: maLop || f.lop.value,   /* máy chủ bản cũ chưa biết maLop: vẫn tạo được hồ sơ */ dongY: sua ? undefined : f.dongY.checked })
         .then(function (d) {
+          var idNC = sua ? h.hoSoId : d.hoSoId, ncCu = doc('qm-nc@' + idNC), ncMoi = f.nghienCuu.checked ? 1 : 0;
+          if (!ncCu || ncCu.dy !== ncMoi) { ghi('qm-nc@' + idNC, { dy: ncMoi, t: Date.now() }); ban = true; }   // đồng ý cho nghiên cứu: tách riêng, rút lại được
           TK.hoSo = d.hoSo; if ('lop' in d) { TK.lop = d.lop; TK.lopLuc = Date.now(); } luuTK();
           if (sua) { ganBaiLam(); veNut(); veLop(); dongBang(); baoNho(d.lop ? 'Đã lưu hồ sơ · Lớp ' + d.lop.tenLop + '.' : 'Đã lưu hồ sơ.'); } else chonHoSo(d.hoSoId);
         })
@@ -371,7 +374,7 @@
       '<p class="tk-nho tk-dong-bo">' + (TK.dongBoLuc ? 'Tiến độ đã đồng bộ lúc ' + new Date(TK.dongBoLuc).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) : 'Tiến độ đang được đồng bộ…') + '</p>' +
       '<div class="tk-menu"><a class="tk-btn chinh" href="' + ROOT + 'hanh-trinh/">🧭 Hành trình học của tôi</a></div>' +
       '<div class="tk-menu">' + (TK.hoSo.length > 1 ? '<button type="button" class="tk-btn" data-l="doi">🔄 Đổi hồ sơ</button>' : '') +
-      '<button type="button" class="tk-btn" data-l="tin">💬 Tin nhắn với cô' + (TK.tinMoi ? ' <span class="tk-cham">' + TK.tinMoi + ' mới</span>' : '') + '</button><button type="button" class="tk-btn" data-l="them">➕ Thêm hồ sơ</button><button type="button" class="tk-btn" data-l="sua">✏️ Sửa họ tên, mã lớp</button>' +
+      '<button type="button" class="tk-btn" data-l="tin">💬 Tin nhắn với cô' + (TK.tinMoi ? ' <span class="tk-cham">' + TK.tinMoi + ' mới</span>' : '') + '</button><button type="button" class="tk-btn" data-l="them">➕ Thêm hồ sơ</button><button type="button" class="tk-btn" data-l="sua">✏️ Sửa hồ sơ</button>' +
       '<button type="button" class="tk-btn" data-l="ra">↪ Đăng xuất</button><button type="button" class="tk-btn nhe" data-l="xoa">🗑 Xoá dữ liệu của tôi</button></div>');
     b.addEventListener('click', function (e) {
       var l = (e.target.closest('[data-l]') || {}).dataset; if (!l) return;
@@ -462,6 +465,7 @@
   function htGui() {
     var id = TK && TK.hoSoId, o = {}, mt = doc('qm-muctieu@' + id), ng = doc('qm-ngay@' + id);
     if (mt) o['~mt'] = { t: mt.t || 1, x: 1, cap: mt.cap, ngay: mt.ngay || '' };
+    var nc = doc('qm-nc@' + id); if (nc) o['~nc'] = { dy: nc.dy, t: nc.t, x: 1 };   // tìm trong Sheet Progress: "~nc":{"dy":1 = đồng ý cho nghiên cứu
     if (ng) { var d = {}; Object.keys(ng).sort().slice(-400).forEach(function (k) { d[k] = ng[k]; }); o['~ng|' + maMayNay()] = { t: Date.now(), x: 1, d: d }; }
     return o;
   }
@@ -470,6 +474,7 @@
     Object.keys(loi).forEach(function (k) {
       var x = loi[k];
       if (k === '~mt') { var cu = doc('qm-muctieu@' + id); if (!cu || (+x.t || 0) > (+cu.t || 0)) ghi('qm-muctieu@' + id, { cap: x.cap, ngay: x.ngay || '', t: x.t }); }
+      else if (k === '~nc') { var n0 = doc('qm-nc@' + id); if (!n0 || (+x.t || 0) > (+n0.t || 0)) ghi('qm-nc@' + id, { dy: x.dy, t: x.t }); }
       else if (k === nay) { var m = doc('qm-ngay@' + id) || {}; Object.keys(x.d || {}).forEach(function (n) { m[n] = Math.max(m[n] || 0, x.d[n]); }); ghi('qm-ngay@' + id, m); }
       else if (k.indexOf('~ng|') === 0) khac[k.slice(4)] = x.d || {};
       else if (k.charAt(0) !== '~') that[k] = x;
@@ -677,7 +682,7 @@
     if (document.querySelector('.tk-tb-nc')) return;
     var d = document.createElement('div'); d.className = 'tk-tb-nc'; d.setAttribute('role', 'status');
     d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9998;max-width:560px;margin:0 auto;background:#fff;border:1px solid #d9c9a8;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:12px 14px;font-size:14px;line-height:1.45;color:#3b2f20';
-    d.innerHTML = '<div>📌 Dữ liệu học tập của bạn (kết quả làm bài, thời gian học) được giáo viên dùng để theo dõi tiến độ, cải thiện bài giảng và có thể dùng cho nghiên cứu giáo dục.</div><div style="text-align:right;margin-top:8px"><button type="button" class="btn solid" style="padding:6px 16px">Đã hiểu</button></div>';
+    d.innerHTML = '<div>📌 Dữ liệu học tập của bạn (kết quả làm bài, thời gian học) được giáo viên dùng để theo dõi tiến độ, cải thiện bài giảng; chỉ dùng cho nghiên cứu giáo dục khi bạn đồng ý. <a href="' + ROOT + 'dieu-khoan/">Xem chi tiết</a></div><div style="text-align:right;margin-top:8px"><button type="button" class="btn solid" style="padding:6px 16px">Đã hiểu</button></div>';
     d.querySelector('button').addEventListener('click', function () {
       try { localStorage.setItem(kh, '1'); } catch (e) {}
       d.remove(); try { goi('daDocThongBao', { hoSoId: h.hoSoId }).catch(function () {}); } catch (e) {}

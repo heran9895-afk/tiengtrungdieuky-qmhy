@@ -202,7 +202,7 @@
   // ================= THANH CUỐI TRANG (luôn hiện, giống header) =================
   var soDep = UNG_HO.soTK.replace(/(\d{4})(?=\d)/g, '$1 ');
   var footer =
-    '<div class="sf-end">© ' + new Date().getFullYear() + ' Tiếng Trung Diệu Kỳ · Giáo viên: ThS. Nguyễn Hà Nhiên<br><small>Dữ liệu học tập (kết quả làm bài, thời gian học) được dùng để theo dõi tiến độ, cải thiện bài giảng và có thể dùng cho nghiên cứu giáo dục.<br><a href="' + ROOT + 'dieu-khoan/">Điều khoản sử dụng và Chính sách bảo mật</a></small></div>' +
+    '<div class="sf-end">© ' + new Date().getFullYear() + ' Tiếng Trung Diệu Kỳ · Giáo viên: ThS. Nguyễn Hà Nhiên<br><small>Dữ liệu học tập (kết quả làm bài, thời gian học) được dùng để theo dõi tiến độ, cải thiện bài giảng; chỉ dùng cho nghiên cứu giáo dục khi bạn đồng ý.<br><a href="' + ROOT + 'dieu-khoan/">Điều khoản sử dụng và Chính sách bảo mật</a></small></div>' +
     '<footer class="sf"><div class="sf-in">' +
       '<a class="sf-brand" href="' + ROOT + 'index.html"><img src="' + ROOT + 'assets/img/logo.webp" alt="Logo 奇妙汉语">' +
         '<span class="sf-name"><b>奇妙汉语</b><small>Tiếng Trung Diệu Kỳ</small></span></a>' +
