@@ -17,8 +17,10 @@
   // Kiểu LƯỢT NHANH (Ôn tập từ vựng, Test đầu giờ): QM_BAI_TAP.nhanh = { soCau: 10, phut: 8 }; QM_BAI_TAP.chang = số chặng (Ôn tập).
   // Kho từ của bài trước (để lấy đáp án nhiễu trong phạm vi đã học) nạp qua QM_TEP.TRUOC.
   var NHANH = BAI && BAI.nhanh ? BAI.nhanh : null;
+  // Kiểu NHÚNG (trang 顶石中文, hoc-rieng.js): window.QM_LT_NHUNG = { cap, ma, nghe: có dùng dạng cần giọng đọc không, dinh: thanh ghim trên đầu }
+  var NHUNG = window.QM_LT_NHUNG || null, KHONG_NGHE = !!NHUNG && !NHUNG.nghe;
   if (!TV || !TD || !el) return;
-  var esc = TV.esc, CHANG = 20;
+  var esc = TV.esc, CHANG = window.QM_CHANG || 20;
   var CAP = TV.CAP;                                         // HSK 1 … 7-9, Mở rộng
   var SO_CAP = ['1', '2', '3'];                             // sơ cấp: mặc định hiện pinyin ở đề bài
   var ON_TM = -2, NGAU = -1;                                // giá trị ô Chặng cho Ôn thông minh / Ngẫu nhiên
@@ -124,7 +126,7 @@
     S.cap = c; S.pinyin = laKhoLoi(c) || c === 'BAI' || SO_CAP.indexOf(c) >= 0;
     el.querySelectorAll('.lt-cap button').forEach(function (b) { b.classList.toggle('on', b.dataset.cap === c); });
     khuBai.innerHTML = '<div class="tv-trong">Đang tải từ vựng…</div>'; khuTong.innerHTML = '';
-    if (!BAI) try { history.replaceState(null, '', c === 'KHO' ? '#tu-kho' : c === 'LOI' ? '#so-loi' : '#hsk' + c); } catch (e) {}
+    if (!BAI && !NHUNG) try { history.replaceState(null, '', c === 'KHO' ? '#tu-kho' : c === 'LOI' ? '#so-loi' : '#hsk' + c); } catch (e) {}
     var coTruoc = BAI && (window.QM_TEP || {}).TRUOC;
     var hsk = BAI ? ['1', '2', '3'].map(function (x) { return TV.taiCap(x).catch(function () { return []; }); }) : [];
     var tai = c === 'KHO' ? taiTuKho() : c === 'LOI' ? taiSoLoi() : Promise.all([TV.taiCap(c), coTruoc ? TV.taiCap('TRUOC').catch(function () { return []; }) : []].concat(hsk)).then(function (kq) {
@@ -670,7 +672,7 @@
     }
     if (ct && window.QM_NK) {                                // nhật ký từng câu (mọi chế độ, kể cả luyện riêng và lượt bỏ dở) — gửi về máy chủ tài khoản
       try {
-        if (!B.nk) B.nk = QM_NK.batDauLuot({ phan: BAI ? BAI.ma : (S.cap === 'LOI' ? 'thu-vien-so-loi' : S.cap === 'KHO' ? 'thu-vien-tu-kho' : 'thu-vien-hsk' + S.cap), bai: BAI ? (BAI.ten || '') + (BAI.tenLuot ? ' · ' + BAI.tenLuot : '') : (S.cap === 'KHO' ? 'Từ khó' : TV.tenCap(S.cap)),
+        if (!B.nk) B.nk = QM_NK.batDauLuot({ phan: BAI ? BAI.ma : NHUNG ? NHUNG.ma : (S.cap === 'LOI' ? 'thu-vien-so-loi' : S.cap === 'KHO' ? 'thu-vien-tu-kho' : 'thu-vien-hsk' + S.cap), bai: BAI ? (BAI.ten || '') + (BAI.tenLuot ? ' · ' + BAI.tenLuot : '') : (S.cap === 'KHO' ? 'Từ khó' : TV.tenCap(S.cap)),
           nhomBo: S.bo || 'tongHop' });
         QM_NK.cau(B.nk, { stt: B.ct.length, dang: ct.dang, maCau: w && w.ma ? w.ma : '', deBai: ct.cauHoi, dapAn: ct.dapAn, chon: ct.chon, dung: dung, nhom: nhomTu(w) });
       } catch (e) {}
@@ -689,14 +691,14 @@
   // Khung bài bị cuộn khuất thì đưa lên ngay dưới header (đủ chỗ thì giữ cả thanh điều khiển, màn nhỏ thì ưu tiên khung bài).
   // Header chung tự thu gọn khi cuộn nên căn lại thêm một lần sau khi header đổi chiều cao.
   function giuTrongManHinh() {
-    var hdr = document.querySelector('.sh-header');
+    var hdr = document.querySelector('.sh-header'), ghim = NHUNG && NHUNG.dinh ? document.querySelector(NHUNG.dinh) : null, them = ghim ? ghim.offsetHeight : 0;
     function day() {
-      var tren = hdr ? hdr.getBoundingClientRect().bottom : 0, duoi = khuatDuoi();
+      var tren = (hdr ? hdr.getBoundingClientRect().bottom : 0) + them, duoi = khuatDuoi();
       var moc = (khuBai.getBoundingClientRect().bottom - thanh.getBoundingClientRect().top) <= duoi - tren - 12 ? thanh : khuBai;
       var r = moc.getBoundingClientRect();
       if (Math.abs(r.top - tren - 8) > 12) window.scrollTo(0, Math.max(0, r.top + scrollY - tren - 8));
     }
-    var r = khuBai.getBoundingClientRect(), tren = hdr ? hdr.getBoundingClientRect().bottom : 0;
+    var r = khuBai.getBoundingClientRect(), tren = (hdr ? hdr.getBoundingClientRect().bottom : 0) + them;
     if (r.top < tren || r.bottom > khuatDuoi()) { day(); setTimeout(day, 380); }
   }
 
@@ -742,7 +744,7 @@
     gan.concat(cungDo, tron(hop)).some(function (x) { if (daCo[x.ma] || daCo[pyGon(x.py)]) return false; daCo[x.ma] = daCo[pyGon(x.py)] = 1; chon.push(x); return chon.length === 3; });
     return chon;
   }
-  function coAm(w) { return w.doc !== '-' && TV.coGiong(w.doc); }
+  function coAm(w) { return !KHONG_NGHE && w.doc !== '-' && TV.coGiong(w.doc); }
   function nutNghe(w) { return '<button type="button" class="tv-loa lt-nghe" data-doc="' + esc(w.doc || w.han) + '" aria-label="Nghe lại">' + TV.LOA + '</button>'; }
   var dA = function (k, html, dung) { return { k: k, html: html, dung: !!dung }; };   // một ô đáp án
   var hanO = function (x) { return '<span class="lt-dap-chu hanzi">' + esc(x.han) + '</span><span class="lt-dap-py">' + TV.pyHtml(x.py) + '</span>'; };
@@ -1008,7 +1010,7 @@
     bo:  { ten: 'Ghép bộ thủ', ico: '🀄' },
     go:  { ten: 'Gõ chữ Hán', ico: '⌨️' }
   };
-  var DANG_DS = ['tron', 'chu', 'nghe', 'py', 'ghep', 'cum', 'dien', 'xep', 'hoidap', 'bo', 'go'].filter(function (k) { return !(NHANH && k === 'go') && (BAI || ['cum', 'dich', 'hoidap'].indexOf(k) < 0); });   // lượt nhanh: tắt gõ chữ; cụm, theo nghĩa, hỏi đáp: chỉ bài học
+  var DANG_DS = ['tron', 'chu', 'nghe', 'py', 'ghep', 'cum', 'dien', 'xep', 'hoidap', 'bo', 'go'].filter(function (k) { return !(NHANH && k === 'go') && !(KHONG_NGHE && k === 'nghe') && (BAI || ['cum', 'dich', 'hoidap'].indexOf(k) < 0); });   // lượt nhanh: tắt gõ chữ; cụm, theo nghĩa, hỏi đáp: chỉ bài học
   var HD_TOI_DA = 8;                                         // Bài tập: mỗi lượt tối đa 8 cặp hỏi – đáp (bốc ngẫu nhiên, lượt sau đổi)
   var CAP_BO = ['1', '2', '3', 'KHO', 'LOI'];                       // Thư viện: Ghép bộ thủ chỉ áp dụng HSK 1–3 (và Từ khó)
   function coBo() { return BAI || CAP_BO.indexOf(S.cap) >= 0; }
@@ -1468,7 +1470,7 @@
   });
   // Bàn phím: 1–4 chọn đáp án · Enter kiểm tra / câu tiếp
   document.addEventListener('keydown', function (e) {
-    if (!B || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if (!B || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || (NHUNG && !el.offsetParent)) return;
     if (e.key === 'Enter') {
       var kt = khuBai.querySelector('.lt-xep-kt:not(:disabled)'), tp = khuBai.querySelector('.lt-tiep'), bk = khuBai.querySelector('.lt-bo-kt:not(:disabled)');
       if (tp) { e.preventDefault(); return tiep(); }
@@ -1484,7 +1486,9 @@
   document.addEventListener('qm-tien-do', demKho);
 
   var h = location.hash;
+  if (NHUNG) el.querySelector('.lt-cap').hidden = true;
   if (BAI) chonCap('BAI');
+  else if (NHUNG) chonCap(NHUNG.cap);
   else if (/^#tu-kho/.test(h)) chonCap('KHO');
   else if (/^#so-loi/.test(h)) chonCap('LOI');
   else { var c = (h.match(/hsk([\dMR-]+)/) || [])[1]; chonCap(CAP.indexOf(c) >= 0 ? c : '1'); }

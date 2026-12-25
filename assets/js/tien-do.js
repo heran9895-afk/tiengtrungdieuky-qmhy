@@ -47,7 +47,7 @@
       luu(null);
     },
     dsLoi: function () {                          // mục còn trong sổ, sai nhiều nhất lên đầu
-      return Object.keys(D.loi).filter(function (k) { return !D.loi[k].x; }).map(function (k) { var e = D.loi[k]; return Object.assign({ khoa: k }, e); })
+      return Object.keys(D.loi).filter(function (k) { return !D.loi[k].x && !/^DS/.test(D.loi[k].cap || ''); }).map(function (k) { var e = D.loi[k]; return Object.assign({ khoa: k }, e); })
         .sort(function (a, b) { return (b.n - a.n) || (b.t - a.t); });
     },
     laKho: function (ma) { return !!D.kho[ma]; },
@@ -55,7 +55,7 @@
       if (bat) D.kho[w.ma] = w.cap; else delete D.kho[w.ma];
       luu(w.ma);
     },
-    dsKho: function () { return Object.keys(D.kho).map(function (ma) { return { ma: ma, cap: D.kho[ma] }; }); },
+    dsKho: function () { return Object.keys(D.kho).filter(function (ma) { return !/^DS/.test(D.kho[ma]); }).map(function (ma) { return { ma: ma, cap: D.kho[ma] }; }); },
     // Đếm trạng thái của một danh sách từ
     dem: function (ds) {
       var r = { moi: 0, dang: 0, thuoc: 0 };

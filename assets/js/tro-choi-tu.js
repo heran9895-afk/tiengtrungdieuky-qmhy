@@ -12,7 +12,7 @@
    ========================================================= */
 (function () {
   var TV = window.QM_TV, esc = TV ? TV.esc : function (s) { return String(s); };
-  var CHANG = 20, TOI_DA_TV = 10;
+  var CHANG = window.QM_CHANG || 20, TOI_DA_TV = 10;
   function luu(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function doc(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }
   function chuan(r, cap) {   // dòng dữ liệu bài (khoá tiếng Việt) hoặc từ đã chuẩn hoá của QM_TV → một dạng chung

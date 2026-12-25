@@ -50,7 +50,7 @@
         var p = d.split('|').map(function (s) { return s.trim(); }); return { han: p[0], py: p[1] || '' };
       }).filter(function (c) { return c.han; }),
       cau: [[r['Câu 1'], r['Pinyin câu 1'], r['Nghĩa câu 1'], r['Đọc câu 1']], [r['Câu 2'], r['Pinyin câu 2'], r['Nghĩa câu 2'], r['Đọc câu 2']]]
-        .filter(function (c) { return c[0]; }).map(function (c) { return { han: c[0], py: c[1] || '', viet: c[2] || '', doc: c[3] || '' }; })
+        .concat(r._cau || []).filter(function (c) { return c[0]; }).map(function (c) { return { han: c[0], py: c[1] || '', viet: c[2] || '', doc: c[3] || '' }; })
     };
   }
 
@@ -162,7 +162,7 @@
     if (docThay === '-') return choCapNhat(to); return '<button type="button" class="tv-loa' + (to ? ' to' : '') + '" data-doc="' + esc(docThay || txt) + '" aria-label="Nghe phát âm">' + LOA + '</button>'; }
   // Bấm nút loa ở bất kỳ đâu trên trang
   document.addEventListener('click', function (e) {
-    var l = e.target.closest('.tv-loa'); if (l) { e.stopPropagation(); doc(l.dataset.doc, l); }
+    var l = e.target.closest('.tv-loa'); if (l && l.dataset.doc != null) { e.stopPropagation(); doc(l.dataset.doc, l); }
   }, true);
 
   // Máy có đọc được từ này không: file ghi âm thì luôn được; giọng máy thì cần giọng tiếng Trung

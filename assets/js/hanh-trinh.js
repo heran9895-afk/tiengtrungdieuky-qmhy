@@ -28,7 +28,7 @@
       S.dung += +x.d || 0; them(x.t, 1);
     });
     Object.keys(phan).forEach(function (k) { if (phan[k].tt === 'xong') S.phanXong++; them(phan[k].t, 3); });
-    Object.keys(loi).forEach(function (k) { if (!loi[k].x) S.loi++; });
+    Object.keys(loi).forEach(function (k) { if (!loi[k].x && !/^DS/.test(loi[k].cap || '')) S.loi++; });
     var may = doc('qm-ngay@' + id) || {}, khac = doc('qm-ngay-khac@' + id) || {}, tong = {}, moiCo = false;
     Object.keys(S.ngay).forEach(function (k) { if (!may[k]) { may[k] = S.ngay[k]; moiCo = true; } }); if (moiCo) ghi('qm-ngay@' + id, may);   // ngày suy ra từ bài cũ: giữ lại, học lại từ đó cũng không mất
     [may].concat(Object.keys(khac).map(function (m) { return khac[m]; })).forEach(function (o) { Object.keys(o).forEach(function (k) { tong[k] = Math.max(tong[k] || 0, o[k]); }); });

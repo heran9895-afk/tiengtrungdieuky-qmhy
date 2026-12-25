@@ -11,7 +11,7 @@
 (function () {
   const TV = window.QM_TV, goc = document.getElementById('noi-chu');
   if (!goc || !TV) return;
-  const esc = TV.esc, CHANG = 20;
+  const esc = TV.esc, CHANG = window.QM_CHANG || 20;
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const store = {
     get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
