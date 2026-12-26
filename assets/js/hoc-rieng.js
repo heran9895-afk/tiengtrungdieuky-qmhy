@@ -9,7 +9,7 @@ const SVG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><p
 
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const kho={doc(){for(const s of[localStorage,sessionStorage])try{const x=s.getItem(KK);if(x)return x}catch(e){}return''},ghi(x,lau){try{(lau?localStorage:sessionStorage).setItem(KK,x)}catch(e){}},xoa(){for(const s of[localStorage,sessionStorage])try{s.removeItem(KK)}catch(e){}}};
-const tai=f=>fetch(DL+f+'?v=20261226z7').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
+const tai=f=>fetch(DL+f+'?v=20261226z8').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
 async function giai_ma(f){const o=await tai(f),k=await crypto.subtle.importKey('raw',khoa,'AES-GCM',false,['decrypt']);return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(o.n)},k,b64(o.d))))}
 async function tao_khoa(mk){const o=await tai(MN),g=await crypto.subtle.importKey('raw',new TextEncoder().encode(mk.trim()),'PBKDF2',false,['deriveBits']);return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(o.s),iterations:o.i},g,256))}
 const dau=(k,t,s)=>`<div class="sec-head"><div class="sec-kicker">${k}</div><h1 class="sec-title">${t}</h1>${s?`<p class="sec-sub">${s}</p>`:''}<div class="sec-orn"><i></i><b></b><i></i></div></div>`;
@@ -140,8 +140,8 @@ function lamChay(dien,chonDe){const O2=$('#ltThem');O2.insertAdjacentHTML('after
  const so='一二三四五六七八九十';tabCon(O2,[...D.da.map((x,i)=>i<8?so[i]+'、'+(i==1?'成语填空':D.lam[i?i-1:0].t):x.t.replace(/怎么|爱读什么书/g,'')),'＋单项选择','＋回答问题','＋短文填空'])}
 function haiTab(t,K,ten){t.innerHTML=ten.map((x,i)=>`<button type="button" role="tab" data-i="${i}">${x}</button>`).join('');
  const chon=i=>{K.forEach((k,j)=>$(k).hidden=j!=i);[...t.children].forEach((b,j)=>{b.classList.toggle('on',j==i);b.setAttribute('aria-selected',j==i)})};t.onclick=e=>{const b=e.target.closest('button');if(b)chon(+b.dataset.i)};chon(0)}
-function chiaTab(dien,chonDe){const g=x=>x.t.replace(/：.*/,'');tabCon($('#tnTq'),D.tno.map(g));tabCon($('#dY'),D.Y);haiTab($('#tyTab'),['#tnTq','#dY'],['📚 Tổng quan về thành ngữ','🎯 Thành ngữ trong bài']);
- const f0=D.P.indexOf('复句概述');[...$('#dP').children].slice(f0).forEach(x=>$('#dF').append(x));$$('#dF>.card .so').forEach((x,i)=>i?x.textContent=i:x.remove());tabCon($('#dP'),D.P.slice(0,f0));tabCon($('#dF'),['复句是什么',...D.P.slice(f0+1).map((x,i)=>(i+1)+'. '+x)]);haiTab($('#mcTab'),['#dP','#dF'],['词语例释','复句讲解']);lamChay(dien,chonDe)}
+function chiaTab(dien,chonDe){const g=x=>x.t.replace(/：.*/,'');tabCon($('#dY'),D.Y);if(D.tno.length){tabCon($('#tnTq'),D.tno.map(g));haiTab($('#tyTab'),['#tnTq','#dY'],['📚 Tổng quan về thành ngữ','🎯 Thành ngữ trong bài'])}else{$('#tyTab').remove();$('#tnTq').remove()}
+ const f0=D.fj==null?D.P.indexOf('复句概述'):D.fj;[...$('#dP').children].slice(f0).forEach(x=>$('#dF').append(x));$$('#dF>.card .so').forEach((x,i)=>i?x.textContent=i:x.remove());tabCon($('#dP'),D.P.slice(0,f0));tabCon($('#dF'),[D.P[f0]=='复句概述'?'复句是什么':D.P[f0],...D.P.slice(f0+1).map((x,i)=>(i+1)+'. '+x)]);haiTab($('#mcTab'),['#dP','#dF'],['词语例释','复句讲解']);lamChay(dien,chonDe)}
 const idb=f=>new Promise((ok,hong)=>{const r=indexedDB.open('qm-hr-sach',1);r.onupgradeneeded=()=>r.result.createObjectStore('f');r.onerror=()=>hong(r.error);r.onsuccess=()=>{const t=r.result.transaction('f','readwrite'),q=f(t.objectStore('f'));t.oncomplete=()=>{ok(q.result);r.result.close()};t.onerror=t.onabort=()=>hong(t.error)}});
 let sach={};   // {q, tep, pdf}
 async function moPdf(tep){if(!window.pdfjsLib)await napJs('pdfjs/pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc=G+'assets/js/pdfjs/pdf.worker.min.js';
