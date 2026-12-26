@@ -101,7 +101,7 @@
         tu = tu.filter(opt.loc || function () { return true; });
         ctx = {
           tu: tu, muc: S.muc, MUC: opt.MUC[S.muc], game: game,
-          ten: (THU_VIEN ? TV.tenCap(S.cap) + ' · ' : '') + (n.tongHop && KB ? KB.ten() : n.ten),
+          ten: TV_CF.boChang ? TV.tenCap(S.cap) : (THU_VIEN ? TV.tenCap(S.cap) + ' · ' : '') + (n.tongHop && KB ? KB.ten() : n.ten),   // boChang: lượt bốc từ ngẫu nhiên, không ghi số chặng
           thuVien: THU_VIEN,
           khoa: function (k) { thanh.classList.toggle('khoa', !!k); oKb.classList.toggle('khoa', !!k); },
           bestKey: function () { return 'qmhy:' + opt.tro + '|' + (THU_VIEN ? 'tv-' + S.cap : (CF.phamVi || 'ct')) + '|' + S.nhom + (n.tongHop && KB ? KB.khoa() : '') + '|' + S.muc; },

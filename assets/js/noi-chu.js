@@ -383,7 +383,7 @@
     man.className = 'nc-man on mo';
     man.innerHTML = `<div class="nc-the">
       <div class="nc-the-ico">🀄</div>
-      <h3>Pikachu chữ Hán · ${esc(TV.tenCap(S.cap))} · Chặng ${S.chang + 1}</h3>
+      <h3>Pikachu chữ Hán · ${esc(TV.tenCap(S.cap))}${(window.QM_GTU_CF || {}).boChang ? '' : ' · Chặng ' + (S.chang + 1)}</h3>
       ${loi ? `<p class="nc-loi">${esc(loi)}</p>` : ''}
       <ul class="nc-luat">
         ${S.kieu === 'nghia' ? '<li>Nối ô <b>chữ Hán</b> với ô <b>nghĩa tiếng Việt</b> của nó.</li>' : '<li>Nối <b>hai chữ</b> ghép thành một <b>từ</b> (bấm theo thứ tự nào cũng được). Ghép ra từ đúng nhưng không thuộc bàn này thì không tính sai.</li>'}
