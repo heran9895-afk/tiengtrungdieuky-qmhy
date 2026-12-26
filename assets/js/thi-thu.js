@@ -388,6 +388,14 @@
     window.removeEventListener('beforeunload', canThoat);
     veMan(); veKetQua();
     if (window.QM_PHAN) QM_PHAN.danhDau('xong');              // nộp bài thi thử cũng tính là đã làm xong trang này
+    if (window.QM_NK) try {                                    // nhật ký từng câu: bảng Theo dõi lớp thấy được bài thi thử (gửi lúc nộp)
+      QM_NK.batDauLuot({ maLuot: S.ma, phan: 'thi-sbt-bai' + D.bai, bai: 'Thi thử trên máy · Bài ' + D.bai });
+      S.tat.forEach(function (y) {
+        var c = y.c, p = S.phan[y.i].p;
+        QM_NK.cau(S.ma, { stt: y.so, maCau: 'thi-' + p.loai + '/' + c.ma, dang: p.loai, deBai: c.loi ? c.loi.map(function (v) { return v.han; }).join(' ') : c.han + (c.hoi ? ' ★' + c.hoi.han : ''), dapAn: c.dap, chon: y.chon || '', dung: y.chon === c.dap });
+      });
+      QM_NK.xongLuot(S.ma, S.giay);
+    } catch (e) {}
     if (G) G.gui({ maLuot: S.ma, phan: 'thi-sbt-bai' + D.bai, hoTen: S.hoTen, lop: S.lop, batDau: S.batDau, giay: S.giay, soCau: 40,
       soDung: S.tat.filter(function (y) { return y.chon === y.c.dap; }).length,
       cau: S.tat.map(function (y) {

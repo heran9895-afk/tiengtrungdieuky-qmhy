@@ -246,6 +246,8 @@
   function tinhHs(h) { return !h.laGv && coLop(h) && (TQ.thu || !h.thu); }   // em ở Lớp mở (chưa có lớp thật) không tính thống kê
   function dsHsTQ() { return D.hocSinh.filter(function (h) { return tinhHs(h) && (!TQ.lop || (TQ.lop === '-' ? !h.maLop : trongLop(h, TQ.lop))); }); }
   function hoatCuoi(h) { var t = PT && PT.tg[h.hoSoId], x = HOAT[h.hoSoId] || 0; return Math.max(x, t && t.cuoi ? t.cuoi.c : 0); }
+  var NK_SUA = Date.parse('2026-12-26T23:30:00+07:00');   // trước mốc này nhật ký ghi thiếu câu (lỗi nhat-ky.js đã sửa 26/12/2026): lượt "dở" cũ không đáng tin
+  function luotCu(l) { return l.tt !== 'xong' && l.bd < NK_SUA; }
   function luotCua(id) { return PT ? PT.luot.filter(function (l) { return l.id === id; }) : []; }   // mới nhất trước
   function canQuanTam() {
     var bayGio = Date.now(), kq = [];
@@ -257,7 +259,7 @@
       else if (bayGio - hoat >= 7 * 864e5) { var n = Math.floor((bayGio - hoat) / 864e5); d += n >= 14 ? 3 : 2; ly.push(['xam', 'vắng ' + n + ' ngày']); }
       var lt = luotCua(id), xong = lt.filter(function (l) { return l.tt === 'xong' && l.sc >= 10; })[0];
       if (xong) { var pt = Math.round(xong.sd / xong.sc * 100); if (pt < 70) { d += pt < 50 ? 2 : 1; ly.push([pt < 50 ? 'do' : 'vang', 'lượt gần nhất ' + pt + '%']); } }
-      var bo = lt.filter(function (l) { return l.tt === 'dang' && bayGio - l.cn > 36e5 && bayGio - l.cn < 14 * 864e5; }).length;
+      var bo = lt.filter(function (l) { return l.tt === 'dang' && !luotCu(l) && bayGio - l.cn > 36e5 && bayGio - l.cn < 14 * 864e5; }).length;
       if (bo >= 3) { d += 1; ly.push(['vang', 'bỏ dở ' + bo + ' lượt']); }
       var T = PT && PT.tg[id];
       if (T && hoat >= bayGio - 7 * 864e5 && T.g7 < 300) { d += 1; ly.push(['vang', 'học rất ít (' + phut(T.g7) + '/tuần)']); }
@@ -412,9 +414,9 @@
     var thay = {}, ds = [];
     if (PT) PT.luot.forEach(function (l) { var h = HS[l.id]; if (!h || !tinhHs(h) || ds.length >= 12 || thay[l.id + '|' + l.ph]) return; thay[l.id + '|' + l.ph] = 1; ds.push({ h: h, l: l }); });
     if (ds.length) return '<ul class="gv-ds-gan">' + ds.map(function (x) {
-      var l = x.l, xong = l.tt === 'xong';
-      return '<li><span class="gv-dot ' + (xong ? 'xong' : 'dang') + '"></span><span><button type="button" class="gv-ten-hs" data-hs="' + esc(l.id) + '">' + esc(x.h.hoTen) + '</button> ' + (xong ? 'xong' : 'làm dở') + ' <i>' + esc(l.b || l.ph) + '</i>, ' +
-        l.sd + '/' + l.sc + ' đúng' + (xong ? '' : ' (chưa hết)') + '</span><small>' + truoc(l.cn) + '</small></li>'; }).join('') + '</ul>';
+      var l = x.l, xong = l.tt === 'xong', cu = luotCu(l) || (xong && l.bd < NK_SUA && l.sc < 10);
+      return '<li><span class="gv-dot ' + (xong ? 'xong' : 'dang') + '"></span><span><button type="button" class="gv-ten-hs" data-hs="' + esc(l.id) + '">' + esc(x.h.hoTen) + '</button> ' + (cu ? 'đã làm' : xong ? 'xong' : 'làm dở') + ' <i>' + esc(l.b || l.ph) + '</i>' +
+        (cu ? ' <small>(bấm tên em để xem điểm)</small>' : ', ' + l.sd + '/' + l.sc + ' đúng' + (xong ? '' : ' (chưa hết)')) + '</span><small>' + truoc(l.cn) + '</small></li>'; }).join('') + '</ul>';
     var gan = D.trangThai.filter(function (r) { return HS[r.hoSoId] && tinhHs(HS[r.hoSoId]); }).sort(function (a, b) { return b.t - a.t; }).slice(0, 12);
     return gan.length ? '<ul class="gv-ds-gan">' + gan.map(function (r) {
       return '<li><span class="gv-dot ' + (r.tt === 'xong' ? 'xong' : 'dang') + '"></span><span><button type="button" class="gv-ten-hs" data-hs="' + esc(r.hoSoId) + '">' + esc(HS[r.hoSoId].hoTen) + '</button> ' +
@@ -552,7 +554,7 @@
       '<p><b>Dạng hay sai:</b> ' + (sai || '—') + '</p>' +
       (lt.length ? '<table class="gv-bang gon"><thead><tr><th>Phần</th><th>Lúc</th><th>Đúng</th><th>Lần làm</th><th></th></tr></thead><tbody>' + lt.map(function (l) {
         return '<tr><td data-n="Phần">' + esc(l.b || l.ph) + (l.bo && l.bo !== 'tongHop' ? ' <small>(' + (l.bo === 'moRong' ? 'mở rộng' : 'chung') + ')</small>' : '') + '</td><td data-n="Lúc">' + ngayGio(l.cn) + '</td><td data-n="Đúng">' + l.sd + '/' + l.sc + '</td>' +
-          '<td data-n="Lần làm">' + l.lan + ' · ' + (ht[l.ht] || l.ht) + '</td><td>' + (tt[l.tt] || '') + '</td></tr>'; }).join('') + '</tbody></table>' : '<p class="gv-trong">Chưa có lượt làm nào trong nhật ký.</p>') +
+          '<td data-n="Lần làm">' + l.lan + ' · ' + (ht[l.ht] || l.ht) + '</td><td>' + (luotCu(l) ? '<small>ghi thiếu, xem Điểm các lượt làm</small>' : tt[l.tt] || '') + '</td></tr>'; }).join('') + '</tbody></table>' : '<p class="gv-trong">Chưa có lượt làm nào trong nhật ký.</p>') +
       '<p><label class="gv-tick"><input type="checkbox" class="gv-thu"' + (h.thu ? ' checked' : '') + '> Đây là tài khoản thử (không tính vào thống kê)</label></p>';
     o.querySelector('.gv-thu').addEventListener('change', function () {
       var v = this.checked; h.thu = v; bao(v ? 'Đã đánh dấu tài khoản thử' : 'Đã bỏ đánh dấu tài khoản thử');
@@ -723,7 +725,7 @@
     o.innerHTML = '<div class="gv-loc"><select class="gv-chon" name="tdtu">' + [['15', '15 phút gần nhất'], ['30', '30 phút gần nhất'], ['60', '1 giờ gần nhất'], ['120', '2 giờ gần nhất'], ['hnay', 'Từ 0 giờ hôm nay']].concat(TD.moc[ma] ? [['moc', 'Từ mốc ' + ngayGio(TD.moc[ma]).slice(0, 5)]] : []).map(function (x) {
         return '<option value="' + x[0] + '"' + ((TD.chon[ma] || (TD.moc[ma] ? 'moc' : '60')) === x[0] ? ' selected' : '') + '>Tính câu làm: ' + x[1] + '</option>'; }).join('') + '</select>' +
       '<button type="button" class="gv-nut nho" data-td="moc">⏱ Đặt mốc từ bây giờ</button><label class="gv-tick"><input type="checkbox" name="tdtd"' + (TD.tuDong[ma] ? ' checked' : '') + '> tự cập nhật 20 giây</label>' +
-      '<button type="button" class="gv-nut nho" data-td="lam">↻ Cập nhật</button></div><p class="gv-ghi">Chỉ tính các câu em <b>tự làm</b> trên máy mình (không tính buổi cô dạy bằng Phòng lớp). Máy em gửi số liệu về khoảng 25 giây một lần nên bảng chậm hơn thực tế chút ít.</p><div class="gv-td-bang"><p class="gv-cho">⏳ Đang tải…</p></div>';
+      '<button type="button" class="gv-nut nho" data-td="lam">↻ Cập nhật</button></div><p class="gv-ghi">Chỉ tính các câu em <b>tự làm</b> trên máy mình (không tính buổi cô dạy bằng Phòng lớp), cộng cả lượt làm lại và "Luyện lại câu sai". Không tính: xem thẻ từ, trò chơi, Khẩu ngữ, Luyện nghe. Máy em gửi số liệu về khoảng 25 giây một lần nên bảng chậm hơn thực tế chút ít.</p><div class="gv-td-bang"><p class="gv-cho">⏳ Đang tải…</p></div>';
     function ve1() {
       var kq = TD.data[ma], b = o.querySelector('.gv-td-bang'); if (!kq || !b) return;
       var bayGio = Date.now(), ds = kq.hs.slice().sort(function (a, c) { return (c.cuoi - a.cuoi) || a.hoTen.localeCompare(c.hoTen, 'vi'); });
