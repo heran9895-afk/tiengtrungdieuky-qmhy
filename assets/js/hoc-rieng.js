@@ -185,9 +185,13 @@ function mo(k,ds){if(!$('#nen').classList.contains('on'))truoc=document.activeEl
  if(t.gl)h+=`<div class="gn">${t.gl}</div>`;
  // cụm từ gộp một mục, phân biệt nguồn bằng màu; loa sáng khi kho đã có giọng, chưa có thì mờ
  const cu=[...(t.cs||[]).map(c=>[c[0],c[1],c[2],c[3]?'web':'sach']),...t.cum.filter(c=>!(t.cs||[]).some(x=>x[0]==c[0])).map(c=>[c[0],c[1],c[2]||'','web'])];
+ // cụm của 词语搭配, 语言点, 成语 cũng dồn hết vào đây, không tách khối riêng
+ for(const n of['dap','mau','tn'])if(t[n]&&t[n].sub)for(const x of t[n].sub.split('｜')){const c=x.replace('～',goc(k)),d=(D.X||{})[c]||['',''];if(!c)continue;const cu0=cu.find(y=>y[0]==c);if(cu0){cu0[1]=cu0[1]||d[0];cu0[2]=cu0[2]||d[1];cu0[3]='sach'}else cu.push([c,d[0],d[1],'sach'])}
+ const cauT=[...t.cau,...(t.dap?t.dap.vd:[]).filter(v=>!t.cau.some(c=>c[0]==v)).map(v=>[v,...((D.X||{})[v]||['','']),''])],gD=t.dap&&!t.gl?giai(t.dap):'';
+ if(gD)h+=`<div class="gn">${gD}</div>`;
  if(cu.length)h+=`<div class="tv-muc"><span class="tv-nhan">搭配 · Cụm từ</span><ul class="tv-cum">${cu.map(c=>`<li class="tv-mo-py cm ${c[3]}" tabindex="0">${loa('',c[0])}<span class="hanzi">${c[0]}</span><i>${c[1]}</i><em>${c[2]}</em></li>`).join('')}</ul></div>`;
- for(const[n,x]of[['mau',ZH?'语言点':'重点句型与词汇'],['dap','词语搭配'],['tn','成语']])if(t[n]){const o=t[n],g=giai(o);h+=`<div class="tv-muc"><span class="tv-nhan">${x}</span>${g&&!t.gl?`<div class="gn" style="margin:0 0 8px">${g}</div>`:''}${o.sub?cumVd(o,k):''}<ol class="tv-cau">${o.vd.map(v=>`<li>${cauVd(v,k)}</li>`).join('')}</ol></div>`}
- if(t.cau.length)h+=`<div class="tv-muc"><span class="tv-nhan">例句 · Câu ví dụ</span><ol class="tv-cau">${t.cau.map(c=>`<li>${loa(c[3],c[0])}<div class="tv-mo-py" tabindex="0"><div class="hanzi">${to(c[0],k)}</div><div class="tv-cau-py tv-py-an">${c[1]}</div><div class="tv-cau-viet tv-py-an">${c[2]}</div></div></li>`).join('')}</ol></div>`;
+ for(const[n,x]of[['mau',ZH?'语言点':'重点句型与词汇'],['tn','成语']])if(t[n]){const o=t[n],g=giai(o);h+=`<div class="tv-muc"><span class="tv-nhan">${x}</span>${g&&!t.gl?`<div class="gn" style="margin:0 0 8px">${g}</div>`:''}<ol class="tv-cau">${o.vd.map(v=>`<li>${cauVd(v,k)}</li>`).join('')}</ol></div>`}
+ if(cauT.length)h+=`<div class="tv-muc"><span class="tv-nhan">例句 · Câu ví dụ</span><ol class="tv-cau">${cauT.map(c=>`<li>${loa(c[3],c[0])}<div class="tv-mo-py" tabindex="0"><div class="hanzi">${to(c[0],k)}</div><div class="tv-cau-py tv-py-an">${c[1]}</div><div class="tv-cau-viet tv-py-an">${c[2]}</div></div></li>`).join('')}</ol></div>`;
  h+='<p class="tv-goi-y">👆 Bấm vào cụm từ, câu để xem phiên âm và nghĩa</p>';
  h+=`<div class="tv-dieu-huong"><button type="button" data-d="-1">‹ Từ trước</button><span>${vt+1} / ${dsHien.length}</span><button type="button" data-d="1">Từ sau ›</button></div>`;
  $('#the').innerHTML=h;sangLoa();$('#the').scrollTop=0;$('#nen').classList.add('on');$('.tv-x').focus({preventScroll:true})}
