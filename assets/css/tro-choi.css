@@ -1,3 +1,5 @@
+/* Nút, ô nhập mặc định dùng Arial; chữ đậm 800 thì Windows đổi sang Arial Black, thiếu chữ tiếng Việt có dấu nên nhảy phông. Cho theo phông web. */
+:where(button,input,select,textarea){font-family:inherit}
 /* =========================================================
    TRÒ CHƠI — Chơi vui, học thật · Tiếng Trung Diệu Kỳ
    Nhúng SAU style.css. Màu chính dùng token của style.css; màu bóng bay là màu trang trí riêng của trò.
