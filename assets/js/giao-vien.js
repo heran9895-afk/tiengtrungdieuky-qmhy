@@ -118,7 +118,7 @@
       return fetch(ROOT + c.ct + '/' + c.cap + '/index.html').then(function (r) { return r.text(); }).then(function (html) {
         var doc = new DOMParser().parseFromString(html, 'text/html'), ds = [];
         doc.querySelectorAll('a.card[href]').forEach(function (a) {
-          var slug = (a.getAttribute('href').match(/^([a-z0-9-]+)\/?$/) || [])[1]; if (!slug) return;   // mọi mục của cấp: bai-N, on-tap-1-5, tro-choi…
+          var slug = (a.getAttribute('href').match(/^([a-z0-9-]+)\/?$/) || [])[1]; if (!slug || (c.cap === 'hsk7-9' && /^(dingshi|zonghe)$/.test(slug))) return;   // mọi mục của cấp: bai-N, on-tap-1-5, tro-choi…
           var h3 = a.querySelector('h3'), tag = a.querySelector('.tag');
           ds.push({ slug: slug, laBai: /^bai-\d/.test(slug), tenNgan: (tag ? tag.textContent.trim() : slug), tieuDe: h3 ? h3.textContent.trim() : '' });
         });
@@ -161,7 +161,16 @@
           });
         }))).then(function () { c.bai = ds; return c; });
       }).catch(function () { c.bai = []; return c; });
-    }));
+    }).concat([['ds', '顶石中文'], ['zh', '综合教程']].map(function (b) {   // 26/12/2026: bộ sách HSK 7–9, cô mở từng bài cho lớp (khoá mục "hsk7-9/ds-1-1", xem sach-rieng.js)
+      return fetch(ROOT + 'data/sach-rieng/' + b[0] + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (m) {
+        var ds = [];
+        m.units.forEach(function (u) { u.bai.forEach(function (x) {
+          if (!x.co) return; var k = 'hsk7-9/' + b[0] + '-' + x.id;
+          ds.push({ slug: b[0] + '-' + x.id, khoa: k, ct: 'chuong-trinh-hsk', cap: 'sach-' + b[0], phan: [], tenNgan: 'Bài ' + x.id.replace('-', '.'), tieuDe: x.ten, ten: b[1] + ' · Bài ' + x.id.replace('-', '.'), tenDai: x.ten, moSan: !!x.mo });
+        }); });
+        return { ct: 'chuong-trinh-hsk', cap: 'sach-' + b[0], ten: 'HSK 7–9 · ' + b[1], sach: true, bai: ds };
+      }).catch(function () { return { ct: 'chuong-trinh-hsk', cap: 'sach-' + b[0], ten: b[1], sach: true, bai: [] }; });
+    })));
   }
 
   // ---------------- chỉ mục ----------------
@@ -676,15 +685,15 @@
   }
   function moBaiLop(l) {                       // tab Mở bài
     var mo = D.moBai.filter(function (m) { return m.maLop === l.maLop; }).map(function (m) { return m.bai; });
-    return CAT.map(function (c) {
+    return CAT.filter(function (c) { return c.bai.length && !(c.sach && l.ao); }).map(function (c) {
       return '<div class="gv-mb-cap"><div class="gv-mb-cap-dau"><b>' + esc(c.ten) + '</b><span><button type="button" class="gv-lk" data-l="mo-het" data-cap="' + esc(c.ct + '/' + c.cap) + '">Mở cả cấp</button> · <button type="button" class="gv-lk" data-l="khoa-het" data-cap="' + esc(c.ct + '/' + c.cap) + '">Khoá cả cấp</button></span></div>' +
         '<div class="gv-mb-ds">' + c.bai.map(function (b) {
           if (b.laKt) return '<div class="gv-cong tu-do" title="Bài kiểm tra không mở / khoá: học sinh chỉ thấy khi cô giao (tab 📋 Giao bài)"><span class="gv-cong-nut"></span><span><b>' + esc(b.tenNgan) + '</b><small>📝 Hiện khi cô giao bài</small></span></div>';
-          if (moTuDo(b.khoa)) return '<div class="gv-cong on tu-do" title="Mở cho mọi người, kể cả chưa đăng nhập"><span class="gv-cong-nut"></span><span><b>' + esc(b.tenNgan) + '</b><small>🌐 Mở cho mọi người</small></span></div>';
+          if (b.moSan || moTuDo(b.khoa)) return '<div class="gv-cong on tu-do" title="Mở cho mọi người, kể cả chưa đăng nhập"><span class="gv-cong-nut"></span><span><b>' + esc(b.tenNgan) + '</b><small>🌐 Mở cho mọi người</small></span></div>';
           var on = mo.indexOf(b.khoa) >= 0;
           return '<label class="gv-cong' + (on ? ' on' : '') + '"><input type="checkbox" data-bai="' + esc(b.khoa) + '"' + (on ? ' checked' : '') + '><span class="gv-cong-nut"></span><span><b>' + esc(b.tenNgan) + '</b><small>' + esc(b.tieuDe) + '</small></span></label>';
         }).join('') + '</div></div>';
-    }).join('') + '<p class="gv-trong">Bật là mở ngay cho lớp (học sinh thấy sau tối đa vài phút, hoặc khi tải lại trang). Giao bài thuộc bài chưa mở thì bài đó tự mở. Thư viện, Nhập môn và mục 🌐 luôn mở cho mọi người; mục khác chỉ học viên lớp được mở mới vào được.</p>';
+    }).join('') + '<p class="gv-trong">Bật là mở ngay cho lớp (học sinh thấy sau tối đa vài phút, hoặc khi tải lại trang). Giao bài thuộc bài chưa mở thì bài đó tự mở. Thư viện, Nhập môn và mục 🌐 luôn mở cho mọi người; mục khác chỉ học viên lớp được mở mới vào được. Hai bộ sách HSK 7–9 chỉ mở cho lớp có mã, không mở được ở Lớp mở.</p>';
   }
   function quanLyLop(l) {                      // tab Quản lý
     if (l.ao) return '<p class="gv-trong">🌐 <b>Lớp mở</b> gồm mọi tài khoản <b>chưa có mã lớp thật</b> (tự học, khách học ké, học sinh của giáo viên khác). Không cần thêm em vào đây: em đăng nhập là tự vào.</p><ul class="gv-ds-chu-y"><li>Số liệu của lớp này <b>không tính</b> vào Tổng quan, Câu hay sai, Dạng bài hay sai.</li><li>Em xem được các bài cô bật ở tab 📖 Mở bài (không bật thì chỉ thấy phần mở cho mọi người).</li><li>Cô xem em đang làm bao nhiêu câu ở tab 📡 Theo dõi.</li><li>Muốn đưa em vào lớp chính thức: mở hồ sơ em → chọn lớp hoặc ➕ Thêm học sinh ở lớp đó.</li></ul>';
@@ -782,7 +791,7 @@
       luuNen('gvLuuLop', { maLop: ma, dong: dong }, 'Đóng / mở lớp').catch(function () {});
     } else if (n.dataset.l === 'mo-het' || n.dataset.l === 'khoa-het') {
       var c = CAT.filter(function (c) { return c.ct + '/' + c.cap === n.dataset.cap; })[0];
-      guiMoBai(ma, c.bai.filter(function (b) { return !moTuDo(b.khoa) && !b.laKt; }).map(function (b) { return b.khoa; }), n.dataset.l === 'mo-het');
+      guiMoBai(ma, c.bai.filter(function (b) { return !b.moSan && !moTuDo(b.khoa) && !b.laKt; }).map(function (b) { return b.khoa; }), n.dataset.l === 'mo-het');
     }
   }
   function doiMoBai(e) {
@@ -953,7 +962,7 @@
           return '<label class="gv-o-chon"><input type="checkbox" data-lop="' + esc(l.maLop) + '"' + (CHON.lop[l.maLop] ? ' checked' : '') + '><span><b>' + esc(l.tenLop) + '</b><small>' + hsTrongLop(l.maLop).length + ' học sinh</small></span></label>';
         }).join('') + '</div>' : '<p class="gv-trong">Chưa có lớp. <button type="button" class="gv-lk" data-di="lop">Tạo lớp</button> trước nhé.</p>') + '</div>' +
         '<div class="gv-the"><h3><span class="gv-buoc">2</span> Chọn bài</h3>' +
-          '<div class="gv-loc"><select class="gv-chon gv-cap">' + CAT.map(function (c) { var v = c.ct + '/' + c.cap; return '<option value="' + esc(v) + '"' + (v === CHON.cap ? ' selected' : '') + '>' + esc(c.ten) + '</option>'; }).join('') + '</select></div>' +
+          '<div class="gv-loc"><select class="gv-chon gv-cap">' + CAT.filter(function (c) { return c.bai.length && !c.sach; }).map(function (c) { var v = c.ct + '/' + c.cap; return '<option value="' + esc(v) + '"' + (v === CHON.cap ? ' selected' : '') + '>' + esc(c.ten) + '</option>'; }).join('') + '</select></div>' +
           '<div class="gv-ds-bai"></div></div>' +
       '</div>' +
       '<div class="gv-giao-phai"><div class="gv-the gv-dinh"><h3><span class="gv-buoc">3</span> Thời gian</h3>' +

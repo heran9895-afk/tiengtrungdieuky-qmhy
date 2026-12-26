@@ -1,31 +1,29 @@
-/* TRÒ CHƠI CHO TRANG 顶石中文 (26/12/2026): tro-choi.html#<bài>/<trò>, hoặc #th:<từ bài>:<đến bài>/<trò> = Tổng hợp (mỗi lượt bốc ngẫu nhiên từ của các bài đã chọn). Giải mã từ của bài bằng khoá đã nhớ lúc nhập mã (hoc-rieng.js),
-   rồi chạy đúng các trò chơi cá nhân của Kho từ vựng 9 cấp. Chưa nhập mã thì về trang bài. Chỉ phát giọng đã thu, không dùng giọng máy. */
+/* TRÒ CHƠI CHO TRANG 顶石中文 (26/12/2026): tro-choi.html#<bài>/<trò>, hoặc #th:<từ bài>:<đến bài>/<trò> = Tổng hợp (mỗi lượt bốc ngẫu nhiên từ của các bài đã chọn). Quyền xem bài theo sach-rieng.js,
+   chạy đúng các trò chơi cá nhân của Kho từ vựng 9 cấp. Bài chưa được mở thì về trang bài. Chỉ phát giọng đã thu, không dùng giọng máy. */
 (async function(){'use strict';
 const B=Object.assign({tep:'',ten:'顶石中文',ds:'DS',kn:'qm-hr-choi',kc:'qm-hr-choi-bai'},window.QM_BO);
-const G=document.currentScript.src.replace(/assets\/js\/.*$/,''),O=document.getElementById('hc'),KK='qm-hr-khoa',KN=B.kn;
+const G=document.currentScript.src.replace(/assets\/js\/.*$/,''),O=document.getElementById('hc'),KN=B.kn;
 const TRO={'noi-chu':['🀄','Pikachu chữ Hán','连连看','Nối các cặp ô trước khi hết giờ.',['noi-chu.js?v=20261226h']],'chem-chu':['🍉','Chém chữ Hán','切汉字','Nhìn nghĩa tiếng Việt, vuốt chém quả mang chữ Hán đúng.',['chem-chu.js?v=20261213c']],
  'go-chu':['⌨️','Gõ chữ rơi','打字雨','Chữ Hán rơi xuống, gõ pinyin để bắn trước khi chữ chạm đất.',['tro-choi-tu.js?v=20261226h','go-chu.js?v=20261213a']],'ran-chu':['🐍','Rắn săn chữ','贪吃蛇','Đọc nghĩa, điều khiển rắn ăn lần lượt đúng thứ tự các chữ của từ.',['tro-choi-tu.js?v=20261226h','ran-chu.js?v=20261226d']],
  'mot-net':['✍️','Một nét thành từ','一笔连词','Kéo một đường qua các ô để nối thành từ 3 chữ trở lên.',['tro-choi-tu.js?v=20261226h','mot-net.js?v=20261226d']]};
-const doc=(k)=>{for(const s of[localStorage,sessionStorage])try{const x=s.getItem(k);if(x)return x}catch(e){}return''},b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 let h=location.hash.slice(1);try{h=h||sessionStorage.getItem(KN)||'';sessionStorage.setItem(KN,h)}catch(e){}   // trò chơi đổi địa chỉ trang (bỏ phần #): nhớ lại để tải lại trang vẫn đúng trò
-const[bai,tro]=h.split('/'),khoa=doc(KK),th=/^th:(\d-\d+):(\d-\d+)$/.exec(bai),KB=B.kc;
+const[bai,tro]=h.split('/'),th=/^th:(\d-\d+):(\d-\d+)$/.exec(bai),KB=B.kc;
 addEventListener('hashchange',()=>location.reload());
-if(!khoa||!TRO[tro]||!th&&!/^\d-\d+$/.test(bai))return location.replace('./');
+if(!TRO[tro]||!th&&!/^\d-\d+$/.test(bai))return location.replace('./');
 const js=f=>new Promise((ok,hong)=>{const x=document.createElement('script');x.src=G+'assets/js/'+f;x.onload=ok;x.onerror=hong;document.head.appendChild(x)});
 let L,ML,chuyen='';
-const lay=async f=>{const o=await fetch(G+'data/hoc-rieng/'+B.tep+f+'.json?v=20261226zb').then(r=>{if(!r.ok)throw 0;return r.json()}),k=await crypto.subtle.importKey('raw',b64(khoa),'AES-GCM',false,['decrypt']);
- return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(o.n)},k,b64(o.d))))};
 const so=x=>x.replace('-','.'),tron=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 let BAI;
-try{let d;[ML,d]=await Promise.all([lay('muc-luc'),lay(th?'choi':bai)]);BAI=ML.units.flatMap(u=>u.bai).filter(b=>b.co).map(b=>b.id);
- if(!th)L=d.LT;else{let i=BAI.indexOf(th[1]),j=BAI.indexOf(th[2]);if(i<0||j<i)return location.replace('./');
-  const D={};d.D.forEach(r=>D[r['Chữ Hán']]=r);const ds=tron([...new Set(BAI.slice(i,j+1).flatMap(b=>d.bai[b]))]);
+try{ML=await QM_SACH.khoi(B.ds.toLowerCase());const DS=ML.units.flatMap(u=>u.bai).filter(b=>b.xem);BAI=DS.map(b=>b.id);
+ if(!th){const b=DS.find(b=>b.id==bai);if(!b)return location.replace('./#'+bai);L=(await QM_SACH.bai(b)).LT}
+ else{let i=BAI.indexOf(th[1]),j=BAI.indexOf(th[2]);if(i<0||j<i)return location.replace('./');
+  const D={},C={P:{},MEAN:{},TRANH:{}};(await Promise.all(DS.slice(i,j+1).map(b=>QM_SACH.bai(b,'-c')))).forEach(d=>{d.tu.forEach(r=>D[r['Chữ Hán']]=D[r['Chữ Hán']]||r);for(const k in C)Object.assign(C[k],d.chem[k])});const ds=tron(Object.keys(D));
   L={cap:B.ds+'-'+th[1]+'-'+th[2],ten:'Tổng hợp '+(i==j?'Bài '+so(th[1]):'Bài '+so(th[1])+' – '+so(th[2])),chang:20,tu:ds.map(w=>D[w])};
-  const P={},MEAN={},TRANH={};ds.filter(w=>d.chem.P[w]).slice(0,20).forEach(w=>{P[w]=d.chem.P[w];MEAN[w]=d.chem.MEAN[w];TRANH[w]=d.chem.TRANH[w]||[]});L.chem=[{chem:{P,CONF:{},MEAN,TRANH}}]}}
-catch(e){if(e&&e.name=='OperationError')return location.replace('./');O.innerHTML='<p style="text-align:center">Chưa tải được, kiểm tra mạng rồi tải lại trang nhé.</p>';return}
+  const P={},MEAN={},TRANH={};ds.filter(w=>C.P[w]).slice(0,20).forEach(w=>{P[w]=C.P[w];MEAN[w]=C.MEAN[w];TRANH[w]=C.TRANH[w]||[]});L.chem=[{chem:{P,CONF:{},MEAN,TRANH}}]}}
+catch(e){O.innerHTML='<p style="text-align:center">Chưa tải được, kiểm tra mạng rồi tải lại trang nhé.</p>';return}
 try{localStorage.setItem(KB,JSON.stringify(Object.assign(JSON.parse(localStorage.getItem(KB)||'{}'),th?{th:bai}:{bai})))}catch(e){}
 const nho=(k,m)=>{try{return JSON.parse(localStorage.getItem(KB)||'{}')[k]||m}catch(e){return m}};
-const chonBai=(dang)=>ML.units.map((u,i)=>!u.bai.some(b=>b.co)?'':`<optgroup label="${i+1}. ${u.vi}">${u.bai.filter(b=>b.co).map(b=>`<option value="${b.id}"${b.id==dang?' selected':''}>Bài ${so(b.id)} · ${b.ten.replace(/<[^>]+>/g,'')}</option>`).join('')}</optgroup>`).join('');
+const chonBai=(dang)=>ML.units.map((u,i)=>!u.bai.some(b=>b.xem)?'':`<optgroup label="${i+1}. ${u.vi}">${u.bai.filter(b=>b.xem).map(b=>`<option value="${b.id}"${b.id==dang?' selected':''}>Bài ${so(b.id)} · ${b.ten.replace(/<[^>]+>/g,'')}</option>`).join('')}</optgroup>`).join('');
 const oChon=(ma,nhan,trong)=>`<label class="lt-o"><span class="lt-o-nhan">${nhan}</span><select id="${ma}" aria-label="${nhan}">${trong}</select></label>`;
 const thanhBai=`<div class="ds-che"${BAI.length<2?' hidden style="display:none"':''} role="group" aria-label="Chế độ chơi"><button type="button" data-c="bai"${th?'':' class="on"'} aria-pressed="${!th}">📖 Từng bài</button><button type="button" data-c="th"${th?' class="on"':''} aria-pressed="${!!th}">🎲 Tổng hợp</button></div><div class="ds-chon${th?' th':''}">${th?oChon('dsTu','Từ bài',chonBai(th[1]))+oChon('dsDen','Đến bài',chonBai(th[2]))+'<button type="button" class="ds-boc" id="dsBoc">🔀 Bốc từ khác</button>':oChon('dsBai','Bài',chonBai(bai))}</div>`;
 const[ico,ten,zh,mo,tep]=TRO[tro];document.title=ten+' · '+L.ten+' · Tiếng Trung Diệu Kỳ';
