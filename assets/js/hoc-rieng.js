@@ -9,7 +9,7 @@ const SVG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><p
 
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const kho={doc(){for(const s of[localStorage,sessionStorage])try{const x=s.getItem(KK);if(x)return x}catch(e){}return''},ghi(x,lau){try{(lau?localStorage:sessionStorage).setItem(KK,x)}catch(e){}},xoa(){for(const s of[localStorage,sessionStorage])try{s.removeItem(KK)}catch(e){}}};
-const tai=f=>fetch(DL+f+'?v=20261226z1').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
+const tai=f=>fetch(DL+f+'?v=20261226z2').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
 async function giai_ma(f){const o=await tai(f),k=await crypto.subtle.importKey('raw',khoa,'AES-GCM',false,['decrypt']);return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(o.n)},k,b64(o.d))))}
 async function tao_khoa(mk){const o=await tai(MN),g=await crypto.subtle.importKey('raw',new TextEncoder().encode(mk.trim()),'PBKDF2',false,['deriveBits']);return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(o.s),iterations:o.i},g,256))}
 const dau=(k,t,s)=>`<div class="sec-head"><div class="sec-kicker">${k}</div><h1 class="sec-title">${t}</h1>${s?`<p class="sec-sub">${s}</p>`:''}<div class="sec-orn"><i></i><b></b><i></i></div></div>`;
@@ -177,10 +177,11 @@ const giai=o=>{const i=o.t.indexOf('：');return i>0?o.t.slice(i+1):''};
 function mo(k,ds){if(!$('#nen').classList.contains('on'))truoc=document.activeElement;if(ds)dsHien=ds;vt=dsHien.indexOf(k);const t=T[k];
  let h=`<button type="button" class="tv-x" aria-label="Đóng">✕</button><div class="tv-dau"><div class="tv-dau-chu"><div class="tv-ct-han hanzi ${k.length>6?'rat':k.length>3?'dai':''}">${k}</div>${loa(t.am,goc(k),1)}</div><div class="tv-dau-tt">${t.py?`<div class="tv-ct-py">${t.py}</div>`:''}<div class="tv-ct-nghia">${t.vi}</div><div class="tv-the-tag">${t.pos?`<span class="tag">${t.pos}</span>`:''}${t.hv?`<span class="tag gold">Hán Việt: ${t.hv}</span>`:''}</div></div></div>`;
  if(t.gl)h+=`<div class="gn">${t.gl}</div>`;
- if(t.cs&&t.cs.length)h+=`<div class="tv-muc"><span class="tv-nhan">搭配 · Cụm từ</span><ul class="tv-cum">${t.cs.map(c=>`<li class="tv-mo-py cm ${c[3]?'web':'sach'}" tabindex="0"><span class="hanzi">${c[0]}</span><i>${c[1]}</i><em>${c[2]}</em></li>`).join('')}</ul></div>`;
+ // cụm từ gộp một mục, phân biệt nguồn bằng màu; loa sáng khi kho đã có giọng, chưa có thì mờ
+ const cu=[...(t.cs||[]).map(c=>[c[0],c[1],c[2],c[3]?'web':'sach']),...t.cum.filter(c=>!(t.cs||[]).some(x=>x[0]==c[0])).map(c=>[c[0],c[1],c[2]||'','web'])];
+ if(cu.length)h+=`<div class="tv-muc"><span class="tv-nhan">搭配 · Cụm từ</span><ul class="tv-cum">${cu.map(c=>`<li class="tv-mo-py cm ${c[3]}" tabindex="0">${loa('',c[0])}<span class="hanzi">${c[0]}</span><i>${c[1]}</i><em>${c[2]}</em></li>`).join('')}</ul></div>`;
  for(const[n,x]of[['mau',ZH?'语言点':'重点句型与词汇'],['dap','词语搭配'],['tn','成语']])if(t[n]){const o=t[n],g=giai(o);h+=`<div class="tv-muc"><span class="tv-nhan">${x}</span>${g&&!t.gl?`<div class="gn" style="margin:0 0 8px">${g}</div>`:''}${o.sub?cumVd(o,k):''}<ol class="tv-cau">${o.vd.map(v=>`<li>${cauVd(v,k)}</li>`).join('')}</ol></div>`}
- if(t.cum.length)h+=`<div class="tv-muc"><span class="tv-nhan">Cụm từ · Kho từ vựng</span><ul class="tv-cum">${t.cum.map(c=>`<li class="tv-mo-py cm" tabindex="0"><span class="hanzi">${c[0]}</span><i>${c[1]}</i></li>`).join('')}</ul></div>`;
- if(t.cau.length)h+=`<div class="tv-muc"><span class="tv-nhan">Câu ví dụ${D.tom&&!t.ma?'':' · Kho từ vựng'}</span><ol class="tv-cau">${t.cau.map(c=>`<li>${loa(c[3],c[0])}<div class="tv-mo-py" tabindex="0"><div class="hanzi">${to(c[0],k)}</div><div class="tv-cau-py tv-py-an">${c[1]}</div><div class="tv-cau-viet tv-py-an">${c[2]}</div></div></li>`).join('')}</ol></div>`;
+ if(t.cau.length)h+=`<div class="tv-muc"><span class="tv-nhan">例句 · Câu ví dụ</span><ol class="tv-cau">${t.cau.map(c=>`<li>${loa(c[3],c[0])}<div class="tv-mo-py" tabindex="0"><div class="hanzi">${to(c[0],k)}</div><div class="tv-cau-py tv-py-an">${c[1]}</div><div class="tv-cau-viet tv-py-an">${c[2]}</div></div></li>`).join('')}</ol></div>`;
  h+='<p class="tv-goi-y">👆 Bấm vào cụm từ, câu để xem phiên âm và nghĩa</p>';
  h+=`<div class="tv-dieu-huong"><button type="button" data-d="-1">‹ Từ trước</button><span>${vt+1} / ${dsHien.length}</span><button type="button" data-d="1">Từ sau ›</button></div>`;
  $('#the').innerHTML=h;sangLoa();$('#the').scrollTop=0;$('#nen').classList.add('on');$('.tv-x').focus({preventScroll:true})}
