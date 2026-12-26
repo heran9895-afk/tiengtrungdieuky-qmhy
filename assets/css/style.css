@@ -19,6 +19,8 @@
   --font-kai:'KaiTi','楷体','STKaiti','Kaiti SC','LXGW WenKai',serif;
   }
 *{box-sizing:border-box}
+/* Nút, ô nhập mặc định dùng Arial; chữ đậm 800 thì Windows đổi sang Arial Black, thiếu chữ tiếng Việt có dấu nên nhảy phông. Cho theo phông web. */
+:where(button,input,select,textarea){font-family:inherit}
 body{margin:0;background:var(--surface-2);color:var(--ink);font-family:var(--font-ui);font-weight:600}
 .hanzi{font-family:var(--font-cn);font-weight:700}
 a{color:var(--brand)}

@@ -2,7 +2,7 @@
    MỘT NÉT THÀNH TỪ 一笔连词 · Tiếng Trung Diệu Kỳ (13/12/2026)
    Bàn ô vuông, mỗi ô một chữ; các từ 3 chữ trở lên được giấu thành những đường uốn khúc (chỉ đi ngang / dọc)
    phủ KÍN cả bàn, không có ô thừa. Kéo một đường qua các ô theo đúng thứ tự chữ để nối thành từ.
-   Gợi ý bên cạnh: nghĩa tiếng Việt (+ pinyin ở mức Dễ) và số chữ. Kéo đúng chữ của một từ nhưng khác chỗ giấu
+   Gợi ý bên cạnh: nghĩa tiếng Việt và số chữ. Kéo đúng chữ của một từ nhưng khác chỗ giấu
    thì không tính sai (báo "từ này nằm ở chỗ khác"). Hết giờ thì hiện các từ còn lại.
    Thư viện: chặng = 10 từ dài của cấp; Chương trình 3.0: chỉ có Tổng hợp (mỗi bài quá ít từ dài).
    Khung chung: tro-choi-tu.js (QM_GTU).
@@ -12,14 +12,13 @@
   if (!goc || !window.QM_GTU) return;
   const U = QM_GTU, esc = U.esc, am = U.am, pyH = U.py, nghiaNgan = U.nghiaNgan;
   const MUC = {
-    de: { ten: 'Dễ', giay: 300, py: true, goiY: 4 },
+    de: { ten: 'Dễ', giay: 300, goiY: 4 },
     tb: { ten: 'Trung bình', giay: 240, goiY: 3 },
     kho: { ten: 'Khó', giay: 150, goiY: 1 }
   };
   const laTuDai = w => /^[㐀-鿿]{3,7}$/.test(w.han || '');
   const HUONG = [[0, 1], [1, 0], [0, -1], [-1, 0]];
 
-  if ((window.QM_GTU_CF || {}).anPy) MUC.de.py = false;   // trang Học riêng HSK 7–9: đề chỉ cho nghĩa, không hiện pinyin (cô chốt 26/12/2026)
   U({ el: goc, tro: 'mot-net', ten: 'Một nét thành từ', MUC, loc: laTuDai, locTruoc: true, chang: 10, chiTongHop: true, man: manDau });
 
   /* ----- Dựng bàn: chọn nhóm từ có tổng số chữ vừa một hình chữ nhật, rồi chia bàn thành các đường ----- */
@@ -116,7 +115,7 @@
             <ul class="nc-luat">
               <li>Các từ được giấu thành những <b>đường liền</b> (đi ngang hoặc dọc, có thể uốn khúc) phủ kín cả bàn.</li>
               <li>Nhìn gợi ý nghĩa, <b>kéo một nét</b> qua các ô theo đúng thứ tự chữ để nối thành từ.</li>
-              <li>${m.giay / 60} phút · ${m.goiY} lượt 💡 gợi ý chữ đầu${m.py ? ' · gợi ý có pinyin' : ''}. Tìm hết từ được cộng 1 điểm cho mỗi giây còn lại.</li>
+              <li>${m.giay / 60} phút · ${m.goiY} lượt 💡 gợi ý chữ đầu. Tìm hết từ được cộng 1 điểm cho mỗi giây còn lại.</li>
             </ul>
             ${ctx.oNhap()}
             ${kl ? `<p class="nc-kl">🏆 Kỷ lục trên máy này: <b>${kl}</b> điểm</p>` : ''}
@@ -167,7 +166,7 @@
     ul.innerHTML = X.ban.duong.map((d, k) => {
       const xong = X.tim.has(k);
       return `<li class="${xong ? 'xong' : ''}" data-k="${k}"><span class="mn-so">${d.w.han.length} chữ</span>
-        ${xong ? `<b class="hanzi">${esc(d.w.han)}</b> <span class="mn-py">${pyH(d.w.py)}</span><br>` : (X.m.py ? `<span class="mn-py">${pyH(d.w.py)}</span><br>` : '')}
+        ${xong ? `<b class="hanzi">${esc(d.w.han)}</b> <span class="mn-py">${pyH(d.w.py)}</span><br>` : ''}
         <span class="mn-nghia">${esc(nghiaNgan(d.w.nghia))}</span></li>`;
     }).join('');
   }

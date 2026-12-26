@@ -4,8 +4,8 @@
 const B=Object.assign({tep:'',ten:'顶石中文',ds:'DS',kn:'qm-hr-choi',kc:'qm-hr-choi-bai'},window.QM_BO);
 const G=document.currentScript.src.replace(/assets\/js\/.*$/,''),O=document.getElementById('hc'),KK='qm-hr-khoa',KN=B.kn;
 const TRO={'noi-chu':['🀄','Pikachu chữ Hán','连连看','Nối các cặp ô trước khi hết giờ.',['noi-chu.js?v=20261226h']],'chem-chu':['🍉','Chém chữ Hán','切汉字','Nhìn nghĩa tiếng Việt, vuốt chém quả mang chữ Hán đúng.',['chem-chu.js?v=20261213c']],
- 'go-chu':['⌨️','Gõ chữ rơi','打字雨','Chữ Hán rơi xuống, gõ pinyin để bắn trước khi chữ chạm đất.',['tro-choi-tu.js?v=20261226h','go-chu.js?v=20261213a']],'ran-chu':['🐍','Rắn săn chữ','贪吃蛇','Đọc nghĩa, điều khiển rắn ăn lần lượt đúng thứ tự các chữ của từ.',['tro-choi-tu.js?v=20261226h','ran-chu.js?v=20261226c']],
- 'mot-net':['✍️','Một nét thành từ','一笔连词','Kéo một đường qua các ô để nối thành từ 3 chữ trở lên.',['tro-choi-tu.js?v=20261226h','mot-net.js?v=20261226c']]};
+ 'go-chu':['⌨️','Gõ chữ rơi','打字雨','Chữ Hán rơi xuống, gõ pinyin để bắn trước khi chữ chạm đất.',['tro-choi-tu.js?v=20261226h','go-chu.js?v=20261213a']],'ran-chu':['🐍','Rắn săn chữ','贪吃蛇','Đọc nghĩa, điều khiển rắn ăn lần lượt đúng thứ tự các chữ của từ.',['tro-choi-tu.js?v=20261226h','ran-chu.js?v=20261226d']],
+ 'mot-net':['✍️','Một nét thành từ','一笔连词','Kéo một đường qua các ô để nối thành từ 3 chữ trở lên.',['tro-choi-tu.js?v=20261226h','mot-net.js?v=20261226d']]};
 const doc=(k)=>{for(const s of[localStorage,sessionStorage])try{const x=s.getItem(k);if(x)return x}catch(e){}return''},b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 let h=location.hash.slice(1);try{h=h||sessionStorage.getItem(KN)||'';sessionStorage.setItem(KN,h)}catch(e){}   // trò chơi đổi địa chỉ trang (bỏ phần #): nhớ lại để tải lại trang vẫn đúng trò
 const[bai,tro]=h.split('/'),khoa=doc(KK),th=/^th:(\d-\d+):(\d-\d+)$/.exec(bai),KB=B.kc;
@@ -36,7 +36,7 @@ if(th){const doi=e=>{let a=el('dsTu').value,b=el('dsDen').value;if(BAI.indexOf(b
 else el('dsBai').onchange=e=>di(e.target.value);
 const t=O.querySelector('.hc-doi .on');t.parentNode.scrollLeft=t.offsetLeft-60;
 history.replaceState(null,'','?cap='+encodeURIComponent(L.cap));
-window.QM_CAP=[L.cap];window.QM_TEN_CAP={[L.cap]:L.ten};window.QM_CHANG=L.chang;window.QM_GTU_CF={thuVien:true,anPy:true,boChang:!!th};
+window.QM_CAP=[L.cap];window.QM_TEN_CAP={[L.cap]:L.ten};window.QM_CHANG=L.chang;window.QM_GTU_CF={thuVien:true,boChang:!!th};
 window.TU_VUNG_MAU={[L.cap]:L.tu.filter(w=>/^[\u3400-\u9fff]+$/.test(w['Chữ Hán']))};   // trò chơi ghép từng chữ: bỏ câu có dấu phẩy
 if(tro=='chem-chu')window.QM_TC={phamVi:L.cap,tongHop:L.chem.length>1,kbToiDa:10,kbNhan:'chặng',bxh:false,nhanNhom:'Chặng',thamSo:'',nhom:L.chem.map((c,i)=>({ma:'chang-'+(i+1),ten:th?L.ten:'Chặng '+(i+1),tep:URL.createObjectURL(new Blob([JSON.stringify(c)],{type:'application/json'}))}))};
 try{for(const f of['tu-vung-chung.js?v=20261226a','khoang-bai.js?v=20261213b',...tep])await js(f)}catch(e){document.getElementById(tro).innerHTML='<p style="text-align:center">Chưa tải được, tải lại trang giúp nhé.</p>'}

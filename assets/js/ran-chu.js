@@ -4,7 +4,7 @@
    Điều khiển: phím mũi tên / WASD, vuốt trên bàn, hoặc 4 nút dưới bàn (điện thoại).
    3 mạng. Ăn sai chữ / sai thứ tự, đâm tường hoặc đâm vào thân đều mất mạng, nhưng MỖI TỪ MẤT TỐI ĐA 1 MẠNG.
    Mỗi mốc 500 điểm hồi 1 mạng (tối đa 3). Xong mọi từ là thắng.
-   Dễ: chậm, hiện pinyin, 2 chữ nhiễu · TB: vừa, 3 chữ nhiễu · Khó: nhanh, 5 chữ nhiễu.
+   Dễ: chậm, 2 chữ nhiễu · TB: vừa, 3 chữ nhiễu · Khó: nhanh, 5 chữ nhiễu.
    Khung chung: tro-choi-tu.js (QM_GTU).
    ========================================================= */
 (function () {
@@ -12,14 +12,13 @@
   if (!goc || !window.QM_GTU) return;
   const U = QM_GTU, esc = U.esc, pyH = U.py, am = U.am, nghiaNgan = U.nghiaNgan;
   const MUC = {
-    de: { ten: 'Dễ', buoc: 300, nhieu: 2, py: true },
+    de: { ten: 'Dễ', buoc: 300, nhieu: 2 },
     tb: { ten: 'Trung bình', buoc: 220, nhieu: 3 },
     kho: { ten: 'Khó', buoc: 160, nhieu: 5 }
   };
   const MANG = 3, MOC = 500, TOI_DA_TU = 30;
   const laTu = w => /^[㐀-鿿]{1,6}$/.test(w.han || '');
 
-  if ((window.QM_GTU_CF || {}).anPy) MUC.de.py = false;   // trang Học riêng HSK 7–9: đề chỉ cho nghĩa, không hiện pinyin (cô chốt 26/12/2026)
   U({ el: goc, tro: 'ran-chu', ten: 'Rắn săn chữ', MUC, loc: laTu, man: manDau });
 
   let X = null;
@@ -42,7 +41,7 @@
             <li>Rắn đứng yên chờ bạn, chọn hướng đầu tiên thì mới chạy. Máy tính: phím mũi tên hoặc W A S D. Điện thoại: vuốt trên bàn hoặc bấm 4 nút bên dưới.</li>
             <li>${MANG} mạng. Ăn sai chữ, đâm tường hoặc đâm vào thân thì mất mạng, nhưng <b>mỗi từ mất tối đa 1 mạng</b>. Mỗi ${MOC} điểm hồi 1 mạng.</li>
           </ul>
-          <div class="bb-chip"><span>${n} từ${ctx.tu.length > n ? ' (bốc ngẫu nhiên)' : ''}</span><span>${m.nhieu} chữ nhiễu</span>${m.py ? '<span>Có pinyin</span>' : ''}</div>
+          <div class="bb-chip"><span>${n} từ${ctx.tu.length > n ? ' (bốc ngẫu nhiên)' : ''}</span><span>${m.nhieu} chữ nhiễu</span></div>
           ${ctx.oNhap()}
           ${kl ? `<p class="nc-kl">🏆 Kỷ lục trên máy này: <b>${kl}</b> điểm</p>` : ''}
           <button type="button" class="btn gold rc-bat">▶ Bắt đầu</button>`}
@@ -167,7 +166,6 @@
   function veDe() {
     const w = X.w, chu = [...w.han];
     X.ctx.game.querySelector('.rc-de').innerHTML = `<div class="rc-nghia">${esc(nghiaNgan(w.nghia))}</div>
-      ${X.m.py ? `<div class="rc-py">${pyH(w.py)}</div>` : ''}
       <div class="rc-o-chu">${chu.map((c, k) => `<span class="${k < X.an ? 'xong' : ''}">${k < X.an ? `<b class="hanzi">${esc(c)}</b>` : ''}</span>`).join('')}</div>`;
   }
   // ----- Một nhịp di chuyển -----
