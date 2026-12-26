@@ -5,7 +5,7 @@
    Máy chủ chưa có lệnh khoaSach: tạm dùng mã cũ (dữ liệu data/hoc-rieng/). */
 (function () {
   'use strict';
-  var G = document.currentScript.src.replace(/assets\/js\/.*$/, ''), V = '20261226zi', KQ = 'qm-hr-quyen', KK = 'qm-hr-khoa', HAN = 7 * 864e5;
+  var G = document.currentScript.src.replace(/assets\/js\/.*$/, ''), V = '20261226zj', KQ = 'qm-hr-quyen', KK = 'qm-hr-khoa', HAN = 7 * 864e5;
   var b64 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
   var bo = '', khoa = {}, cu = null, may = '', ai = '';                       // may: '' chưa hỏi · 'moi' · 'cu' (máy chủ chưa có lệnh) · 'loi'
   function lay(f) { return fetch(G + f + '?v=' + V).then(function (r) { if (!r.ok) throw Error('tai'); return r.json(); }); }
