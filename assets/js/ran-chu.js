@@ -19,6 +19,7 @@
   const MANG = 3, MOC = 500, TOI_DA_TU = 30;
   const laTu = w => /^[㐀-鿿]{1,6}$/.test(w.han || '');
 
+  if ((window.QM_GTU_CF || {}).anPy) MUC.de.py = false;   // trang Học riêng HSK 7–9: đề chỉ cho nghĩa, không hiện pinyin (cô chốt 26/12/2026)
   U({ el: goc, tro: 'ran-chu', ten: 'Rắn săn chữ', MUC, loc: laTu, man: manDau });
 
   let X = null;

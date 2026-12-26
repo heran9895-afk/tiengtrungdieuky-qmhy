@@ -19,6 +19,7 @@
   const laTuDai = w => /^[㐀-鿿]{3,7}$/.test(w.han || '');
   const HUONG = [[0, 1], [1, 0], [0, -1], [-1, 0]];
 
+  if ((window.QM_GTU_CF || {}).anPy) MUC.de.py = false;   // trang Học riêng HSK 7–9: đề chỉ cho nghĩa, không hiện pinyin (cô chốt 26/12/2026)
   U({ el: goc, tro: 'mot-net', ten: 'Một nét thành từ', MUC, loc: laTuDai, locTruoc: true, chang: 10, chiTongHop: true, man: manDau });
 
   /* ----- Dựng bàn: chọn nhóm từ có tổng số chữ vừa một hình chữ nhật, rồi chia bàn thành các đường ----- */
