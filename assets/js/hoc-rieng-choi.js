@@ -13,7 +13,7 @@ addEventListener('hashchange',()=>location.reload());
 if(!khoa||!TRO[tro]||!th&&!/^\d-\d+$/.test(bai))return location.replace('./');
 const js=f=>new Promise((ok,hong)=>{const x=document.createElement('script');x.src=G+'assets/js/'+f;x.onload=ok;x.onerror=hong;document.head.appendChild(x)});
 let L,ML,chuyen='';
-const lay=async f=>{const o=await fetch(G+'data/hoc-rieng/'+B.tep+f+'.json?v=20261226x').then(r=>{if(!r.ok)throw 0;return r.json()}),k=await crypto.subtle.importKey('raw',b64(khoa),'AES-GCM',false,['decrypt']);
+const lay=async f=>{const o=await fetch(G+'data/hoc-rieng/'+B.tep+f+'.json?v=20261226y').then(r=>{if(!r.ok)throw 0;return r.json()}),k=await crypto.subtle.importKey('raw',b64(khoa),'AES-GCM',false,['decrypt']);
  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(o.n)},k,b64(o.d))))};
 const so=x=>x.replace('-','.'),tron=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 let BAI;
