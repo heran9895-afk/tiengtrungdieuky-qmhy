@@ -30,6 +30,7 @@
       <div class="gc-hud rc-hud" hidden><span class="gc-mang"></span><span class="rc-tien"></span><span class="gc-diem"></span>
         <button type="button" class="nc-nut rc-dung" title="Tạm dừng">❚❚</button><button type="button" class="nc-nut rc-am"></button></div>
       <div class="rc-de" hidden></div>
+      <div class="rc-moi" role="status" hidden></div>
       <div class="rc-ban"><canvas class="rc-cv"></canvas><div class="gc-bao rc-bao"></div>
         <div class="gc-man on"><div class="nc-the">
           <div class="nc-the-ico">🐍</div>
@@ -37,7 +38,7 @@
           ${n < 1 ? '<p class="nc-loi">Phần này chưa có từ để chơi. Bạn chọn phần khác nhé.</p>' : `
           <ul class="nc-luat">
             <li>Đọc nghĩa tiếng Việt, điều khiển rắn ăn <b>lần lượt đúng thứ tự</b> các chữ của từ đó.</li>
-            <li>Máy tính: phím mũi tên hoặc W A S D. Điện thoại: vuốt trên bàn hoặc bấm 4 nút bên dưới.</li>
+            <li>Rắn đứng yên chờ bạn, chọn hướng đầu tiên thì mới chạy. Máy tính: phím mũi tên hoặc W A S D. Điện thoại: vuốt trên bàn hoặc bấm 4 nút bên dưới.</li>
             <li>${MANG} mạng. Ăn sai chữ, đâm tường hoặc đâm vào thân thì mất mạng, nhưng <b>mỗi từ mất tối đa 1 mạng</b>. Mỗi ${MOC} điểm hồi 1 mạng.</li>
           </ul>
           <div class="bb-chip"><span>${n} từ${ctx.tu.length > n ? ' (bốc ngẫu nhiên)' : ''}</span><span>${m.nhieu} chữ nhiễu</span>${m.py ? '<span>Có pinyin</span>' : ''}</div>
@@ -87,17 +88,33 @@
     if (r.top < cao || r.top > window.innerHeight * .4) window.scrollTo({ top: r.top + window.scrollY - cao - 6, behavior: 'smooth' });
     datRan(3);
     tuSau();
-    X.hen = setTimeout(nhip, X.m.buoc);
   }
   function datRan(dai) {
-    const cy = Math.floor(X.R / 2), cx = Math.floor(X.C / 3);
+    const cy = Math.floor(X.R / 2), cx = Math.floor(X.C / 2);
     X.ran = Array.from({ length: dai }, (_, k) => [cx - k, cy]);
     X.huong = 1; X.huongSau = [];
     X.dai = dai;
-    X.cho = 2;   // đứng yên 2 nhịp cho kịp nhìn
+    doiLenh();
+  }
+  // Rắn đứng yên tới khi người chơi chọn hướng đầu tiên (cô chốt 26/12/2026): lúc bắt đầu, sau khi mất mạng, sau khi tạm dừng
+  function doiLenh() {
+    X.doi = true; X.huongSau = []; clearTimeout(X.hen);
+    const b = X.ctx.game.querySelector('.rc-moi');
+    if (b) { b.hidden = false; b.innerHTML = '🐍 <b>Chọn hướng để rắn chạy</b>'; }
+  }
+  function chayDi(h) {
+    if ((h + 2) % 4 === X.huong) {   // chọn ngược chiều: cho rắn quay đầu, khỏi tự đâm vào thân
+      const t = X.ran[X.ran.length - 1], n = [t[0] + HUONG[h][0], t[1] + HUONG[h][1]];
+      if ([t, n].some(p => p[0] < 0 || p[1] < 0 || p[0] >= X.C || p[1] >= X.R) || X.ran.some(p => p[0] === n[0] && p[1] === n[1])) return;
+      X.ran.reverse();
+    }
+    X.huong = h; X.doi = false; X.cho = 0;
+    X.ctx.game.querySelector('.rc-moi').innerHTML = '&nbsp;';
+    ve(); clearTimeout(X.hen); X.hen = setTimeout(nhip, X.m.buoc);
   }
   function re(h) {
     if (!X || X.xong || X.tam) return;
+    if (X.doi) return chayDi(h);
     const cuoi = X.huongSau.length ? X.huongSau[X.huongSau.length - 1] : X.huong;
     if (h === cuoi || (h + 2) % 4 === cuoi || X.huongSau.length > 2) return;
     X.huongSau.push(h);
@@ -117,7 +134,7 @@
     man.className = on ? 'gc-man on' : 'gc-man';
     man.innerHTML = on ? '<div class="nc-the"><h3>Tạm dừng</h3><button type="button" class="btn gold rc-tiep">▶ Chơi tiếp</button></div>' : '';
     if (on) man.querySelector('.rc-tiep').onclick = () => tamDung(false);
-    else { clearTimeout(X.hen); X.hen = setTimeout(nhip, X.m.buoc); }
+    else doiLenh();
   }
   document.addEventListener('visibilitychange', () => { if (document.hidden && X && !X.xong && !X.tam) tamDung(true); });
 
@@ -154,7 +171,7 @@
   }
   // ----- Một nhịp di chuyển -----
   function nhip() {
-    if (!X || X.xong || X.tam) return;
+    if (!X || X.xong || X.tam || X.doi) return;
     if (X.cho > 0) { X.cho--; ve(); X.hen = setTimeout(nhip, X.m.buoc); return; }
     if (X.huongSau.length) X.huong = X.huongSau.shift();
     const d = HUONG[X.huong], dau = X.ran[0], moi = [dau[0] + d[0], dau[1] + d[1]];
@@ -166,7 +183,7 @@
       // chữ đang nằm trên chỗ rắn đặt lại thì dời đi
       const choTrong = trong(X.moi.map(m => m.p));
       X.moi.forEach(m => { if (X.ran.some(p => p[0] === m.p[0] && p[1] === m.p[1])) m.p = choTrong.pop(); });
-      ve(); X.hen = setTimeout(nhip, X.m.buoc); return;
+      ve(); return;
     }
     X.ran.unshift(moi);
     while (X.ran.length > X.dai) X.ran.pop();

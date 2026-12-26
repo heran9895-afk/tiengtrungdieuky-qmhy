@@ -781,3 +781,4 @@ body.vc-trang.co-sf{padding-bottom:0}
 .mn-goi .hanzi{font-size:18px;color:var(--red)}
 .mn-goi .mn-py{color:var(--muted);font-size:13px}
 .mn-goi .mn-nghia{font-weight:700;color:var(--brand)}
+.rc-moi{min-height:24px;margin:0 0 8px;text-align:center;color:var(--red);font-size:14px;font-weight:700;line-height:1.6}.rc-moi[hidden]{display:none}

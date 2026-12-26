@@ -4,7 +4,7 @@
 const B=Object.assign({tep:'',ten:'顶石中文',ds:'DS',kn:'qm-hr-choi',kc:'qm-hr-choi-bai'},window.QM_BO);
 const G=document.currentScript.src.replace(/assets\/js\/.*$/,''),O=document.getElementById('hc'),KK='qm-hr-khoa',KN=B.kn;
 const TRO={'noi-chu':['🀄','Pikachu chữ Hán','连连看','Nối các cặp ô trước khi hết giờ.',['noi-chu.js?v=20261226h']],'chem-chu':['🍉','Chém chữ Hán','切汉字','Nhìn nghĩa tiếng Việt, vuốt chém quả mang chữ Hán đúng.',['chem-chu.js?v=20261213c']],
- 'go-chu':['⌨️','Gõ chữ rơi','打字雨','Chữ Hán rơi xuống, gõ pinyin để bắn trước khi chữ chạm đất.',['tro-choi-tu.js?v=20261226h','go-chu.js?v=20261213a']],'ran-chu':['🐍','Rắn săn chữ','贪吃蛇','Đọc nghĩa, điều khiển rắn ăn lần lượt đúng thứ tự các chữ của từ.',['tro-choi-tu.js?v=20261226h','ran-chu.js?v=20261213a']],
+ 'go-chu':['⌨️','Gõ chữ rơi','打字雨','Chữ Hán rơi xuống, gõ pinyin để bắn trước khi chữ chạm đất.',['tro-choi-tu.js?v=20261226h','go-chu.js?v=20261213a']],'ran-chu':['🐍','Rắn săn chữ','贪吃蛇','Đọc nghĩa, điều khiển rắn ăn lần lượt đúng thứ tự các chữ của từ.',['tro-choi-tu.js?v=20261226h','ran-chu.js?v=20261226a']],
  'mot-net':['✍️','Một nét thành từ','一笔连词','Kéo một đường qua các ô để nối thành từ 3 chữ trở lên.',['tro-choi-tu.js?v=20261226h','mot-net.js?v=20261213a']]};
 const doc=(k)=>{for(const s of[localStorage,sessionStorage])try{const x=s.getItem(k);if(x)return x}catch(e){}return''},b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 let h=location.hash.slice(1);try{h=h||sessionStorage.getItem(KN)||'';sessionStorage.setItem(KN,h)}catch(e){}   // trò chơi đổi địa chỉ trang (bỏ phần #): nhớ lại để tải lại trang vẫn đúng trò
