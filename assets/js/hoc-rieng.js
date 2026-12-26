@@ -9,7 +9,7 @@ const SVG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><p
 
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const kho={doc(){for(const s of[localStorage,sessionStorage])try{const x=s.getItem(KK);if(x)return x}catch(e){}return''},ghi(x,lau){try{(lau?localStorage:sessionStorage).setItem(KK,x)}catch(e){}},xoa(){for(const s of[localStorage,sessionStorage])try{s.removeItem(KK)}catch(e){}}};
-const tai=f=>fetch(DL+f+'?v=20261226z9').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
+const tai=f=>fetch(DL+f+'?v=20261226za').then(r=>{if(!r.ok)throw Error('tai');return r.json()});
 async function giai_ma(f){const o=await tai(f),k=await crypto.subtle.importKey('raw',khoa,'AES-GCM',false,['decrypt']);return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(o.n)},k,b64(o.d))))}
 async function tao_khoa(mk){const o=await tai(MN),g=await crypto.subtle.importKey('raw',new TextEncoder().encode(mk.trim()),'PBKDF2',false,['deriveBits']);return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(o.s),iterations:o.i},g,256))}
 const dau=(k,t,s)=>`<div class="sec-head"><div class="sec-kicker">${k}</div><h1 class="sec-title">${t}</h1>${s?`<p class="sec-sub">${s}</p>`:''}<div class="sec-orn"><i></i><b></b><i></i></div></div>`;
