@@ -42,6 +42,7 @@ def da_that(T, c):
 def so_bai(cap):   # 'baithisbt' (thi thử trên máy, gom Bài 4–10 một lượt) tính là Bài 4 cho bước đẩy
     if str(cap) == 'baithisbt': return 4
     if str(cap) == 'baikt610': return 10              # đề Kiểm tra Bài 6–10 (bước đẩy không sửa tệp bài)
+    if str(cap) == 'baibu': return 5                  # thu bù: lượt hội thoại còn thiếu nằm ở Bài 5
     if 'ontap' in str(cap): return 10                 # 'baiontap610': Ôn tập tổng hợp Bài 6–10 (bước đẩy không sửa tệp bài)
     return int(re.search(r'bai(\d+)', str(cap)).group(1))
 
@@ -182,10 +183,66 @@ def ghep_hoi_thoai_ontap(T):
     return n
 
 
+def gom_bu(T):
+    """CAP = 'baibu' (28/12/2026): thu bù mọi mục có loa của CÁC BÀI HỌC (HSK 2.0 + 3.0) mà web còn đọc giọng máy.
+    Tự quét lại dữ liệu mỗi lần chạy, nên bài nào thiếu câu sau này cũng dùng lại được; mục đã có file thì không thu lại."""
+    import glob
+    R = T.CFG['repo']; B = json.load(open(R + 'assets/am/ban-do.json')); out, by = [], {}
+    co_file = lambda doc: bool(doc) and '.mp3' in doc and all(os.path.isfile(R + x) for x in doc.split('|'))
+
+    def them(han, py, typ, src, giong='Sulafat', tg=None):
+        han = (han or '').strip(); k = T.chuan(han)
+        if not re.search('[\u4e00-\u9fff]', han) or k in B or k in ('了', '么'): return
+        id_ = k if giong == 'Sulafat' else k + '|' + giong
+        if id_ in by: return
+        py = (py or '').replace('·', '').replace('∥', '').strip()
+        it = dict(id=id_, k=k, text=T.gon(han), py=py, typ=typ, thu=T.GIONG_DIR.get(giong) or ('cau' if typ == 'cau' else 'tu'),
+                  src=src, ten=T.md10(id_), o=None, trang='cho', giong=giong, tg=[list(t) for t in (tg or [])], alt='')
+        co = []
+        dk = T.chu_doc_khac(it['py'] and it['text'])
+        if dk: co.append('đa âm ' + ''.join(dk))
+        if re.search(r'.儿', it['text']): co.append('儿化')
+        if T.ten_rieng(it['py'], it['typ']): co.append('tên riêng')
+        it['co'] = co
+        by[id_] = it; out.append(it)
+    tep = sorted(glob.glob(R + 'data/bai/bai-*.json') + glob.glob(R + 'data/hsk2/bai-*.json'))
+    for f in tep:
+        d = json.load(open(f, encoding='utf-8')); n = re.search(r'bai-(\d+)', f).group(1)
+        ten = ('HSK 2.0' if '/hsk2/' in f else 'HSK 3.0') + ' Bài ' + n + ' · '
+        for w in d.get('tu', []):
+            if not co_file(w.get('Đọc từ')): them(w['Chữ Hán'], w.get('Pinyin'), 'tu', ten + 'từ')
+            for l in (w.get('Cụm từ') or '').split('\n'):
+                p = [x.strip() for x in l.split('|')]
+                if p[0]: them(p[0], p[1] if len(p) > 1 else '', 'tu', ten + 'cụm từ')
+            for i in '12':
+                c = w.get('Câu ' + i)
+                if c and '\n' not in c and not co_file(w.get('Đọc câu ' + i)): them(c, w.get('Pinyin câu ' + i), 'cau', ten + 'câu ví dụ')
+        for c in d.get('cauLuyen', []):
+            if not co_file(c.get('doc')): them(c['han'], c.get('py'), 'cau', ten + 'câu luyện')
+        for h in d.get('hoiDap', []):
+            for a in [h['hoi'], h['dap']] + h.get('nhieu', []):
+                if not co_file(a[3] if len(a) > 3 else ''): them(a[0], a[1], 'cau', ten + 'hỏi – đáp')
+        for i, h in enumerate(d.get('hoiThoai', [])):
+            for j, l in enumerate(h['luot']):
+                if co_file(l.get('doc')): continue
+                nam = j % 2 == 0 and f.endswith('data/bai/bai-5.json')     # lượt của người A: giọng nam, ghi thẳng vào ô (chỉ ở tệp bước đẩy có sửa)
+                them(l['han'], l.get('py'), 'cau', ten + 'hội thoại', 'Achird' if nam else 'Sulafat', [('ht', i, j)] if nam else None)
+            for v in (h.get('nhieu') or {}).values():
+                for x in v: them(x['han'], x.get('py'), 'cau', ten + 'hội thoại')
+        for g in d.get('nguPhap', []):
+            for y in g.get('y', []):
+                for c in y.get('cum', []): them(c[0], c[1], 'tu', ten + 'cụm ngữ pháp')
+                for v in y.get('viDu', []): them(v[0], v[1], 'cau', ten + 'ví dụ ngữ pháp')
+        for b in d.get('boThu', []):
+            if b.get('docAm'): them(b['docAm'], {'秃宝盖': 'tū bǎogài'}.get(b['docAm'], ''), 'tu', ten + 'bộ thủ')
+    return out, []
+
+
 def gom_bai(T, cap):
     if 'ontap' in str(cap): return gom_ontap(T, cap)
     if str(cap) == 'baithisbt': return gom_thi(T)
     if str(cap) == 'baikt610': return gom_kt(T)
+    if str(cap) == 'baibu': return gom_bu(T)
     if str(cap).endswith('sbt'): return gom_sbt(T, cap)
     n = so_bai(cap); R = T.CFG['repo']
     d = json.load(open(R + tep_bai(cap)))
@@ -380,7 +437,7 @@ def day_len_bai(T, cap, tu, den, token, ten, email):
         for k, g in enumerate(nhom, 1):
             T._git('add', *g)
             if k == len(nhom): T._git('add', 'assets/am/ban-do.json', tep_bai(cap))
-            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài 6–10: %d file' % len(di) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Kiểm tra Bài 6–10: %d file' % len(di) if str(cap) == 'baikt610' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
+            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài 6–10: %d file' % len(di) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Kiểm tra Bài 6–10: %d file' % len(di) if str(cap) == 'baikt610' else 'Giọng Gemini thu bù các bài học: %d file' % len(di) if str(cap) == 'baibu' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
         try:
             T._git('push', url, 'HEAD:' + nhanh, an=token); break
         except RuntimeError as e:
