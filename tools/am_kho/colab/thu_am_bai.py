@@ -102,7 +102,8 @@ def tach_doan(han, py=''):
 def gom_ontap(T, cap):
     """CAP = 'baiontap610': mọi câu có loa của Ôn tập tổng hợp Bài 6–10 (data/bai/on-tap-6-10.json) chưa có file:
     loa / câu đúng của các phần trắc nghiệm, cả bài đọc (một giọng), đáp án Bài dịch; bài nghe hội thoại thu từng lượt theo giọng nhân vật."""
-    R = T.CFG['repo']; d = json.load(open(R + 'data/bai/on-tap-6-10.json')); B = json.load(open(R + 'assets/am/ban-do.json'))
+    ten_ot = '1-5' if str(cap) == 'baiontap15' else '6-10'      # 'baiontap15' (28/12/2026): chỉ thu phần Dịch (soạn lại 23/12), phần khác đã đủ giọng
+    R = T.CFG['repo']; d = json.load(open(R + 'data/bai/on-tap-%s.json' % ten_ot)); B = json.load(open(R + 'assets/am/ban-do.json'))
     out, by = [], {}
 
     def them(han, py, src, giong='Sulafat'):
@@ -114,10 +115,10 @@ def gom_ontap(T, cap):
         if id_ in by: return
         ngan = len(k) <= 5 and not re.search(r'[，。？！、：]', k)
         it = dict(id=id_, k=k, text=T.gon(han), py=(py or '').replace('·', '').strip(), typ='tu' if ngan else 'cau', thu=thu,
-                  src='Ôn tập 6–10 · ' + src, ten=ten, o=None, trang='cho', giong=giong, tg=[], co=[], alt='')
+                  src='Ôn tập %s · ' % ten_ot.replace('-', '–') + src, ten=ten, o=None, trang='cho', giong=giong, tg=[], co=[], alt='')
         by[id_] = it; out.append(it)
     dam = lambda g: (re.findall(r'\*\*(.+?)\*\*', g or '') or [''])[0]
-    for ph, p in d['phan'].items():
+    for ph, p in (d['phan'].items() if ten_ot == '6-10' else []):
         for c in p.get('cau', []):
             if c.get('hienSau'):                              # nghe hội thoại: từng lượt, giọng nhân vật
                 for l in c['hienSau']: them(l['han'], l.get('py'), ph, GIONG_NV.get(l['ai'], 'Sulafat'))
@@ -138,7 +139,7 @@ def gom_ontap(T, cap):
     for h in di['doanVan']:
         for l in h['cau']: them(l['zh'][0], l.get('py'), 'dịch đoạn văn')
     kn = R + 'data/bai/khau-ngu-6-10.json'                  # Khẩu ngữ 6–10: câu nghe, câu hỏi, câu mẫu, đoạn mẫu
-    if os.path.isfile(kn):
+    if ten_ot == '6-10' and os.path.isfile(kn):
         for g in json.load(open(kn))['goi']:
             for c in g['cau']:
                 if c.get('q'): them(c['q'], c.get('qp'), 'khẩu ngữ gói %d' % g['so'])
@@ -501,7 +502,7 @@ def day_len_bai(T, cap, tu, den, token, ten, email):
         for k, g in enumerate(nhom, 1):
             T._git('add', *g)
             if k == len(nhom): T._git('add', 'assets/am/ban-do.json', tep_bai(cap))
-            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài 6–10: %d file' % len(di) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Kiểm tra Bài 6–10: %d file' % len(di) if str(cap) == 'baikt610' else 'Giọng Gemini thu bù các bài học: %d file' % len(di) if str(cap) == 'baibu' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
+            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài %s: %d file' % ('1–5' if str(cap) == 'baiontap15' else '6–10', len(di)) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Kiểm tra Bài 6–10: %d file' % len(di) if str(cap) == 'baikt610' else 'Giọng Gemini thu bù các bài học: %d file' % len(di) if str(cap) == 'baibu' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
         try:
             T._git('push', url, 'HEAD:' + nhanh, an=token); break
         except RuntimeError as e:
