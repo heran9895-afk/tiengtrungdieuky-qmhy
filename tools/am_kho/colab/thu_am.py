@@ -722,8 +722,8 @@ def _doc(f, mac=None):
         for it in o:
             p = SUA_PY.get(it.get('k')) if isinstance(it, dict) else None
             if p and it.get('py') != p:
-                it['py'] = p; it['alt'] = khong_dau(p); it['quyet'] = 'thu_lai'; it['ghi_chu'] = ''   # tự chọn Thu lại: chạy ô 5 là thu theo phiên âm mới
-                it['co'] = [c for c in it.get('co') or [] if 'phiên âm' not in c] + ['vừa sửa phiên âm, nghe lại']
+                it['py'] = p; it['alt'] = khong_dau(p)   # cô đã nghe và bấm Đạt thì giữ nguyên giọng, chỉ đổi phiên âm
+                if it.get('quyet') != 'dat': it['co'] = [c for c in it.get('co') or [] if 'phiên âm' not in c] + ['vừa sửa phiên âm, nghe lại']
     return o
 
 
