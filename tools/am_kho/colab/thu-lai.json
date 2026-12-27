@@ -2463,5 +2463,55 @@
   "dot": 1,
   "nghe": 1,
   "gui": "现在去餐馆吃饭，大督可以扫二维码付钱。"
+ },
+ {
+  "ma": "79-0115",
+  "o": "Câu 2",
+  "han": "报亭里摆放着各种报纸和杂志，生意却一天不如一天。",
+  "py": "Bàotíng li bǎifàngzhe gè zhǒng bàozhǐ hé zázhì, shēngyi què yì tiān bùrú yì tiān.",
+  "f": "assets/am/cau/8938f82fe9.mp3",
+  "dot": 1,
+  "nghe": 0,
+  "gui": "报停里摆放着各种报纸和杂志，生意却一天不如一天。"
+ },
+ {
+  "ma": "79-0859",
+  "o": "Câu 2",
+  "han": "电信诈骗的手段层出不穷，老年人一定要提高警惕。",
+  "py": "Diànxìn zhàpiàn de shǒuduàn céngchū-bùqióng, lǎoniánrén yídìng yào tígāo jǐngtì.",
+  "f": "assets/am/cau/ea6a9d4ded.mp3",
+  "dot": 1,
+  "nghe": 0,
+  "gui": "电信诈骗的手断层出不穷，老年人一定要提高警惕。"
+ },
+ {
+  "ma": "79-1055",
+  "o": "Câu 2",
+  "han": "面对网上的造谣，公司用事实作出了有力的反击。",
+  "py": "Miànduì wǎngshang de zàoyáo, gōngsī yòng shìshí zuòchūle yǒulì de fǎnjī.",
+  "f": "assets/am/cau/edcda56285.mp3",
+  "dot": 1,
+  "nghe": 0,
+  "gui": "面对网上的造谣，公司用事石作出了有力的反击。"
+ },
+ {
+  "ma": "79-0909",
+  "o": "Cụm",
+  "han": "公司董事",
+  "py": "gōngsī dǒngshì",
+  "f": "assets/am/tu/e1e15d2321.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "公司懂事"
+ },
+ {
+  "ma": "79-0909",
+  "o": "Cụm",
+  "han": "担任董事",
+  "py": "dānrèn dǒngshì",
+  "f": "assets/am/tu/a2b3255745.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "担任懂事"
  }
 ]
