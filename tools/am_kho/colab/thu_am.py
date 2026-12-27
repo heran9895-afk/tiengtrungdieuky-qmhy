@@ -670,6 +670,11 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
             # 27/11/2026: âm xì của q/j/x/s/c… (不景气 qì) giống vệt nhiễu → bị cắt mất cuối từ. Cắt xong mà quá ngắn
             # hoặc máy nghe đoạn đã cắt kém hơn đoạn đủ thì giữ nguyên đoạn đủ.
             if _vet_nhieu(np.asarray(x[int(a * SR):int(b0 * SR)], float)) is None and ((b - a) / nc < 0.2 or r_dong(i, _nhan(seg16(a, b))) < r - 0.05): b = b0
+            # 28/12/2026: câu dài mất 1 chữ cuối thì độ khớp chỉ tụt ~0,03 nên lọt điều kiện trên (大量物资 mất 资, ~150 file):
+            # máy nghe đoạn đã cắt ít chữ hơn đoạn đủ → trả lại đoạn đủ.
+            if b < b0 - 0.01:
+                t3 = _nhan(seg16(a, b))
+                if len(han(t3)) < len(han(txt)) and r_dong(i, t3) < r - 0.002: b = b0
         d = b - a
         # 14/12/2026: ffmpeg ghi thẳng vào Google Drive đôi khi lỗi I/O (mã 251) → làm ở ổ máy Colab rồi chép sang Drive, thử lại vài lần
         tmp = '/tmp/_cat_c.wav'
@@ -1107,7 +1112,7 @@ def bao_het_han_muc(e):
 
 # 24/12/2026: bên soạn đã ghép / nắn tay và đẩy thẳng lên web (卡 qiǎ: Gemini luôn đọc kǎ, thu lại không được; 宁愿; 受尽 shòujìn).
 # Bản trong Drive của các mục này là bản SAI → coi như đã Đạt + đã đẩy, không thu lại, không đẩy đè.
-DA_NAN = {'49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
+DA_NAN = {'1571539d6f', '65b8a6901c', '9c541203c3', '6a1a36a006', '49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
 
 
 def bo_da_nan(ds):
