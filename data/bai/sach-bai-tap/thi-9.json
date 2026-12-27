@@ -60,7 +60,7 @@
       {
        "k": "B",
        "src": "assets/img/sach-bai-tap/b9-tv.webp",
-       "alt": "Cái ti vi"
+       "alt": "Hai người đang xem ti vi"
       },
       {
        "k": "C",
@@ -87,12 +87,12 @@
       {
        "k": "A",
        "src": "assets/img/sach-bai-tap/b9-hat.webp",
-       "alt": "Micro hát"
+       "alt": "Một bạn nữ đang hát"
       },
       {
        "k": "B",
        "src": "assets/img/sach-bai-tap/b9-tv.webp",
-       "alt": "Cái ti vi"
+       "alt": "Hai người đang xem ti vi"
       },
       {
        "k": "C",
@@ -129,7 +129,7 @@
       {
        "k": "C",
        "src": "assets/img/sach-bai-tap/b9-hat.webp",
-       "alt": "Micro hát"
+       "alt": "Một bạn nữ đang hát"
       }
      ],
      "dap": "A",
@@ -161,7 +161,7 @@
       {
        "k": "C",
        "src": "assets/img/sach-bai-tap/b9-tv.webp",
-       "alt": "Cái ti vi"
+       "alt": "Hai người đang xem ti vi"
       }
      ],
      "dap": "B",
@@ -183,7 +183,7 @@
       {
        "k": "A",
        "src": "assets/img/sach-bai-tap/b9-tv.webp",
-       "alt": "Cái ti vi"
+       "alt": "Hai người đang xem ti vi"
       },
       {
        "k": "B",
@@ -193,7 +193,7 @@
       {
        "k": "C",
        "src": "assets/img/sach-bai-tap/b9-hat.webp",
-       "alt": "Micro để hát"
+       "alt": "Một bạn nữ đang hát"
       }
      ],
      "dap": "C",
@@ -418,7 +418,7 @@
     {
      "k": "B",
      "src": "assets/img/sach-bai-tap/b9-hat.webp",
-     "alt": "Micro hát"
+     "alt": "Một bạn nữ đang hát"
     },
     {
      "k": "C",
@@ -428,7 +428,7 @@
     {
      "k": "D",
      "src": "assets/img/sach-bai-tap/b9-tv.webp",
-     "alt": "Cái ti vi"
+     "alt": "Hai người đang xem ti vi"
     },
     {
      "k": "E",
@@ -825,7 +825,7 @@
     {
      "k": "C",
      "src": "assets/img/sach-bai-tap/b9-tv.webp",
-     "alt": "Cái ti vi"
+     "alt": "Hai người đang xem ti vi"
     },
     {
      "k": "D",
@@ -835,7 +835,7 @@
     {
      "k": "E",
      "src": "assets/img/sach-bai-tap/b9-hat.webp",
-     "alt": "Micro hát"
+     "alt": "Một bạn nữ đang hát"
     },
     {
      "k": "F",

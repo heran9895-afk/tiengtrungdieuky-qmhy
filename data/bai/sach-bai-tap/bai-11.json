@@ -324,7 +324,8 @@
       }
      ],
      "dap": "A",
-     "vi": "Bạn tìm gì? — Tôi tìm điện thoại."
+     "vi": "Bạn tìm gì? — Tôi tìm điện thoại.",
+     "doc": "assets/am/cau/e2f164f872.mp3"
     },
     {
      "ma": "n2-2",
@@ -353,7 +354,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Buổi sáng bạn dậy lúc mấy giờ? — Sáu rưỡi."
+     "vi": "Buổi sáng bạn dậy lúc mấy giờ? — Sáu rưỡi.",
+     "doc": "assets/am/cau/b7065d2768.mp3"
     },
     {
      "ma": "n2-3",
@@ -382,7 +384,8 @@
       }
      ],
      "dap": "C",
-     "vi": "Bạn có phải là sinh viên không? — Không phải, tôi là học sinh trung học."
+     "vi": "Bạn có phải là sinh viên không? — Không phải, tôi là học sinh trung học.",
+     "doc": "assets/am/cau/ce5f690ef6.mp3"
     }
    ]
   },
@@ -447,7 +450,8 @@
       }
      ],
      "dap": "D",
-     "vi": "Nam: Bạn đang làm gì đấy? — Nữ: Mình đang đánh răng rửa mặt."
+     "vi": "Nam: Bạn đang làm gì đấy? — Nữ: Mình đang đánh răng rửa mặt.",
+     "doc": "assets/am/nam1/7f3dc18722.mp3|assets/am/cau/d1a583e75f.mp3"
     },
     {
      "ma": "n3-2",
@@ -464,7 +468,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Nam: Các bạn đang học à? — Nữ: Đúng, chúng mình đang học."
+     "vi": "Nam: Các bạn đang học à? — Nữ: Đúng, chúng mình đang học.",
+     "doc": "assets/am/nam1/0801815f71.mp3|assets/am/cau/329c8df7a5.mp3"
     },
     {
      "ma": "n3-3",
@@ -481,7 +486,8 @@
       }
      ],
      "dap": "C",
-     "vi": "Nam: Em trai bạn đâu? — Nữ: Em ấy đang ở nhà trẻ."
+     "vi": "Nam: Em trai bạn đâu? — Nữ: Em ấy đang ở nhà trẻ.",
+     "doc": "assets/am/nam1/2be1c6ad8c.mp3|assets/am/cau/655ef27909.mp3"
     }
    ]
   },
@@ -558,7 +564,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Bố lái xe đi làm, tôi đạp xe đến trường. — Hỏi: Người nói đến trường bằng gì? — đạp xe"
+     "vi": "Bố lái xe đi làm, tôi đạp xe đến trường. — Hỏi: Người nói đến trường bằng gì? — đạp xe",
+     "doc": "assets/am/nam1/0b139f7382.mp3|assets/am/cau/3089db27ce.mp3"
     },
     {
      "ma": "n4-2",
@@ -592,7 +599,8 @@
       }
      ],
      "dap": "C",
-     "vi": "Chị tôi là bác sĩ, hồi đại học chị ấy học y. — Hỏi: Chị gái làm nghề gì? — bác sĩ"
+     "vi": "Chị tôi là bác sĩ, hồi đại học chị ấy học y. — Hỏi: Chị gái làm nghề gì? — bác sĩ",
+     "doc": "assets/am/nam1/2af105047d.mp3|assets/am/cau/315c31aaa7.mp3"
     },
     {
      "ma": "n4-3",
@@ -626,7 +634,8 @@
       }
      ],
      "dap": "A",
-     "vi": "Tối qua tôi ngủ lúc mười hai giờ, sáng nay bảy giờ dậy. — Hỏi: Hôm nay anh ấy dậy lúc mấy giờ? — bảy giờ"
+     "vi": "Tối qua tôi ngủ lúc mười hai giờ, sáng nay bảy giờ dậy. — Hỏi: Hôm nay anh ấy dậy lúc mấy giờ? — bảy giờ",
+     "doc": "assets/am/nam1/5d0465fcad.mp3|assets/am/cau/2f32384b26.mp3"
     }
    ]
   },

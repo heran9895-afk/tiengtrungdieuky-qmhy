@@ -182,7 +182,7 @@
       {
        "k": "A",
        "src": "assets/img/sach-bai-tap/h2b9-meo.webp",
-       "alt": "Con mèo xám"
+       "alt": "Con mèo"
       },
       {
        "k": "B",
@@ -212,7 +212,7 @@
       {
        "k": "A",
        "src": "assets/img/sach-bai-tap/h2b9-ban.webp",
-       "alt": "Cái bàn và cái ghế gỗ"
+       "alt": "Cái bàn"
       },
       {
        "k": "B",
@@ -222,7 +222,7 @@
       {
        "k": "C",
        "src": "assets/img/sach-bai-tap/h2b9-meo.webp",
-       "alt": "Con mèo xám"
+       "alt": "Con mèo"
       }
      ],
      "dap": "B",
@@ -252,7 +252,7 @@
       {
        "k": "C",
        "src": "assets/img/sach-bai-tap/h2b9-bac-si.webp",
-       "alt": "Bác sĩ đang khám cho bệnh nhân"
+       "alt": "Bác sĩ"
       }
      ],
      "dap": "C",
@@ -277,7 +277,7 @@
       {
        "k": "B",
        "src": "assets/img/sach-bai-tap/h2b9-bac-si.webp",
-       "alt": "Bác sĩ đang khám cho bệnh nhân"
+       "alt": "Bác sĩ"
       },
       {
        "k": "C",
@@ -310,7 +310,7 @@
     {
      "k": "C",
      "src": "assets/img/sach-bai-tap/h2b9-bac-si.webp",
-     "alt": "Bác sĩ đang khám cho bệnh nhân"
+     "alt": "Bác sĩ"
     },
     {
      "k": "D",
@@ -357,7 +357,8 @@
       }
      ],
      "dap": "B",
-     "vi": "A: Con mèo ở đâu? — B: Con mèo ở dưới ghế."
+     "vi": "A: Con mèo ở đâu? — B: Con mèo ở dưới ghế.",
+     "doc": "assets/am/nam1/a6411ef4ec.mp3|assets/am/cau/049842398b.mp3"
     },
     {
      "ma": "n3-2",
@@ -392,7 +393,8 @@
       }
      ],
      "dap": "D",
-     "vi": "A: Con trai anh làm việc ở đâu? — B: Nó làm việc ở trường học."
+     "vi": "A: Con trai anh làm việc ở đâu? — B: Nó làm việc ở trường học.",
+     "doc": "assets/am/nam1/0e3efe71b8.mp3|assets/am/cau/42354d807d.mp3"
     },
     {
      "ma": "n3-4",
@@ -409,7 +411,8 @@
       }
      ],
      "dap": "E",
-     "vi": "A: Nhà bạn có chó không? — B: Có, con chó ở dưới ghế."
+     "vi": "A: Nhà bạn có chó không? — B: Có, con chó ở dưới ghế.",
+     "doc": "assets/am/nam1/61d51e43df.mp3|assets/am/cau/349029f4f2.mp3"
     }
    ]
   },
@@ -486,7 +489,8 @@
       }
      ],
      "dap": "B",
-     "vi": "Bố tôi là bác sĩ, bố làm việc ở bệnh viện. — Hỏi: Bố anh ấy làm việc ở đâu? — Bệnh viện"
+     "vi": "Bố tôi là bác sĩ, bố làm việc ở bệnh viện. — Hỏi: Bố anh ấy làm việc ở đâu? — Bệnh viện",
+     "doc": "assets/am/nam1/4ea002388f.mp3|assets/am/cau/59c3e30f8f.mp3"
     },
     {
      "ma": "n4-2",
@@ -520,7 +524,8 @@
       }
      ],
      "dap": "A",
-     "vi": "Nhà tôi có một con mèo, nó ở dưới bàn. — Hỏi: Con mèo ở đâu? — Dưới bàn"
+     "vi": "Nhà tôi có một con mèo, nó ở dưới bàn. — Hỏi: Con mèo ở đâu? — Dưới bàn",
+     "doc": "assets/am/nam1/b6ba45a7ed.mp3|assets/am/cau/a6411ef4ec.mp3"
     },
     {
      "ma": "n4-3",
@@ -554,7 +559,8 @@
       }
      ],
      "dap": "C",
-     "vi": "Hôm nay thứ Bảy, tôi ở nhà đọc sách. — Hỏi: Hôm nay anh ấy ở đâu? — Ở nhà"
+     "vi": "Hôm nay thứ Bảy, tôi ở nhà đọc sách. — Hỏi: Hôm nay anh ấy ở đâu? — Ở nhà",
+     "doc": "assets/am/nam1/9c514af58b.mp3|assets/am/cau/9e11e01280.mp3"
     },
     {
      "ma": "n4-4",
@@ -588,7 +594,8 @@
       }
      ],
      "dap": "A",
-     "vi": "Cô Lý có hai đứa con, một con trai, một con gái. — Hỏi: Cô Lý có mấy con trai? — Một"
+     "vi": "Cô Lý có hai đứa con, một con trai, một con gái. — Hỏi: Cô Lý có mấy con trai? — Một",
+     "doc": "assets/am/nam1/94db9a28c7.mp3|assets/am/cau/f2df319bb8.mp3"
     }
    ]
   },
@@ -611,7 +618,7 @@
     {
      "k": "C",
      "src": "assets/img/sach-bai-tap/h2b9-bac-si.webp",
-     "alt": "Bác sĩ đang khám cho bệnh nhân"
+     "alt": "Bác sĩ"
     },
     {
      "k": "D",
@@ -621,7 +628,7 @@
     {
      "k": "E",
      "src": "assets/img/sach-bai-tap/h2b9-ban.webp",
-     "alt": "Cái bàn và cái ghế gỗ"
+     "alt": "Cái bàn"
     },
     {
      "k": "F",
