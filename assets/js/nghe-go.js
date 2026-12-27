@@ -167,9 +167,10 @@
       var tron = function (a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
       return tron(moi).concat(tron(cu)).slice(0, CHON.so);
     })();
-    var i = 0, kq = [], batDauLuot = Date.now();
+    // Gõ hết rồi mới chấm (cô chốt 28/12/2026): bài gõ giữ ở bai[i], đi lui đi tới sửa được; số lần nghe của mỗi câu cộng dồn, không tính lại khi quay về
+    var i = 0, kq = [], batDauLuot = Date.now(), toiNop = false, bai = ds.map(function () { return { go: '', nghe: 0, giay: 0, nhac: 0 }; });
     function ve() {
-      var x = ds[i], nghe = 0, t0 = Date.now(), xong = false;
+      var x = ds[i], B = bai[i], t0 = Date.now();
       KHUNG.innerHTML =
         '<div class="card ng-lam">' +
           '<div class="ng-top"><button type="button" class="ng-ve" id="ngVe">‹ Chọn lại</button><span>' + DANG[dang].ico + ' ' + DANG[dang].ten + ' · HSK ' + esc(CHON.cap) + '</span><b>' + (i + 1) + '/' + ds.length + '</b></div>' +
@@ -178,52 +179,58 @@
           chonToc(true) +
           '<div class="ng-o"><input type="text" id="ngO" lang="zh-CN" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Gõ chữ Hán, cả dấu câu…" aria-label="Gõ chữ Hán"></div>' +
           '<div class="ng-bao" id="ngBao"></div>' +
-          '<div class="ng-kq" id="ngKq"></div>' +
-          '<div class="ng-nut"><button type="button" class="btn" id="ngBo">Bỏ qua, xem đáp án</button><button type="button" class="btn solid" id="ngKt">Kiểm tra</button></div>' +
+          TV.thanhChuyen({ dau: i === 0, cuoi: i === ds.length - 1, nop: toiNop && i < ds.length - 1 }) +
         '</div>';
-      var o = document.getElementById('ngO');
+      var o = document.getElementById('ngO'); o.value = B.go;
       var conLai = function () { var l = document.getElementById('ngLan'), b = document.getElementById('ngLoa'); if (!l) return;
-        if (xong) { l.textContent = 'Bấm loa để nghe lại'; b.classList.remove('het'); return; }
-        var c = LAN - nghe; l.textContent = c > 0 ? 'Bấm loa để nghe lại · còn ' + c + ' lần nghe' : 'Em đã nghe đủ ' + LAN + ' lần, hãy gõ câu trả lời nhé'; b.classList.toggle('het', c <= 0); };
+        var c = LAN - B.nghe; l.textContent = c > 0 ? 'Bấm loa để nghe lại · còn ' + c + ' lần nghe' : 'Em đã nghe đủ ' + LAN + ' lần, hãy gõ câu trả lời nhé'; b.classList.toggle('het', c <= 0); };
       var nghe1 = function () {
-        if (!xong && nghe >= LAN) { conLai(); TV.baoLoi('Mỗi câu chỉ được nghe ' + LAN + ' lần.'); return; }
-        if (!xong) nghe++; document.getElementById('ngLan').textContent = 'Đang đọc…'; phat(x.f).then(conLai); };
-      nghe1(); setTimeout(function () { o.focus(); }, 50);
+        if (B.nghe >= LAN) { conLai(); TV.baoLoi('Mỗi câu chỉ được nghe ' + LAN + ' lần.'); return; }
+        B.nghe++; document.getElementById('ngLan').textContent = 'Đang đọc…'; phat(x.f).then(conLai); };
+      if (B.nghe) conLai(); else nghe1();
+      setTimeout(function () { o.focus(); }, 50);
+      o.addEventListener('input', function () { B.go = o.value; B.nhac = 0; document.getElementById('ngBao').innerHTML = ''; });
       document.getElementById('ngLoa').onclick = function () { nghe1(); o.focus(); };
       document.getElementById('ngVe').onclick = manChon; ganToc(KHUNG);
-      function cham(boQua) {
-        if (xong) { i++; return i < ds.length ? ve() : ketThuc(); }
-        var go = o.value.trim();
-        if (!boQua) {
-          if (!go) { document.getElementById('ngBao').textContent = 'Em chưa gõ gì cả.'; return; }
-          if (/[A-Za-z]/.test(go) && !/[\u3400-\u9fff]/.test(go)) {
-            document.getElementById('ngBao').innerHTML = '⌨️ Em đang gõ <b>chữ cái Latinh</b>. Hãy bật <b>bộ gõ tiếng Trung (Pinyin)</b> để gõ ra chữ Hán nhé.'; return;
-          }
+      function di(j) {
+        B.go = o.value;
+        if (j > i && !B.nhac && /[A-Za-z]/.test(B.go) && !/[\u3400-\u9fff]/.test(B.go)) {
+          B.nhac = 1; document.getElementById('ngBao').innerHTML = '⌨️ Em đang gõ <b>chữ cái Latinh</b>. Hãy bật <b>bộ gõ tiếng Trung (Pinyin)</b> để gõ ra chữ Hán nhé.'; return;
         }
-        xong = true; dung();
-        conLai();
-        var dap = chuan(x.han), g = chuan(go), r = soKhop(dap, g);
-        // Từ: gõ một từ khác trong kho mà đọc y hệt cũng tính đúng
-        var dongAm = dang === 'tu' && g !== dap && (k.dongAm[pyKhoa(x.py)] || []).indexOf(go) >= 0;
-        if (dongAm) r = { kq: r.kq.map(function () { return 2; }), go: [].slice.call(dap), thua: 0 };
-        var dung2 = r.kq.filter(function (v) { return v === 2; }).length, tong = dap.length;
-        var diem = boQua ? 0 : Math.max(0, Math.round(100 * (dung2 - r.thua * 0.5) / tong));
-        var hoanToan = !boQua && dung2 === tong && !r.thua;
-        kq.push({ x: x, go: go, diem: diem, dung: hoanToan, giay: (Date.now() - t0) / 1000, chu: boQua ? 0 : dung2, nghe: nghe });
-        daLamLuu(x.han);
-        o.readOnly = true; o.classList.add(hoanToan ? 'dung' : 'sai');
-        document.getElementById('ngBao').innerHTML = boQua ? '' : hoanToan ? '✅ Chính xác!' + (dongAm ? ' <small>(em gõ ' + esc(go) + ', đọc giống hệt đáp án)</small>' : '') :
-          '✍️ Đúng ' + dung2 + '/' + tong + ' ký tự' + (r.thua ? ', thừa ' + r.thua + ' ký tự' : '') + (loiDau(x.han, r) ? ' · thiếu/sai ' + loiDau(x.han, r) + ' dấu câu' : '');
-        document.getElementById('ngKq').innerHTML = '<div class="ng-dap hanzi">' + veDap(x.han, r) + '</div><div class="ng-py">' + esc(x.py) + '</div>' + (x.nghia ? '<div class="ng-nghia">' + esc(x.nghia) + '</div>' : '') +
-          (r.kq.indexOf(1) >= 0 ? '<div class="ng-chu-thich"><span class="ng-a">chữ cam</span>: em gõ chữ cùng âm nhưng khác chữ (chữ nhỏ bên dưới là chữ em gõ).</div>' : '');
-        document.getElementById('ngKt').textContent = i + 1 < ds.length ? 'Câu tiếp ›' : 'Xem kết quả';
-        document.getElementById('ngBo').style.visibility = 'hidden';
-        document.getElementById('ngKt').focus();
+        B.giay += (Date.now() - t0) / 1000; dung();
+        if (j >= ds.length) return veNop();
+        i = j; ve();
       }
-      document.getElementById('ngKt').onclick = function () { cham(false); };
-      document.getElementById('ngBo').onclick = function () { cham(true); };
-      o.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) { e.preventDefault(); cham(false); } });
+      KHUNG.querySelector('.qm-sau').onclick = function () { di(i + 1); };
+      KHUNG.querySelector('.qm-truoc').onclick = function () { di(i - 1); };
+      var tn = KHUNG.querySelector('.qm-toi-nop'); if (tn) tn.onclick = function () { di(ds.length); };
+      o.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) { e.preventDefault(); di(i + 1); } });
     }
+    function veNop() {
+      toiNop = true;
+      KHUNG.innerHTML = '<div class="card ng-lam"><div class="ng-top"><button type="button" class="ng-ve" id="ngVe">‹ Chọn lại</button><span>Kiểm tra lại trước khi nộp</span><b></b></div>' +
+        TV.oNop(bai.map(function (b, k) { return { so: k + 1, xong: !!b.go.trim() }; })) + '</div>';
+      document.getElementById('ngVe').onclick = manChon;
+      KHUNG.querySelectorAll('.qm-o-cau').forEach(function (b) { b.onclick = function () { i = +b.dataset.j; ve(); }; });
+      KHUNG.querySelector('.qm-nop').onclick = function () { ds.forEach(chamCau); ketThuc(); };
+    }
+    function chamCau(x, j) {
+      var B = bai[j], go = B.go.trim(), dap = chuan(x.han), g = chuan(go), r = soKhop(dap, g);
+      // Từ: gõ một từ khác trong kho mà đọc y hệt cũng tính đúng
+      var dongAm = dang === 'tu' && g !== dap && (k.dongAm[pyKhoa(x.py)] || []).indexOf(go) >= 0;
+      if (dongAm) r = { kq: r.kq.map(function () { return 2; }), go: [].slice.call(dap), thua: 0 };
+      var dung2 = r.kq.filter(function (v) { return v === 2; }).length, tong = dap.length, hoanToan = !!go && dung2 === tong && !r.thua;
+      kq.push({ x: x, go: go, diem: go ? Math.max(0, Math.round(100 * (dung2 - r.thua * 0.5) / tong)) : 0, dung: hoanToan, giay: B.giay, chu: go ? dung2 : 0, nghe: B.nghe });
+      if (go) daLamLuu(x.han);
+      var o = document.createElement('div'); o.className = 'qm-xl-cau ' + (hoanToan ? 'dung' : 'sai');
+      o.innerHTML = '<div class="ng-xl-dau"><button type="button" class="ng-loa-nho" data-f="' + esc(x.f) + '" aria-label="Nghe lại">🔊</button><b>Câu ' + (j + 1) + '</b><span>' +
+        (!go ? '✗ Bỏ trống' : hoanToan ? '✅ Chính xác!' + (dongAm ? ' <small>(em gõ ' + esc(go) + ', đọc giống hệt đáp án)</small>' : '') : '✍️ Đúng ' + dung2 + '/' + tong + ' ký tự' + (r.thua ? ', thừa ' + r.thua + ' ký tự' : '') + (loiDau(x.han, r) ? ' · thiếu/sai ' + loiDau(x.han, r) + ' dấu câu' : '')) + '</span></div>' +
+        '<div class="ng-dap hanzi">' + (go ? veDap(x.han, r) : esc(x.han)) + '</div><div class="ng-py">' + esc(x.py) + '</div>' + (x.nghia ? '<div class="ng-nghia">' + esc(x.nghia) + '</div>' : '') +
+        (go && !hoanToan ? '<div class="ng-go-cu">Em gõ: <span class="hanzi">' + esc(go) + '</span></div>' : '') +
+        (go && r.kq.indexOf(1) >= 0 ? '<div class="ng-chu-thich"><span class="ng-a">chữ cam</span>: em gõ chữ cùng âm nhưng khác chữ (chữ nhỏ bên dưới là chữ em gõ).</div>' : '');
+      ket.appendChild(o);
+    }
+    var ket = document.createElement('div'); ket.className = 'qm-xl-ds';
     function daLamLuu(h) { daLam[h] = 1; luu('da-' + dang + '-' + CHON.cap, daLam); }
     function ketThuc() {
       dung();
@@ -233,11 +240,10 @@
       KHUNG.innerHTML = '<div class="card ng-het">' +
         '<div class="ng-het-diem">' + (diem >= 85 ? '🌟' : diem >= 60 ? '👍' : '💪') + ' ' + diem + ' điểm</div>' +
         '<div class="ng-het-tk"><span>✅ Đúng hoàn toàn <b>' + dungHet + '/' + kq.length + '</b></span><span>⌨️ Tốc độ <b>' + (giay ? Math.round(tongChu * 60 / giay) : 0) + '</b> chữ/phút</span><span>⏱️ ' + Math.round((Date.now() - batDauLuot) / 1000) + ' giây</span></div>' +
-        (sai.length ? '<h3 class="ng-het-h">Câu cần xem lại</h3><ul class="ng-het-ds">' + sai.map(function (r) {
-          return '<li><button type="button" class="ng-loa-nho" data-f="' + esc(r.x.f) + '">🔊</button><span class="hanzi">' + esc(r.x.han) + '</span> <small>' + esc(r.x.py) + '</small>' + (r.go ? '<div class="ng-go-cu">Em gõ: <span class="hanzi">' + esc(r.go) + '</span></div>' : '<div class="ng-go-cu">Em bỏ qua</div>') + '</li>';
-        }).join('') + '</ul>' : '<p class="ng-het-h">Tuyệt vời, em không sai câu nào! 🎉</p>') +
+        (sai.length ? '' : '<p class="ng-het-h">Tuyệt vời, em không sai câu nào! 🎉</p>') +
         '<div class="ng-nut">' + (sai.length ? '<button type="button" class="btn" id="ngLaiSai">Làm lại câu sai</button>' : '') +
         '<button type="button" class="btn" id="ngChon">Chọn dạng khác</button><button type="button" class="btn solid" id="ngMoi">Lượt mới</button></div></div>';
+      KHUNG.appendChild(TV.khungXemLai(ket));
       KHUNG.querySelectorAll('.ng-loa-nho').forEach(function (b) { b.onclick = function () { phat(b.dataset.f); }; });
       if (sai.length) document.getElementById('ngLaiSai').onclick = function () { lamLuot(k, dang, sai.map(function (r) { return r.x; })); };
       document.getElementById('ngChon').onclick = manChon;

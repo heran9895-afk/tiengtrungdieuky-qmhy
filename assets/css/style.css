@@ -9,14 +9,22 @@
    chỉ áp dụng đúng 4 ký tự đó (unicode-range), các chữ khác vẫn dùng Quicksand. Trang Nhập môn dùng cùng phông này. */
 @font-face{font-family:'PyTone';src:url(data:font/woff2;base64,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) format('woff2');font-weight:100 900;unicode-range:U+01D6,U+01D8,U+01DA,U+01DC}
 
+/* Chữ cái A B C D, số và pinyin nằm lẫn trong khối chữ Hán: luôn dùng phông giao diện (Quicksand), không ăn theo phông chữ Hán (KaiTi…).
+   unicode-range chỉ gồm chữ cái + số nên chữ Hán và dấu câu ，。“” vẫn là phông chữ Hán (cô báo lỗi 28/12/2026). */
+@font-face{font-family:'ChuCai';font-weight:400;font-display:swap;src:url(../fonts/quicksand-latin-600-normal.woff2) format('woff2');unicode-range:U+0030-0039,U+0041-005A,U+0061-007A,U+00C0-00D6,U+00D8-00F6,U+00F8-00FF}
+@font-face{font-family:'ChuCai';font-weight:400;font-display:swap;src:url(../fonts/quicksand-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-0101,U+0104-010F,U+0112-0127,U+012A-0167,U+016A-019F,U+01A2-01AE,U+01B1-024F}
+@font-face{font-family:'ChuCai';font-weight:400;font-display:swap;src:url(../fonts/quicksand-vietnamese-600-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+1EA0-1EF9}
+@font-face{font-family:'ChuCai';font-weight:700;font-display:swap;src:url(../fonts/quicksand-latin-700-normal.woff2) format('woff2');unicode-range:U+0030-0039,U+0041-005A,U+0061-007A,U+00C0-00D6,U+00D8-00F6,U+00F8-00FF}
+@font-face{font-family:'ChuCai';font-weight:700;font-display:swap;src:url(../fonts/quicksand-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-0101,U+0104-010F,U+0112-0127,U+012A-0167,U+016A-019F,U+01A2-01AE,U+01B1-024F}
+@font-face{font-family:'ChuCai';font-weight:700;font-display:swap;src:url(../fonts/quicksand-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+1EA0-1EF9}
 :root{
   --brand:#0b5a2a; --brand-soft:#eaf8ef; --gold:#e2ad28; --red:#b31916;
   --ink:#3a3a3a; --muted:#7c7264; --line:#d8c28a; --line-soft:rgba(11,90,42,.18);
   --surface:#fff; --surface-2:#faf7f0;
   --ok:#0b5a2a; --ok-bg:#eaf8ef; --no:#b31916; --no-bg:#fbe4e3;
   --r-card:18px; --r-box:12px; --r-pill:999px; --shadow:0 10px 28px rgba(0,0,0,.08);
-  --font-ui:'PyTone','Quicksand',system-ui,Arial,sans-serif;   /* PyTone: chỉ chứa ǖ ǘ ǚ ǜ mà Quicksand thiếu */ --font-cn:'Noto Serif SC',serif;
-  --font-kai:'KaiTi','楷体','STKaiti','Kaiti SC','LXGW WenKai',serif;
+  --font-ui:'PyTone','Quicksand',system-ui,Arial,sans-serif;   /* PyTone: chỉ chứa ǖ ǘ ǚ ǜ mà Quicksand thiếu */ --font-cn:'PyTone','ChuCai','Noto Serif SC',serif;
+  --font-kai:'PyTone','ChuCai','KaiTi','楷体','STKaiti','Kaiti SC','LXGW WenKai',serif;
   }
 *{box-sizing:border-box}
 /* Nút, ô nhập mặc định dùng Arial; chữ đậm 800 thì Windows đổi sang Arial Black, thiếu chữ tiếng Việt có dấu nên nhảy phông. Cho theo phông web. */
@@ -958,3 +966,51 @@ a.card.tc-noi-bat{display:flex;align-items:center;gap:18px;margin:0 0 22px;backg
 
 /* 22/12/2026: nhắc lượt chưa tính hoàn thành phần bài */
 .lt-chua-tinh{background:#fff8e1;border:1.5px solid #e0a800;border-radius:10px;padding:8px 12px;margin:10px 0;font-size:14.5px;line-height:1.5;color:#5d4300;text-align:left}
+
+/* ---------- Làm hết rồi mới chấm (28/12/2026): ô đang chọn, thanh Câu trước / Câu tiếp, trang nộp bài, đáp án cả lượt ---------- */
+.lt-dap-o.chon:not(.dung):not(.sai){border-color:var(--gold);background:#fff7d6;box-shadow:0 0 0 2px var(--gold) inset}
+.lt-dap-o.chon:not(.dung):not(.sai) .lt-so{background:var(--gold);color:#fff;border-color:var(--gold)}
+.lt-bai.hoan .lt-nut-tiep .lt-xep-kt,.lt-bai.hoan .lt-bo-kt,.lt-bai.hoan .lt-go-kt,.lt-bai.hoan .lt-diem-nho{display:none}
+.lt-bai.hoan .lt-nut-tiep{margin-top:8px}
+.lt-bai.hoan .lt-xep-xoa{min-width:0;padding:6px 16px;font-size:14px}
+.qm-chuyen{margin-top:14px;text-align:center}
+.qm-chuyen-nut{display:flex;gap:10px;justify-content:center}
+.qm-chuyen .btn{flex:1 1 0;max-width:230px;justify-content:center;font-size:15px;padding:10px 12px;white-space:nowrap}
+.qm-chuyen .btn:disabled{opacity:.4;cursor:default}
+.qm-chuyen-ghi{margin:8px 0 0;font-size:13px;color:var(--muted)}
+.qm-nop-hop{text-align:center;padding:8px 0}
+.qm-nop-loi{margin:4px 0 14px;font-size:15.5px}
+.qm-nop-luoi{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:16px}
+.qm-o-cau{min-width:44px;height:44px;padding:0 8px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-weight:800;color:var(--ink);cursor:pointer}
+.qm-o-cau.xong{border-color:var(--brand);background:var(--brand-soft);color:var(--brand)}
+.qm-o-cau.trong{border:2px dashed var(--no);color:var(--no)}
+.qm-xl{margin-top:20px;text-align:left}
+.qm-xl-dau{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.qm-xl-dau h2{font-size:20px;margin:0}
+.qm-xl-loc{display:flex;gap:6px}
+.qm-xl-loc button{border:1.5px solid var(--line);background:#fff;border-radius:var(--r-pill);padding:6px 14px;font:inherit;font-size:14px;font-weight:700;color:var(--ink);cursor:pointer}
+.qm-xl-loc button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.qm-xl-ds{display:grid;gap:12px}
+.qm-xl-ds.chi-sai .qm-xl-cau:not(.sai){display:none}
+.qm-xl-cau{background:#fff;border:1px solid var(--line-soft);border-left:5px solid var(--ok);border-radius:14px;padding:12px 14px;min-width:0}
+.qm-xl-cau.sai{border-left-color:var(--no)}
+.qm-xl-cau .lt-dap{margin-top:10px}
+.lt-gh-o[data-cap]{position:relative;border-color:var(--m);background:color-mix(in srgb,var(--m) 14%,#fff);box-shadow:0 0 0 1px var(--m) inset;padding-left:32px}
+.lt-gh-o[data-cap]::before{content:attr(data-cap);position:absolute;left:6px;top:50%;transform:translateY(-50%);width:21px;height:21px;border-radius:50%;background:var(--m);color:#fff;font:800 12.5px/21px var(--font-ui,sans-serif);text-align:center}
+.lt-gh-o[data-cap="1"]{--m:#1f6f8b}.lt-gh-o[data-cap="2"]{--m:#b45f06}.lt-gh-o[data-cap="3"]{--m:#7a3e9d}.lt-gh-o[data-cap="4"]{--m:#2e7d32}.lt-gh-o[data-cap="5"]{--m:#ad1457}
+.qm-xl-cau .lt-gh-o.sai{animation:none}
+.lt-gh-dap{margin-top:10px}
+.lt-gh-dap li{padding:5px 10px}
+.lt-gh-dap li.sai{border-color:var(--no);background:var(--no-bg)}
+.hoan .lnp-xep-kt,.hoan .lnp-go-kt,.hoan .ot-xep-kt,.hoan .dc-kt,.hoan .dc-bo-qua{display:none}
+.hoan .lnp-dap+.lnp-giai:empty{display:none}
+.lt-ds-gap{margin:14px 0 4px;text-align:left}
+.lt-ds-gap summary{cursor:pointer;font-weight:800;color:var(--brand);text-align:center;padding:6px 0}
+.lt-ds-gap ul{margin-top:8px}
+.qm-xl-cau .lnp-khung,.qm-xl-cau .ot-khung{max-width:none;margin:0;padding:0}
+.qm-xl-cau .ot-bai-doc{margin-bottom:10px}
+.dc-cap-nut[hidden]{display:none}
+.dc-cho{margin:14px 0}
+.dc-cho .btn:disabled{opacity:.45;cursor:default}
+.ng-xl-dau{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:14.5px}.ng-xl-dau span{color:var(--muted)}
+.qm-xl-cau .ng-py{margin-top:7px}

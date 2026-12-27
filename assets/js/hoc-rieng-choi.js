@@ -37,5 +37,5 @@ history.replaceState(null,'','?cap='+encodeURIComponent(L.cap));
 window.QM_CAP=[L.cap];window.QM_TEN_CAP={[L.cap]:L.ten};window.QM_CHANG=L.chang;window.QM_GTU_CF={thuVien:true,boChang:!!th};
 window.TU_VUNG_MAU={[L.cap]:L.tu.filter(w=>/^[\u3400-\u9fff]+$/.test(w['Chữ Hán']))};   // trò chơi ghép từng chữ: bỏ câu có dấu phẩy
 if(tro=='chem-chu')window.QM_TC={phamVi:L.cap,tongHop:L.chem.length>1,kbToiDa:10,kbNhan:'chặng',bxh:false,nhanNhom:'Chặng',thamSo:'',nhom:L.chem.map((c,i)=>({ma:'chang-'+(i+1),ten:th?L.ten:'Chặng '+(i+1),tep:URL.createObjectURL(new Blob([JSON.stringify(c)],{type:'application/json'}))}))};
-try{for(const f of['tu-vung-chung.js?v=20261226a','khoang-bai.js?v=20261213b',...tep])await js(f)}catch(e){document.getElementById(tro).innerHTML='<p style="text-align:center">Chưa tải được, tải lại trang giúp nhé.</p>'}
+try{for(const f of['tu-vung-chung.js?v=20261228a','khoang-bai.js?v=20261213b',...tep])await js(f)}catch(e){document.getElementById(tro).innerHTML='<p style="text-align:center">Chưa tải được, tải lại trang giúp nhé.</p>'}
 })();

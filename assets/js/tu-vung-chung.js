@@ -174,7 +174,29 @@
     return !v.length || v.some(function (x) { return /^(zh|cmn)/i.test(x.lang); });
   }
 
-  window.QM_TV = {
+  // ---------- Khung chung "làm hết rồi mới chấm" (luyen-tap, luyen-ngu-phap, on-tap-tong-hop, dich) ----------
+  function thanhChuyen(o) {                                  // { dau: câu đầu, cuoi: câu cuối, nop: đã đi hết lượt (hiện nút về trang nộp) }
+    return '<div class="qm-chuyen"><div class="qm-chuyen-nut"><button type="button" class="btn qm-truoc"' + (o.dau ? ' disabled' : '') + '>‹ Câu trước</button>' +
+      (o.nop ? '<button type="button" class="btn qm-toi-nop">Nộp bài</button>' : '') +
+      '<button type="button" class="btn solid qm-sau">' + (o.cuoi ? 'Xem lại & nộp bài ›' : 'Câu tiếp ›') + '</button></div>' +
+      '<p class="qm-chuyen-ghi">Còn đổi đáp án được. Nộp bài xong web mới chấm và hiện đáp án cả lượt.</p></div>';
+  }
+  function oNop(ds) {                                        // [{ so, xong }] → bảng số câu + nút Nộp bài
+    var con = ds.filter(function (x) { return !x.xong; }).length;
+    return '<div class="qm-nop-hop"><p class="qm-nop-loi">' + (con ? 'Còn <b>' + con + '</b> câu chưa làm (ô viền đỏ). Bấm vào số câu để quay lại làm.' : '✅ Đã làm hết <b>' + ds.length + '</b> câu. Bấm vào số câu nếu muốn xem hoặc đổi đáp án.') + '</p>' +
+      '<div class="qm-nop-luoi">' + ds.map(function (x, j) { return '<button type="button" class="qm-o-cau' + (x.xong ? ' xong' : ' trong') + '" data-j="' + j + '" aria-label="Câu ' + x.so + (x.xong ? ', đã làm' : ', chưa làm') + '">' + x.so + '</button>'; }).join('') + '</div>' +
+      '<div class="lt-nut-kq"><button type="button" class="btn solid qm-nop">' + (con ? 'Nộp luôn (câu trống tính sai)' : 'Nộp bài & xem đáp án') + '</button></div></div>';
+  }
+  function khungXemLai(ds, soSai) {                          // ds: phần tử chứa các .qm-xl-cau đã chấm
+    var k = document.createElement('section'); k.className = 'qm-xl';
+    var n = ds.children.length, s = ds.querySelectorAll('.qm-xl-cau.sai').length;
+    k.innerHTML = '<div class="qm-xl-dau"><h2>📋 Đáp án cả lượt</h2>' + (s && s < n ? '<div class="qm-xl-loc"><button type="button" class="on" data-l="">Tất cả</button><button type="button" data-l="sai">Chỉ câu sai (' + s + ')</button></div>' : '') + '</div>';
+    k.appendChild(ds);
+    k.addEventListener('click', function (e) { var b = e.target.closest('.qm-xl-loc button'); if (!b) return; ds.classList.toggle('chi-sai', !!b.dataset.l); k.querySelectorAll('.qm-xl-loc button').forEach(function (x) { x.classList.toggle('on', x === b); }); });
+    return k;
+  }
+
+  window.QM_TV = { thanhChuyen: thanhChuyen, oNop: oNop, khungXemLai: khungXemLai,
     ROOT: ROOT, CAP: CAP, tenCap: tenCap, taiCap: taiCap, taiTatCa: taiTatCa, taiCauTao: taiCauTao, KHO: KHO, DL: DL,
     esc: esc, pyHtml: pyHtml, boDau: boDau, doc: doc, dungDoc: dungDoc, baoLoi: baoLoi, nutLoa: nutLoa,
     coNhiHoa: coNhiHoa, GHI_NHI: GHI_NHI, LOA: LOA, coGiong: coGiong,
