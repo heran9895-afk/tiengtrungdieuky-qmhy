@@ -238,7 +238,70 @@ def gom_bu(T):
     return out, []
 
 
+def ten_sach(k):
+    """Tên file giọng của hai bộ sách HSK 7–9: 12 ký tự đầu của SHA-256(chữ đã chuẩn hóa). Web tự tính lại tên này để tìm file (hoc-rieng.js, timSach),
+    nên KHÔNG ghi chữ của sách vào bảng tra công khai."""
+    import hashlib
+    return hashlib.sha256(k.encode()).hexdigest()[:12]
+
+
+def gom_sach(T, cap):
+    """CAP = 'sachbai-dingshi' | 'sachbai-zonghe1..3' (28/12/2026): từ + câu ví dụ của 顶石中文 và 高级中文综合教程 chưa có giọng.
+    Danh sách nằm trong Drive của cô (thu_am_kho/sach-79.json: [{d: đợt, t: chữ, p: pinyin, l: tu|chu|cau, s: nguồn}]), không để trên kho công khai."""
+    f = T.CFG['work'] + 'sach-79.json'
+    if not os.path.isfile(f): raise RuntimeError('Không thấy danh sách %s trong Drive. Cô nhắn bên soạn đưa lại file nhé.' % f)
+    R = T.CFG['repo']; B = json.load(open(R + 'assets/am/ban-do.json')); out, by, bo = [], set(), []
+    fd = R + 'assets/am/sach/ds.json'; da = set(json.load(open(fd))) if os.path.isfile(fd) else set()
+    for o in json.load(open(f, encoding='utf-8')):
+        if 'sachbai-' + o['d'] != str(cap): continue
+        k = T.chuan(o['t']); ten = ten_sach(k)
+        if k in by: continue
+        if k in B or ten in da: bo.append((o['s'], 'đã có file')); continue
+        by.add(k); py, typ = o['p'], o['l']
+        it = dict(id=k, k=k, text=T.gon(T.thay_am(o['t'], py)), py=py.replace('·', '').strip(), typ=typ, thu='sach', src=o['s'], ten=ten, o=None,
+                  trang='cho', giong='Sulafat', tg=[])
+        co, dk = [], T.chu_doc_khac(it['text'])
+        if typ == 'chu':
+            c = T.han(it['text']); am = T.cac_am(c); p0 = T.khong_dau(it['py'])
+            dk = [c] if p0 != T.khong_dau(am[0]) or it['py'] != am[0] and any(T.khong_dau(x) == p0 and x != it['py'] for x in am) else []
+        if dk: co.append('đa âm ' + ''.join(dk))
+        if T.ten_rieng(it['py'], typ): co.append('tên riêng')
+        lech = typ == 'chu' or ('儿' not in it['text'] and T.khong_dau(it['py']) != ''.join(T.py_asr(it['text'])))
+        it['co'] = co; it['alt'] = T.khong_dau(it['py']) if lech else ''
+        out.append(it)
+    return out, bo
+
+
+def day_len_sach(T, cap, tu, den, token, ten, email):
+    """Đẩy giọng hai bộ sách: file vào assets/am/sach/, tên file vào assets/am/sach/ds.json (chỉ có mã, không có chữ)."""
+    R = T.CFG['repo']; D = T.thu_muc(cap, tu, den); ds = T._doc(D + 'ds.json')
+    di = [it for it in ds if it.get('file') and not it.get('da_day') and not T.can_nghe(it) and it.get('quyet') != 'thu_lai']
+    cho = [it for it in ds if not it.get('da_day') and it not in di]
+    if not di: print('Không có mục mới để đẩy. Còn chờ: %d' % len(cho)); return
+    url = 'https://x-access-token:%s@github.com/%s.git' % (token, T.CFG['kho'])
+    T._git('config', 'user.name', ten); T._git('config', 'user.email', email)
+    for lan in range(3):
+        T._git('fetch', '--depth', '1', url, 'main', an=token); T._git('reset', '--hard', 'FETCH_HEAD')
+        os.makedirs(R + 'assets/am/sach', exist_ok=True); fd = R + 'assets/am/sach/ds.json'
+        da = set(json.load(open(fd))) if os.path.isfile(fd) else set(); n0 = len(da); tep = []
+        for it in di:
+            p = 'assets/am/sach/%s.mp3' % it['ten']; shutil.copy(it['file'], R + p); tep.append(p); da.add(it['ten'])
+        json.dump(sorted(da), open(fd, 'w'), separators=(',', ':'))
+        nhom = [tep[i:i + 1900] for i in range(0, len(tep), 1900)]
+        for i, g in enumerate(nhom, 1):
+            T._git('add', *g)
+            if i == len(nhom): T._git('add', 'assets/am/sach/ds.json')
+            T._git('commit', '-q', '-m', 'Giọng Gemini bộ sách HSK 7–9 (%s): %d file%s' % (str(cap)[8:], len(di), ' (phần %d/%d)' % (i, len(nhom)) if len(nhom) > 1 else ''))
+        try: T._git('push', url, 'HEAD:main', an=token); break
+        except RuntimeError as e: print('Đẩy chưa được, thử lại…', e)
+    else: raise RuntimeError('Đẩy không được sau 3 lần.')
+    for it in di: it['da_day'] = True
+    T._ghi(D + 'ds.json', ds)
+    print('✓ Đã đẩy %d file; giọng bộ sách trên web %d → %d. Còn chờ nghe / thu lại: %d.' % (len(di), n0, len(da), len(cho)))
+
+
 def gom_bai(T, cap):
+    if str(cap).startswith('sachbai'): return gom_sach(T, cap)
     if 'ontap' in str(cap): return gom_ontap(T, cap)
     if str(cap) == 'baithisbt': return gom_thi(T)
     if str(cap) == 'baikt610': return gom_kt(T)
@@ -395,6 +458,7 @@ def gom_sbt(T, cap):
 
 def day_len_bai(T, cap, tu, den, token, ten, email):
     """Đẩy mục đã đạt lên nhánh CFG['nhanh'] (Bài mới: nhánh riêng, chưa vào main)."""
+    if str(cap).startswith('sachbai'): return day_len_sach(T, cap, tu, den, token, ten, email)
     n = so_bai(cap); R = T.CFG['repo']; nhanh = T.CFG.get('nhanh') or 'main'
     D = T.thu_muc(cap, tu, den); ds = T._doc(D + 'ds.json'); bo = T._doc(D + 'bo.json', [])
     di = [it for it in ds if it.get('file') and not it.get('da_day') and not T.can_nghe(it) and it.get('quyet') != 'thu_lai']

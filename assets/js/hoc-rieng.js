@@ -45,19 +45,25 @@ function sang(i){if(!PH.some(p=>p[0]==i))i='bk';$$('.trang').forEach(x=>x.classL
 (function(){const d=document.querySelector('.sh-header'),r=document.documentElement;if(!d)return;const do_=()=>r.style.setProperty('--dinh',d.offsetHeight+'px');do_();if(window.ResizeObserver)new ResizeObserver(do_).observe(d);
  addEventListener('scroll',()=>{const n=$('.hr-tab');if(n)n.classList.toggle('ghim',n.getBoundingClientRect().top<=d.offsetHeight+1&&scrollY>40)},{passive:true})})();
 const bao=s=>{const b=$('#bao');b.textContent=s;b.hidden=false;clearTimeout(hen);hen=setTimeout(()=>b.hidden=true,2600)};
-const loa=(k,w,to)=>`<button type="button" class="tv-loa ${to?'to':''} ${k?'':'ko'}" data-am="${k||''}" data-w="${w||''}" aria-label="Nghe phát âm" title="${k?'Nghe phát âm':'Chưa có giọng'}">${SVG}</button>`;
+const loa=(k,w,to)=>!k&&/[A-Z+\/／]/i.test((w||'').replace(/[“"][a-z]+[”"]/g,''))?'':`<button type="button" class="tv-loa ${to?'to':''} ${k?'':'ko'}" data-am="${k||''}" data-w="${w||''}" aria-label="Nghe phát âm" title="${k?'Nghe phát âm':'Chưa có giọng'}">${SVG}</button>`;
 may.onended=may.onpause=()=>nutDoc&&nutDoc.classList.remove('dang-doc');
 function chay(u,n){may.pause();nutDoc=n;n.classList.add('dang-doc');may.src=u;may.play().catch(()=>n.classList.remove('dang-doc'))}
 const CO={};let dangLay=null;
+// giong rieng cua hai bo sach: assets/am/sach/<ma>.mp3, ma = 12 ky tu dau SHA-256 cua chu (thu_am_bai.py, ten_sach); ds.json chi co ma, khong co chu
+let SACH=new Set;const daTim={},chAm=t=>String(t||'').replace(/\s+/g,'').replace(/(^|[。！？])[A-Z\u4e00-\u9fff]{1,4}[：:]/g,'$1').replace(/[—–\-“”"]/g,'').replace(/！/g,'。');
+function timSach(w){return CO[w]?Promise.resolve(CO[w]):SACH.size?daTim[w]||(daTim[w]=doSach(w)):Promise.resolve(CO[chAm(w)]||'')}
+async function doSach(w){const k=chAm(w);if(CO[k])return CO[w]=CO[k];if(!window.crypto||!crypto.subtle)return'';
+ const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)))].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,12);
+ return SACH.has(h)?CO[w]='assets/am/sach/'+h+'.mp3':''}
 // tu lay giong moi thu tren web: co mang thi loa mo tu sang len
-function layWeb(){return dangLay||(dangLay=Promise.all(['assets/am/ban-do.json','data/tu-vung/cap-7-9.json','data/tu-vung/cap-MR.json'].map(u=>fetch(G+u).then(r=>{if(!r.ok)throw r;return r.json()}))).then(([bd,...cap])=>{
+function layWeb(){return dangLay||(dangLay=Promise.all(['assets/am/ban-do.json','data/tu-vung/cap-7-9.json','data/tu-vung/cap-MR.json'].map(u=>fetch(G+u).then(r=>{if(!r.ok)throw r;return r.json()})).concat(fetch(G+'assets/am/sach/ds.json').then(r=>r.ok?r.json():[]).catch(()=>[]))).then(([bd,...cap])=>{SACH=new Set(cap.pop());
  const dat=(w,d)=>{const p=d&&d.startsWith('assets/')?d:d=='-'?'':bd[d||w]||bd[w];if(w&&p)CO[w]=p};
  for(const w in bd)CO[w]=bd[w];
  cap.flat().forEach(e=>{const w=e['Chữ Hán'];dat(w,e['Đọc từ']);for(const i of[1,2])dat(e['Câu '+i],e['Đọc câu '+i]);
   const t=T[w];if(t&&!t.cum.length&&!t.cau.length){t.hv=t.hv||e['Âm Hán Việt']||'';t.cum=(e['Cụm từ']||'').split('\n').filter(x=>x.includes(' | ')).map(x=>x.split(' | '));t.cau=[1,2].filter(i=>e['Câu '+i]).map(i=>[e['Câu '+i],e['Pinyin câu '+i]||'',e['Nghĩa câu '+i]||'',''])}});sangLoa()}).catch(e=>{dangLay=null;throw e}))}
-function sangLoa(){$$('.tv-loa.ko').forEach(n=>{if(CO[n.dataset.w]){n.classList.remove('ko');n.title='Nghe phát âm'}})}
+function sangLoa(){$$('.tv-loa.ko').forEach(n=>{const s=()=>{n.classList.remove('ko');n.title='Nghe phát âm'};CO[n.dataset.w]?s():dangLay&&timSach(n.dataset.w).then(p=>{if(p){CO[n.dataset.w]=p;s()}})})}
 async function phat(n){const k=n.dataset.am,w=n.dataset.w;if(k)return chay(G+k,n);
- if(!CO[w])try{bao('Đang tìm giọng trên web…');await layWeb();$('#bao').hidden=true}catch(e){return bao(navigator.onLine?'Phát âm đang cập nhật':'Từ này cần có mạng mới nghe được')}
+ if(!CO[w])try{bao('Đang tìm giọng trên web…');await layWeb();CO[w]=CO[w]||await timSach(w);$('#bao').hidden=true}catch(e){return bao(navigator.onLine?'Phát âm đang cập nhật':'Từ này cần có mạng mới nghe được')}
  CO[w]?chay(G+CO[w],n):bao('Phát âm đang cập nhật')}
 const hoiDap=(ds,p)=>ds.map((n,i)=>`<ol class="nghi" style="counter-reset:a ${i}"><li class="co"><span>${n.q}</span></li></ol><button type="button" class="nho" data-tl="${p}${i}" aria-expanded="false">💡 Câu trả lời tham khảo</button><div class="tl" id="tl${p}${i}"><div class="zh">${n.a.map(p=>`<p>${p}</p>`).join('')}</div><button type="button" class="nho" data-dv="${p}${i}" aria-expanded="false">Xem bản dịch</button><div class="dv" id="dv${p}${i}">${n.v.map(p=>`<p>${p}</p>`).join('')}</div></div>`).join('');
 function manBai(co){const[u]=co.id.split('-'),U=ML.units[u-1];

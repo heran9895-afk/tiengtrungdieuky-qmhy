@@ -4,7 +4,7 @@
    cho tài khoản giáo viên và học sinh của lớp được cô mở bài đó (trang giáo viên → Lớp → 📖 Mở bài). Lớp mở (MO) không được phát khóa. */
 (function () {
   'use strict';
-  var G = document.currentScript.src.replace(/assets\/js\/.*$/, ''), V = '20261227j', KQ = 'qm-hr-quyen', KK = 'qm-hr-khoa', HAN = 7 * 864e5;
+  var G = document.currentScript.src.replace(/assets\/js\/.*$/, ''), V = '20261228b', KQ = 'qm-hr-quyen', KK = 'qm-hr-khoa', HAN = 7 * 864e5;
   var b64 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
   var bo = '', khoa = {}, may = '', ai = '';                                  // may: '' chưa hỏi · 'moi' · 'loi'
   function lay(f) { return fetch(G + f + '?v=' + V).then(function (r) { if (!r.ok) throw Error('tai'); return r.json(); }); }
