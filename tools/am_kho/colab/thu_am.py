@@ -357,6 +357,7 @@ DONG_AM_GUI = [('卑鄙', '卑比'),            # bēibǐ (Gemini đọc bēibī
                ('盛饭', '成饭'), ('盛汤', '成汤'), ('盛了', '成了'), ('盛不下', '成不下'),               # 盛 chéng (Gemini đọc shèng)
                ('剥橘子', '包橘子'), ('剥花生', '包花生'), ('剥虾', '包虾'), ('剥得', '包得'),   # 剥 bāo (Gemini đọc bō); 剥夺/剥削 giữ bō
                ('好好', '毫好'),
+               ('野炊', '野吹'), ('愈来愈', '玉来玉'), ('谅解', '亮解'), ('奏国歌', '揍国歌'), ('一经发现', '一京发现'), ('轻松愉快的气氛', '轻松愉快的气芬'),   # 28/12/2026: Gemini thay bằng từ quen hơn (野餐, 越来越, 了解, 做, 一旦, 氛围)
                ('逮捕', '待补'),
                ('高涨', '高掌'),
                ('单薄', '单博'), ('薄弱', '博弱'), ('淡薄', '淡博'), ('刻薄', '刻博'), ('稀薄', '稀博'), ('浅薄', '浅博'),   # 薄 bó (单薄 Gemini đọc báo, cô báo 23/12/2026) → 博
@@ -703,6 +704,8 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
             if r < 0.9: loi.append('khớp thấp %.2f' % r)
             elif P[i] and txt and P[i][-1] not in long(''.join(asr_py(txt)))[-(len(P[i][-1]) + 4):]:
                 loi.append('có thể mất chữ cuối (máy nghe: %s)' % txt)
+            nt = len(han(re.sub(r'(?<=.)儿', '', txt)))   # 28/12/2026: lặp / thừa / thiếu một chữ trong câu dài vẫn khớp > 0,9 nên trước đây lọt
+            if nc >= 6 and nt != nc and not any('mất chữ cuối' in l for l in loi) and not re.search('[0-9A-Za-z…]', l): loi.append('lệch số chữ %d/%d (máy nghe: %s)' % (nt, nc, txt))
             if d / nc > 0.75: loi.append('dài bất thường %.1f s' % d)
             elif d / nc < 0.17: loi.append('ngắn bất thường %.1f s' % d)
         res[ids[i]] = dict(r=round(r, 3), asr=txt, dai=round(d, 2), tam=dich, loi=loi)
@@ -1112,7 +1115,7 @@ def bao_het_han_muc(e):
 
 # 24/12/2026: bên soạn đã ghép / nắn tay và đẩy thẳng lên web (卡 qiǎ: Gemini luôn đọc kǎ, thu lại không được; 宁愿; 受尽 shòujìn).
 # Bản trong Drive của các mục này là bản SAI → coi như đã Đạt + đã đẩy, không thu lại, không đẩy đè.
-DA_NAN = {'1571539d6f', '65b8a6901c', '9c541203c3', '6a1a36a006', '49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
+DA_NAN = {'6f13fd5e78', '0ae24813bb', '5129295fc5', '9079f3d22d', 'd7bf3e9c10', '235f0abe07', '1571539d6f', '65b8a6901c', '9c541203c3', '6a1a36a006', '49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
 
 
 def bo_da_nan(ds):
@@ -1416,3 +1419,118 @@ def thu_nghiem_na(cac=('那', '纳', '呐', '钠', '捺', '衲', 'nà')):
         for k, (x, it) in enumerate(zip(nhan, pit)): print('Dòng %d · chữ thay: %s · %s' % (k + 1, x, it['text']))
         display(Audio(wav))
     print('Nghe xong bác báo chữ nào đọc đúng nà (4th tone), tui đổi quy tắc rồi thu lại các mục có 那.')
+
+
+# ============ 6. Cắt lại chữ cuối bị mất, từ bản thu gốc trong Drive (28/12/2026) ============
+def _tim_goc(x, w):
+    """Tìm đoạn w (file web, 24 kHz) trong bản thu gốc x bằng tương quan chéo. Trả về (độ giống, vị trí mẫu bắt đầu của w)."""
+    import numpy as np
+    n0 = int(min(0.3, len(w) / SR * 0.2) * SR); m = w[n0:n0 + int(min(1.5, max(0.35, len(w) / SR - 0.6)) * SR)]
+    if len(m) < 0.25 * SR or len(x) < len(m): return 0.0, 0
+    n = 1
+    while n < len(x) + len(m): n *= 2
+    c = np.fft.irfft(np.fft.rfft(x, n) * np.conj(np.fft.rfft(m, n)), n)[:len(x) - len(m) + 1]
+    cs = np.concatenate([[0.0], np.cumsum(x.astype(np.float64) ** 2)]); e = np.sqrt(np.maximum(cs[len(m):] - cs[:-len(m)], 1e-9))[:len(c)]
+    c = c / (e * np.sqrt((m.astype(np.float64) ** 2).sum()) + 1e-9); i = int(c.argmax())
+    return float(c[i]), i - n0
+
+
+def _doc_24k(f):
+    import numpy as np
+    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-ignore_length', '1', '-i', f, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'] if f.endswith('.wav') else
+                                        ['ffmpeg', '-v', 'error', '-i', f, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout, np.int16).astype(np.float32) / 32768
+
+
+def _nhan24(x):
+    import numpy as np
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-f', 's16le', '-ar', '16000', '-'],
+                       input=(np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes(), capture_output=True).stdout
+    return _nhan(np.frombuffer(r, np.int16).astype(np.float32) / 32768)
+
+
+def _noi_duoi(x, w, i, text):
+    """x: bản gốc, i: chỗ w bắt đầu trong x. Lấy lại câu với đuôi đủ chữ: thử lần lượt các chỗ lặng sau đuôi cũ, máy nghe đủ chữ cuối thì nhận."""
+    import numpy as np
+    ph = asr_py(text); dung = [long(p) for p in ph]
+    act = np.where(np.abs(w) > 0.01)[0]; a = max(0, i); het = i + int(act[-1]) if len(act) else i + len(w)
+    if not 0 <= a < het <= len(x): return None
+    vung = x[a:min(len(x), het + int(1.0 * SR))]; ww = int(0.01 * SR); k = len(vung) // ww
+    db = 20 * np.log10(np.sqrt((vung[:k * ww].reshape(k, ww) ** 2).mean(1)) + 1e-9); lang = db < db.max() - 42
+    f0 = (het - a) // ww; ket = []; f = f0
+    while f < k:                                          # các chỗ lặng ≥ 60 ms (hoặc hết 1 giây) sau đuôi cũ
+        if lang[f:f + 6].all() and f > f0 + 5: ket.append(f + 3); f += 12; continue
+        f += 1
+    ket.append(k)
+    g = np.sqrt((w[act[0]:act[-1]] ** 2).mean() / max(1e-9, (x[i + act[0]:i + act[-1]] ** 2).mean())) if len(act) else 1.0
+    for e in ket[:4]:
+        y = vung[:e * ww] * g; nghe = _nhan24(y); q = [long(p) for p in asr_py(nghe)]
+        if q[-1:] == dung[-1:] and len(q) == len(dung):
+            y = y.copy(); n = int(0.05 * SR); y[-n:] *= np.linspace(1, 0, n); n = int(0.02 * SR); y[:n] *= np.linspace(0, 1, n)
+            y = np.concatenate([y, np.zeros(int(0.25 * SR), np.float32)]); m = np.abs(y).max()
+            return (y * (0.97 / m) if m > 0.97 else y), nghe
+    return None
+
+
+def cat_lai_duoi(token=None, ten='Nhiên (Colab)', email='heran9895@gmail.com', tep='tools/am_kho/nghi-giong-28-12-2026.json'):
+    """Ô 8: các file web bị khâu cắt cắt mất chữ cuối → tìm bản thu gốc (wav) trong Drive, cắt lại đủ chữ, đẩy lên web. KHÔNG gọi Gemini, không tốn lượt."""
+    import glob, wave as _w
+    import numpy as np
+    R = CFG['repo']; L = json.load(open(R + tep))['mat_duoi']; W = CFG['work'] + 'cat-lai-duoi/'; os.makedirs(W, exist_ok=True)
+    so = _doc(W + 'so.json', {}); con = [l for l in L if l['f'] not in so]
+    noi = {}                                              # tên file → các thư mục đợt có mục đó
+    print('Đọc sổ các đợt trong Drive…')
+    for D in sorted(glob.glob(CFG['work'] + 'cap-*/')):
+        try: ds = json.load(open(D + 'ds.json')); lt = json.load(open(D + 'luot.json'))
+        except Exception: continue
+        o = {i: b['ten'] for b in lt for i in b['ids']}
+        for it in ds:
+            if it.get('file'): noi.setdefault(it.get('thu', '') + '/' + it['ten'], []).append((D, o.get(it['id']), it['ten']))
+    viec = {}                                             # gom theo file wav để mỗi wav chỉ đọc một lần
+    for l in con:
+        for D, lu, t in noi.get('/'.join(l['f'].split('/')[-2:])[:-4], []):
+            if lu and os.path.exists(D + 'wav/%s.wav' % lu): viec.setdefault(D + 'wav/%s.wav' % lu, []).append(l)
+    print('%d file cần cắt lại · %d đã làm trước đó · mở %d bản thu gốc' % (len(L), len(L) - len(con), len(viec)))
+    dem = 0
+
+    def thu(wav, ls):
+        nonlocal dem
+        ls = [l for l in ls if l['f'] not in so]
+        if not ls: return
+        x = _doc_24k(wav)
+        for l in ls:
+            w = _doc_24k(R + l['f']); c, i = _tim_goc(x, w)
+            if c < 0.8: continue
+            kq = _noi_duoi(x, w, i, l['han'])
+            if not kq: l['_vi'] = 'thấy bản gốc nhưng đuôi vẫn không đủ chữ'; continue
+            y, nghe = kq; f = W + l['f'].split('/')[-1]; tam = '/tmp/_duoi.wav'
+            with _w.open(tam, 'wb') as o_: o_.setnchannels(1); o_.setsampwidth(2); o_.setframerate(SR); o_.writeframes((y * 32767).astype(np.int16).tobytes())
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tam, '-ac', '1', '-b:a', '48k', '/tmp/_duoi.mp3'], check=True); shutil.copy('/tmp/_duoi.mp3', f)
+            so[l['f']] = dict(ma=l['ma'], o=l['o'], han=l['han'], nghe=nghe, mp3=f); _ghi(W + 'so.json', so); dem += 1
+            print('   ✓ %s %s' % (l['ma'], l['han']))
+    for wav, ls in sorted(viec.items()): thu(wav, ls)
+    con = [l for l in con if l['f'] not in so]             # mục lấy từ bản thu lại (r-…wav)
+    dirs = {}
+    for l in con:
+        for D, lu, t in noi.get('/'.join(l['f'].split('/')[-2:])[:-4], []): dirs.setdefault(D, []).append(l)
+    for D, ls in dirs.items():
+        rs = sorted(glob.glob(D + 'wav/r-*.wav')); print('Tìm %d mục còn lại trong %d bản thu lại của %s' % (len(ls), len(rs), D.split('/')[-2]))
+        for wav in rs: thu(wav, ls)
+    con = [l for l in con if l['f'] not in so]
+    print('Cắt lại được %d file (lần này %d). Không lấy lại được %d (sẽ đưa vào đợt thu lại):' % (len(so), dem, len(con)))
+    for l in con: print('   ✗ %s %s · %s' % (l['ma'], l['han'], l.get('_vi', 'không thấy bản thu gốc')))
+    if not token or not so: return so, con
+    url = 'https://x-access-token:%s@github.com/%s.git' % (token, CFG['kho'])
+    _git('config', 'user.name', ten); _git('config', 'user.email', email)
+    for lan in range(3):
+        _git('fetch', '--depth', '1', url, 'main', an=token); _git('reset', '--hard', 'FETCH_HEAD')
+        for f, v in so.items(): shutil.copy(v['mp3'], R + f)
+        b = 'tools/am_kho/ket-qua-cat-lai-duoi.json'
+        json.dump(dict(xong={f: v['nghe'] for f, v in so.items()}, chua=[dict(ma=l['ma'], o=l['o'], han=l['han'], f=l['f'], vi=l.get('_vi', 'không thấy bản thu gốc')) for l in con]),
+                  open(R + b, 'w'), ensure_ascii=False, indent=0)
+        _git('add', b, *so)
+        if not _git('status', '--porcelain').strip(): print('Web đã có đủ, không cần đẩy.'); break
+        _git('commit', '-q', '-m', 'Giọng: cắt lại %d file mất chữ cuối từ bản thu gốc' % len(so))
+        try: _git('push', url, 'HEAD:main', an=token); print('✓ Đã đẩy %d file lên web.' % len(so)); break
+        except RuntimeError as e: print('Đẩy chưa được, thử lại…', e)
+    else: raise RuntimeError('Đẩy không được sau 3 lần.')
+    return None

@@ -42,6 +42,7 @@ def da_that(T, c):
 def so_bai(cap):   # 'baithisbt' (thi thử trên máy, gom Bài 4–10 một lượt) tính là Bài 4 cho bước đẩy
     if str(cap) == 'baithisbt': return 4
     if str(cap) == 'baikt610': return 10              # đề Kiểm tra Bài 6–10 (bước đẩy không sửa tệp bài)
+    if str(cap) == 'baithulai': return 10             # thu lại câu đọc sai chữ (bước đẩy không sửa tệp bài)
     if str(cap) == 'baibu': return 5                  # thu bù: lượt hội thoại còn thiếu nằm ở Bài 5
     if 'ontap' in str(cap): return 10                 # 'baiontap610': Ôn tập tổng hợp Bài 6–10 (bước đẩy không sửa tệp bài)
     return int(re.search(r'bai(\d+)', str(cap)).group(1))
@@ -97,6 +98,18 @@ def tach_doan(han, py=''):
     ps = [x.strip() for x in re.findall(r'[^.?!]+[.?!]?', py or '') if x.strip()]
     if len(ps) != len(cs): ps = [''] * len(cs)
     return list(zip(cs, ps))
+
+
+def gom_thu_lai(T):
+    """CAP = 'baithulai' (28/12/2026): thu lại câu / cụm Gemini đọc sai chữ, danh sách tools/am_kho/colab/thu-lai.json
+    [{ma, o, han, py, f, dot}]; f = file đang dùng trên web (bản mới ghi đè đúng tên đó). Muốn thu lại một câu lần nữa: tăng `dot`."""
+    out = []
+    for l in json.load(open(T.CFG['repo'] + 'tools/am_kho/colab/thu-lai.json')):
+        thu, ten = l['f'].split('/')[-2], l['f'].split('/')[-1][:-4]; k = T.chuan(l['han'])
+        out.append(dict(id='%s|lai%d' % (k, l.get('dot', 1)), k=k, text=T.gon(T.thay_am(l['han'], l.get('py', ''))), py=(l.get('py') or '').replace('·', '').replace('∥', '').strip(),
+                        typ='cau' if thu != 'tu' else 'tu', thu=thu, src='%s %s' % (l['ma'], l['o']), ten=ten, o=None, trang='cho',
+                        giong='Sulafat', tg=[], co=['thu lại: nghe kỹ từng chữ'], alt=T.khong_dau((l.get('py') or '').replace('·', ''))))
+    return out, []
 
 
 def gom_ontap(T, cap):
@@ -307,6 +320,7 @@ def gom_bai(T, cap):
     if str(cap) == 'baithisbt': return gom_thi(T)
     if str(cap) == 'baikt610': return gom_kt(T)
     if str(cap) == 'baibu': return gom_bu(T)
+    if str(cap) == 'baithulai': return gom_thu_lai(T)
     if str(cap).endswith('sbt'): return gom_sbt(T, cap)
     n = so_bai(cap); R = T.CFG['repo']
     d = json.load(open(R + tep_bai(cap)))
@@ -502,7 +516,7 @@ def day_len_bai(T, cap, tu, den, token, ten, email):
         for k, g in enumerate(nhom, 1):
             T._git('add', *g)
             if k == len(nhom): T._git('add', 'assets/am/ban-do.json', tep_bai(cap))
-            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài %s: %d file' % ('1–5' if str(cap) == 'baiontap15' else '6–10', len(di)) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Kiểm tra Bài 6–10: %d file' % len(di) if str(cap) == 'baikt610' else 'Giọng Gemini thu bù các bài học: %d file' % len(di) if str(cap) == 'baibu' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
+            T._git('commit', '-q', '-m', ('Giọng Gemini Ôn tập tổng hợp Bài %s: %d file' % ('1–5' if str(cap) == 'baiontap15' else '6–10', len(di)) if 'ontap' in str(cap) else 'Giọng Gemini Thi thử trên máy Bài 4–10: %d file' % len(di) if str(cap) == 'baithisbt' else 'Giọng Gemini Kiểm tra Bài 6–10: %d file' % len(di) if str(cap) == 'baikt610' else 'Giọng Gemini thu bù các bài học: %d file' % len(di) if str(cap) == 'baibu' else 'Giọng Gemini thu lại câu đọc sai chữ: %d file' % len(di) if str(cap) == 'baithulai' else 'Giọng Gemini Bài %d%s: %d file' % (n, ' (HSK 2.0)' if str(cap).endswith('h2') else '', len(di))) + (' (phần %d/%d)' % (k, len(nhom)) if len(nhom) > 1 else ''))
         try:
             T._git('push', url, 'HEAD:' + nhanh, an=token); break
         except RuntimeError as e:
