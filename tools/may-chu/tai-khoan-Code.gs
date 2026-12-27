@@ -130,6 +130,7 @@ function doPost(e) {
       case 'xoaTaiKhoan':return traVe(coKhoa(function () { return xoaTaiKhoan(xacPhien(d)); }));
       case 'kiemMaLop':  xacPhien(d); return traVe(kiemMaLop(d.maLop));
       case 'lopCuaToi':  return traVe(lopCuaToi(xacPhien(d), d));
+      case 'khoaSach':   return traVe(khoaSach(xacPhien(d), d));   // tệp SachRieng
       // ----- giáo viên -----
       case 'gvDuLieu':   return traVe(gvDuLieu(xacGV(d)));
       case 'gvBoDeDo':   return traVe(gvBoDeDo(xacGV(d), d));

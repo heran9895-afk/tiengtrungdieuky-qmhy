@@ -3,14 +3,11 @@
    Tệp RIÊNG trong dự án Apps Script "TTDK - Tai khoan" (đặt tên SachRieng). Dùng hàm có sẵn của tệp chính.
    Trong doPost của tệp chính thêm một dòng, ngay dưới dòng case 'lopCuaToi':
       case 'khoaSach':   return traVe(khoaSach(xacPhien(d), d));
-   KHOA_MOI: chỉ điền trong bản cô dán vào Apps Script. KHÔNG đưa bản có khóa lên GitHub. Chạy một lần là khóa được cất
-   vào Thuộc tính tập lệnh (KHOA_SACH); về sau dán bản để trống cũng vẫn chạy.
+   Khóa gốc nằm ở Cài đặt dự án → Thuộc tính tập lệnh → KHOA_SACH. Không ghi khóa vào tệp này. Đã cài 27/12/2026 (phiên bản 24).
    ========================================================= */
-var KHOA_MOI = '';
 function khoaGocSach() {
-  var pr = PropertiesService.getScriptProperties(), k = pr.getProperty('KHOA_SACH') || '';
-  if (KHOA_MOI && KHOA_MOI !== k) { k = KHOA_MOI; pr.setProperty('KHOA_SACH', k); }
-  if (!k) throw new Error('Máy chủ chưa có khóa sách');
+  var k = PropertiesService.getScriptProperties().getProperty('KHOA_SACH') || '';
+  k = k.trim(); if (!k) throw new Error('Máy chủ chưa có khóa sách');
   return k;
 }
 // Giáo viên: mọi bài. Học sinh: các bài "hsk7-9/ds-1-1", "hsk7-9/zh-1-4"… cô đã mở cho lớp thật của em (không tính Lớp mở, lớp đã đóng).
@@ -28,5 +25,3 @@ function khoaSach(p, d) {
   var kq = {}; if (ds.length) { var goc = khoaGocSach(); ds.forEach(function (i) { kq[i] = Utilities.base64Encode(Utilities.computeHmacSha256Signature(i, goc)); }); }
   return { ok: true, khoa: kq };
 }
-// Chạy thử trong trình biên tập: chọn hàm này → Chạy → xem Nhật ký thực thi
-function thuKhoaSach() { khoaGocSach(); Logger.log('Khóa sách đã sẵn sàng.'); }
