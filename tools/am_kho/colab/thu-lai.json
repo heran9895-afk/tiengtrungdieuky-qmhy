@@ -2423,5 +2423,45 @@
   "dot": 1,
   "nghe": 0,
   "gui": "电影里邪恶的巫婆想害死公主，洁果被勇敢的王子打败了。"
+ },
+ {
+  "ma": "5-0160",
+  "o": "Cụm",
+  "han": "大都是",
+  "py": "dàdū shì",
+  "f": "assets/am/tu/7ec9943d13.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "大督是"
+ },
+ {
+  "ma": "5-0160",
+  "o": "Cụm",
+  "han": "大都不",
+  "py": "dàdū bù",
+  "f": "assets/am/tu/a3509edea8.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "大督不"
+ },
+ {
+  "ma": "5-0160",
+  "o": "Câu 2",
+  "han": "这个村子里的老人大都很长寿。",
+  "py": "Zhè ge cūnzi li de lǎorén dàdū hěn chángshòu.",
+  "f": "assets/am/cau/6f64e58695.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "这个村子里的老人大督很长寿。"
+ },
+ {
+  "ma": "5-0223",
+  "o": "Câu 2",
+  "han": "现在去餐馆吃饭，大都可以扫二维码付钱。",
+  "py": "Xiànzài qù cānguǎn chī fàn, dàdū kěyǐ sǎo èrwéimǎ fù qián.",
+  "f": "assets/am/cau/bc27ac0ed2.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "现在去餐馆吃饭，大督可以扫二维码付钱。"
  }
 ]
