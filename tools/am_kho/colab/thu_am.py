@@ -709,8 +709,22 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
 def thu_muc(cap, tu, den): return CFG['work'] + 'cap-%s_%04d-%04d/' % (cap, tu, den)
 
 
+# Phiên âm của kho sửa SAU khi đợt đã gom vào Drive (ds.json còn bản cũ): mở đợt ra là tự thay, để Thu lại không gửi Gemini cách đọc sai nữa
+SUA_PY = {
+    '应付了事': 'yìngfu liǎoshì',   # 28/12/2026 cô phát hiện: 了事 đọc liǎoshì, không phải le
+    '做作业要认真，不能只是应付了事，要循序渐进地学习。': 'Zuò zuòyè yào rènzhēn, bù néng zhǐshì yìngfu liǎoshì, yào xúnxù-jiànjìn de xuéxí.',
+}
+
+
 def _doc(f, mac=None):
-    return json.load(open(f)) if os.path.exists(f) else mac
+    o = json.load(open(f)) if os.path.exists(f) else mac
+    if f.endswith('ds.json') and isinstance(o, list):
+        for it in o:
+            p = SUA_PY.get(it.get('k')) if isinstance(it, dict) else None
+            if p and it.get('py') != p:
+                it['py'] = p; it['alt'] = khong_dau(p); it['quyet'] = 'thu_lai'; it['ghi_chu'] = ''   # tự chọn Thu lại: chạy ô 5 là thu theo phiên âm mới
+                it['co'] = [c for c in it.get('co') or [] if 'phiên âm' not in c] + ['vừa sửa phiên âm, nghe lại']
+    return o
 
 
 def _ghi(f, o):
@@ -754,7 +768,8 @@ def bo_sung_moi(cap, tu, den, D, ds, ep=None):
     ep: khóa đã có file nhưng phải thu lại (REDO_HSK2)."""
     ds2, bo2 = gom(cap, tu, den, ep)
     co = {it['id'] for it in ds}
-    moi = [it for it in ds2 if it['id'] not in co]
+    o_co = {(tuple(it['o']), it['k']) for it in ds if it.get('o')}   # phiên âm vừa sửa làm id đổi: vẫn là mục cũ, không thêm lần nữa
+    moi = [it for it in ds2 if it['id'] not in co and not (it.get('o') and (tuple(it['o']), it['k']) in o_co)]
     if not moi: return
     L = _doc(D + 'luot.json')
     Lm = chia_luot(moi)
