@@ -532,6 +532,12 @@ def _nhan(x, sr=16000):
     return s.result.text
 
 
+def _khop_het(a, b):
+    """Đúng từng âm (không tính thanh, z/zh, 儿 và 地/得 đọc de máy hay chép thành 的)."""
+    f = lambda s: [long(p) for p in asr_py(re.sub('[地得]', '的', re.sub('[衲呐捺纳]', '那', s or '')))]
+    return f(a) == f(b)
+
+
 def _ratio(a, b): return difflib.SequenceMatcher(None, a, b).ratio() if a or b else 1.0
 
 
@@ -717,7 +723,7 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
             if d > 1.4: loi.append('âm tiết dài %.1f s' % d)
         else:
             if r < 0.9: loi.append('khớp thấp %.2f' % r)
-            elif CFG.get('chat') and r < 0.999: loi.append('còn âm nghe khác (máy nghe: %s)' % txt)
+            elif CFG.get('chat') and not _khop_het(l, txt): loi.append('còn âm nghe khác (máy nghe: %s)' % txt)
             elif P[i] and txt and P[i][-1] not in long(''.join(asr_py(txt)))[-(len(P[i][-1]) + 4):]:
                 loi.append('có thể mất chữ cuối (máy nghe: %s)' % txt)
             nt = len(han(re.sub(r'(?<=.)儿', '', txt)))   # 28/12/2026: lặp / thừa / thiếu một chữ trong câu dài vẫn khớp > 0,9 nên trước đây lọt
