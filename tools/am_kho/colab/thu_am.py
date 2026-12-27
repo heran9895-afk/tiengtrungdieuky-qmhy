@@ -143,6 +143,7 @@ REDO_NA24 = NA_SAI_K | {AI_SAI_K}
 
 
 def gom(cap, tu, den, ep=None):
+    CFG['chat'] = False
     if 'bai' in str(cap):
         import importlib, thu_am_bai; importlib.reload(thu_am_bai); return thu_am_bai.gom_bai(sys.modules[__name__], cap)   # nạp lại: ô 2 kéo bản mới
     """Gom mục cần thu của mã thứ tu..den (đếm từ 1, gồm cả hai đầu). Giống gom2.py + thêm pinyin, cờ cần nghe."""
@@ -375,11 +376,25 @@ EP_79_CHUA = ('卑鄙', '本分', '剥橘子', '剥花生', '剥虾')
 EP_79_CHUA_2 = ('池塘', '本分', '处置', '处境', '处方', '惩处', '查处', '盛饭', '盛汤', '盛了', '盛不下')
 
 
+_GUI = {}
+
+
+def _chu_gui(t):
+    """Đợt baithulai: câu Gemini hay thay bằng từ quen hơn → gửi bản viết bằng chữ đồng âm (ô `gui` trong thu-lai.json)."""
+    if not _GUI:
+        _GUI[''] = ''
+        try:
+            for l in json.load(open(CFG['repo'] + 'tools/am_kho/colab/thu-lai.json')):
+                if l.get('gui'): _GUI[chuan(l['han'])] = l['gui']
+        except Exception: pass
+    return _GUI.get(chuan(t), t)
+
+
 def doc_tts(t):
     """Chữ GỬI cho Gemini (chỉ ở khâu đọc; dữ liệu/hiển thị trên web giữ nguyên).
     - Dãy số điện thoại / số khẩn cấp: 一 đọc yāo -> viết 幺 (Gemini hay đọc 一 thành yī dù Style dặn).
     - 广 đứng một mình (bộ thủ) đọc yǎn -> gửi 眼 (cùng âm yǎn)."""
-    t = str(t)
+    t = _chu_gui(str(t))
     if han(t) == '广' and len(t.strip()) <= 2: return '眼'
     if han(t) == '剥' and len(t.strip()) <= 2: return '包'   # 79-0093 剥 bāo
     if han(t) == '盛' and len(t.strip()) <= 2: return '成'   # 79-0464 盛 chéng
@@ -702,6 +717,7 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
             if d > 1.4: loi.append('âm tiết dài %.1f s' % d)
         else:
             if r < 0.9: loi.append('khớp thấp %.2f' % r)
+            elif CFG.get('chat') and r < 0.999: loi.append('còn âm nghe khác (máy nghe: %s)' % txt)
             elif P[i] and txt and P[i][-1] not in long(''.join(asr_py(txt)))[-(len(P[i][-1]) + 4):]:
                 loi.append('có thể mất chữ cuối (máy nghe: %s)' % txt)
             nt = len(han(re.sub(r'(?<=.)儿', '', txt)))   # 28/12/2026: lặp / thừa / thiếu một chữ trong câu dài vẫn khớp > 0,9 nên trước đây lọt

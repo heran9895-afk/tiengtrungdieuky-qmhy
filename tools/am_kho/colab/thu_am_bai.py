@@ -102,13 +102,13 @@ def tach_doan(han, py=''):
 
 def gom_thu_lai(T):
     """CAP = 'baithulai' (28/12/2026): thu lại câu / cụm Gemini đọc sai chữ, danh sách tools/am_kho/colab/thu-lai.json
-    [{ma, o, han, py, f, dot}]; f = file đang dùng trên web (bản mới ghi đè đúng tên đó). Muốn thu lại một câu lần nữa: tăng `dot`."""
-    out = []
+    [{ma, o, han, py, f, dot, nghe, gui}]; nghe = 0: máy nghe đúng hết từng âm thì khỏi đưa ra ô 4; gui = chữ gửi Gemini (đồng âm); f = file đang dùng trên web (bản mới ghi đè đúng tên đó). Muốn thu lại một câu lần nữa: tăng `dot`."""
+    out = []; T.CFG['chat'] = True   # đợt này máy kiểm chặt: lệch một âm là tự thu lại / đưa ra ô 4
     for l in json.load(open(T.CFG['repo'] + 'tools/am_kho/colab/thu-lai.json')):
         thu, ten = l['f'].split('/')[-2], l['f'].split('/')[-1][:-4]; k = T.chuan(l['han'])
         out.append(dict(id='%s|lai%d' % (k, l.get('dot', 1)), k=k, text=T.gon(T.thay_am(l['han'], l.get('py', ''))), py=(l.get('py') or '').replace('·', '').replace('∥', '').strip(),
                         typ='cau' if thu != 'tu' else 'tu', thu=thu, src='%s %s' % (l['ma'], l['o']), ten=ten, o=None, trang='cho',
-                        giong='Sulafat', tg=[], co=['thu lại: nghe kỹ từng chữ'], alt=T.khong_dau((l.get('py') or '').replace('·', ''))))
+                        giong='Sulafat', tg=[], co=['thu lại: nghe kỹ từng chữ'] if l.get('nghe', 1) else [], alt=T.khong_dau((l.get('py') or '').replace('·', '')) if l.get('nghe', 1) else ''))
     return out, []
 
 
