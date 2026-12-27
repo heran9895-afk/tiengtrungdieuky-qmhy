@@ -713,6 +713,9 @@ def thu_muc(cap, tu, den): return CFG['work'] + 'cap-%s_%04d-%04d/' % (cap, tu, 
 SUA_PY = {
     '应付了事': 'yìngfu liǎoshì',   # 28/12/2026 cô phát hiện: 了事 đọc liǎoshì, không phải le
     '做作业要认真，不能只是应付了事，要循序渐进地学习。': 'Zuò zuòyè yào rènzhēn, bù néng zhǐshì yìngfu liǎoshì, yào xúnxù-jiànjìn de xuéxí.',
+    '妈妈轻轻地推着摇篮，哼着小曲哄孩子睡觉。': 'Māma qīngqīng de tuīzhe yáolán, hēngzhe xiǎoqǔ hǒng háizi shuì jiào.',
+    '孩子摔倒以后一个劲儿地哭，妈妈怎么哄也没用。': 'Háizi shuāidǎo yǐhòu yígejìnr de kū, māma zěnme hǒng yě méi yòng.',
+    '他把杯子倒得太满，咖啡都溢了出来，弄湿了桌子。': 'Tā bǎ bēizi dào de tài mǎn, kāfēi dōu yìle chū·lái, nòng shīle zhuōzi.',
 }
 
 
