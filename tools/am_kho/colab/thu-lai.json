@@ -2513,5 +2513,144 @@
   "dot": 1,
   "nghe": 1,
   "gui": "担任懂事"
+ },
+ {
+  "ma": "4-0181",
+  "o": "Từ",
+  "han": "地方",
+  "py": "dìfāng",
+  "f": "assets/am/tu/af2b99fd1f.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "弟芳",
+  "rieng": 1
+ },
+ {
+  "ma": "6-0962",
+  "o": "Từ",
+  "han": "一行",
+  "py": "yìxíng",
+  "f": "assets/am/tu/39e52c8595.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "义形",
+  "rieng": 1
+ },
+ {
+  "ma": "6-0962",
+  "o": "Cụm",
+  "han": "一行人",
+  "py": "yìxíng rén",
+  "f": "assets/am/tu/2549a25bf0.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "义形人",
+  "rieng": 1
+ },
+ {
+  "ma": "6-0962",
+  "o": "Cụm",
+  "han": "代表团一行",
+  "py": "dàibiǎotuán yìxíng",
+  "f": "assets/am/tu/a1fc06b1cd.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "代表团义形",
+  "rieng": 1
+ },
+ {
+  "ma": "3-0386",
+  "o": "Từ",
+  "han": "精神",
+  "py": "jīngshén",
+  "f": "assets/am/tu/9271151b1b.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "京神",
+  "rieng": 1
+ },
+ {
+  "ma": "79-0830",
+  "o": "Từ",
+  "han": "地道",
+  "py": "dìdào",
+  "f": "assets/am/tu/5cd662b413.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "弟到",
+  "rieng": 1
+ },
+ {
+  "ma": "3-0797",
+  "o": "Cụm",
+  "han": "流血",
+  "py": "liú xiě",
+  "f": "assets/am/tu/4ed1f39d1b.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "流写",
+  "rieng": 1
+ },
+ {
+  "ma": "2-0236",
+  "o": "Từ",
+  "han": "画儿",
+  "py": "huàr",
+  "f": "assets/am/tu/bf917d94b1.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "rieng": 1
+ },
+ {
+  "ma": "79-0928",
+  "o": "Từ",
+  "han": "兜儿",
+  "py": "dōur",
+  "f": "assets/am/tu/0b2e30c5ad.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "rieng": 1
+ },
+ {
+  "ma": "4-0522",
+  "o": "Từ",
+  "han": "名牌儿",
+  "py": "míngpáir",
+  "f": "assets/am/tu/af7b22474f.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "rieng": 1
+ },
+ {
+  "ma": "5-0840",
+  "o": "Từ",
+  "han": "小偷儿",
+  "py": "xiǎotōur",
+  "f": "assets/am/tu/1497271006.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "rieng": 1
+ },
+ {
+  "ma": "4-0181",
+  "o": "Cụm",
+  "han": "地方特色",
+  "py": "dìfāng tèsè",
+  "f": "assets/am/tu/c85b33c56c.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "弟芳特色",
+  "rieng": 1
+ },
+ {
+  "ma": "4-0441",
+  "o": "Cụm",
+  "han": "空位子",
+  "py": "kòng wèizi",
+  "f": "assets/am/tu/b0614a5fe4.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "控位子",
+  "rieng": 1
  }
 ]

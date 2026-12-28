@@ -378,6 +378,7 @@ EP_79_CHUA_2 = ('池塘', '本分', '处置', '处境', '处方', '惩处', '查
 
 
 _GUI = {}
+_GUI_RIENG = set()
 
 
 def _chu_gui(t):
@@ -387,8 +388,11 @@ def _chu_gui(t):
         try:
             for l in json.load(open(CFG['repo'] + 'tools/am_kho/colab/thu-lai.json')):
                 if l.get('gui'): _GUI[chuan(l['han'])] = l['gui']
+                if l.get('rieng'): _GUI_RIENG.add(chuan(l['han']))
         except Exception: pass
-    return _GUI.get(chuan(t), t)
+    g = _GUI.get(chuan(t))
+    if g and chuan(t) in _GUI_RIENG and not CFG.get('chat'): return t   # 29/12/2026: từ hai âm (地方 dìfāng, 一行 yìxíng…): chỉ đổi chữ trong đợt baithulai
+    return g or t
 
 
 def doc_tts(t):
@@ -1121,6 +1125,7 @@ def thu_lai_muc(D, it, dot, ghi_chu='', ep=False):
 
 
 def thu_lai_tu_dong(cap, tu, den, ds=None):
+    CFG['chat'] = str(cap) == 'baithulai'
     D = thu_muc(cap, tu, den); ds = ds or _doc(D + 'ds.json'); dot = 'cap-%s_%04d-%04d' % (cap, tu, den)
     g = 0
     for vong in range(CFG['so_lan_thu_lai']):
@@ -1146,7 +1151,7 @@ def bao_het_han_muc(e):
 
 # 24/12/2026: bên soạn đã ghép / nắn tay và đẩy thẳng lên web (卡 qiǎ: Gemini luôn đọc kǎ, thu lại không được; 宁愿; 受尽 shòujìn).
 # Bản trong Drive của các mục này là bản SAI → coi như đã Đạt + đã đẩy, không thu lại, không đẩy đè.
-DA_NAN = {'10728d90fe', '8d2ca6de5a', 'b76d31e642', '4bd3939f1d', '53e8b86bf0', 'acbe61e4e1', '3c55064c77', '315d78c37a', '320b99ed7e', 'fea2799b81', '746ecc9c42', 'f41731e5c0', '1251a88b00', '425dd975ee', '93c5843bc6', '61a2d7e59c', 'a8450d6d90', '5cabca4be6', '3e6b9134ad', 'a0eadf76bf', '7716888b5b', 'c58b89191c', '47d2c6b956', '76fb108639', '300b1fd791', '25193165b7', '78f487c7d8', '4611ad0ba1', '2c4d9f1680', '7a89e71142', '6a88cbabed', 'fcdfd5de98', '4ce539431d', 'f875b8db60', '655bc90cc4', 'fc94550327', '7eb0ecdd80', 'e91f9e9b02', 'e5337b16d1', 'ecba1fb625', '6aa1d0fa20', 'a691678465', '46b7ed3850', 'db10d0c127', '774133ba3a', '064889f17e', 'a95e4e5806', '8a2c303739', '8ccd82711d', '730ae59a59', '3602e21bdd', '8938f82fe9', '5e0590bbc3', 'b2378942a5', 'e52428161a', 'f506c6e829', '00697f76a1', '898e1f768b', '4083117086', '6f13fd5e78', '5129295fc5', '9079f3d22d', 'd7bf3e9c10', '235f0abe07', '1571539d6f', '9c541203c3', '6a1a36a006', '49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
+DA_NAN = {'b52afcef03', '9e5f8fa77a', 'd7070c8ee1', '24c51ca73f', 'c57862f4a2', '55adb0f24c', '5b0014d818', '32a6bb95ce', '70b62e7d01', '10728d90fe', '8d2ca6de5a', 'b76d31e642', '4bd3939f1d', '53e8b86bf0', 'acbe61e4e1', '3c55064c77', '315d78c37a', '320b99ed7e', 'fea2799b81', '746ecc9c42', 'f41731e5c0', '1251a88b00', '425dd975ee', '93c5843bc6', '61a2d7e59c', 'a8450d6d90', '5cabca4be6', '3e6b9134ad', 'a0eadf76bf', '7716888b5b', 'c58b89191c', '47d2c6b956', '76fb108639', '300b1fd791', '25193165b7', '78f487c7d8', '4611ad0ba1', '2c4d9f1680', '7a89e71142', '6a88cbabed', 'fcdfd5de98', '4ce539431d', 'f875b8db60', '655bc90cc4', 'fc94550327', '7eb0ecdd80', 'e91f9e9b02', 'e5337b16d1', 'ecba1fb625', '6aa1d0fa20', 'a691678465', '46b7ed3850', 'db10d0c127', '774133ba3a', '064889f17e', 'a95e4e5806', '8a2c303739', '8ccd82711d', '730ae59a59', '3602e21bdd', '8938f82fe9', '5e0590bbc3', 'b2378942a5', 'e52428161a', 'f506c6e829', '00697f76a1', '898e1f768b', '4083117086', '6f13fd5e78', '5129295fc5', '9079f3d22d', 'd7bf3e9c10', '235f0abe07', '1571539d6f', '9c541203c3', '6a1a36a006', '49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
 
 
 def bo_da_nan(ds):
@@ -1314,6 +1319,7 @@ EP_LAI_CHU = _EpLaiChu(*THU_LAI_CHU)
 
 
 def thu_lai_da_chon(cap, tu, den):
+    CFG['chat'] = str(cap) == 'baithulai'
     D = thu_muc(cap, tu, den); ds = _doc(D + 'ds.json'); dot = 'cap-%s_%04d-%04d' % (cap, tu, den)
     # Mục có dãy số (一→幺) hoặc 广 thu từ trước khi có cách gửi mới mà máy cho qua: tự thu lại một lần
     DA_SUA = {'一三八〇', '一一〇', '一一九', '一二〇', '一一〇是什么电话？', '广'}
