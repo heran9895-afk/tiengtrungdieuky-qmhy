@@ -988,6 +988,9 @@ def _chuan_toc_do(mp3, text):
     if len(han(text)) < 8: return None
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3],
                                capture_output=True, text=True).stdout.strip() or 0)
+    if _so_doan(text) > 4:   # 29/12/2026: câu liệt kê nghỉ nhiều chỗ, không tính chỗ nghỉ là đọc chậm (六口人：爷爷、奶奶… từng bị tua ×1,5)
+        o = subprocess.run(['ffmpeg', '-v', 'info', '-i', mp3, '-af', 'silencedetect=n=-40dB:d=0.2', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        dur -= sum(max(0, float(v) - 0.1) for v in re.findall(r'silence_duration: ([\d.]+)', o))
     toc = len(han(text)) / max(0.3, dur - 0.35)
     if toc >= TOC_DO_THAP: return None
     he = min(1.5, TOC_DO_CHUAN / toc)
