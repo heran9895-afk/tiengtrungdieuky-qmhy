@@ -475,7 +475,7 @@ def day_len_bai(T, cap, tu, den, token, ten, email):
     """Đẩy mục đã đạt lên nhánh CFG['nhanh'] (Bài mới: nhánh riêng, chưa vào main)."""
     if str(cap).startswith('sachbai'): return day_len_sach(T, cap, tu, den, token, ten, email)
     n = so_bai(cap); R = T.CFG['repo']; nhanh = T.CFG.get('nhanh') or 'main'
-    D = T.thu_muc(cap, tu, den); ds = T._doc(D + 'ds.json'); bo = T._doc(D + 'bo.json', [])
+    D = T.thu_muc(cap, tu, den); ds = T._doc(D + 'ds.json'); bo = T._doc(D + 'bo.json', []); T.bo_da_nan(ds)
     di = [it for it in ds if it.get('file') and not it.get('da_day') and not T.can_nghe(it) and it.get('quyet') != 'thu_lai']
     cho = [it for it in ds if not it.get('da_day') and it not in di]
     if not di: print('Không có mục mới để đẩy. Còn chờ: %d' % len(cho)); return

@@ -542,7 +542,12 @@ def _khop_het(a, b):
 def _ratio(a, b): return difflib.SequenceMatcher(None, a, b).ratio() if a or b else 1.0
 
 
-def _xep(n, m, vung, r_dong):
+def _so_doan(l):
+    """29/12/2026: câu liệt kê (六口人：爷爷、奶奶、爸爸、妈妈和…) nghỉ 5–6 đoạn; trước đây tối đa 4 đoạn nên luôn rớt đầu hoặc đuôi câu."""
+    return max(4, len(re.findall('[，、：；。！？,;:!?…]+', l.rstrip('。！？!?…”’'))) + 2)
+
+
+def _xep(n, m, vung, r_dong, toi_da=None):
     """Ghép n dòng vào m vùng (quy hoạch động). Bỏ vùng thừa phải RẺ hơn ghép nhầm: Gemini có lúc đọc lặp lại
     cả đoạn cuối lượt (HSK3 l62, 13/11/2026) — nếu bỏ vùng đắt, máy dồn nhiều câu vào một dòng (âm thanh lệch chữ)."""
     NEG = -1e9
@@ -557,11 +562,11 @@ def _xep(n, m, vung, r_dong):
                 if c - bo > dp[i][j + 1]: dp[i][j + 1], bk[i][j + 1] = c - bo, ('bovung', i, j)
             if i < n and c - 0.8 > dp[i + 1][j]: dp[i + 1][j], bk[i + 1][j] = c - 0.8, ('bodong', i, j)
             if i < n:
-                for k in range(1, 5):
+                for k in range(1, (toi_da[i] if toi_da else 4) + 1):
                     if j + k > m: break
                     txt = ''.join(v[2] for v in vung[j:j + k])
                     r = r_dong(i, txt)
-                    sc = c + r - 0.05 * (k - 1)
+                    sc = c + r - 0.05 * min(k - 1, 3) - 0.02 * max(0, k - 4)
                     if sc > dp[i + 1][j + k]: dp[i + 1][j + k], bk[i + 1][j + k] = sc, ('ghep', i, j, k, r, txt)
     i, j, kq = n, m, {}
     while i or j:
@@ -661,7 +666,7 @@ def cat_luot(wav, dong, ids, alt, ra_dir, ten_tep):
     def r_dong(i, txt):
         p = [long(q) for q in asr_py(txt)]
         return _ratio(alt[i], ''.join(p)) if alt[i] else _ratio(P[i], p)
-    kq = _xep(n, m, vung, r_dong)
+    kq = _xep(n, m, vung, r_dong, [_so_doan(l) for l in dong])
     res = {}
     for i, l in enumerate(dong):
         if i not in kq:
@@ -1138,7 +1143,7 @@ def bao_het_han_muc(e):
 
 # 24/12/2026: bên soạn đã ghép / nắn tay và đẩy thẳng lên web (卡 qiǎ: Gemini luôn đọc kǎ, thu lại không được; 宁愿; 受尽 shòujìn).
 # Bản trong Drive của các mục này là bản SAI → coi như đã Đạt + đã đẩy, không thu lại, không đẩy đè.
-DA_NAN = {'25193165b7', '78f487c7d8', '4611ad0ba1', '2c4d9f1680', '7a89e71142', '6a88cbabed', 'fcdfd5de98', '4ce539431d', 'f875b8db60', '655bc90cc4', 'fc94550327', '7eb0ecdd80', 'e91f9e9b02', 'e5337b16d1', 'ecba1fb625', '6aa1d0fa20', 'a691678465', '46b7ed3850', 'db10d0c127', '774133ba3a', '064889f17e', 'a95e4e5806', '8a2c303739', '8ccd82711d', '730ae59a59', '3602e21bdd', '8938f82fe9', '5e0590bbc3', 'b2378942a5', 'e52428161a', 'f506c6e829', '00697f76a1', '898e1f768b', '4083117086', '6f13fd5e78', '5129295fc5', '9079f3d22d', 'd7bf3e9c10', '235f0abe07', '1571539d6f', '9c541203c3', '6a1a36a006', '49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
+DA_NAN = {'300b1fd791', '25193165b7', '78f487c7d8', '4611ad0ba1', '2c4d9f1680', '7a89e71142', '6a88cbabed', 'fcdfd5de98', '4ce539431d', 'f875b8db60', '655bc90cc4', 'fc94550327', '7eb0ecdd80', 'e91f9e9b02', 'e5337b16d1', 'ecba1fb625', '6aa1d0fa20', 'a691678465', '46b7ed3850', 'db10d0c127', '774133ba3a', '064889f17e', 'a95e4e5806', '8a2c303739', '8ccd82711d', '730ae59a59', '3602e21bdd', '8938f82fe9', '5e0590bbc3', 'b2378942a5', 'e52428161a', 'f506c6e829', '00697f76a1', '898e1f768b', '4083117086', '6f13fd5e78', '5129295fc5', '9079f3d22d', 'd7bf3e9c10', '235f0abe07', '1571539d6f', '9c541203c3', '6a1a36a006', '49d32b4cb4', '646ab3cd01', '5d015cd285', '4a6a609a16', '293d2343ed', '3d594a29a2', '8406993cbd', '0cc81309ed', 'a01ba353f4', 'de22f180d4', '5b53a7ea57', '2ba8e184ec', 'a8afcea3e8', 'ee38e8b140', 'cabe26210d', 'f05e29d66a', 'c8aa7f8be7', '0c2745fb1f', '56c79e9a17', '0ad7f1a6a4', '9ba5dc0237', 'eb9bda9ad2', 'c0172089b5', '77ddd03c1d', '66a5b950d7', '9c9aa5af6f', '991a007c74'}
 
 
 def bo_da_nan(ds):
