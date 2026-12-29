@@ -352,6 +352,8 @@ GIONG_TA = {'Sulafat': 'female', 'Achird': 'male', 'Iapetus': 'male', 'Charon': 
 
 # Nhiên báo 27/11/2026 (HSK 7–9): ghi chú cách đọc vẫn không sửa được → gửi chữ cùng âm (chỉ ở khâu đọc, web giữ chữ gốc)
 DONG_AM_GUI = [('卑鄙', '卑比'),            # bēibǐ (Gemini đọc bēibī)
+               ('殷实', '因实'), ('殷切', '因切'), ('殷红', '烟红'),   # 殷 yīn (Gemini đọc yín, cô báo 29/12/2026) → 因; 殷红 yānhóng → 烟
+               ('下载', '下在'),            # 下载 xiàzài (Gemini đọc xiàzǎi, cô báo 29/12/2026) → 在
                ('本分', '本奋'),            # běnfèn: Gemini đọc běnfēn, gửi 本份 vẫn sai → 奋 (chỉ đọc fèn), 27/11/2026
                ('处置', '楚置'), ('处境', '楚境'), ('处方', '楚方'), ('惩处', '惩楚'), ('查处', '查楚'),   # 处 chǔ (Gemini đọc chù)
                ('池塘', '迟塘'),                                                                     # 池 chí (Gemini đọc qí)
@@ -1353,6 +1355,11 @@ def thu_lai_da_chon(cap, tu, den):
         if it.get('file') and it['k'] in EP_LAI_CHU and not it.get('lai_chu') and it.get('quyet') != 'thu_lai':
             it['lai_chu'] = True; it['quyet'] = 'thu_lai'; it['ghi_chu'] = ''
             if 'cô báo sai / cụt: nghe lại' not in (it.get('co') or []): it['co'] = (it.get('co') or []) + ['cô báo sai / cụt: nghe lại']
+    if str(cap) == 'sachbai-dingshi':   # 29/12/2026: 殷实, 下载 thu trước khi có chữ đồng âm → tự thu lại một lần cả các mục cô chưa nghe
+        for it in ds:
+            if it.get('file') and re.search('殷实|下载', it['k']) and not it.get('lai_da'):
+                it['lai_da'] = True; it['quyet'] = 'thu_lai'; it['ghi_chu'] = ''; it['da_day'] = False
+                if 'cô báo sai / cụt: nghe lại' not in (it.get('co') or []): it['co'] = (it.get('co') or []) + ['cô báo sai / cụt: nghe lại']
     if str(cap) == '7-9':
         for it in ds:
             if not it.get('file'): continue
