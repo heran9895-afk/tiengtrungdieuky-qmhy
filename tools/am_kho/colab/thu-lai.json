@@ -2652,5 +2652,44 @@
   "nghe": 1,
   "gui": "控位子",
   "rieng": 1
+ },
+ {
+  "ma": "79-3896",
+  "o": "Cụm",
+  "han": "硕果累累",
+  "py": "shuòguǒ léiléi",
+  "f": "assets/am/tu/d3d48e4eab.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "硕果雷雷",
+  "rieng": 1
+ },
+ {
+  "ma": "79-3896",
+  "o": "Câu 1",
+  "han": "秋天到了，果园里的树上硕果累累，果农们忙着采摘。",
+  "py": "Qiūtiān dào le, guǒyuán li de shù shang shuòguǒ léiléi, guǒnóngmen mángzhe cǎizhāi.",
+  "f": "assets/am/cau/9f326fb4cb.mp3",
+  "dot": 1,
+  "nghe": 1,
+  "gui": "秋天到了，果园里的树上硕果雷雷，果农们忙着采摘。"
+ },
+ {
+  "ma": "79-4883",
+  "o": "Câu 1",
+  "han": "一晃十年过去了，当年的小孩子已经长成大人了。",
+  "py": "Yíhuàng shí nián guò·qù le, dāngnián de xiǎo háizi yǐjīng zhǎngchéng dàren le.",
+  "f": "assets/am/cau/f41392b30d.mp3",
+  "dot": 1,
+  "nghe": 1
+ },
+ {
+  "ma": "79-1781",
+  "o": "Câu 2",
+  "han": "时间过得真快，一晃十年过去了，当年的孩子们都已经成家了。",
+  "py": "Shíjiān guò de zhēn kuài, yíhuàng shí nián guò·qù le, dāngnián de háizimen dōu yǐjīng chéng jiā le.",
+  "f": "assets/am/cau/2d502aaee5.mp3",
+  "dot": 1,
+  "nghe": 1
  }
 ]
