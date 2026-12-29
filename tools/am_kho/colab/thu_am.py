@@ -760,11 +760,33 @@ SUA_PY = {
 }
 
 
+_SACH = {}
+
+
+def _sach_moi(it):
+    """29/12/2026: giọng hai bộ sách – danh sách sach-79.json trong Drive sửa phiên âm sau khi đợt đã gom → thay vào đợt, gắn cờ nghe lại."""
+    f = CFG['work'] + 'sach-79.json'
+    if not os.path.isfile(f): return
+    t = os.path.getmtime(f)
+    if _SACH.get('t') != t:
+        m = {}
+        for o in json.load(open(f, encoding='utf-8')): m.setdefault(chuan(o['t']), o)   # trùng chữ: lấy mục đầu, giống lúc gom
+        _SACH.update(t=t, m=m)
+    o = _SACH['m'].get(it.get('k'))
+    p = o and o['p'].replace('·', '').strip()
+    if not p or p == it.get('py'): return
+    it['py'] = p; it['text'] = gon(thay_am(o['t'], p))
+    lech = it['typ'] == 'chu' or ('儿' not in it['text'] and khong_dau(p) != ''.join(py_asr(it['text'])))
+    it['alt'] = khong_dau(p) if lech else ''
+    if it.get('quyet') != 'dat': it['co'] = [c for c in it.get('co') or [] if 'phiên âm' not in c] + ['vừa sửa phiên âm, nghe lại']
+
+
 def _doc(f, mac=None):
     o = json.load(open(f)) if os.path.exists(f) else mac
     if f.endswith('ds.json') and isinstance(o, list):
         for it in o:
             p = SUA_PY.get(it.get('k')) if isinstance(it, dict) else None
+            if isinstance(it, dict) and it.get('thu') == 'sach': _sach_moi(it)
             if p and it.get('py') != p:
                 it['py'] = p; it['alt'] = khong_dau(p)   # cô đã nghe và bấm Đạt thì giữ nguyên giọng, chỉ đổi phiên âm
                 if it.get('quyet') != 'dat': it['co'] = [c for c in it.get('co') or [] if 'phiên âm' not in c] + ['vừa sửa phiên âm, nghe lại']
