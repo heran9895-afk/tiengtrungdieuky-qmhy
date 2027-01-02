@@ -10,12 +10,12 @@ const SVG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><p
 // 顶石 (cô chốt 02/01/2027): ví dụ nằm lẫn trong lời giải của sách đưa hết xuống 搭配 / 例句, không để lặp hai nơi.
 // data/sach-rieng/ds-tach.json: mã = 12 ký tự đầu SHA-256(từ|lời giải), nội dung khóa bằng chính lời giải đó nên chỉ máy đã mở được bài mới đọc được.
 let TACH=null;
-async function tachVd(){if(ZH||!window.crypto||!crypto.subtle)return;try{TACH=TACH||await fetch(G+'data/sach-rieng/ds-tach.json?v=20270102a').then(r=>{if(!r.ok)throw r;return r.json()});
+async function tachVd(){if(!window.crypto||!crypto.subtle)return;try{TACH=TACH||await fetch(G+'data/sach-rieng/ds-tach.json?v=20270102b').then(r=>{if(!r.ok)throw r;return r.json()});
  const bam=x=>crypto.subtle.digest('SHA-256',new TextEncoder().encode(x)),hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,12);
  await Promise.all(Object.keys(T).map(async w=>{const t=T[w];if(!t.gl||t.gl0)return;const c=TACH[hex(await bam(w+'|'+t.gl))];if(!c)return;
   const k=await crypto.subtle.importKey('raw',await bam('tach|'+w+'|'+t.gl),'AES-GCM',false,['decrypt']),p=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(12)},k,Uint8Array.from(atob(c),x=>x.charCodeAt(0)))));
   const bu=x=>{const d=t.cum.find(y=>y[0]==x[0])||[,...((D.X||{})[x[0]]||[])];return[x[0],d[1]||x[1],x[2]||d[2]||'']};
-  t.gl0=t.gl;t.gl=p.g;t.cs=[...p.c.map(bu),...(t.cs||[])];t.cauSach=p.s}))}catch(e){TACH=null}}
+  t.gl0=t.gl;t.gl=p.g;t.cs=[...p.c.map(bu),...(t.cs||[]).filter(c=>!p.c.some(x=>x[0]==c[0]))];t.cauSach=p.s}))}catch(e){TACH=null}}
 const dau=(k,t,s)=>`<div class="sec-head"><div class="sec-kicker">${k}</div><h1 class="sec-title">${t}</h1>${s?`<p class="sec-sub">${s}</p>`:''}<div class="sec-orn"><i></i><b></b><i></i></div></div>`;
 // Bấm vào bài chưa được cấp quyền
 let cuaToi='';
