@@ -18,7 +18,7 @@ Thư mục làm việc còn có nhat_ky.csv: mỗi lần gọi Gemini một dòn
 import collections, os, re, json, time, wave, base64, hashlib, subprocess, difflib, csv, datetime, shutil, unicodedata, sys
 
 CFG = dict(repo=None, work=None, asr=None, key=None, model=None, voice='Sulafat',
-           usd_gio=0.81,        # giá ~0,81 USD / giờ âm thanh tới 31/12/2026 (gấp đôi từ 1/1/2027)
+           usd_gio=1.62,        # khóa trả phí từ 1/1/2027: 18 USD / 1 triệu token âm thanh = 1,62 USD / giờ (trước đó 0,81; tra lại trang giá 02/01/2027)
            vnd_usd=26000, tran_kho=100, max_dong=44, max_chu=40, so_lan_thu_lai=2, kho='heran9895-afk/tiengtrungdieuky-qmhy')
 SR = 24000
 API = 'https://generativelanguage.googleapis.com/v1beta/'
@@ -435,10 +435,27 @@ def goi_tts(style, dong, wav, dot, luot, kieu=None, giong=None):
         if n >= CFG['tran_kho']:
             raise HetHanMuc('Hôm nay đã gọi %d lần; kho từ vựng dừng ở %d để chừa %d lần cho bài học' % (n, CFG['tran_kho'], 100 - CFG['tran_kho']))
     dong = [doc_tts(l) for l in dong]
-    v0 = CFG['voice']
+    v0, k0, g0 = CFG['voice'], CFG['key'], CFG['usd_gio']
     if giong: CFG['voice'] = giong
+    if dot.startswith(DOT_MIEN_PHI): CFG['key'], CFG['usd_gio'] = khoa_mien_phi(), 0
     try: return _goi_tts(style, dong, wav, dot, luot, kieu)
-    finally: CFG['voice'] = v0
+    finally: CFG['voice'], CFG['key'], CFG['usd_gio'] = v0, k0, g0
+
+
+# Cô chốt 02/01/2027: phần còn thiếu của 顶石中文 thu bằng khóa MIỄN PHÍ (10 lượt/ngày). Thiếu khóa thì dừng, không tự quay về khóa trả phí.
+DOT_MIEN_PHI = ('cap-sachbai-dingshi_',)
+
+
+def khoa_mien_phi():
+    k = None
+    try:
+        from google.colab import userdata
+        k = (userdata.get('GEMINI_KEY_MIEN_PHI') or '').strip()
+    except Exception as e: print('   (%s)' % type(e).__name__)
+    if not k: raise RuntimeError('Đợt này thu bằng khóa MIỄN PHÍ nhưng chưa thấy khóa. Cô mở hình chìa khóa bên trái Colab, thêm mục tên GEMINI_KEY_MIEN_PHI, '
+                                 'dán khóa của dự án miễn phí, bật "Notebook access" rồi chạy lại ô 3. Sổ chưa gọi Gemini, chưa tốn tiền.')
+    if k == CFG['key']: raise RuntimeError('GEMINI_KEY_MIEN_PHI đang trùng với khóa trả phí GEMINI_API_KEY. Cô dán lại khóa của dự án miễn phí nhé. Sổ chưa gọi Gemini, chưa tốn tiền.')
+    return k
 
 
 class BiChan(RuntimeError):
@@ -464,7 +481,7 @@ def _goi_tts(style, dong, wav, dot, luot, kieu=None):
             loi_cuoi = 'mạng: %s' % e; print('   ⚠', loi_cuoi, '→ thử lại'); continue
         if r.status_code == 429 and re.search(r'per day|PerDay|requests_per_day|RPD', r.text):
             m = re.search(r'retry in ([\dhms.]+)', r.text)
-            raise HetHanMuc('Hết hạn mức gọi Gemini hôm nay (100 lần/ngày)%s.' % (', mở lại sau ' + m.group(1) if m else ''))
+            raise HetHanMuc('Hết hạn mức gọi Gemini hôm nay (%s)%s.' % ('khóa miễn phí, khoảng 10 lượt/ngày' if dot.startswith(DOT_MIEN_PHI) else '100 lần/ngày', ', mở lại sau ' + m.group(1) if m else ''))
         if r.status_code in (429, 500, 502, 503, 504):
             loi_cuoi = '%d %s' % (r.status_code, r.text[:200]); print('   ⚠', loi_cuoi, '→ thử lại')
             ra = r.headers.get('Retry-After')
@@ -1193,7 +1210,7 @@ def bao_cao(cap, tu, den, giay_moi=0, giay_chay=0):
     if os.path.exists(CFG['work'] + 'nhat_ky.csv'):
         nk = [r for r in csv.DictReader(open(CFG['work'] + 'nhat_ky.csv')) if r['dot'] == 'cap-%s_%04d-%04d' % (cap, tu, den)]
     g = sum(float(r['giay_am']) for r in nk)
-    usd = g / 3600 * CFG['usd_gio']
+    usd = sum(float(r.get('usd_uoc') or 0) for r in nk)
     xong = sum(1 for it in ds if it['trang'] == 'xong')
     nghe = [it for it in ds if can_nghe(it)]
     bc = dict(muc=len(ds), dat_tu_dong=sum(1 for it in ds if it['trang'] == 'xong' and not it.get('co')),
