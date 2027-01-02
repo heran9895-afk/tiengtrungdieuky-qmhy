@@ -7,6 +7,15 @@ const B=Object.assign({ma:'dingshi',tep:'',ten:'顶石中文',tren:'高级汉语
 let may=new Audio(),hen,nutDoc,ML=null,D=null,T={},dsHien=[],thu=[],vt=0,truoc,dang='';
 const SVG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
 
+// 顶石 (cô chốt 02/01/2027): ví dụ nằm lẫn trong lời giải của sách đưa hết xuống 搭配 / 例句, không để lặp hai nơi.
+// data/sach-rieng/ds-tach.json: mã = 12 ký tự đầu SHA-256(từ|lời giải), nội dung khóa bằng chính lời giải đó nên chỉ máy đã mở được bài mới đọc được.
+let TACH=null;
+async function tachVd(){if(ZH||!window.crypto||!crypto.subtle)return;try{TACH=TACH||await fetch(G+'data/sach-rieng/ds-tach.json?v=20270102a').then(r=>{if(!r.ok)throw r;return r.json()});
+ const bam=x=>crypto.subtle.digest('SHA-256',new TextEncoder().encode(x)),hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,12);
+ await Promise.all(Object.keys(T).map(async w=>{const t=T[w];if(!t.gl||t.gl0)return;const c=TACH[hex(await bam(w+'|'+t.gl))];if(!c)return;
+  const k=await crypto.subtle.importKey('raw',await bam('tach|'+w+'|'+t.gl),'AES-GCM',false,['decrypt']),p=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(12)},k,Uint8Array.from(atob(c),x=>x.charCodeAt(0)))));
+  const bu=x=>{const d=t.cum.find(y=>y[0]==x[0])||[,...((D.X||{})[x[0]]||[])];return[x[0],d[1]||x[1],x[2]||d[2]||'']};
+  t.gl0=t.gl;t.gl=p.g;t.cs=[...p.c.map(bu),...(t.cs||[])];t.cauSach=p.s}))}catch(e){TACH=null}}
 const dau=(k,t,s)=>`<div class="sec-head"><div class="sec-kicker">${k}</div><h1 class="sec-title">${t}</h1>${s?`<p class="sec-sub">${s}</p>`:''}<div class="sec-orn"><i></i><b></b><i></i></div></div>`;
 // Bấm vào bài chưa được cấp quyền
 let cuaToi='';
@@ -30,7 +39,7 @@ function manMuc(){D=null;dang='';const tro=mucTro(),hai=tro?`<div class="hr-hai"
  $$('[data-tro]').forEach(o=>o.onchange=()=>{const b=o.value;o.value='';if(b)location.href='tro-choi.html#'+b+'/'+o.dataset.tro});}
 async function duong(){if(!ML)return;const[b,m]=location.hash.slice(1).split('/'),co=ML.units.flatMap(u=>u.bai).find(x=>x.id==b&&x.co);dong(1);if(!co){manMuc();return scrollTo(0,0)}
  if(!co.xem){manKhoa(co);return scrollTo(0,0)}
- if(dang!=b){O.innerHTML='<p style="text-align:center">⏳ Đang mở bài…</p>';try{D=await QM_SACH.bai(co)}catch(e){O.innerHTML='<p style="text-align:center">Chưa tải được bài, tải lại trang giúp nhé.</p>';return}T=D.T;dang=b;manBai(co);scrollTo(0,0)}sang(m||'bk')}
+ if(dang!=b){O.innerHTML='<p style="text-align:center">⏳ Đang mở bài…</p>';try{D=await QM_SACH.bai(co)}catch(e){O.innerHTML='<p style="text-align:center">Chưa tải được bài, tải lại trang giúp nhé.</p>';return}T=D.T;await tachVd();dang=b;manBai(co);scrollTo(0,0)}sang(m||'bk')}
 addEventListener('hashchange',duong);
 const TRO=[['noi-chu','🀄','Pikachu chữ Hán','Nối chữ Hán với nghĩa, đường nối rẽ tối đa 2 lần.'],['chem-chu','🍉','Chém chữ Hán','Nhìn nghĩa, vuốt chém quả mang chữ đúng.'],['go-chu','⌨️','Gõ chữ rơi','Gõ pinyin để bắn trước khi chữ chạm đất.'],['ran-chu','🐍','Rắn săn chữ','Ăn lần lượt đúng thứ tự các chữ của từ.'],['mot-net','✍️','Một nét thành từ','Kéo một đường nối thành từ 3 chữ trở lên.']];
 // Ôn từ: dùng chung bộ luyện tập của Kho từ vựng (luyen-tap.js), nạp từ của bài đã giải mã. Tạm tắt dạng cần giọng đọc: bài đủ giọng thì đặt nghe: true trong dữ liệu.
@@ -73,7 +82,7 @@ function manBai(co){const[u]=co.id.split('-'),U=ML.units[u-1];
  $$('[data-tl],[data-dv]').forEach(b=>b.onclick=()=>{const t=b.dataset.tl!=null,x=$(t?'#tl'+b.dataset.tl:'#dv'+b.dataset.dv),o=x.classList.toggle('on');b.setAttribute('aria-expanded',o);b.textContent=t?(o?'💡 Ẩn câu trả lời':'💡 Câu trả lời tham khảo'):(o?'Ẩn bản dịch':'Xem bản dịch')});
 // tu vung
 $('#luoi').innerHTML=D.V.map(w=>{const t=T[w];return`<div class="tv-the" role="button" tabindex="0" data-k="${w}">${t.sao?`<span class="sao">${ZH?'○':'*'}</span>`:''}${loa(t.am,w)}<div class="tv-han hanzi" ${w.length>3?'style="font-size:29px;line-height:1.5"':''}>${w}</div><div class="tv-py">${t.py}</div><div class="tv-nghia">${t.vi}</div></div>`}).join('');
-$('#bang').innerHTML=D.V.map(w=>{const t=T[w];return`<div class="dg" data-k="${w}"><span class="n">${t.n}</span><span class="w">${t.sao&&!ZH?'*':''}${w}${t.sao&&ZH?'<sup class="vong">○</sup>':''}</span><span class="p">${t.py}</span><span class="l">${t.pos}</span><span class="o5"><div class="g">${t.gl}</div><div class="v2">${t.vi}</div></span><span class="o6">${loa(t.am,w)}</span></div>`}).join('');
+$('#bang').innerHTML=D.V.map(w=>{const t=T[w];return`<div class="dg" data-k="${w}"><span class="n">${t.n}</span><span class="w">${t.sao&&!ZH?'*':''}${w}${t.sao&&ZH?'<sup class="vong">○</sup>':''}</span><span class="p">${t.py}</span><span class="l">${t.pos}</span><span class="o5"><div class="g">${t.gl0||t.gl}</div><div class="v2">${t.vi}</div></span><span class="o6">${loa(t.am,w)}</span></div>`}).join('');
 $$('[data-x]').forEach(b=>b.onclick=()=>{const g=b.dataset.x=='bang';$('#bang').hidden=!g;$('#luoi').hidden=g;$('#luoi').style.display=g?'none':'';$('#ancn').hidden=!g;$$('[data-x]').forEach(x=>x.classList.toggle('on',x==b))});
 $$('[data-an]').forEach(b=>b.onclick=()=>b.classList.toggle('on',$('#ds').classList.toggle('a-'+b.dataset.an)));
 $('#zs').innerHTML=D.zs?D.zs.map((z,i)=>`<div class="card the3"><h3><span class="so">${i+1}</span>${z.t}</h3>${z.y.map(y=>`<div class="tno-y"><div class="hanzi">${y[0]}</div>${dich(y[1])}</div>`).join('')}</div>`).join(''):D.Z.map((z,i)=>`<div class="card the3"><h3><span class="so">${i+1}</span>${z[0]}</h3><div class="h" style="font-size:18px;line-height:1.85;font-weight:400">${z[1].replace(/\n/g,'<br>')}</div></div>`).join('');
@@ -185,7 +194,7 @@ function moSach(){const o=$('#docsach'),q=D.sach.q,bai=D.id,KT='qm-hr-tr-'+bai;l
  $$('[data-cg]').forEach(b=>b.onclick=()=>{cg=+b.dataset.cg;if(cg<D.tom.length)tr=D.tom[cg].tr[0];ghi();hien();if($('#dsTr'))ve()});hien();
  o.nhan=nhan;catLai();
  if(sach.q==q&&sach.pdf)return khung();mo1();idb(s=>s.get(q)).then(f=>{if(f&&D&&D.id==bai&&!sach.pdf)nhan(f)}).catch(()=>{})}
-const cauVd=(x,k)=>{const d=(D.X||{})[x]||['',''];return`<div class="tv-mo-py" tabindex="0"><div class="hanzi" style="font-weight:400">${to(x,k)}</div><div class="tv-cau-py tv-py-an">${d[0]}</div><div class="tv-cau-viet tv-py-an">${d[1]}</div></div>`};
+const cauVd=(x,k)=>{const d=(D.X||{})[x]||['',''];return`<div class="tv-mo-py" tabindex="0"><div class="hanzi" style="font-weight:400">${loa('',x).replace('tv-loa','tv-loa loa-an')}${to(x,k)}</div><div class="tv-cau-py tv-py-an">${d[0]}</div><div class="tv-cau-viet tv-py-an">${d[1]}</div></div>`};
 const cumVd=(o,k)=>`<div class="hop">${o.sub.split('｜').map(x=>{const d=(D.X||{})[x.replace('～',goc(k))]||['',''];return`<span class="tv-mo-py cm" tabindex="0">${x}<i>${d[0]}</i><em>${d[1]}</em></span>`}).join('')}</div>`;
 const goc=k=>k.replace(/[（…].*/,'').replace(/，$/,'');
 const to=(s,k)=>{if(!k)return s;(T[k]&&T[k].dm?T[k].dm:k.includes('更是')?['不只是','更是']:k.includes('……都')?['无论如何']:k.includes('匹夫')?[k]:[goc(k)]).forEach(x=>{const[a,b='']=x.split('>');s=s.split(a+b).join('<b class="m">'+a+'</b>'+b)});return s};
@@ -197,11 +206,11 @@ function mo(k,ds){if(!$('#nen').classList.contains('on'))truoc=document.activeEl
  const cu=[...(t.cs||[]).map(c=>[c[0],c[1],c[2],c[3]?'web':'sach']),...t.cum.filter(c=>!(t.cs||[]).some(x=>x[0]==c[0])).map(c=>[c[0],c[1],c[2]||'','web'])];
  // cụm của 词语搭配, 语言点, 成语 cũng dồn hết vào đây, không tách khối riêng
  for(const n of['dap','mau','tn'])if(t[n]&&t[n].sub)for(const x of t[n].sub.split('｜')){const c=x.replace('～',goc(k)),d=(D.X||{})[c]||['',''];if(!c)continue;const cu0=cu.find(y=>y[0]==c);if(cu0){cu0[1]=cu0[1]||d[0];cu0[2]=cu0[2]||d[1];cu0[3]='sach'}else cu.push([c,d[0],d[1],'sach'])}
- const cauT=[...t.cau,...(t.dap?t.dap.vd:[]).filter(v=>!t.cau.some(c=>c[0]==v)).map(v=>[v,...((D.X||{})[v]||['','']),''])],gD=t.dap&&!t.gl?giai(t.dap):'';
+ const cauT=[...(t.cauSach||[]).map(c=>[c[0],c[1],c[2],'',1]),...t.cau,...(t.dap?t.dap.vd:[]).filter(v=>!t.cau.some(c=>c[0]==v)).map(v=>[v,...((D.X||{})[v]||['','']),''])],gD=t.dap&&!t.gl?giai(t.dap):'';
  if(gD)h+=`<div class="gn">${gD}</div>`;
  if(cu.length)h+=`<div class="tv-muc"><span class="tv-nhan">搭配 · Cụm từ</span><ul class="tv-cum">${cu.map(c=>`<li class="tv-mo-py cm ${c[3]}" tabindex="0">${loa('',c[0])}<span class="hanzi">${c[0]}</span><i>${c[1]}</i><em>${c[2]}</em></li>`).join('')}</ul></div>`;
  for(const[n,x]of[['mau',ZH?'语言点':'重点句型与词汇'],['tn','成语']])if(t[n]){const o=t[n],g=giai(o);h+=`<div class="tv-muc"><span class="tv-nhan">${x}</span>${g&&!t.gl?`<div class="gn" style="margin:0 0 8px">${g}</div>`:''}<ol class="tv-cau">${o.vd.map(v=>`<li>${cauVd(v,k)}</li>`).join('')}</ol></div>`}
- if(cauT.length)h+=`<div class="tv-muc"><span class="tv-nhan">例句 · Câu ví dụ</span><ol class="tv-cau">${cauT.map(c=>`<li>${loa(c[3],c[0])}<div class="tv-mo-py" tabindex="0"><div class="hanzi">${to(c[0],k)}</div><div class="tv-cau-py tv-py-an">${c[1]}</div><div class="tv-cau-viet tv-py-an">${c[2]}</div></div></li>`).join('')}</ol></div>`;
+ if(cauT.length)h+=`<div class="tv-muc"><span class="tv-nhan">例句 · Câu ví dụ</span><ol class="tv-cau">${cauT.map(c=>`<li>${loa(c[3],c[0])}<div class="tv-mo-py" tabindex="0"><div class="hanzi"${c[4]?' style="color:var(--sach)!important"':''}>${to(c[0],k)}</div><div class="tv-cau-py tv-py-an">${c[1]}</div><div class="tv-cau-viet tv-py-an">${c[2]}</div></div></li>`).join('')}</ol></div>`;
  h+='<p class="tv-goi-y">👆 Bấm vào cụm từ, câu để xem phiên âm và nghĩa</p>';
  h+=`<div class="tv-dieu-huong"><button type="button" data-d="-1">‹ Từ trước</button><span>${vt+1} / ${dsHien.length}</span><button type="button" data-d="1">Từ sau ›</button></div>`;
  $('#the').innerHTML=h;sangLoa();$('#the').scrollTop=0;$('#nen').classList.add('on');$('.tv-x').focus({preventScroll:true})}
