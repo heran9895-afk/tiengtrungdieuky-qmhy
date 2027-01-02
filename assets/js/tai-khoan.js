@@ -35,7 +35,7 @@
   // 1. TRẠNG THÁI TỪNG PHẦN CỦA BÀI
   // =====================================================================
   var PHAN = doc(K_PHAN); if (!PHAN || PHAN.v !== 1) PHAN = { v: 1, phan: {} };
-  var TEN_PHAN = { 'test-dau-gio': 'Test đầu giờ', 'tu-vung': 'Từ vựng', 'ngu-phap': 'Ngữ pháp', 'bai-tap': 'Bài tập', 'sach-bai-tap': 'Luyện theo dạng sách bài tập' };
+  var TEN_PHAN = { 'test-dau-gio': 'Test đầu giờ', 'tu-vung': 'Từ vựng', 'ngu-phap': 'Ngữ pháp', 'bai-tap': 'Bài tập', 'sach-bai-tap': 'Luyện theo dạng sách bài tập', 'luyen-so-dem': 'Luyện số đếm' };
   // Trang thuộc phần nào: <chương trình>/<cấp>/bai-<N>/<phần>.html
   //   HSK 3.0: chuong-trinh-hsk/hsk1/bai-3/tu-vung.html    →  khoá "hsk1/bai-3/tu-vung"
   //   HSK 2.0: chuong-trinh-hsk-2/hsk1/bai-1-2/tu-vung.html →  khoá "h2/hsk1/bai-1-2/tu-vung"
@@ -115,6 +115,7 @@
         ds.push('bai-tap');
         // 22/12/2026: bài có trang "Luyện theo dạng sách bài tập" thì phần này cũng tính vào tiến độ của bài
         return fetch(ROOT + CT_DATA[ct] + 'sach-bai-tap/' + slug + '.json', { method: 'HEAD' }).then(function (r) { if (r.ok) ds.push('sach-bai-tap'); }, function () {})
+          .then(function () { (d.phanThem || []).forEach(function (x) { TEN_PHAN[x.p] = x.ten; ds.push(x.p); }); })   // 02/01/2027: phần riêng của bài, khai ở "phanThem" trong bai-N.json (Bài 4: Luyện số đếm)
           .then(function () { return { slug: slug, ten: d.tenViet || tenBai(slug), ds: ds }; });
       }).catch(function () { return null; }));
   }
