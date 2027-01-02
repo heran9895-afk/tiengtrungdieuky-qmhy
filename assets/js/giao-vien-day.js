@@ -15,6 +15,7 @@
       else L.push(['⚡ Ôn tập 1', d + 'on-tap-1.html'], ['⚡ Ôn tập 2', d + 'on-tap-2.html'], ['⚡ Ôn tập 3', d + 'on-tap-3.html']);
     }
     L.push(['🎯 Bài tập', d + 'bai-tap.html', 1], ['📒 Luyện theo sách bài tập', d + 'sach-bai-tap.html', 1]);
+    if (n === 4) L.push(['🔢 Luyện số đếm', d + 'luyen-so-dem.html']);
     if (n > 1) L.push(['📝 Test đầu giờ', d + 'test-dau-gio.html']);
     return L;
   }

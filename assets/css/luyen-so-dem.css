@@ -1,0 +1,16 @@
+/* Luyện số đếm (Bài 4 HSK 3.0) */
+.lsd-muc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 14px}
+.lsd-muc-o{min-height:48px;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:8px 6px;font:inherit;font-weight:800;font-size:15px;color:var(--ink);cursor:pointer}
+.lsd-muc-o:hover{border-color:var(--brand)}
+.lsd-muc-o.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.lsd-so{font-size:44px;font-weight:800;color:var(--brand);line-height:1.25;text-align:center}
+.lsd-han{font-size:36px;color:var(--ink);line-height:1.35;text-align:center;overflow-wrap:anywhere}
+.lsd-go{display:flex;justify-content:center;margin-top:14px}
+.lsd-go-o{flex:0 1 260px;text-align:center;font-family:var(--font-ui);font-weight:800;font-size:26px}
+.lsd-nhac{min-height:1.4em;margin:6px 0 0;text-align:center;font-weight:700;font-size:14px;color:var(--no)}
+.lsd-so-nho{font-size:20px;color:var(--brand);margin-right:6px}
+.lsd-de-xl{text-align:center}
+.lsd-de-xl .lsd-so,.lsd-de-xl .lsd-han{font-size:26px}
+.lsd-de-xl .lt-de-nghe .lt-nghe{width:46px;height:46px}
+.lsd-de-xl .lt-de-nghe .lt-nghe svg{width:22px;height:22px}
+@media(max-width:600px){.lsd-muc{grid-template-columns:1fr 1fr}.lsd-han{font-size:29px}.lsd-so{font-size:38px}}

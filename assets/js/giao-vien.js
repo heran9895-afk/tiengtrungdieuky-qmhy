@@ -314,6 +314,7 @@
     else if ((m = p.match(/^bai(\d+)-bai-tap$/))) { tr = 'Bài tập'; url = 'chuong-trinh-hsk/hsk1/bai-' + m[1] + '/bai-tap.html'; }
     else if (p === 'dich') tr = 'Dịch Việt → Trung';
     else if (p === 'luyen-ngu-phap') tr = 'Luyện ngữ pháp';
+    else if (p === 'luyen-so-dem') { tr = 'Luyện số đếm'; url = 'chuong-trinh-hsk/hsk1/bai-4/luyen-so-dem.html'; }
     else if (/^on-tap/.test(p)) tr = 'Ôn tập tổng hợp';
     var vt = [bai, tr].filter(Boolean).join(' · ') || p;
     return '<small class="gv-vitri">📍 <b>' + esc(vt) + '</b>' + (x.pn ? ' › Phần: ' + esc(x.pn) : '') + ' › Dạng: ' + esc(tenDang(x.d)) +
